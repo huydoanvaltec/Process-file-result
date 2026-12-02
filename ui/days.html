@@ -2747,6 +2747,75 @@ $("#close").onclick = () => $("#dlg").close();
 $("#copy").onclick = async () => { const t = $("#md"); t.select();
   try { await navigator.clipboard.writeText(t.value); } catch { document.execCommand("copy"); } $("#copied").textContent = "đã sao chép"; };
 
+// Links to the test files on Google Drive, added under the file names in each day's file list
+const DRIVE = {
+ "D2": {
+  "B2_顧客リスト": "15conpiU_mctMlCs-X9hByk-ECtwQn_FM",
+  "B4_アパレル在庫表": "14uHws1HnCvLyajce4wqH05mwmeKvMAZG",
+  "B2_試薬マスタ": "1QoEdN_yKeDX32_aa6_GFQJSy7iGkvuEc",
+  "A2_改訂履歴_隠し行と隠し列": "1Z1eTXoKkvnDQvpT6WRdkB1Y47Yfho-g_",
+  "F1_店舗別日次売上_300列": "1BAY3cx9mJT5w5EiibT-s66seGWpqR53M"
+ },
+ "D3": {
+  "C5_オフィス移転_御見積書": "1_c8LKPs1II8gxv5U3NqUzdunf7a_k4W8",
+  "C6_厨房機器リース_御見積書": "1OixpyjsAklouJkSIwFJjvDxlCbgpKDWl",
+  "B5_ビル清掃_年間作業計画表": "14xHsbUf6Lt451LeQx87QfVPUxULvXYB2"
+ },
+ "D4": {
+  "C4_工事原価管理表_東町公民館": "1ZDN5MFGRHxTQ4OYDFbbBUDPwPyTbxj_b",
+  "B2_給与計算一覧_2026年6月": "1cleVIxMJ88DHJy9gS7QD0Qq8JW0zzG5e",
+  "C2_電気料金請求書_2026年4月分": "1iIfWNz2pLElgmohy8H3oP8trNS2cA0j-",
+  "C2s_電力料金単価表": "1TYYtokBJz-PhB13dIeWkebHlqqEJM1e-"
+ },
+ "D5": {
+  "S1_看板製作_御見積書": "1_Pe_tiQV3ScLX1yOQTwQixd4LtDiXsOP",
+  "S2_ビル清掃_作業見積": "1zCDdMBnta0H_1gVycwR8BqNcz8WJ52D6",
+  "S5_カフェ_第1四半期売上": "1MdHsCiKDDZhG2zGZkJVKWNuHhUxoKjhi",
+  "S6_文具卸_注文書": "1pDSFRTLyo-0gWPQdLu1uYQORyfo8mDy-",
+  "S7_イベント運営_実施予算": "19sDsh26ewiV9L6g0GaZJPh6dEl2DeUPW",
+  "S8_賃貸管理_オーナー報告_10月": "1ATsk2-pVSXhLMpJnvGbH6xMrntv9a3mP"
+ },
+ "D6": {
+  "C2_ケータリング請求書": "1CXtzZVU8nd6VaxU8yBCpx_6UDlJrc5Qg",
+  "C3_造園工事見積書": "1XbpbJr8L2ITeVjuTEuFWOAACzSoAi5vv",
+  "C3_貸会議室利用明細": "1233gMcGYWLPKc_7cC3in2WKtaHuSS1Jr",
+  "C4_空調保守見積書_方眼紙": "1gN9CQvaUXdD3ifAaFSOA-mOOzgEqI1Si",
+  "C5_オフィス移転_御見積書": "192Fmh1YQN85RtGvVO8QKWRUTT1-DHg8a",
+  "C7_展示会ブース施工_御見積書": "13xKud017rABgUaqA6oJwKFe0PQeG6Ck_",
+  "B1_文具商品マスタ": "1uteY6z-DMygFnX3u55Xx0kRT3mmQUOty",
+  "D2_フィットネス勤務集計": "1FmyWjkoVtZkpnsfAKFMSwKfKwj-NHf5O"
+ },
+ "D7": {
+  "B3_建材卸_価格表": "1PDq1YCcptoIRvwt_PAH8S3XYg5wR8cVj",
+  "C3_食品卸_請求書": "1ciKnkWyHxAIP78ZUjHHUoofEN6HTBar_",
+  "C4_リフォーム_見積書": "1dlkkRfgMqAZ0CHXCG72WLceGq8vsQIy9",
+  "C5_イベント機材_レンタル見積": "1X8nEfnq8IHI-mAxlvLKRlX7C3KRuhHeM",
+  "D4_電気工事_積算書": "1ECKnLXzC1cgNf7T0jwjTmugzEvRmCLMg",
+  "A5_Inn_Housekeeping_SOP": "1VK_qutXAtFyPrptK9riCuUxpjbnzEAlz",
+  "A4_賃貸マンション_入居のしおり": "1qLwx9l2iuqlEqxTUpZwVmYePTZBvoW4l",
+  "D1_ペットホテル_料金表": "1DXvShERw2YABJFcDKtow7luurKnHzjOA",
+  "C1_ビル清掃_請求明細": "1brQZB32fJlwQROQ9_CC-i5mXeh6WJ9ZQ"
+ }
+};
+for (const [d, m] of Object.entries({"D3": {"D4_外来予約枠ルール": "14v4W6Hzt_3hbCvnCr1rqprIno3NO3M84", "C7_展示会ブース施工_御見積書": "1dRzA7PxBJgLzz1lZcI1J0SHIoFfdgmxG", "D3_農産物出荷実績_ピボット": "12jV4NKxcOwX5hK4TTDhmXUIaNxB3B25f", "A3_農薬散布作業基準": "1PGtS5y2bPoKnR15BMoYj0bp4jhNp49fa", "B4_生徒名簿_部活動": "1LXAQLalDL3omQZ1f7NLwY3StDeLJt79v", "C4_設備定期点検見積書": "1Ux_LXxBnyrshaGz_WymmZaWdbHnaEkjP", "D5_福祉用具レンタル_料金表と規約": "1ImsKqybXTIWIwYT_osGjBPtQjLB3O0ie", "A4_ホテル客室清掃マニュアル": "1F11V9IWv1XdcLQCwSTTI982LfTeqrA8S", "C3_動物病院_診療明細書": "1PykjPn8lbxsqYcMU0urSheAl7SqESKmq", "B3_部品寸法検査記録": "11Z78EKip3Pbo8fdytvG4QmpxNMq1CxI6"}, "D4": {"A1_団体傷害保険_保険料のご案内": "1dZJmgFP2d5cYuGqMsWtZZlZm6wVOg5ZB", "D1_部門別予算実績_2026年度上期": "1eqmgbnKk8TPODTHEm-hPW0-fT4CMyP0R", "A2_低圧電力需給約款_料金編": "1zgwr8J3hy_PWI8g6aYXaU1ivvEBjOEM1", "D4_製品原価計算ブック": "1fD4xQ1bwgM5Q-bX3h0OwkByAbK-QkyGO", "B4_保険契約台帳_集計": "1_P-D1bCfd3eYb905kZFbEOfBkbPTCqtf", "D3_販管費_予算実績ダッシュボード_Q1": "1nh7bDH2cvWMZY4WnfbG9N_VWeihGjggg", "C3_団体所得補償保険_見積書": "1n7LNMkV7r9Wr0CHWZAzL4F9GX9cxMpTR", "C1_工事出来高請求書_第3回": "1WqQFpuPhY9T6MizIZ60LYp0-h_I_627s", "B3_電力使用量_上期集計": "13t8STQN75jvTn3ROhoPQVmNJ1xc1wFSN", "B1_送風機_部品構成表": "1cxGD1wT6VPj4-UJ6Bt40aFK1dbHqVn2I"}, "D5": {"S4_事務用品_御見積書": "1yojYkLrhDJCmP5p2LEHJ6fZdb0Yc8y5R", "S3_印刷_請求書": "1M_5ji8mz4n0ac-dAlAY8v4sl6wBWH8qL", "S4s_共通単価表": "1eV1z67F5KweLeQliJPRXzBjMZ11Ju2a8"}})) Object.assign(DRIVE[d], m);
+const driveOf = day => day === "D4" || day === "D5" ? { ...DRIVE.D4, ...DRIVE.D5 } : DRIVE[day] || {};
+function addDriveLinks() {
+  const m = driveOf(cur);
+  document.querySelectorAll("#viewer .filelist li").forEach(li => {
+    if (li.querySelector(".drv")) return;
+    const b = li.querySelector("button");
+    if (!b) return;
+    const t = (b.dataset.f || "") + " " + b.textContent;
+    const hit = Object.entries(m).find(([stem]) => t.includes(stem));
+    if (!hit) return;
+    const a = document.createElement("a");
+    a.className = "drv"; a.href = `https://drive.google.com/file/d/${hit[1]}/view`; a.target = "_blank"; a.rel = "noopener";
+    a.textContent = "Mở file trên Drive"; a.style.cssText = "display:block;font-size:12px;padding:0 12px 6px";
+    li.appendChild(a);
+  });
+}
+new MutationObserver(addDriveLinks).observe(document.body, { childList: true, subtree: true });
+
 (async () => {
   try { data = await (await fetch("/api/days")).json(); } catch (e) { $("#main").innerHTML = `<p class="muted">${esc(e.message)}</p>`; return; }
   try { const r = await fetch("/api/xlsx-tools-d2"); if (r.ok) d2 = await r.json(); } catch {}

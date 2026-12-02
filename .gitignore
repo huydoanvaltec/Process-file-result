@@ -9,6 +9,7 @@ out/ui/*
 !out/ui/readers/
 # what the /xlsx-tools screen shows (bench.xlsx_tools, bench.eval_xlsx_readers), so teammates who pull see the results
 !out/ui/xlsx_tools/
+!out/d2_excel_readers/
 !out/d3_excel_readers/
 # what the D3 file viewer on /days shows (bench.build_d3_view)
 !out/d3_view/

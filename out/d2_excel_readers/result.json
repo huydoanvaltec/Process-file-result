@@ -1,0 +1,5649 @@
+{
+ "files": [
+  "core/A1_社内FAQ.xlsx",
+  "core/A2_倉庫業務マニュアル.xlsx",
+  "core/A3_コーヒーマシンお手入れガイド.xlsx",
+  "core/A4_経費精算規程.xlsx",
+  "core/B1_文具商品マスタ.xlsx",
+  "core/B2_顧客リスト.xlsx",
+  "core/B3_園芸資材卸価格表.xlsx",
+  "core/B4_アパレル在庫表.xlsx",
+  "core/C1_印刷簡易見積書.xlsx",
+  "core/C2_ケータリング請求書.xlsx",
+  "core/C3_造園工事見積書.xlsx",
+  "core/C4_空調保守見積書_方眼紙.xlsx",
+  "core/D1_写真スタジオ料金表.xlsx",
+  "core/D2_配送料ルール.xlsx",
+  "core/D3_学習塾料金と割引.xlsx",
+  "core/D4_家具製作見積ルールブック.xlsx",
+  "d2_basic/A1_動物病院ご案内.xlsx",
+  "d2_basic/A2_ホテル館内案内.xlsx",
+  "d2_basic/A3_グループホーム運営規程.xlsx",
+  "d2_basic/B2_試薬マスタ.xlsx",
+  "d2_basic/B3_ベーカリー月次損益.xlsx",
+  "d2_basic/B4_清掃作業記録.xlsx",
+  "d2_basic/C1_Translation_Invoice.xlsx",
+  "d2_basic/C2_リフォーム見積書.xlsx",
+  "d2_basic/C3_貸会議室利用明細.xlsx",
+  "d2_basic/D2_フィットネス勤務集計.xlsx",
+  "d2_basic/D3_車検整備見積.xlsx",
+  "d2_basic/D4_マンション管理費按分.xlsx",
+  "d3_complex/A3_農薬散布作業基準.xlsx",
+  "d3_complex/A4_ホテル客室清掃マニュアル.xlsx",
+  "d3_complex/B3_部品寸法検査記録.xlsx",
+  "d3_complex/B4_生徒名簿_部活動.xlsx",
+  "d3_complex/B5_ビル清掃_年間作業計画表.xlsx",
+  "d3_complex/C3_動物病院_診療明細書.xlsx",
+  "d3_complex/C4_設備定期点検見積書.xlsx",
+  "d3_complex/C5_オフィス移転_御見積書.xlsx",
+  "d3_complex/C6_厨房機器リース_御見積書.xlsx",
+  "d3_complex/C7_展示会ブース施工_御見積書.xlsx",
+  "d3_complex/D3_農産物出荷実績_ピボット.xlsx",
+  "d3_complex/D4_外来予約枠ルール.xlsx",
+  "d3_complex/D5_福祉用具レンタル_料金表と規約.xlsx",
+  "d4_formula/A1_団体傷害保険_保険料のご案内.xlsx",
+  "d4_formula/A2_低圧電力需給約款_料金編.xlsx",
+  "d4_formula/B1_送風機_部品構成表.xlsx",
+  "d4_formula/B2_給与計算一覧_2026年6月.xlsx",
+  "d4_formula/B3_電力使用量_上期集計.xlsx",
+  "d4_formula/B4_保険契約台帳_集計.xlsx",
+  "d4_formula/C1_工事出来高請求書_第3回.xlsx",
+  "d4_formula/C2s_電力料金単価表.xlsx",
+  "d4_formula/C2_電気料金請求書_2026年4月分.xlsx",
+  "d4_formula/C3_団体所得補償保険_見積書.xlsx",
+  "d4_formula/C4_工事原価管理表_東町公民館.xlsx",
+  "d4_formula/D1_部門別予算実績_2026年度上期.xlsx",
+  "d4_formula/D3_販管費_予算実績ダッシュボード_Q1.xlsx",
+  "d4_formula/D4_製品原価計算ブック.xlsx",
+  "formats/B2_顧客リスト.xls",
+  "formats/F1_店舗別日次売上_300列.xlsx",
+  "formats/F1_店舗別日次売上_300列.xls",
+  "d2_traps/B1_商品区分コード表_NA値.xlsx",
+  "d2_traps/B2_ロット管理_大きな数値.xlsx",
+  "d2_traps/B3_月次集計_数値と文字の混在列.xlsx",
+  "d2_traps/B4_拠点別売上_ずれた表.xlsx",
+  "d2_traps/B5_日付システム1904.xlsx",
+  "d2_traps/B6_古い日付と年号境界.xlsx",
+  "d2_traps/A1_特殊文字と空白_備忘録.xlsx",
+  "d2_traps/B7_エラー値一覧.xlsx",
+  "d2_traps/B8_表示と値が違う数値.xlsx",
+  "d2_traps/A2_改訂履歴_隠し行と隠し列.xlsx"
+ ],
+ "scopes": {
+  "core/A1_社内FAQ.xlsx": "chính",
+  "core/A2_倉庫業務マニュアル.xlsx": "chính",
+  "core/A3_コーヒーマシンお手入れガイド.xlsx": "mở rộng",
+  "core/A4_経費精算規程.xlsx": "mở rộng",
+  "core/B1_文具商品マスタ.xlsx": "chính",
+  "core/B2_顧客リスト.xlsx": "chính",
+  "core/B3_園芸資材卸価格表.xlsx": "mở rộng",
+  "core/B4_アパレル在庫表.xlsx": "mở rộng",
+  "core/C1_印刷簡易見積書.xlsx": "mở rộng",
+  "core/C2_ケータリング請求書.xlsx": "mở rộng",
+  "core/C3_造園工事見積書.xlsx": "mở rộng",
+  "core/C4_空調保守見積書_方眼紙.xlsx": "mở rộng",
+  "core/D1_写真スタジオ料金表.xlsx": "mở rộng",
+  "core/D2_配送料ルール.xlsx": "mở rộng",
+  "core/D3_学習塾料金と割引.xlsx": "mở rộng",
+  "core/D4_家具製作見積ルールブック.xlsx": "mở rộng",
+  "d2_basic/A1_動物病院ご案内.xlsx": "chính",
+  "d2_basic/A2_ホテル館内案内.xlsx": "chính",
+  "d2_basic/A3_グループホーム運営規程.xlsx": "mở rộng",
+  "d2_basic/B2_試薬マスタ.xlsx": "chính",
+  "d2_basic/B3_ベーカリー月次損益.xlsx": "mở rộng",
+  "d2_basic/B4_清掃作業記録.xlsx": "mở rộng",
+  "d2_basic/C1_Translation_Invoice.xlsx": "mở rộng",
+  "d2_basic/C2_リフォーム見積書.xlsx": "mở rộng",
+  "d2_basic/C3_貸会議室利用明細.xlsx": "mở rộng",
+  "d2_basic/D2_フィットネス勤務集計.xlsx": "mở rộng",
+  "d2_basic/D3_車検整備見積.xlsx": "mở rộng",
+  "d2_basic/D4_マンション管理費按分.xlsx": "mở rộng",
+  "d3_complex/A3_農薬散布作業基準.xlsx": "mở rộng",
+  "d3_complex/A4_ホテル客室清掃マニュアル.xlsx": "mở rộng",
+  "d3_complex/B3_部品寸法検査記録.xlsx": "mở rộng",
+  "d3_complex/B4_生徒名簿_部活動.xlsx": "mở rộng",
+  "d3_complex/B5_ビル清掃_年間作業計画表.xlsx": "mở rộng",
+  "d3_complex/C3_動物病院_診療明細書.xlsx": "mở rộng",
+  "d3_complex/C4_設備定期点検見積書.xlsx": "mở rộng",
+  "d3_complex/C5_オフィス移転_御見積書.xlsx": "mở rộng",
+  "d3_complex/C6_厨房機器リース_御見積書.xlsx": "mở rộng",
+  "d3_complex/C7_展示会ブース施工_御見積書.xlsx": "mở rộng",
+  "d3_complex/D3_農産物出荷実績_ピボット.xlsx": "mở rộng",
+  "d3_complex/D4_外来予約枠ルール.xlsx": "mở rộng",
+  "d3_complex/D5_福祉用具レンタル_料金表と規約.xlsx": "mở rộng",
+  "d4_formula/A1_団体傷害保険_保険料のご案内.xlsx": "chính",
+  "d4_formula/A2_低圧電力需給約款_料金編.xlsx": "mở rộng",
+  "d4_formula/B1_送風機_部品構成表.xlsx": "chính",
+  "d4_formula/B2_給与計算一覧_2026年6月.xlsx": "chính",
+  "d4_formula/B3_電力使用量_上期集計.xlsx": "mở rộng",
+  "d4_formula/B4_保険契約台帳_集計.xlsx": "mở rộng",
+  "d4_formula/C1_工事出来高請求書_第3回.xlsx": "mở rộng",
+  "d4_formula/C2s_電力料金単価表.xlsx": "chính",
+  "d4_formula/C2_電気料金請求書_2026年4月分.xlsx": "mở rộng",
+  "d4_formula/C3_団体所得補償保険_見積書.xlsx": "mở rộng",
+  "d4_formula/C4_工事原価管理表_東町公民館.xlsx": "mở rộng",
+  "d4_formula/D1_部門別予算実績_2026年度上期.xlsx": "mở rộng",
+  "d4_formula/D3_販管費_予算実績ダッシュボード_Q1.xlsx": "mở rộng",
+  "d4_formula/D4_製品原価計算ブック.xlsx": "mở rộng",
+  "formats/B2_顧客リスト.xls": "chính",
+  "formats/F1_店舗別日次売上_300列.xlsx": "chính",
+  "formats/F1_店舗別日次売上_300列.xls": "chính",
+  "d2_traps/B1_商品区分コード表_NA値.xlsx": "bẫy",
+  "d2_traps/B2_ロット管理_大きな数値.xlsx": "bẫy",
+  "d2_traps/B3_月次集計_数値と文字の混在列.xlsx": "bẫy",
+  "d2_traps/B4_拠点別売上_ずれた表.xlsx": "bẫy",
+  "d2_traps/B5_日付システム1904.xlsx": "bẫy",
+  "d2_traps/B6_古い日付と年号境界.xlsx": "bẫy",
+  "d2_traps/A1_特殊文字と空白_備忘録.xlsx": "bẫy",
+  "d2_traps/B7_エラー値一覧.xlsx": "bẫy",
+  "d2_traps/B8_表示と値が違う数値.xlsx": "bẫy",
+  "d2_traps/A2_改訂履歴_隠し行と隠し列.xlsx": "bẫy"
+ },
+ "cnt": {
+  "chính|openpyxl|feature|text_plain": {
+   "n": 537,
+   "present": 537,
+   "value_ok": 537,
+   "kind_ok": 537,
+   "both_ok": 537
+  },
+  "chính|openpyxl|group|Knowledge/Text": {
+   "n": 307,
+   "present": 307,
+   "value_ok": 307,
+   "kind_ok": 307,
+   "both_ok": 307
+  },
+  "chính|openpyxl|ext|.xlsx": {
+   "n": 2928,
+   "present": 2928,
+   "value_ok": 2916,
+   "kind_ok": 2916,
+   "both_ok": 2916
+  },
+  "chính|openpyxl|file|core/A1_社内FAQ.xlsx": {
+   "n": 65,
+   "present": 65,
+   "value_ok": 65,
+   "kind_ok": 65,
+   "both_ok": 65
+  },
+  "chính|openpyxl|display|ok": {
+   "n": 828
+  },
+  "chính|openpyxl|display|all": {
+   "n": 2928
+  },
+  "chính|openpyxl|feature|number_plain": {
+   "n": 121,
+   "present": 121,
+   "value_ok": 121,
+   "kind_ok": 121,
+   "both_ok": 121
+  },
+  "chính|openpyxl|feature|text_multiline": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "chính|openpyxl|feature|date": {
+   "n": 358,
+   "present": 358,
+   "value_ok": 358,
+   "kind_ok": 358,
+   "both_ok": 358
+  },
+  "chính|openpyxl|extra|all": {
+   "n": 0
+  },
+  "chính|pandas+openpyxl|feature|text_plain": {
+   "n": 537,
+   "present": 537,
+   "value_ok": 537,
+   "kind_ok": 537,
+   "both_ok": 537
+  },
+  "chính|pandas+openpyxl|group|Knowledge/Text": {
+   "n": 307,
+   "present": 307,
+   "value_ok": 307,
+   "kind_ok": 307,
+   "both_ok": 307
+  },
+  "chính|pandas+openpyxl|ext|.xlsx": {
+   "n": 2928,
+   "present": 2928,
+   "value_ok": 2916,
+   "kind_ok": 2916,
+   "both_ok": 2916
+  },
+  "chính|pandas+openpyxl|file|core/A1_社内FAQ.xlsx": {
+   "n": 65,
+   "present": 65,
+   "value_ok": 65,
+   "kind_ok": 65,
+   "both_ok": 65
+  },
+  "chính|pandas+openpyxl|display|ok": {
+   "n": 828
+  },
+  "chính|pandas+openpyxl|display|all": {
+   "n": 2928
+  },
+  "chính|pandas+openpyxl|feature|number_plain": {
+   "n": 121,
+   "present": 121,
+   "value_ok": 121,
+   "kind_ok": 121,
+   "both_ok": 121
+  },
+  "chính|pandas+openpyxl|feature|text_multiline": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "chính|pandas+openpyxl|feature|date": {
+   "n": 358,
+   "present": 358,
+   "value_ok": 358,
+   "kind_ok": 358,
+   "both_ok": 358
+  },
+  "chính|pandas+openpyxl|extra|all": {
+   "n": 0
+  },
+  "chính|pandas+calamine|feature|text_plain": {
+   "n": 537,
+   "present": 537,
+   "value_ok": 537,
+   "kind_ok": 537,
+   "both_ok": 537
+  },
+  "chính|pandas+calamine|group|Knowledge/Text": {
+   "n": 307,
+   "present": 307,
+   "value_ok": 307,
+   "kind_ok": 307,
+   "both_ok": 307
+  },
+  "chính|pandas+calamine|ext|.xlsx": {
+   "n": 2928,
+   "present": 2928,
+   "value_ok": 2928,
+   "kind_ok": 2928,
+   "both_ok": 2928
+  },
+  "chính|pandas+calamine|file|core/A1_社内FAQ.xlsx": {
+   "n": 65,
+   "present": 65,
+   "value_ok": 65,
+   "kind_ok": 65,
+   "both_ok": 65
+  },
+  "chính|pandas+calamine|display|ok": {
+   "n": 828
+  },
+  "chính|pandas+calamine|display|all": {
+   "n": 2928
+  },
+  "chính|pandas+calamine|feature|number_plain": {
+   "n": 121,
+   "present": 121,
+   "value_ok": 121,
+   "kind_ok": 121,
+   "both_ok": 121
+  },
+  "chính|pandas+calamine|feature|text_multiline": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "chính|pandas+calamine|feature|date": {
+   "n": 358,
+   "present": 358,
+   "value_ok": 358,
+   "kind_ok": 358,
+   "both_ok": 358
+  },
+  "chính|pandas+calamine|extra|all": {
+   "n": 0
+  },
+  "chính|python-calamine|feature|text_plain": {
+   "n": 537,
+   "present": 537,
+   "value_ok": 537,
+   "kind_ok": 537,
+   "both_ok": 537
+  },
+  "chính|python-calamine|group|Knowledge/Text": {
+   "n": 307,
+   "present": 307,
+   "value_ok": 307,
+   "kind_ok": 307,
+   "both_ok": 307
+  },
+  "chính|python-calamine|ext|.xlsx": {
+   "n": 2928,
+   "present": 2928,
+   "value_ok": 2928,
+   "kind_ok": 2928,
+   "both_ok": 2928
+  },
+  "chính|python-calamine|file|core/A1_社内FAQ.xlsx": {
+   "n": 65,
+   "present": 65,
+   "value_ok": 65,
+   "kind_ok": 65,
+   "both_ok": 65
+  },
+  "chính|python-calamine|display|ok": {
+   "n": 610
+  },
+  "chính|python-calamine|display|all": {
+   "n": 2928
+  },
+  "chính|python-calamine|feature|number_plain": {
+   "n": 121,
+   "present": 121,
+   "value_ok": 121,
+   "kind_ok": 121,
+   "both_ok": 121
+  },
+  "chính|python-calamine|feature|text_multiline": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "chính|python-calamine|feature|date": {
+   "n": 358,
+   "present": 358,
+   "value_ok": 358,
+   "kind_ok": 358,
+   "both_ok": 358
+  },
+  "chính|python-calamine|extra|all": {
+   "n": 0
+  },
+  "chính|python-calamine (mặc định)|feature|text_plain": {
+   "n": 537,
+   "present": 530,
+   "value_ok": 519,
+   "kind_ok": 519,
+   "both_ok": 519
+  },
+  "chính|python-calamine (mặc định)|group|Knowledge/Text": {
+   "n": 307,
+   "present": 307,
+   "value_ok": 307,
+   "kind_ok": 307,
+   "both_ok": 307
+  },
+  "chính|python-calamine (mặc định)|ext|.xlsx": {
+   "n": 2928,
+   "present": 2916,
+   "value_ok": 2846,
+   "kind_ok": 2846,
+   "both_ok": 2846
+  },
+  "chính|python-calamine (mặc định)|file|core/A1_社内FAQ.xlsx": {
+   "n": 65,
+   "present": 65,
+   "value_ok": 65,
+   "kind_ok": 65,
+   "both_ok": 65
+  },
+  "chính|python-calamine (mặc định)|display|ok": {
+   "n": 578
+  },
+  "chính|python-calamine (mặc định)|display|all": {
+   "n": 2928
+  },
+  "chính|python-calamine (mặc định)|feature|number_plain": {
+   "n": 121,
+   "present": 121,
+   "value_ok": 115,
+   "kind_ok": 115,
+   "both_ok": 115
+  },
+  "chính|python-calamine (mặc định)|feature|text_multiline": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "chính|python-calamine (mặc định)|feature|date": {
+   "n": 358,
+   "present": 358,
+   "value_ok": 358,
+   "kind_ok": 358,
+   "both_ok": 358
+  },
+  "chính|python-calamine (mặc định)|extra|all": {
+   "n": 10
+  },
+  "chính|openpyxl|file|core/A2_倉庫業務マニュアル.xlsx": {
+   "n": 93,
+   "present": 93,
+   "value_ok": 93,
+   "kind_ok": 93,
+   "both_ok": 93
+  },
+  "chính|pandas+openpyxl|file|core/A2_倉庫業務マニュアル.xlsx": {
+   "n": 93,
+   "present": 93,
+   "value_ok": 93,
+   "kind_ok": 93,
+   "both_ok": 93
+  },
+  "chính|pandas+calamine|file|core/A2_倉庫業務マニュアル.xlsx": {
+   "n": 93,
+   "present": 93,
+   "value_ok": 93,
+   "kind_ok": 93,
+   "both_ok": 93
+  },
+  "chính|python-calamine|file|core/A2_倉庫業務マニュアル.xlsx": {
+   "n": 93,
+   "present": 93,
+   "value_ok": 93,
+   "kind_ok": 93,
+   "both_ok": 93
+  },
+  "chính|python-calamine (mặc định)|file|core/A2_倉庫業務マニュアル.xlsx": {
+   "n": 93,
+   "present": 93,
+   "value_ok": 93,
+   "kind_ok": 93,
+   "both_ok": 93
+  },
+  "mở rộng|openpyxl|feature|text_plain": {
+   "n": 2720,
+   "present": 2720,
+   "value_ok": 2720,
+   "kind_ok": 2720,
+   "both_ok": 2720
+  },
+  "mở rộng|openpyxl|group|Knowledge/Text": {
+   "n": 252,
+   "present": 252,
+   "value_ok": 252,
+   "kind_ok": 252,
+   "both_ok": 252
+  },
+  "mở rộng|openpyxl|ext|.xlsx": {
+   "n": 5577,
+   "present": 5577,
+   "value_ok": 5575,
+   "kind_ok": 5575,
+   "both_ok": 5575
+  },
+  "mở rộng|openpyxl|file|core/A3_コーヒーマシンお手入れガイド.xlsx": {
+   "n": 45,
+   "present": 45,
+   "value_ok": 45,
+   "kind_ok": 45,
+   "both_ok": 45
+  },
+  "mở rộng|openpyxl|display|ok": {
+   "n": 3475
+  },
+  "mở rộng|openpyxl|display|all": {
+   "n": 5577
+  },
+  "mở rộng|openpyxl|feature|number_plain": {
+   "n": 477,
+   "present": 477,
+   "value_ok": 477,
+   "kind_ok": 477,
+   "both_ok": 477
+  },
+  "mở rộng|openpyxl|extra|all": {
+   "n": 0
+  },
+  "mở rộng|pandas+openpyxl|feature|text_plain": {
+   "n": 2720,
+   "present": 2720,
+   "value_ok": 2720,
+   "kind_ok": 2720,
+   "both_ok": 2720
+  },
+  "mở rộng|pandas+openpyxl|group|Knowledge/Text": {
+   "n": 252,
+   "present": 252,
+   "value_ok": 252,
+   "kind_ok": 252,
+   "both_ok": 252
+  },
+  "mở rộng|pandas+openpyxl|ext|.xlsx": {
+   "n": 5577,
+   "present": 5575,
+   "value_ok": 5573,
+   "kind_ok": 5573,
+   "both_ok": 5573
+  },
+  "mở rộng|pandas+openpyxl|file|core/A3_コーヒーマシンお手入れガイド.xlsx": {
+   "n": 45,
+   "present": 45,
+   "value_ok": 45,
+   "kind_ok": 45,
+   "both_ok": 45
+  },
+  "mở rộng|pandas+openpyxl|display|ok": {
+   "n": 3510
+  },
+  "mở rộng|pandas+openpyxl|display|all": {
+   "n": 5577
+  },
+  "mở rộng|pandas+openpyxl|feature|number_plain": {
+   "n": 477,
+   "present": 477,
+   "value_ok": 477,
+   "kind_ok": 477,
+   "both_ok": 477
+  },
+  "mở rộng|pandas+openpyxl|extra|all": {
+   "n": 0
+  },
+  "mở rộng|pandas+calamine|feature|text_plain": {
+   "n": 2720,
+   "present": 2720,
+   "value_ok": 2720,
+   "kind_ok": 2720,
+   "both_ok": 2720
+  },
+  "mở rộng|pandas+calamine|group|Knowledge/Text": {
+   "n": 252,
+   "present": 252,
+   "value_ok": 252,
+   "kind_ok": 252,
+   "both_ok": 252
+  },
+  "mở rộng|pandas+calamine|ext|.xlsx": {
+   "n": 5577,
+   "present": 5575,
+   "value_ok": 5575,
+   "kind_ok": 5575,
+   "both_ok": 5575
+  },
+  "mở rộng|pandas+calamine|file|core/A3_コーヒーマシンお手入れガイド.xlsx": {
+   "n": 45,
+   "present": 45,
+   "value_ok": 45,
+   "kind_ok": 45,
+   "both_ok": 45
+  },
+  "mở rộng|pandas+calamine|display|ok": {
+   "n": 3510
+  },
+  "mở rộng|pandas+calamine|display|all": {
+   "n": 5577
+  },
+  "mở rộng|pandas+calamine|feature|number_plain": {
+   "n": 477,
+   "present": 477,
+   "value_ok": 477,
+   "kind_ok": 477,
+   "both_ok": 477
+  },
+  "mở rộng|pandas+calamine|extra|all": {
+   "n": 0
+  },
+  "mở rộng|python-calamine|feature|text_plain": {
+   "n": 2720,
+   "present": 2720,
+   "value_ok": 2720,
+   "kind_ok": 2720,
+   "both_ok": 2720
+  },
+  "mở rộng|python-calamine|group|Knowledge/Text": {
+   "n": 252,
+   "present": 252,
+   "value_ok": 252,
+   "kind_ok": 252,
+   "both_ok": 252
+  },
+  "mở rộng|python-calamine|ext|.xlsx": {
+   "n": 5577,
+   "present": 5575,
+   "value_ok": 5575,
+   "kind_ok": 5575,
+   "both_ok": 5575
+  },
+  "mở rộng|python-calamine|file|core/A3_コーヒーマシンお手入れガイド.xlsx": {
+   "n": 45,
+   "present": 45,
+   "value_ok": 45,
+   "kind_ok": 45,
+   "both_ok": 45
+  },
+  "mở rộng|python-calamine|display|ok": {
+   "n": 2837
+  },
+  "mở rộng|python-calamine|display|all": {
+   "n": 5577
+  },
+  "mở rộng|python-calamine|feature|number_plain": {
+   "n": 477,
+   "present": 477,
+   "value_ok": 477,
+   "kind_ok": 477,
+   "both_ok": 477
+  },
+  "mở rộng|python-calamine|extra|all": {
+   "n": 0
+  },
+  "mở rộng|python-calamine (mặc định)|feature|text_plain": {
+   "n": 2720,
+   "present": 2720,
+   "value_ok": 2720,
+   "kind_ok": 2720,
+   "both_ok": 2720
+  },
+  "mở rộng|python-calamine (mặc định)|group|Knowledge/Text": {
+   "n": 252,
+   "present": 252,
+   "value_ok": 252,
+   "kind_ok": 252,
+   "both_ok": 252
+  },
+  "mở rộng|python-calamine (mặc định)|ext|.xlsx": {
+   "n": 5577,
+   "present": 5575,
+   "value_ok": 5575,
+   "kind_ok": 5575,
+   "both_ok": 5575
+  },
+  "mở rộng|python-calamine (mặc định)|file|core/A3_コーヒーマシンお手入れガイド.xlsx": {
+   "n": 45,
+   "present": 45,
+   "value_ok": 45,
+   "kind_ok": 45,
+   "both_ok": 45
+  },
+  "mở rộng|python-calamine (mặc định)|display|ok": {
+   "n": 2837
+  },
+  "mở rộng|python-calamine (mặc định)|display|all": {
+   "n": 5577
+  },
+  "mở rộng|python-calamine (mặc định)|feature|number_plain": {
+   "n": 477,
+   "present": 477,
+   "value_ok": 477,
+   "kind_ok": 477,
+   "both_ok": 477
+  },
+  "mở rộng|python-calamine (mặc định)|extra|all": {
+   "n": 0
+  },
+  "mở rộng|openpyxl|file|core/A4_経費精算規程.xlsx": {
+   "n": 27,
+   "present": 27,
+   "value_ok": 27,
+   "kind_ok": 27,
+   "both_ok": 27
+  },
+  "mở rộng|openpyxl|feature|currency": {
+   "n": 63,
+   "present": 63,
+   "value_ok": 63,
+   "kind_ok": 63,
+   "both_ok": 63
+  },
+  "mở rộng|pandas+openpyxl|file|core/A4_経費精算規程.xlsx": {
+   "n": 27,
+   "present": 27,
+   "value_ok": 27,
+   "kind_ok": 27,
+   "both_ok": 27
+  },
+  "mở rộng|pandas+openpyxl|feature|currency": {
+   "n": 63,
+   "present": 63,
+   "value_ok": 63,
+   "kind_ok": 63,
+   "both_ok": 63
+  },
+  "mở rộng|pandas+calamine|file|core/A4_経費精算規程.xlsx": {
+   "n": 27,
+   "present": 27,
+   "value_ok": 27,
+   "kind_ok": 27,
+   "both_ok": 27
+  },
+  "mở rộng|pandas+calamine|feature|currency": {
+   "n": 63,
+   "present": 63,
+   "value_ok": 63,
+   "kind_ok": 63,
+   "both_ok": 63
+  },
+  "mở rộng|python-calamine|file|core/A4_経費精算規程.xlsx": {
+   "n": 27,
+   "present": 27,
+   "value_ok": 27,
+   "kind_ok": 27,
+   "both_ok": 27
+  },
+  "mở rộng|python-calamine|feature|currency": {
+   "n": 63,
+   "present": 63,
+   "value_ok": 63,
+   "kind_ok": 63,
+   "both_ok": 63
+  },
+  "mở rộng|python-calamine (mặc định)|file|core/A4_経費精算規程.xlsx": {
+   "n": 27,
+   "present": 27,
+   "value_ok": 27,
+   "kind_ok": 27,
+   "both_ok": 27
+  },
+  "mở rộng|python-calamine (mặc định)|feature|currency": {
+   "n": 63,
+   "present": 63,
+   "value_ok": 63,
+   "kind_ok": 63,
+   "both_ok": 63
+  },
+  "chính|openpyxl|group|Structured": {
+   "n": 2621,
+   "present": 2621,
+   "value_ok": 2609,
+   "kind_ok": 2609,
+   "both_ok": 2609
+  },
+  "chính|openpyxl|file|core/B1_文具商品マスタ.xlsx": {
+   "n": 246,
+   "present": 246,
+   "value_ok": 246,
+   "kind_ok": 246,
+   "both_ok": 246
+  },
+  "chính|openpyxl|feature|number_thousands": {
+   "n": 1705,
+   "present": 1705,
+   "value_ok": 1705,
+   "kind_ok": 1705,
+   "both_ok": 1705
+  },
+  "chính|pandas+openpyxl|group|Structured": {
+   "n": 2621,
+   "present": 2621,
+   "value_ok": 2609,
+   "kind_ok": 2609,
+   "both_ok": 2609
+  },
+  "chính|pandas+openpyxl|file|core/B1_文具商品マスタ.xlsx": {
+   "n": 246,
+   "present": 246,
+   "value_ok": 246,
+   "kind_ok": 246,
+   "both_ok": 246
+  },
+  "chính|pandas+openpyxl|feature|number_thousands": {
+   "n": 1705,
+   "present": 1705,
+   "value_ok": 1705,
+   "kind_ok": 1705,
+   "both_ok": 1705
+  },
+  "chính|pandas+calamine|group|Structured": {
+   "n": 2621,
+   "present": 2621,
+   "value_ok": 2621,
+   "kind_ok": 2621,
+   "both_ok": 2621
+  },
+  "chính|pandas+calamine|file|core/B1_文具商品マスタ.xlsx": {
+   "n": 246,
+   "present": 246,
+   "value_ok": 246,
+   "kind_ok": 246,
+   "both_ok": 246
+  },
+  "chính|pandas+calamine|feature|number_thousands": {
+   "n": 1705,
+   "present": 1705,
+   "value_ok": 1705,
+   "kind_ok": 1705,
+   "both_ok": 1705
+  },
+  "chính|python-calamine|group|Structured": {
+   "n": 2621,
+   "present": 2621,
+   "value_ok": 2621,
+   "kind_ok": 2621,
+   "both_ok": 2621
+  },
+  "chính|python-calamine|file|core/B1_文具商品マスタ.xlsx": {
+   "n": 246,
+   "present": 246,
+   "value_ok": 246,
+   "kind_ok": 246,
+   "both_ok": 246
+  },
+  "chính|python-calamine|feature|number_thousands": {
+   "n": 1705,
+   "present": 1705,
+   "value_ok": 1705,
+   "kind_ok": 1705,
+   "both_ok": 1705
+  },
+  "chính|python-calamine (mặc định)|group|Structured": {
+   "n": 2621,
+   "present": 2609,
+   "value_ok": 2539,
+   "kind_ok": 2539,
+   "both_ok": 2539
+  },
+  "chính|python-calamine (mặc định)|file|core/B1_文具商品マスタ.xlsx": {
+   "n": 246,
+   "present": 246,
+   "value_ok": 246,
+   "kind_ok": 246,
+   "both_ok": 246
+  },
+  "chính|python-calamine (mặc định)|feature|number_thousands": {
+   "n": 1705,
+   "present": 1703,
+   "value_ok": 1689,
+   "kind_ok": 1689,
+   "both_ok": 1689
+  },
+  "chính|openpyxl|file|core/B2_顧客リスト.xlsx": {
+   "n": 130,
+   "present": 130,
+   "value_ok": 118,
+   "kind_ok": 118,
+   "both_ok": 118
+  },
+  "chính|openpyxl|feature|zero_padded_number": {
+   "n": 14,
+   "present": 14,
+   "value_ok": 14,
+   "kind_ok": 14,
+   "both_ok": 14
+  },
+  "chính|openpyxl|feature|text_numeric": {
+   "n": 18,
+   "present": 18,
+   "value_ok": 18,
+   "kind_ok": 18,
+   "both_ok": 18
+  },
+  "chính|openpyxl|feature|text_leading_zero": {
+   "n": 14,
+   "present": 14,
+   "value_ok": 14,
+   "kind_ok": 14,
+   "both_ok": 14
+  },
+  "chính|openpyxl|feature|date_wareki": {
+   "n": 24,
+   "present": 24,
+   "value_ok": 12,
+   "kind_ok": 12,
+   "both_ok": 12
+  },
+  "chính|openpyxl|feature|percent": {
+   "n": 39,
+   "present": 39,
+   "value_ok": 39,
+   "kind_ok": 39,
+   "both_ok": 39
+  },
+  "chính|openpyxl|feature|bool": {
+   "n": 36,
+   "present": 36,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "chính|pandas+openpyxl|file|core/B2_顧客リスト.xlsx": {
+   "n": 130,
+   "present": 130,
+   "value_ok": 118,
+   "kind_ok": 118,
+   "both_ok": 118
+  },
+  "chính|pandas+openpyxl|feature|zero_padded_number": {
+   "n": 14,
+   "present": 14,
+   "value_ok": 14,
+   "kind_ok": 14,
+   "both_ok": 14
+  },
+  "chính|pandas+openpyxl|feature|text_numeric": {
+   "n": 18,
+   "present": 18,
+   "value_ok": 18,
+   "kind_ok": 18,
+   "both_ok": 18
+  },
+  "chính|pandas+openpyxl|feature|text_leading_zero": {
+   "n": 14,
+   "present": 14,
+   "value_ok": 14,
+   "kind_ok": 14,
+   "both_ok": 14
+  },
+  "chính|pandas+openpyxl|feature|date_wareki": {
+   "n": 24,
+   "present": 24,
+   "value_ok": 12,
+   "kind_ok": 12,
+   "both_ok": 12
+  },
+  "chính|pandas+openpyxl|feature|percent": {
+   "n": 39,
+   "present": 39,
+   "value_ok": 39,
+   "kind_ok": 39,
+   "both_ok": 39
+  },
+  "chính|pandas+openpyxl|feature|bool": {
+   "n": 36,
+   "present": 36,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "chính|pandas+calamine|file|core/B2_顧客リスト.xlsx": {
+   "n": 130,
+   "present": 130,
+   "value_ok": 130,
+   "kind_ok": 130,
+   "both_ok": 130
+  },
+  "chính|pandas+calamine|feature|zero_padded_number": {
+   "n": 14,
+   "present": 14,
+   "value_ok": 14,
+   "kind_ok": 14,
+   "both_ok": 14
+  },
+  "chính|pandas+calamine|feature|text_numeric": {
+   "n": 18,
+   "present": 18,
+   "value_ok": 18,
+   "kind_ok": 18,
+   "both_ok": 18
+  },
+  "chính|pandas+calamine|feature|text_leading_zero": {
+   "n": 14,
+   "present": 14,
+   "value_ok": 14,
+   "kind_ok": 14,
+   "both_ok": 14
+  },
+  "chính|pandas+calamine|feature|date_wareki": {
+   "n": 24,
+   "present": 24,
+   "value_ok": 24,
+   "kind_ok": 24,
+   "both_ok": 24
+  },
+  "chính|pandas+calamine|feature|percent": {
+   "n": 39,
+   "present": 39,
+   "value_ok": 39,
+   "kind_ok": 39,
+   "both_ok": 39
+  },
+  "chính|pandas+calamine|feature|bool": {
+   "n": 36,
+   "present": 36,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "chính|python-calamine|file|core/B2_顧客リスト.xlsx": {
+   "n": 130,
+   "present": 130,
+   "value_ok": 130,
+   "kind_ok": 130,
+   "both_ok": 130
+  },
+  "chính|python-calamine|feature|zero_padded_number": {
+   "n": 14,
+   "present": 14,
+   "value_ok": 14,
+   "kind_ok": 14,
+   "both_ok": 14
+  },
+  "chính|python-calamine|feature|text_numeric": {
+   "n": 18,
+   "present": 18,
+   "value_ok": 18,
+   "kind_ok": 18,
+   "both_ok": 18
+  },
+  "chính|python-calamine|feature|text_leading_zero": {
+   "n": 14,
+   "present": 14,
+   "value_ok": 14,
+   "kind_ok": 14,
+   "both_ok": 14
+  },
+  "chính|python-calamine|feature|date_wareki": {
+   "n": 24,
+   "present": 24,
+   "value_ok": 24,
+   "kind_ok": 24,
+   "both_ok": 24
+  },
+  "chính|python-calamine|feature|percent": {
+   "n": 39,
+   "present": 39,
+   "value_ok": 39,
+   "kind_ok": 39,
+   "both_ok": 39
+  },
+  "chính|python-calamine|feature|bool": {
+   "n": 36,
+   "present": 36,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "chính|python-calamine (mặc định)|file|core/B2_顧客リスト.xlsx": {
+   "n": 130,
+   "present": 130,
+   "value_ok": 130,
+   "kind_ok": 130,
+   "both_ok": 130
+  },
+  "chính|python-calamine (mặc định)|feature|zero_padded_number": {
+   "n": 14,
+   "present": 14,
+   "value_ok": 14,
+   "kind_ok": 14,
+   "both_ok": 14
+  },
+  "chính|python-calamine (mặc định)|feature|text_numeric": {
+   "n": 18,
+   "present": 18,
+   "value_ok": 10,
+   "kind_ok": 10,
+   "both_ok": 10
+  },
+  "chính|python-calamine (mặc định)|feature|text_leading_zero": {
+   "n": 14,
+   "present": 14,
+   "value_ok": 14,
+   "kind_ok": 14,
+   "both_ok": 14
+  },
+  "chính|python-calamine (mặc định)|feature|date_wareki": {
+   "n": 24,
+   "present": 24,
+   "value_ok": 24,
+   "kind_ok": 24,
+   "both_ok": 24
+  },
+  "chính|python-calamine (mặc định)|feature|percent": {
+   "n": 39,
+   "present": 39,
+   "value_ok": 32,
+   "kind_ok": 32,
+   "both_ok": 32
+  },
+  "chính|python-calamine (mặc định)|feature|bool": {
+   "n": 36,
+   "present": 33,
+   "value_ok": 29,
+   "kind_ok": 29,
+   "both_ok": 29
+  },
+  "mở rộng|openpyxl|group|Structured": {
+   "n": 1775,
+   "present": 1775,
+   "value_ok": 1775,
+   "kind_ok": 1775,
+   "both_ok": 1775
+  },
+  "mở rộng|openpyxl|file|core/B3_園芸資材卸価格表.xlsx": {
+   "n": 109,
+   "present": 109,
+   "value_ok": 109,
+   "kind_ok": 109,
+   "both_ok": 109
+  },
+  "mở rộng|openpyxl|feature|percent": {
+   "n": 55,
+   "present": 55,
+   "value_ok": 55,
+   "kind_ok": 55,
+   "both_ok": 55
+  },
+  "mở rộng|openpyxl|feature|date": {
+   "n": 95,
+   "present": 95,
+   "value_ok": 95,
+   "kind_ok": 95,
+   "both_ok": 95
+  },
+  "mở rộng|openpyxl|feature|number_thousands": {
+   "n": 1649,
+   "present": 1649,
+   "value_ok": 1649,
+   "kind_ok": 1649,
+   "both_ok": 1649
+  },
+  "mở rộng|pandas+openpyxl|group|Structured": {
+   "n": 1775,
+   "present": 1774,
+   "value_ok": 1774,
+   "kind_ok": 1774,
+   "both_ok": 1774
+  },
+  "mở rộng|pandas+openpyxl|file|core/B3_園芸資材卸価格表.xlsx": {
+   "n": 109,
+   "present": 109,
+   "value_ok": 109,
+   "kind_ok": 109,
+   "both_ok": 109
+  },
+  "mở rộng|pandas+openpyxl|feature|percent": {
+   "n": 55,
+   "present": 55,
+   "value_ok": 55,
+   "kind_ok": 55,
+   "both_ok": 55
+  },
+  "mở rộng|pandas+openpyxl|feature|date": {
+   "n": 95,
+   "present": 95,
+   "value_ok": 95,
+   "kind_ok": 95,
+   "both_ok": 95
+  },
+  "mở rộng|pandas+openpyxl|feature|number_thousands": {
+   "n": 1649,
+   "present": 1649,
+   "value_ok": 1649,
+   "kind_ok": 1649,
+   "both_ok": 1649
+  },
+  "mở rộng|pandas+calamine|group|Structured": {
+   "n": 1775,
+   "present": 1774,
+   "value_ok": 1774,
+   "kind_ok": 1774,
+   "both_ok": 1774
+  },
+  "mở rộng|pandas+calamine|file|core/B3_園芸資材卸価格表.xlsx": {
+   "n": 109,
+   "present": 109,
+   "value_ok": 109,
+   "kind_ok": 109,
+   "both_ok": 109
+  },
+  "mở rộng|pandas+calamine|feature|percent": {
+   "n": 55,
+   "present": 55,
+   "value_ok": 55,
+   "kind_ok": 55,
+   "both_ok": 55
+  },
+  "mở rộng|pandas+calamine|feature|date": {
+   "n": 95,
+   "present": 95,
+   "value_ok": 95,
+   "kind_ok": 95,
+   "both_ok": 95
+  },
+  "mở rộng|pandas+calamine|feature|number_thousands": {
+   "n": 1649,
+   "present": 1649,
+   "value_ok": 1649,
+   "kind_ok": 1649,
+   "both_ok": 1649
+  },
+  "mở rộng|python-calamine|group|Structured": {
+   "n": 1775,
+   "present": 1774,
+   "value_ok": 1774,
+   "kind_ok": 1774,
+   "both_ok": 1774
+  },
+  "mở rộng|python-calamine|file|core/B3_園芸資材卸価格表.xlsx": {
+   "n": 109,
+   "present": 109,
+   "value_ok": 109,
+   "kind_ok": 109,
+   "both_ok": 109
+  },
+  "mở rộng|python-calamine|feature|percent": {
+   "n": 55,
+   "present": 55,
+   "value_ok": 55,
+   "kind_ok": 55,
+   "both_ok": 55
+  },
+  "mở rộng|python-calamine|feature|date": {
+   "n": 95,
+   "present": 95,
+   "value_ok": 95,
+   "kind_ok": 95,
+   "both_ok": 95
+  },
+  "mở rộng|python-calamine|feature|number_thousands": {
+   "n": 1649,
+   "present": 1649,
+   "value_ok": 1649,
+   "kind_ok": 1649,
+   "both_ok": 1649
+  },
+  "mở rộng|python-calamine (mặc định)|group|Structured": {
+   "n": 1775,
+   "present": 1774,
+   "value_ok": 1774,
+   "kind_ok": 1774,
+   "both_ok": 1774
+  },
+  "mở rộng|python-calamine (mặc định)|file|core/B3_園芸資材卸価格表.xlsx": {
+   "n": 109,
+   "present": 109,
+   "value_ok": 109,
+   "kind_ok": 109,
+   "both_ok": 109
+  },
+  "mở rộng|python-calamine (mặc định)|feature|percent": {
+   "n": 55,
+   "present": 55,
+   "value_ok": 55,
+   "kind_ok": 55,
+   "both_ok": 55
+  },
+  "mở rộng|python-calamine (mặc định)|feature|date": {
+   "n": 95,
+   "present": 95,
+   "value_ok": 95,
+   "kind_ok": 95,
+   "both_ok": 95
+  },
+  "mở rộng|python-calamine (mặc định)|feature|number_thousands": {
+   "n": 1649,
+   "present": 1649,
+   "value_ok": 1649,
+   "kind_ok": 1649,
+   "both_ok": 1649
+  },
+  "mở rộng|openpyxl|file|core/B4_アパレル在庫表.xlsx": {
+   "n": 231,
+   "present": 231,
+   "value_ok": 231,
+   "kind_ok": 231,
+   "both_ok": 231
+  },
+  "mở rộng|openpyxl|feature|text_numeric": {
+   "n": 25,
+   "present": 25,
+   "value_ok": 25,
+   "kind_ok": 25,
+   "both_ok": 25
+  },
+  "mở rộng|openpyxl|feature|error": {
+   "n": 2,
+   "present": 2,
+   "value_ok": 2,
+   "kind_ok": 2,
+   "both_ok": 2
+  },
+  "mở rộng|pandas+openpyxl|file|core/B4_アパレル在庫表.xlsx": {
+   "n": 231,
+   "present": 230,
+   "value_ok": 230,
+   "kind_ok": 230,
+   "both_ok": 230
+  },
+  "mở rộng|pandas+openpyxl|feature|text_numeric": {
+   "n": 25,
+   "present": 25,
+   "value_ok": 25,
+   "kind_ok": 25,
+   "both_ok": 25
+  },
+  "mở rộng|pandas+openpyxl|feature|error": {
+   "n": 2,
+   "present": 0,
+   "value_ok": 0,
+   "kind_ok": 0,
+   "both_ok": 0
+  },
+  "mở rộng|pandas+calamine|file|core/B4_アパレル在庫表.xlsx": {
+   "n": 231,
+   "present": 230,
+   "value_ok": 230,
+   "kind_ok": 230,
+   "both_ok": 230
+  },
+  "mở rộng|pandas+calamine|feature|text_numeric": {
+   "n": 25,
+   "present": 25,
+   "value_ok": 25,
+   "kind_ok": 25,
+   "both_ok": 25
+  },
+  "mở rộng|pandas+calamine|feature|error": {
+   "n": 2,
+   "present": 0,
+   "value_ok": 0,
+   "kind_ok": 0,
+   "both_ok": 0
+  },
+  "mở rộng|python-calamine|file|core/B4_アパレル在庫表.xlsx": {
+   "n": 231,
+   "present": 230,
+   "value_ok": 230,
+   "kind_ok": 230,
+   "both_ok": 230
+  },
+  "mở rộng|python-calamine|feature|text_numeric": {
+   "n": 25,
+   "present": 25,
+   "value_ok": 25,
+   "kind_ok": 25,
+   "both_ok": 25
+  },
+  "mở rộng|python-calamine|feature|error": {
+   "n": 2,
+   "present": 0,
+   "value_ok": 0,
+   "kind_ok": 0,
+   "both_ok": 0
+  },
+  "mở rộng|python-calamine (mặc định)|file|core/B4_アパレル在庫表.xlsx": {
+   "n": 231,
+   "present": 230,
+   "value_ok": 230,
+   "kind_ok": 230,
+   "both_ok": 230
+  },
+  "mở rộng|python-calamine (mặc định)|feature|text_numeric": {
+   "n": 25,
+   "present": 25,
+   "value_ok": 25,
+   "kind_ok": 25,
+   "both_ok": 25
+  },
+  "mở rộng|python-calamine (mặc định)|feature|error": {
+   "n": 2,
+   "present": 0,
+   "value_ok": 0,
+   "kind_ok": 0,
+   "both_ok": 0
+  },
+  "mở rộng|openpyxl|group|Semi-structured": {
+   "n": 1665,
+   "present": 1665,
+   "value_ok": 1663,
+   "kind_ok": 1663,
+   "both_ok": 1663
+  },
+  "mở rộng|openpyxl|file|core/C1_印刷簡易見積書.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "mở rộng|pandas+openpyxl|group|Semi-structured": {
+   "n": 1665,
+   "present": 1664,
+   "value_ok": 1662,
+   "kind_ok": 1662,
+   "both_ok": 1662
+  },
+  "mở rộng|pandas+openpyxl|file|core/C1_印刷簡易見積書.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "mở rộng|pandas+calamine|group|Semi-structured": {
+   "n": 1665,
+   "present": 1664,
+   "value_ok": 1664,
+   "kind_ok": 1664,
+   "both_ok": 1664
+  },
+  "mở rộng|pandas+calamine|file|core/C1_印刷簡易見積書.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "mở rộng|python-calamine|group|Semi-structured": {
+   "n": 1665,
+   "present": 1664,
+   "value_ok": 1664,
+   "kind_ok": 1664,
+   "both_ok": 1664
+  },
+  "mở rộng|python-calamine|file|core/C1_印刷簡易見積書.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "mở rộng|python-calamine (mặc định)|group|Semi-structured": {
+   "n": 1665,
+   "present": 1664,
+   "value_ok": 1664,
+   "kind_ok": 1664,
+   "both_ok": 1664
+  },
+  "mở rộng|python-calamine (mặc định)|file|core/C1_印刷簡易見積書.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "mở rộng|openpyxl|file|core/C2_ケータリング請求書.xlsx": {
+   "n": 76,
+   "present": 76,
+   "value_ok": 75,
+   "kind_ok": 75,
+   "both_ok": 75
+  },
+  "mở rộng|openpyxl|feature|date_wareki": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 14,
+   "kind_ok": 14,
+   "both_ok": 14
+  },
+  "mở rộng|pandas+openpyxl|file|core/C2_ケータリング請求書.xlsx": {
+   "n": 76,
+   "present": 76,
+   "value_ok": 75,
+   "kind_ok": 75,
+   "both_ok": 75
+  },
+  "mở rộng|pandas+openpyxl|feature|date_wareki": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 14,
+   "kind_ok": 14,
+   "both_ok": 14
+  },
+  "mở rộng|pandas+calamine|file|core/C2_ケータリング請求書.xlsx": {
+   "n": 76,
+   "present": 76,
+   "value_ok": 76,
+   "kind_ok": 76,
+   "both_ok": 76
+  },
+  "mở rộng|pandas+calamine|feature|date_wareki": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 16,
+   "kind_ok": 16,
+   "both_ok": 16
+  },
+  "mở rộng|python-calamine|file|core/C2_ケータリング請求書.xlsx": {
+   "n": 76,
+   "present": 76,
+   "value_ok": 76,
+   "kind_ok": 76,
+   "both_ok": 76
+  },
+  "mở rộng|python-calamine|feature|date_wareki": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 16,
+   "kind_ok": 16,
+   "both_ok": 16
+  },
+  "mở rộng|python-calamine (mặc định)|file|core/C2_ケータリング請求書.xlsx": {
+   "n": 76,
+   "present": 76,
+   "value_ok": 76,
+   "kind_ok": 76,
+   "both_ok": 76
+  },
+  "mở rộng|python-calamine (mặc định)|feature|date_wareki": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 16,
+   "kind_ok": 16,
+   "both_ok": 16
+  },
+  "mở rộng|openpyxl|file|core/C3_造園工事見積書.xlsx": {
+   "n": 90,
+   "present": 90,
+   "value_ok": 90,
+   "kind_ok": 90,
+   "both_ok": 90
+  },
+  "mở rộng|pandas+openpyxl|file|core/C3_造園工事見積書.xlsx": {
+   "n": 90,
+   "present": 90,
+   "value_ok": 90,
+   "kind_ok": 90,
+   "both_ok": 90
+  },
+  "mở rộng|pandas+calamine|file|core/C3_造園工事見積書.xlsx": {
+   "n": 90,
+   "present": 90,
+   "value_ok": 90,
+   "kind_ok": 90,
+   "both_ok": 90
+  },
+  "mở rộng|python-calamine|file|core/C3_造園工事見積書.xlsx": {
+   "n": 90,
+   "present": 90,
+   "value_ok": 90,
+   "kind_ok": 90,
+   "both_ok": 90
+  },
+  "mở rộng|python-calamine (mặc định)|file|core/C3_造園工事見積書.xlsx": {
+   "n": 90,
+   "present": 90,
+   "value_ok": 90,
+   "kind_ok": 90,
+   "both_ok": 90
+  },
+  "mở rộng|openpyxl|file|core/C4_空調保守見積書_方眼紙.xlsx": {
+   "n": 156,
+   "present": 156,
+   "value_ok": 155,
+   "kind_ok": 155,
+   "both_ok": 155
+  },
+  "mở rộng|pandas+openpyxl|file|core/C4_空調保守見積書_方眼紙.xlsx": {
+   "n": 156,
+   "present": 155,
+   "value_ok": 154,
+   "kind_ok": 154,
+   "both_ok": 154
+  },
+  "mở rộng|pandas+calamine|file|core/C4_空調保守見積書_方眼紙.xlsx": {
+   "n": 156,
+   "present": 155,
+   "value_ok": 155,
+   "kind_ok": 155,
+   "both_ok": 155
+  },
+  "mở rộng|python-calamine|file|core/C4_空調保守見積書_方眼紙.xlsx": {
+   "n": 156,
+   "present": 155,
+   "value_ok": 155,
+   "kind_ok": 155,
+   "both_ok": 155
+  },
+  "mở rộng|python-calamine (mặc định)|file|core/C4_空調保守見積書_方眼紙.xlsx": {
+   "n": 156,
+   "present": 155,
+   "value_ok": 155,
+   "kind_ok": 155,
+   "both_ok": 155
+  },
+  "mở rộng|openpyxl|group|Mixed": {
+   "n": 1885,
+   "present": 1885,
+   "value_ok": 1885,
+   "kind_ok": 1885,
+   "both_ok": 1885
+  },
+  "mở rộng|openpyxl|file|core/D1_写真スタジオ料金表.xlsx": {
+   "n": 25,
+   "present": 25,
+   "value_ok": 25,
+   "kind_ok": 25,
+   "both_ok": 25
+  },
+  "mở rộng|pandas+openpyxl|group|Mixed": {
+   "n": 1885,
+   "present": 1885,
+   "value_ok": 1885,
+   "kind_ok": 1885,
+   "both_ok": 1885
+  },
+  "mở rộng|pandas+openpyxl|file|core/D1_写真スタジオ料金表.xlsx": {
+   "n": 25,
+   "present": 25,
+   "value_ok": 25,
+   "kind_ok": 25,
+   "both_ok": 25
+  },
+  "mở rộng|pandas+calamine|group|Mixed": {
+   "n": 1885,
+   "present": 1885,
+   "value_ok": 1885,
+   "kind_ok": 1885,
+   "both_ok": 1885
+  },
+  "mở rộng|pandas+calamine|file|core/D1_写真スタジオ料金表.xlsx": {
+   "n": 25,
+   "present": 25,
+   "value_ok": 25,
+   "kind_ok": 25,
+   "both_ok": 25
+  },
+  "mở rộng|python-calamine|group|Mixed": {
+   "n": 1885,
+   "present": 1885,
+   "value_ok": 1885,
+   "kind_ok": 1885,
+   "both_ok": 1885
+  },
+  "mở rộng|python-calamine|file|core/D1_写真スタジオ料金表.xlsx": {
+   "n": 25,
+   "present": 25,
+   "value_ok": 25,
+   "kind_ok": 25,
+   "both_ok": 25
+  },
+  "mở rộng|python-calamine (mặc định)|group|Mixed": {
+   "n": 1885,
+   "present": 1885,
+   "value_ok": 1885,
+   "kind_ok": 1885,
+   "both_ok": 1885
+  },
+  "mở rộng|python-calamine (mặc định)|file|core/D1_写真スタジオ料金表.xlsx": {
+   "n": 25,
+   "present": 25,
+   "value_ok": 25,
+   "kind_ok": 25,
+   "both_ok": 25
+  },
+  "mở rộng|openpyxl|file|core/D2_配送料ルール.xlsx": {
+   "n": 82,
+   "present": 82,
+   "value_ok": 82,
+   "kind_ok": 82,
+   "both_ok": 82
+  },
+  "mở rộng|openpyxl|feature|number_decimal": {
+   "n": 81,
+   "present": 81,
+   "value_ok": 81,
+   "kind_ok": 81,
+   "both_ok": 81
+  },
+  "mở rộng|openpyxl|feature|bool": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 16,
+   "kind_ok": 16,
+   "both_ok": 16
+  },
+  "mở rộng|pandas+openpyxl|file|core/D2_配送料ルール.xlsx": {
+   "n": 82,
+   "present": 82,
+   "value_ok": 82,
+   "kind_ok": 82,
+   "both_ok": 82
+  },
+  "mở rộng|pandas+openpyxl|feature|number_decimal": {
+   "n": 81,
+   "present": 81,
+   "value_ok": 81,
+   "kind_ok": 81,
+   "both_ok": 81
+  },
+  "mở rộng|pandas+openpyxl|feature|bool": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 16,
+   "kind_ok": 16,
+   "both_ok": 16
+  },
+  "mở rộng|pandas+calamine|file|core/D2_配送料ルール.xlsx": {
+   "n": 82,
+   "present": 82,
+   "value_ok": 82,
+   "kind_ok": 82,
+   "both_ok": 82
+  },
+  "mở rộng|pandas+calamine|feature|number_decimal": {
+   "n": 81,
+   "present": 81,
+   "value_ok": 81,
+   "kind_ok": 81,
+   "both_ok": 81
+  },
+  "mở rộng|pandas+calamine|feature|bool": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 16,
+   "kind_ok": 16,
+   "both_ok": 16
+  },
+  "mở rộng|python-calamine|file|core/D2_配送料ルール.xlsx": {
+   "n": 82,
+   "present": 82,
+   "value_ok": 82,
+   "kind_ok": 82,
+   "both_ok": 82
+  },
+  "mở rộng|python-calamine|feature|number_decimal": {
+   "n": 81,
+   "present": 81,
+   "value_ok": 81,
+   "kind_ok": 81,
+   "both_ok": 81
+  },
+  "mở rộng|python-calamine|feature|bool": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 16,
+   "kind_ok": 16,
+   "both_ok": 16
+  },
+  "mở rộng|python-calamine (mặc định)|file|core/D2_配送料ルール.xlsx": {
+   "n": 82,
+   "present": 82,
+   "value_ok": 82,
+   "kind_ok": 82,
+   "both_ok": 82
+  },
+  "mở rộng|python-calamine (mặc định)|feature|number_decimal": {
+   "n": 81,
+   "present": 81,
+   "value_ok": 81,
+   "kind_ok": 81,
+   "both_ok": 81
+  },
+  "mở rộng|python-calamine (mặc định)|feature|bool": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 16,
+   "kind_ok": 16,
+   "both_ok": 16
+  },
+  "mở rộng|openpyxl|file|core/D3_学習塾料金と割引.xlsx": {
+   "n": 111,
+   "present": 111,
+   "value_ok": 111,
+   "kind_ok": 111,
+   "both_ok": 111
+  },
+  "mở rộng|pandas+openpyxl|file|core/D3_学習塾料金と割引.xlsx": {
+   "n": 111,
+   "present": 111,
+   "value_ok": 111,
+   "kind_ok": 111,
+   "both_ok": 111
+  },
+  "mở rộng|pandas+calamine|file|core/D3_学習塾料金と割引.xlsx": {
+   "n": 111,
+   "present": 111,
+   "value_ok": 111,
+   "kind_ok": 111,
+   "both_ok": 111
+  },
+  "mở rộng|python-calamine|file|core/D3_学習塾料金と割引.xlsx": {
+   "n": 111,
+   "present": 111,
+   "value_ok": 111,
+   "kind_ok": 111,
+   "both_ok": 111
+  },
+  "mở rộng|python-calamine (mặc định)|file|core/D3_学習塾料金と割引.xlsx": {
+   "n": 111,
+   "present": 111,
+   "value_ok": 111,
+   "kind_ok": 111,
+   "both_ok": 111
+  },
+  "mở rộng|openpyxl|file|core/D4_家具製作見積ルールブック.xlsx": {
+   "n": 76,
+   "present": 76,
+   "value_ok": 76,
+   "kind_ok": 76,
+   "both_ok": 76
+  },
+  "mở rộng|pandas+openpyxl|file|core/D4_家具製作見積ルールブック.xlsx": {
+   "n": 76,
+   "present": 76,
+   "value_ok": 76,
+   "kind_ok": 76,
+   "both_ok": 76
+  },
+  "mở rộng|pandas+calamine|file|core/D4_家具製作見積ルールブック.xlsx": {
+   "n": 76,
+   "present": 76,
+   "value_ok": 76,
+   "kind_ok": 76,
+   "both_ok": 76
+  },
+  "mở rộng|python-calamine|file|core/D4_家具製作見積ルールブック.xlsx": {
+   "n": 76,
+   "present": 76,
+   "value_ok": 76,
+   "kind_ok": 76,
+   "both_ok": 76
+  },
+  "mở rộng|python-calamine (mặc định)|file|core/D4_家具製作見積ルールブック.xlsx": {
+   "n": 76,
+   "present": 76,
+   "value_ok": 76,
+   "kind_ok": 76,
+   "both_ok": 76
+  },
+  "chính|openpyxl|file|d2_basic/A1_動物病院ご案内.xlsx": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 33,
+   "kind_ok": 33,
+   "both_ok": 33
+  },
+  "chính|openpyxl|feature|text_special": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 16,
+   "kind_ok": 16,
+   "both_ok": 16
+  },
+  "chính|pandas+openpyxl|file|d2_basic/A1_動物病院ご案内.xlsx": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 33,
+   "kind_ok": 33,
+   "both_ok": 33
+  },
+  "chính|pandas+openpyxl|feature|text_special": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 16,
+   "kind_ok": 16,
+   "both_ok": 16
+  },
+  "chính|pandas+calamine|file|d2_basic/A1_動物病院ご案内.xlsx": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 33,
+   "kind_ok": 33,
+   "both_ok": 33
+  },
+  "chính|pandas+calamine|feature|text_special": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 16,
+   "kind_ok": 16,
+   "both_ok": 16
+  },
+  "chính|python-calamine|file|d2_basic/A1_動物病院ご案内.xlsx": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 33,
+   "kind_ok": 33,
+   "both_ok": 33
+  },
+  "chính|python-calamine|feature|text_special": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 16,
+   "kind_ok": 16,
+   "both_ok": 16
+  },
+  "chính|python-calamine (mặc định)|file|d2_basic/A1_動物病院ご案内.xlsx": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 33,
+   "kind_ok": 33,
+   "both_ok": 33
+  },
+  "chính|python-calamine (mặc định)|feature|text_special": {
+   "n": 16,
+   "present": 16,
+   "value_ok": 13,
+   "kind_ok": 13,
+   "both_ok": 13
+  },
+  "chính|openpyxl|file|d2_basic/A2_ホテル館内案内.xlsx": {
+   "n": 66,
+   "present": 66,
+   "value_ok": 66,
+   "kind_ok": 66,
+   "both_ok": 66
+  },
+  "chính|openpyxl|feature|time": {
+   "n": 10,
+   "present": 10,
+   "value_ok": 10,
+   "kind_ok": 10,
+   "both_ok": 10
+  },
+  "chính|openpyxl|feature|text_edge_space": {
+   "n": 6,
+   "present": 6,
+   "value_ok": 6,
+   "kind_ok": 6,
+   "both_ok": 6
+  },
+  "chính|pandas+openpyxl|file|d2_basic/A2_ホテル館内案内.xlsx": {
+   "n": 66,
+   "present": 66,
+   "value_ok": 66,
+   "kind_ok": 66,
+   "both_ok": 66
+  },
+  "chính|pandas+openpyxl|feature|time": {
+   "n": 10,
+   "present": 10,
+   "value_ok": 10,
+   "kind_ok": 10,
+   "both_ok": 10
+  },
+  "chính|pandas+openpyxl|feature|text_edge_space": {
+   "n": 6,
+   "present": 6,
+   "value_ok": 6,
+   "kind_ok": 6,
+   "both_ok": 6
+  },
+  "chính|pandas+calamine|file|d2_basic/A2_ホテル館内案内.xlsx": {
+   "n": 66,
+   "present": 66,
+   "value_ok": 66,
+   "kind_ok": 66,
+   "both_ok": 66
+  },
+  "chính|pandas+calamine|feature|time": {
+   "n": 10,
+   "present": 10,
+   "value_ok": 10,
+   "kind_ok": 10,
+   "both_ok": 10
+  },
+  "chính|pandas+calamine|feature|text_edge_space": {
+   "n": 6,
+   "present": 6,
+   "value_ok": 6,
+   "kind_ok": 6,
+   "both_ok": 6
+  },
+  "chính|python-calamine|file|d2_basic/A2_ホテル館内案内.xlsx": {
+   "n": 66,
+   "present": 66,
+   "value_ok": 66,
+   "kind_ok": 66,
+   "both_ok": 66
+  },
+  "chính|python-calamine|feature|time": {
+   "n": 10,
+   "present": 10,
+   "value_ok": 10,
+   "kind_ok": 10,
+   "both_ok": 10
+  },
+  "chính|python-calamine|feature|text_edge_space": {
+   "n": 6,
+   "present": 6,
+   "value_ok": 6,
+   "kind_ok": 6,
+   "both_ok": 6
+  },
+  "chính|python-calamine (mặc định)|file|d2_basic/A2_ホテル館内案内.xlsx": {
+   "n": 66,
+   "present": 66,
+   "value_ok": 66,
+   "kind_ok": 66,
+   "both_ok": 66
+  },
+  "chính|python-calamine (mặc định)|feature|time": {
+   "n": 10,
+   "present": 10,
+   "value_ok": 10,
+   "kind_ok": 10,
+   "both_ok": 10
+  },
+  "chính|python-calamine (mặc định)|feature|text_edge_space": {
+   "n": 6,
+   "present": 6,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "mở rộng|openpyxl|file|d2_basic/A3_グループホーム運営規程.xlsx": {
+   "n": 83,
+   "present": 83,
+   "value_ok": 83,
+   "kind_ok": 83,
+   "both_ok": 83
+  },
+  "mở rộng|openpyxl|feature|text_special": {
+   "n": 19,
+   "present": 19,
+   "value_ok": 19,
+   "kind_ok": 19,
+   "both_ok": 19
+  },
+  "mở rộng|pandas+openpyxl|file|d2_basic/A3_グループホーム運営規程.xlsx": {
+   "n": 83,
+   "present": 83,
+   "value_ok": 83,
+   "kind_ok": 83,
+   "both_ok": 83
+  },
+  "mở rộng|pandas+openpyxl|feature|text_special": {
+   "n": 19,
+   "present": 19,
+   "value_ok": 19,
+   "kind_ok": 19,
+   "both_ok": 19
+  },
+  "mở rộng|pandas+calamine|file|d2_basic/A3_グループホーム運営規程.xlsx": {
+   "n": 83,
+   "present": 83,
+   "value_ok": 83,
+   "kind_ok": 83,
+   "both_ok": 83
+  },
+  "mở rộng|pandas+calamine|feature|text_special": {
+   "n": 19,
+   "present": 19,
+   "value_ok": 19,
+   "kind_ok": 19,
+   "both_ok": 19
+  },
+  "mở rộng|python-calamine|file|d2_basic/A3_グループホーム運営規程.xlsx": {
+   "n": 83,
+   "present": 83,
+   "value_ok": 83,
+   "kind_ok": 83,
+   "both_ok": 83
+  },
+  "mở rộng|python-calamine|feature|text_special": {
+   "n": 19,
+   "present": 19,
+   "value_ok": 19,
+   "kind_ok": 19,
+   "both_ok": 19
+  },
+  "mở rộng|python-calamine (mặc định)|file|d2_basic/A3_グループホーム運営規程.xlsx": {
+   "n": 83,
+   "present": 83,
+   "value_ok": 83,
+   "kind_ok": 83,
+   "both_ok": 83
+  },
+  "mở rộng|python-calamine (mặc định)|feature|text_special": {
+   "n": 19,
+   "present": 19,
+   "value_ok": 19,
+   "kind_ok": 19,
+   "both_ok": 19
+  },
+  "chính|openpyxl|file|d2_basic/B2_試薬マスタ.xlsx": {
+   "n": 118,
+   "present": 118,
+   "value_ok": 118,
+   "kind_ok": 118,
+   "both_ok": 118
+  },
+  "chính|openpyxl|feature|number_large": {
+   "n": 7,
+   "present": 7,
+   "value_ok": 7,
+   "kind_ok": 7,
+   "both_ok": 7
+  },
+  "chính|openpyxl|feature|scientific": {
+   "n": 7,
+   "present": 7,
+   "value_ok": 7,
+   "kind_ok": 7,
+   "both_ok": 7
+  },
+  "chính|openpyxl|feature|number_decimal": {
+   "n": 13,
+   "present": 13,
+   "value_ok": 13,
+   "kind_ok": 13,
+   "both_ok": 13
+  },
+  "chính|pandas+openpyxl|file|d2_basic/B2_試薬マスタ.xlsx": {
+   "n": 118,
+   "present": 118,
+   "value_ok": 118,
+   "kind_ok": 118,
+   "both_ok": 118
+  },
+  "chính|pandas+openpyxl|feature|number_large": {
+   "n": 7,
+   "present": 7,
+   "value_ok": 7,
+   "kind_ok": 7,
+   "both_ok": 7
+  },
+  "chính|pandas+openpyxl|feature|scientific": {
+   "n": 7,
+   "present": 7,
+   "value_ok": 7,
+   "kind_ok": 7,
+   "both_ok": 7
+  },
+  "chính|pandas+openpyxl|feature|number_decimal": {
+   "n": 13,
+   "present": 13,
+   "value_ok": 13,
+   "kind_ok": 13,
+   "both_ok": 13
+  },
+  "chính|pandas+calamine|file|d2_basic/B2_試薬マスタ.xlsx": {
+   "n": 118,
+   "present": 118,
+   "value_ok": 118,
+   "kind_ok": 118,
+   "both_ok": 118
+  },
+  "chính|pandas+calamine|feature|number_large": {
+   "n": 7,
+   "present": 7,
+   "value_ok": 7,
+   "kind_ok": 7,
+   "both_ok": 7
+  },
+  "chính|pandas+calamine|feature|scientific": {
+   "n": 7,
+   "present": 7,
+   "value_ok": 7,
+   "kind_ok": 7,
+   "both_ok": 7
+  },
+  "chính|pandas+calamine|feature|number_decimal": {
+   "n": 13,
+   "present": 13,
+   "value_ok": 13,
+   "kind_ok": 13,
+   "both_ok": 13
+  },
+  "chính|python-calamine|file|d2_basic/B2_試薬マスタ.xlsx": {
+   "n": 118,
+   "present": 118,
+   "value_ok": 118,
+   "kind_ok": 118,
+   "both_ok": 118
+  },
+  "chính|python-calamine|feature|number_large": {
+   "n": 7,
+   "present": 7,
+   "value_ok": 7,
+   "kind_ok": 7,
+   "both_ok": 7
+  },
+  "chính|python-calamine|feature|scientific": {
+   "n": 7,
+   "present": 7,
+   "value_ok": 7,
+   "kind_ok": 7,
+   "both_ok": 7
+  },
+  "chính|python-calamine|feature|number_decimal": {
+   "n": 13,
+   "present": 13,
+   "value_ok": 13,
+   "kind_ok": 13,
+   "both_ok": 13
+  },
+  "chính|python-calamine (mặc định)|file|d2_basic/B2_試薬マスタ.xlsx": {
+   "n": 118,
+   "present": 106,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "chính|python-calamine (mặc định)|feature|number_large": {
+   "n": 7,
+   "present": 7,
+   "value_ok": 0,
+   "kind_ok": 0,
+   "both_ok": 0
+  },
+  "chính|python-calamine (mặc định)|feature|scientific": {
+   "n": 7,
+   "present": 7,
+   "value_ok": 0,
+   "kind_ok": 0,
+   "both_ok": 0
+  },
+  "chính|python-calamine (mặc định)|feature|number_decimal": {
+   "n": 13,
+   "present": 13,
+   "value_ok": 13,
+   "kind_ok": 13,
+   "both_ok": 13
+  },
+  "mở rộng|openpyxl|file|d2_basic/B3_ベーカリー月次損益.xlsx": {
+   "n": 494,
+   "present": 494,
+   "value_ok": 494,
+   "kind_ok": 494,
+   "both_ok": 494
+  },
+  "mở rộng|pandas+openpyxl|file|d2_basic/B3_ベーカリー月次損益.xlsx": {
+   "n": 494,
+   "present": 494,
+   "value_ok": 494,
+   "kind_ok": 494,
+   "both_ok": 494
+  },
+  "mở rộng|pandas+calamine|file|d2_basic/B3_ベーカリー月次損益.xlsx": {
+   "n": 494,
+   "present": 494,
+   "value_ok": 494,
+   "kind_ok": 494,
+   "both_ok": 494
+  },
+  "mở rộng|python-calamine|file|d2_basic/B3_ベーカリー月次損益.xlsx": {
+   "n": 494,
+   "present": 494,
+   "value_ok": 494,
+   "kind_ok": 494,
+   "both_ok": 494
+  },
+  "mở rộng|python-calamine (mặc định)|file|d2_basic/B3_ベーカリー月次損益.xlsx": {
+   "n": 494,
+   "present": 494,
+   "value_ok": 494,
+   "kind_ok": 494,
+   "both_ok": 494
+  },
+  "mở rộng|openpyxl|file|d2_basic/B4_清掃作業記録.xlsx": {
+   "n": 312,
+   "present": 312,
+   "value_ok": 312,
+   "kind_ok": 312,
+   "both_ok": 312
+  },
+  "mở rộng|openpyxl|feature|datetime": {
+   "n": 81,
+   "present": 81,
+   "value_ok": 81,
+   "kind_ok": 81,
+   "both_ok": 81
+  },
+  "mở rộng|openpyxl|feature|duration": {
+   "n": 45,
+   "present": 45,
+   "value_ok": 45,
+   "kind_ok": 45,
+   "both_ok": 45
+  },
+  "mở rộng|openpyxl|feature|duration_long": {
+   "n": 89,
+   "present": 89,
+   "value_ok": 89,
+   "kind_ok": 89,
+   "both_ok": 89
+  },
+  "mở rộng|pandas+openpyxl|file|d2_basic/B4_清掃作業記録.xlsx": {
+   "n": 312,
+   "present": 312,
+   "value_ok": 312,
+   "kind_ok": 312,
+   "both_ok": 312
+  },
+  "mở rộng|pandas+openpyxl|feature|datetime": {
+   "n": 81,
+   "present": 81,
+   "value_ok": 81,
+   "kind_ok": 81,
+   "both_ok": 81
+  },
+  "mở rộng|pandas+openpyxl|feature|duration": {
+   "n": 45,
+   "present": 45,
+   "value_ok": 45,
+   "kind_ok": 45,
+   "both_ok": 45
+  },
+  "mở rộng|pandas+openpyxl|feature|duration_long": {
+   "n": 89,
+   "present": 89,
+   "value_ok": 89,
+   "kind_ok": 89,
+   "both_ok": 89
+  },
+  "mở rộng|pandas+calamine|file|d2_basic/B4_清掃作業記録.xlsx": {
+   "n": 312,
+   "present": 312,
+   "value_ok": 312,
+   "kind_ok": 312,
+   "both_ok": 312
+  },
+  "mở rộng|pandas+calamine|feature|datetime": {
+   "n": 81,
+   "present": 81,
+   "value_ok": 81,
+   "kind_ok": 81,
+   "both_ok": 81
+  },
+  "mở rộng|pandas+calamine|feature|duration": {
+   "n": 45,
+   "present": 45,
+   "value_ok": 45,
+   "kind_ok": 45,
+   "both_ok": 45
+  },
+  "mở rộng|pandas+calamine|feature|duration_long": {
+   "n": 89,
+   "present": 89,
+   "value_ok": 89,
+   "kind_ok": 89,
+   "both_ok": 89
+  },
+  "mở rộng|python-calamine|file|d2_basic/B4_清掃作業記録.xlsx": {
+   "n": 312,
+   "present": 312,
+   "value_ok": 312,
+   "kind_ok": 312,
+   "both_ok": 312
+  },
+  "mở rộng|python-calamine|feature|datetime": {
+   "n": 81,
+   "present": 81,
+   "value_ok": 81,
+   "kind_ok": 81,
+   "both_ok": 81
+  },
+  "mở rộng|python-calamine|feature|duration": {
+   "n": 45,
+   "present": 45,
+   "value_ok": 45,
+   "kind_ok": 45,
+   "both_ok": 45
+  },
+  "mở rộng|python-calamine|feature|duration_long": {
+   "n": 89,
+   "present": 89,
+   "value_ok": 89,
+   "kind_ok": 89,
+   "both_ok": 89
+  },
+  "mở rộng|python-calamine (mặc định)|file|d2_basic/B4_清掃作業記録.xlsx": {
+   "n": 312,
+   "present": 312,
+   "value_ok": 312,
+   "kind_ok": 312,
+   "both_ok": 312
+  },
+  "mở rộng|python-calamine (mặc định)|feature|datetime": {
+   "n": 81,
+   "present": 81,
+   "value_ok": 81,
+   "kind_ok": 81,
+   "both_ok": 81
+  },
+  "mở rộng|python-calamine (mặc định)|feature|duration": {
+   "n": 45,
+   "present": 45,
+   "value_ok": 45,
+   "kind_ok": 45,
+   "both_ok": 45
+  },
+  "mở rộng|python-calamine (mặc định)|feature|duration_long": {
+   "n": 89,
+   "present": 89,
+   "value_ok": 89,
+   "kind_ok": 89,
+   "both_ok": 89
+  },
+  "mở rộng|openpyxl|file|d2_basic/C1_Translation_Invoice.xlsx": {
+   "n": 48,
+   "present": 48,
+   "value_ok": 48,
+   "kind_ok": 48,
+   "both_ok": 48
+  },
+  "mở rộng|pandas+openpyxl|file|d2_basic/C1_Translation_Invoice.xlsx": {
+   "n": 48,
+   "present": 48,
+   "value_ok": 48,
+   "kind_ok": 48,
+   "both_ok": 48
+  },
+  "mở rộng|pandas+calamine|file|d2_basic/C1_Translation_Invoice.xlsx": {
+   "n": 48,
+   "present": 48,
+   "value_ok": 48,
+   "kind_ok": 48,
+   "both_ok": 48
+  },
+  "mở rộng|python-calamine|file|d2_basic/C1_Translation_Invoice.xlsx": {
+   "n": 48,
+   "present": 48,
+   "value_ok": 48,
+   "kind_ok": 48,
+   "both_ok": 48
+  },
+  "mở rộng|python-calamine (mặc định)|file|d2_basic/C1_Translation_Invoice.xlsx": {
+   "n": 48,
+   "present": 48,
+   "value_ok": 48,
+   "kind_ok": 48,
+   "both_ok": 48
+  },
+  "mở rộng|openpyxl|file|d2_basic/C2_リフォーム見積書.xlsx": {
+   "n": 155,
+   "present": 155,
+   "value_ok": 155,
+   "kind_ok": 155,
+   "both_ok": 155
+  },
+  "mở rộng|pandas+openpyxl|file|d2_basic/C2_リフォーム見積書.xlsx": {
+   "n": 155,
+   "present": 155,
+   "value_ok": 155,
+   "kind_ok": 155,
+   "both_ok": 155
+  },
+  "mở rộng|pandas+calamine|file|d2_basic/C2_リフォーム見積書.xlsx": {
+   "n": 155,
+   "present": 155,
+   "value_ok": 155,
+   "kind_ok": 155,
+   "both_ok": 155
+  },
+  "mở rộng|python-calamine|file|d2_basic/C2_リフォーム見積書.xlsx": {
+   "n": 155,
+   "present": 155,
+   "value_ok": 155,
+   "kind_ok": 155,
+   "both_ok": 155
+  },
+  "mở rộng|python-calamine (mặc định)|file|d2_basic/C2_リフォーム見積書.xlsx": {
+   "n": 155,
+   "present": 155,
+   "value_ok": 155,
+   "kind_ok": 155,
+   "both_ok": 155
+  },
+  "mở rộng|openpyxl|file|d2_basic/C3_貸会議室利用明細.xlsx": {
+   "n": 60,
+   "present": 60,
+   "value_ok": 60,
+   "kind_ok": 60,
+   "both_ok": 60
+  },
+  "mở rộng|openpyxl|feature|time": {
+   "n": 130,
+   "present": 130,
+   "value_ok": 130,
+   "kind_ok": 130,
+   "both_ok": 130
+  },
+  "mở rộng|pandas+openpyxl|file|d2_basic/C3_貸会議室利用明細.xlsx": {
+   "n": 60,
+   "present": 60,
+   "value_ok": 60,
+   "kind_ok": 60,
+   "both_ok": 60
+  },
+  "mở rộng|pandas+openpyxl|feature|time": {
+   "n": 130,
+   "present": 130,
+   "value_ok": 130,
+   "kind_ok": 130,
+   "both_ok": 130
+  },
+  "mở rộng|pandas+calamine|file|d2_basic/C3_貸会議室利用明細.xlsx": {
+   "n": 60,
+   "present": 60,
+   "value_ok": 60,
+   "kind_ok": 60,
+   "both_ok": 60
+  },
+  "mở rộng|pandas+calamine|feature|time": {
+   "n": 130,
+   "present": 130,
+   "value_ok": 130,
+   "kind_ok": 130,
+   "both_ok": 130
+  },
+  "mở rộng|python-calamine|file|d2_basic/C3_貸会議室利用明細.xlsx": {
+   "n": 60,
+   "present": 60,
+   "value_ok": 60,
+   "kind_ok": 60,
+   "both_ok": 60
+  },
+  "mở rộng|python-calamine|feature|time": {
+   "n": 130,
+   "present": 130,
+   "value_ok": 130,
+   "kind_ok": 130,
+   "both_ok": 130
+  },
+  "mở rộng|python-calamine (mặc định)|file|d2_basic/C3_貸会議室利用明細.xlsx": {
+   "n": 60,
+   "present": 60,
+   "value_ok": 60,
+   "kind_ok": 60,
+   "both_ok": 60
+  },
+  "mở rộng|python-calamine (mặc định)|feature|time": {
+   "n": 130,
+   "present": 130,
+   "value_ok": 130,
+   "kind_ok": 130,
+   "both_ok": 130
+  },
+  "mở rộng|openpyxl|file|d2_basic/D2_フィットネス勤務集計.xlsx": {
+   "n": 628,
+   "present": 628,
+   "value_ok": 628,
+   "kind_ok": 628,
+   "both_ok": 628
+  },
+  "mở rộng|pandas+openpyxl|file|d2_basic/D2_フィットネス勤務集計.xlsx": {
+   "n": 628,
+   "present": 628,
+   "value_ok": 628,
+   "kind_ok": 628,
+   "both_ok": 628
+  },
+  "mở rộng|pandas+calamine|file|d2_basic/D2_フィットネス勤務集計.xlsx": {
+   "n": 628,
+   "present": 628,
+   "value_ok": 628,
+   "kind_ok": 628,
+   "both_ok": 628
+  },
+  "mở rộng|python-calamine|file|d2_basic/D2_フィットネス勤務集計.xlsx": {
+   "n": 628,
+   "present": 628,
+   "value_ok": 628,
+   "kind_ok": 628,
+   "both_ok": 628
+  },
+  "mở rộng|python-calamine (mặc định)|file|d2_basic/D2_フィットネス勤務集計.xlsx": {
+   "n": 628,
+   "present": 628,
+   "value_ok": 628,
+   "kind_ok": 628,
+   "both_ok": 628
+  },
+  "mở rộng|openpyxl|file|d2_basic/D3_車検整備見積.xlsx": {
+   "n": 129,
+   "present": 129,
+   "value_ok": 129,
+   "kind_ok": 129,
+   "both_ok": 129
+  },
+  "mở rộng|pandas+openpyxl|file|d2_basic/D3_車検整備見積.xlsx": {
+   "n": 129,
+   "present": 129,
+   "value_ok": 129,
+   "kind_ok": 129,
+   "both_ok": 129
+  },
+  "mở rộng|pandas+calamine|file|d2_basic/D3_車検整備見積.xlsx": {
+   "n": 129,
+   "present": 129,
+   "value_ok": 129,
+   "kind_ok": 129,
+   "both_ok": 129
+  },
+  "mở rộng|python-calamine|file|d2_basic/D3_車検整備見積.xlsx": {
+   "n": 129,
+   "present": 129,
+   "value_ok": 129,
+   "kind_ok": 129,
+   "both_ok": 129
+  },
+  "mở rộng|python-calamine (mặc định)|file|d2_basic/D3_車検整備見積.xlsx": {
+   "n": 129,
+   "present": 129,
+   "value_ok": 129,
+   "kind_ok": 129,
+   "both_ok": 129
+  },
+  "mở rộng|openpyxl|file|d2_basic/D4_マンション管理費按分.xlsx": {
+   "n": 79,
+   "present": 79,
+   "value_ok": 79,
+   "kind_ok": 79,
+   "both_ok": 79
+  },
+  "mở rộng|pandas+openpyxl|file|d2_basic/D4_マンション管理費按分.xlsx": {
+   "n": 79,
+   "present": 79,
+   "value_ok": 79,
+   "kind_ok": 79,
+   "both_ok": 79
+  },
+  "mở rộng|pandas+calamine|file|d2_basic/D4_マンション管理費按分.xlsx": {
+   "n": 79,
+   "present": 79,
+   "value_ok": 79,
+   "kind_ok": 79,
+   "both_ok": 79
+  },
+  "mở rộng|python-calamine|file|d2_basic/D4_マンション管理費按分.xlsx": {
+   "n": 79,
+   "present": 79,
+   "value_ok": 79,
+   "kind_ok": 79,
+   "both_ok": 79
+  },
+  "mở rộng|python-calamine (mặc định)|file|d2_basic/D4_マンション管理費按分.xlsx": {
+   "n": 79,
+   "present": 79,
+   "value_ok": 79,
+   "kind_ok": 79,
+   "both_ok": 79
+  },
+  "mở rộng|openpyxl|file|d3_complex/A3_農薬散布作業基準.xlsx": {
+   "n": 38,
+   "present": 38,
+   "value_ok": 38,
+   "kind_ok": 38,
+   "both_ok": 38
+  },
+  "mở rộng|pandas+openpyxl|file|d3_complex/A3_農薬散布作業基準.xlsx": {
+   "n": 38,
+   "present": 38,
+   "value_ok": 38,
+   "kind_ok": 38,
+   "both_ok": 38
+  },
+  "mở rộng|pandas+calamine|file|d3_complex/A3_農薬散布作業基準.xlsx": {
+   "n": 38,
+   "present": 38,
+   "value_ok": 38,
+   "kind_ok": 38,
+   "both_ok": 38
+  },
+  "mở rộng|python-calamine|file|d3_complex/A3_農薬散布作業基準.xlsx": {
+   "n": 38,
+   "present": 38,
+   "value_ok": 38,
+   "kind_ok": 38,
+   "both_ok": 38
+  },
+  "mở rộng|python-calamine (mặc định)|file|d3_complex/A3_農薬散布作業基準.xlsx": {
+   "n": 38,
+   "present": 38,
+   "value_ok": 38,
+   "kind_ok": 38,
+   "both_ok": 38
+  },
+  "mở rộng|openpyxl|file|d3_complex/A4_ホテル客室清掃マニュアル.xlsx": {
+   "n": 36,
+   "present": 36,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "mở rộng|pandas+openpyxl|file|d3_complex/A4_ホテル客室清掃マニュアル.xlsx": {
+   "n": 36,
+   "present": 36,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "mở rộng|pandas+calamine|file|d3_complex/A4_ホテル客室清掃マニュアル.xlsx": {
+   "n": 36,
+   "present": 36,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "mở rộng|python-calamine|file|d3_complex/A4_ホテル客室清掃マニュアル.xlsx": {
+   "n": 36,
+   "present": 36,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "mở rộng|python-calamine (mặc định)|file|d3_complex/A4_ホテル客室清掃マニュアル.xlsx": {
+   "n": 36,
+   "present": 36,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "mở rộng|openpyxl|file|d3_complex/B3_部品寸法検査記録.xlsx": {
+   "n": 131,
+   "present": 131,
+   "value_ok": 131,
+   "kind_ok": 131,
+   "both_ok": 131
+  },
+  "mở rộng|pandas+openpyxl|file|d3_complex/B3_部品寸法検査記録.xlsx": {
+   "n": 131,
+   "present": 131,
+   "value_ok": 131,
+   "kind_ok": 131,
+   "both_ok": 131
+  },
+  "mở rộng|pandas+calamine|file|d3_complex/B3_部品寸法検査記録.xlsx": {
+   "n": 131,
+   "present": 131,
+   "value_ok": 131,
+   "kind_ok": 131,
+   "both_ok": 131
+  },
+  "mở rộng|python-calamine|file|d3_complex/B3_部品寸法検査記録.xlsx": {
+   "n": 131,
+   "present": 131,
+   "value_ok": 131,
+   "kind_ok": 131,
+   "both_ok": 131
+  },
+  "mở rộng|python-calamine (mặc định)|file|d3_complex/B3_部品寸法検査記録.xlsx": {
+   "n": 131,
+   "present": 131,
+   "value_ok": 131,
+   "kind_ok": 131,
+   "both_ok": 131
+  },
+  "mở rộng|openpyxl|file|d3_complex/B4_生徒名簿_部活動.xlsx": {
+   "n": 87,
+   "present": 87,
+   "value_ok": 87,
+   "kind_ok": 87,
+   "both_ok": 87
+  },
+  "mở rộng|openpyxl|feature|text_leading_zero": {
+   "n": 12,
+   "present": 12,
+   "value_ok": 12,
+   "kind_ok": 12,
+   "both_ok": 12
+  },
+  "mở rộng|pandas+openpyxl|file|d3_complex/B4_生徒名簿_部活動.xlsx": {
+   "n": 87,
+   "present": 87,
+   "value_ok": 87,
+   "kind_ok": 87,
+   "both_ok": 87
+  },
+  "mở rộng|pandas+openpyxl|feature|text_leading_zero": {
+   "n": 12,
+   "present": 12,
+   "value_ok": 12,
+   "kind_ok": 12,
+   "both_ok": 12
+  },
+  "mở rộng|pandas+calamine|file|d3_complex/B4_生徒名簿_部活動.xlsx": {
+   "n": 87,
+   "present": 87,
+   "value_ok": 87,
+   "kind_ok": 87,
+   "both_ok": 87
+  },
+  "mở rộng|pandas+calamine|feature|text_leading_zero": {
+   "n": 12,
+   "present": 12,
+   "value_ok": 12,
+   "kind_ok": 12,
+   "both_ok": 12
+  },
+  "mở rộng|python-calamine|file|d3_complex/B4_生徒名簿_部活動.xlsx": {
+   "n": 87,
+   "present": 87,
+   "value_ok": 87,
+   "kind_ok": 87,
+   "both_ok": 87
+  },
+  "mở rộng|python-calamine|feature|text_leading_zero": {
+   "n": 12,
+   "present": 12,
+   "value_ok": 12,
+   "kind_ok": 12,
+   "both_ok": 12
+  },
+  "mở rộng|python-calamine (mặc định)|file|d3_complex/B4_生徒名簿_部活動.xlsx": {
+   "n": 87,
+   "present": 87,
+   "value_ok": 87,
+   "kind_ok": 87,
+   "both_ok": 87
+  },
+  "mở rộng|python-calamine (mặc định)|feature|text_leading_zero": {
+   "n": 12,
+   "present": 12,
+   "value_ok": 12,
+   "kind_ok": 12,
+   "both_ok": 12
+  },
+  "mở rộng|openpyxl|file|d3_complex/B5_ビル清掃_年間作業計画表.xlsx": {
+   "n": 168,
+   "present": 168,
+   "value_ok": 168,
+   "kind_ok": 168,
+   "both_ok": 168
+  },
+  "mở rộng|pandas+openpyxl|file|d3_complex/B5_ビル清掃_年間作業計画表.xlsx": {
+   "n": 168,
+   "present": 168,
+   "value_ok": 168,
+   "kind_ok": 168,
+   "both_ok": 168
+  },
+  "mở rộng|pandas+calamine|file|d3_complex/B5_ビル清掃_年間作業計画表.xlsx": {
+   "n": 168,
+   "present": 168,
+   "value_ok": 168,
+   "kind_ok": 168,
+   "both_ok": 168
+  },
+  "mở rộng|python-calamine|file|d3_complex/B5_ビル清掃_年間作業計画表.xlsx": {
+   "n": 168,
+   "present": 168,
+   "value_ok": 168,
+   "kind_ok": 168,
+   "both_ok": 168
+  },
+  "mở rộng|python-calamine (mặc định)|file|d3_complex/B5_ビル清掃_年間作業計画表.xlsx": {
+   "n": 168,
+   "present": 168,
+   "value_ok": 168,
+   "kind_ok": 168,
+   "both_ok": 168
+  },
+  "mở rộng|openpyxl|file|d3_complex/C3_動物病院_診療明細書.xlsx": {
+   "n": 61,
+   "present": 61,
+   "value_ok": 61,
+   "kind_ok": 61,
+   "both_ok": 61
+  },
+  "mở rộng|pandas+openpyxl|file|d3_complex/C3_動物病院_診療明細書.xlsx": {
+   "n": 61,
+   "present": 61,
+   "value_ok": 61,
+   "kind_ok": 61,
+   "both_ok": 61
+  },
+  "mở rộng|pandas+calamine|file|d3_complex/C3_動物病院_診療明細書.xlsx": {
+   "n": 61,
+   "present": 61,
+   "value_ok": 61,
+   "kind_ok": 61,
+   "both_ok": 61
+  },
+  "mở rộng|python-calamine|file|d3_complex/C3_動物病院_診療明細書.xlsx": {
+   "n": 61,
+   "present": 61,
+   "value_ok": 61,
+   "kind_ok": 61,
+   "both_ok": 61
+  },
+  "mở rộng|python-calamine (mặc định)|file|d3_complex/C3_動物病院_診療明細書.xlsx": {
+   "n": 61,
+   "present": 61,
+   "value_ok": 61,
+   "kind_ok": 61,
+   "both_ok": 61
+  },
+  "mở rộng|openpyxl|file|d3_complex/C4_設備定期点検見積書.xlsx": {
+   "n": 89,
+   "present": 89,
+   "value_ok": 89,
+   "kind_ok": 89,
+   "both_ok": 89
+  },
+  "mở rộng|openpyxl|feature|text_multiline": {
+   "n": 2,
+   "present": 2,
+   "value_ok": 2,
+   "kind_ok": 2,
+   "both_ok": 2
+  },
+  "mở rộng|pandas+openpyxl|file|d3_complex/C4_設備定期点検見積書.xlsx": {
+   "n": 89,
+   "present": 89,
+   "value_ok": 89,
+   "kind_ok": 89,
+   "both_ok": 89
+  },
+  "mở rộng|pandas+openpyxl|feature|text_multiline": {
+   "n": 2,
+   "present": 2,
+   "value_ok": 2,
+   "kind_ok": 2,
+   "both_ok": 2
+  },
+  "mở rộng|pandas+calamine|file|d3_complex/C4_設備定期点検見積書.xlsx": {
+   "n": 89,
+   "present": 89,
+   "value_ok": 89,
+   "kind_ok": 89,
+   "both_ok": 89
+  },
+  "mở rộng|pandas+calamine|feature|text_multiline": {
+   "n": 2,
+   "present": 2,
+   "value_ok": 2,
+   "kind_ok": 2,
+   "both_ok": 2
+  },
+  "mở rộng|python-calamine|file|d3_complex/C4_設備定期点検見積書.xlsx": {
+   "n": 89,
+   "present": 89,
+   "value_ok": 89,
+   "kind_ok": 89,
+   "both_ok": 89
+  },
+  "mở rộng|python-calamine|feature|text_multiline": {
+   "n": 2,
+   "present": 2,
+   "value_ok": 2,
+   "kind_ok": 2,
+   "both_ok": 2
+  },
+  "mở rộng|python-calamine (mặc định)|file|d3_complex/C4_設備定期点検見積書.xlsx": {
+   "n": 89,
+   "present": 89,
+   "value_ok": 89,
+   "kind_ok": 89,
+   "both_ok": 89
+  },
+  "mở rộng|python-calamine (mặc định)|feature|text_multiline": {
+   "n": 2,
+   "present": 2,
+   "value_ok": 2,
+   "kind_ok": 2,
+   "both_ok": 2
+  },
+  "mở rộng|openpyxl|file|d3_complex/C5_オフィス移転_御見積書.xlsx": {
+   "n": 152,
+   "present": 152,
+   "value_ok": 152,
+   "kind_ok": 152,
+   "both_ok": 152
+  },
+  "mở rộng|pandas+openpyxl|file|d3_complex/C5_オフィス移転_御見積書.xlsx": {
+   "n": 152,
+   "present": 152,
+   "value_ok": 152,
+   "kind_ok": 152,
+   "both_ok": 152
+  },
+  "mở rộng|pandas+calamine|file|d3_complex/C5_オフィス移転_御見積書.xlsx": {
+   "n": 152,
+   "present": 152,
+   "value_ok": 152,
+   "kind_ok": 152,
+   "both_ok": 152
+  },
+  "mở rộng|python-calamine|file|d3_complex/C5_オフィス移転_御見積書.xlsx": {
+   "n": 152,
+   "present": 152,
+   "value_ok": 152,
+   "kind_ok": 152,
+   "both_ok": 152
+  },
+  "mở rộng|python-calamine (mặc định)|file|d3_complex/C5_オフィス移転_御見積書.xlsx": {
+   "n": 152,
+   "present": 152,
+   "value_ok": 152,
+   "kind_ok": 152,
+   "both_ok": 152
+  },
+  "mở rộng|openpyxl|file|d3_complex/C6_厨房機器リース_御見積書.xlsx": {
+   "n": 254,
+   "present": 254,
+   "value_ok": 254,
+   "kind_ok": 254,
+   "both_ok": 254
+  },
+  "mở rộng|pandas+openpyxl|file|d3_complex/C6_厨房機器リース_御見積書.xlsx": {
+   "n": 254,
+   "present": 254,
+   "value_ok": 254,
+   "kind_ok": 254,
+   "both_ok": 254
+  },
+  "mở rộng|pandas+calamine|file|d3_complex/C6_厨房機器リース_御見積書.xlsx": {
+   "n": 254,
+   "present": 254,
+   "value_ok": 254,
+   "kind_ok": 254,
+   "both_ok": 254
+  },
+  "mở rộng|python-calamine|file|d3_complex/C6_厨房機器リース_御見積書.xlsx": {
+   "n": 254,
+   "present": 254,
+   "value_ok": 254,
+   "kind_ok": 254,
+   "both_ok": 254
+  },
+  "mở rộng|python-calamine (mặc định)|file|d3_complex/C6_厨房機器リース_御見積書.xlsx": {
+   "n": 254,
+   "present": 254,
+   "value_ok": 254,
+   "kind_ok": 254,
+   "both_ok": 254
+  },
+  "mở rộng|openpyxl|file|d3_complex/C7_展示会ブース施工_御見積書.xlsx": {
+   "n": 189,
+   "present": 189,
+   "value_ok": 189,
+   "kind_ok": 189,
+   "both_ok": 189
+  },
+  "mở rộng|pandas+openpyxl|file|d3_complex/C7_展示会ブース施工_御見積書.xlsx": {
+   "n": 189,
+   "present": 189,
+   "value_ok": 189,
+   "kind_ok": 189,
+   "both_ok": 189
+  },
+  "mở rộng|pandas+calamine|file|d3_complex/C7_展示会ブース施工_御見積書.xlsx": {
+   "n": 189,
+   "present": 189,
+   "value_ok": 189,
+   "kind_ok": 189,
+   "both_ok": 189
+  },
+  "mở rộng|python-calamine|file|d3_complex/C7_展示会ブース施工_御見積書.xlsx": {
+   "n": 189,
+   "present": 189,
+   "value_ok": 189,
+   "kind_ok": 189,
+   "both_ok": 189
+  },
+  "mở rộng|python-calamine (mặc định)|file|d3_complex/C7_展示会ブース施工_御見積書.xlsx": {
+   "n": 189,
+   "present": 189,
+   "value_ok": 189,
+   "kind_ok": 189,
+   "both_ok": 189
+  },
+  "mở rộng|openpyxl|file|d3_complex/D3_農産物出荷実績_ピボット.xlsx": {
+   "n": 164,
+   "present": 164,
+   "value_ok": 164,
+   "kind_ok": 164,
+   "both_ok": 164
+  },
+  "mở rộng|pandas+openpyxl|file|d3_complex/D3_農産物出荷実績_ピボット.xlsx": {
+   "n": 164,
+   "present": 164,
+   "value_ok": 164,
+   "kind_ok": 164,
+   "both_ok": 164
+  },
+  "mở rộng|pandas+calamine|file|d3_complex/D3_農産物出荷実績_ピボット.xlsx": {
+   "n": 164,
+   "present": 164,
+   "value_ok": 164,
+   "kind_ok": 164,
+   "both_ok": 164
+  },
+  "mở rộng|python-calamine|file|d3_complex/D3_農産物出荷実績_ピボット.xlsx": {
+   "n": 164,
+   "present": 164,
+   "value_ok": 164,
+   "kind_ok": 164,
+   "both_ok": 164
+  },
+  "mở rộng|python-calamine (mặc định)|file|d3_complex/D3_農産物出荷実績_ピボット.xlsx": {
+   "n": 164,
+   "present": 164,
+   "value_ok": 164,
+   "kind_ok": 164,
+   "both_ok": 164
+  },
+  "mở rộng|openpyxl|file|d3_complex/D4_外来予約枠ルール.xlsx": {
+   "n": 75,
+   "present": 75,
+   "value_ok": 75,
+   "kind_ok": 75,
+   "both_ok": 75
+  },
+  "mở rộng|pandas+openpyxl|file|d3_complex/D4_外来予約枠ルール.xlsx": {
+   "n": 75,
+   "present": 75,
+   "value_ok": 75,
+   "kind_ok": 75,
+   "both_ok": 75
+  },
+  "mở rộng|pandas+calamine|file|d3_complex/D4_外来予約枠ルール.xlsx": {
+   "n": 75,
+   "present": 75,
+   "value_ok": 75,
+   "kind_ok": 75,
+   "both_ok": 75
+  },
+  "mở rộng|python-calamine|file|d3_complex/D4_外来予約枠ルール.xlsx": {
+   "n": 75,
+   "present": 75,
+   "value_ok": 75,
+   "kind_ok": 75,
+   "both_ok": 75
+  },
+  "mở rộng|python-calamine (mặc định)|file|d3_complex/D4_外来予約枠ルール.xlsx": {
+   "n": 75,
+   "present": 75,
+   "value_ok": 75,
+   "kind_ok": 75,
+   "both_ok": 75
+  },
+  "mở rộng|openpyxl|file|d3_complex/D5_福祉用具レンタル_料金表と規約.xlsx": {
+   "n": 114,
+   "present": 114,
+   "value_ok": 114,
+   "kind_ok": 114,
+   "both_ok": 114
+  },
+  "mở rộng|pandas+openpyxl|file|d3_complex/D5_福祉用具レンタル_料金表と規約.xlsx": {
+   "n": 114,
+   "present": 114,
+   "value_ok": 114,
+   "kind_ok": 114,
+   "both_ok": 114
+  },
+  "mở rộng|pandas+calamine|file|d3_complex/D5_福祉用具レンタル_料金表と規約.xlsx": {
+   "n": 114,
+   "present": 114,
+   "value_ok": 114,
+   "kind_ok": 114,
+   "both_ok": 114
+  },
+  "mở rộng|python-calamine|file|d3_complex/D5_福祉用具レンタル_料金表と規約.xlsx": {
+   "n": 114,
+   "present": 114,
+   "value_ok": 114,
+   "kind_ok": 114,
+   "both_ok": 114
+  },
+  "mở rộng|python-calamine (mặc định)|file|d3_complex/D5_福祉用具レンタル_料金表と規約.xlsx": {
+   "n": 114,
+   "present": 114,
+   "value_ok": 114,
+   "kind_ok": 114,
+   "both_ok": 114
+  },
+  "chính|openpyxl|file|d4_formula/A1_団体傷害保険_保険料のご案内.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "chính|pandas+openpyxl|file|d4_formula/A1_団体傷害保険_保険料のご案内.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "chính|pandas+calamine|file|d4_formula/A1_団体傷害保険_保険料のご案内.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "chính|python-calamine|file|d4_formula/A1_団体傷害保険_保険料のご案内.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "chính|python-calamine (mặc định)|file|d4_formula/A1_団体傷害保険_保険料のご案内.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "mở rộng|openpyxl|file|d4_formula/A2_低圧電力需給約款_料金編.xlsx": {
+   "n": 23,
+   "present": 23,
+   "value_ok": 23,
+   "kind_ok": 23,
+   "both_ok": 23
+  },
+  "mở rộng|pandas+openpyxl|file|d4_formula/A2_低圧電力需給約款_料金編.xlsx": {
+   "n": 23,
+   "present": 23,
+   "value_ok": 23,
+   "kind_ok": 23,
+   "both_ok": 23
+  },
+  "mở rộng|pandas+calamine|file|d4_formula/A2_低圧電力需給約款_料金編.xlsx": {
+   "n": 23,
+   "present": 23,
+   "value_ok": 23,
+   "kind_ok": 23,
+   "both_ok": 23
+  },
+  "mở rộng|python-calamine|file|d4_formula/A2_低圧電力需給約款_料金編.xlsx": {
+   "n": 23,
+   "present": 23,
+   "value_ok": 23,
+   "kind_ok": 23,
+   "both_ok": 23
+  },
+  "mở rộng|python-calamine (mặc định)|file|d4_formula/A2_低圧電力需給約款_料金編.xlsx": {
+   "n": 23,
+   "present": 23,
+   "value_ok": 23,
+   "kind_ok": 23,
+   "both_ok": 23
+  },
+  "chính|openpyxl|file|d4_formula/B1_送風機_部品構成表.xlsx": {
+   "n": 126,
+   "present": 126,
+   "value_ok": 126,
+   "kind_ok": 126,
+   "both_ok": 126
+  },
+  "chính|pandas+openpyxl|file|d4_formula/B1_送風機_部品構成表.xlsx": {
+   "n": 126,
+   "present": 126,
+   "value_ok": 126,
+   "kind_ok": 126,
+   "both_ok": 126
+  },
+  "chính|pandas+calamine|file|d4_formula/B1_送風機_部品構成表.xlsx": {
+   "n": 126,
+   "present": 126,
+   "value_ok": 126,
+   "kind_ok": 126,
+   "both_ok": 126
+  },
+  "chính|python-calamine|file|d4_formula/B1_送風機_部品構成表.xlsx": {
+   "n": 126,
+   "present": 126,
+   "value_ok": 126,
+   "kind_ok": 126,
+   "both_ok": 126
+  },
+  "chính|python-calamine (mặc định)|file|d4_formula/B1_送風機_部品構成表.xlsx": {
+   "n": 126,
+   "present": 126,
+   "value_ok": 126,
+   "kind_ok": 126,
+   "both_ok": 126
+  },
+  "chính|openpyxl|file|d4_formula/B2_給与計算一覧_2026年6月.xlsx": {
+   "n": 132,
+   "present": 132,
+   "value_ok": 132,
+   "kind_ok": 132,
+   "both_ok": 132
+  },
+  "chính|pandas+openpyxl|file|d4_formula/B2_給与計算一覧_2026年6月.xlsx": {
+   "n": 132,
+   "present": 132,
+   "value_ok": 132,
+   "kind_ok": 132,
+   "both_ok": 132
+  },
+  "chính|pandas+calamine|file|d4_formula/B2_給与計算一覧_2026年6月.xlsx": {
+   "n": 132,
+   "present": 132,
+   "value_ok": 132,
+   "kind_ok": 132,
+   "both_ok": 132
+  },
+  "chính|python-calamine|file|d4_formula/B2_給与計算一覧_2026年6月.xlsx": {
+   "n": 132,
+   "present": 132,
+   "value_ok": 132,
+   "kind_ok": 132,
+   "both_ok": 132
+  },
+  "chính|python-calamine (mặc định)|file|d4_formula/B2_給与計算一覧_2026年6月.xlsx": {
+   "n": 132,
+   "present": 132,
+   "value_ok": 132,
+   "kind_ok": 132,
+   "both_ok": 132
+  },
+  "mở rộng|openpyxl|file|d4_formula/B3_電力使用量_上期集計.xlsx": {
+   "n": 128,
+   "present": 128,
+   "value_ok": 128,
+   "kind_ok": 128,
+   "both_ok": 128
+  },
+  "mở rộng|pandas+openpyxl|file|d4_formula/B3_電力使用量_上期集計.xlsx": {
+   "n": 128,
+   "present": 128,
+   "value_ok": 128,
+   "kind_ok": 128,
+   "both_ok": 128
+  },
+  "mở rộng|pandas+calamine|file|d4_formula/B3_電力使用量_上期集計.xlsx": {
+   "n": 128,
+   "present": 128,
+   "value_ok": 128,
+   "kind_ok": 128,
+   "both_ok": 128
+  },
+  "mở rộng|python-calamine|file|d4_formula/B3_電力使用量_上期集計.xlsx": {
+   "n": 128,
+   "present": 128,
+   "value_ok": 128,
+   "kind_ok": 128,
+   "both_ok": 128
+  },
+  "mở rộng|python-calamine (mặc định)|file|d4_formula/B3_電力使用量_上期集計.xlsx": {
+   "n": 128,
+   "present": 128,
+   "value_ok": 128,
+   "kind_ok": 128,
+   "both_ok": 128
+  },
+  "mở rộng|openpyxl|file|d4_formula/B4_保険契約台帳_集計.xlsx": {
+   "n": 115,
+   "present": 115,
+   "value_ok": 115,
+   "kind_ok": 115,
+   "both_ok": 115
+  },
+  "mở rộng|pandas+openpyxl|file|d4_formula/B4_保険契約台帳_集計.xlsx": {
+   "n": 115,
+   "present": 115,
+   "value_ok": 115,
+   "kind_ok": 115,
+   "both_ok": 115
+  },
+  "mở rộng|pandas+calamine|file|d4_formula/B4_保険契約台帳_集計.xlsx": {
+   "n": 115,
+   "present": 115,
+   "value_ok": 115,
+   "kind_ok": 115,
+   "both_ok": 115
+  },
+  "mở rộng|python-calamine|file|d4_formula/B4_保険契約台帳_集計.xlsx": {
+   "n": 115,
+   "present": 115,
+   "value_ok": 115,
+   "kind_ok": 115,
+   "both_ok": 115
+  },
+  "mở rộng|python-calamine (mặc định)|file|d4_formula/B4_保険契約台帳_集計.xlsx": {
+   "n": 115,
+   "present": 115,
+   "value_ok": 115,
+   "kind_ok": 115,
+   "both_ok": 115
+  },
+  "mở rộng|openpyxl|file|d4_formula/C1_工事出来高請求書_第3回.xlsx": {
+   "n": 66,
+   "present": 66,
+   "value_ok": 66,
+   "kind_ok": 66,
+   "both_ok": 66
+  },
+  "mở rộng|pandas+openpyxl|file|d4_formula/C1_工事出来高請求書_第3回.xlsx": {
+   "n": 66,
+   "present": 66,
+   "value_ok": 66,
+   "kind_ok": 66,
+   "both_ok": 66
+  },
+  "mở rộng|pandas+calamine|file|d4_formula/C1_工事出来高請求書_第3回.xlsx": {
+   "n": 66,
+   "present": 66,
+   "value_ok": 66,
+   "kind_ok": 66,
+   "both_ok": 66
+  },
+  "mở rộng|python-calamine|file|d4_formula/C1_工事出来高請求書_第3回.xlsx": {
+   "n": 66,
+   "present": 66,
+   "value_ok": 66,
+   "kind_ok": 66,
+   "both_ok": 66
+  },
+  "mở rộng|python-calamine (mặc định)|file|d4_formula/C1_工事出来高請求書_第3回.xlsx": {
+   "n": 66,
+   "present": 66,
+   "value_ok": 66,
+   "kind_ok": 66,
+   "both_ok": 66
+  },
+  "chính|openpyxl|file|d4_formula/C2s_電力料金単価表.xlsx": {
+   "n": 18,
+   "present": 18,
+   "value_ok": 18,
+   "kind_ok": 18,
+   "both_ok": 18
+  },
+  "chính|pandas+openpyxl|file|d4_formula/C2s_電力料金単価表.xlsx": {
+   "n": 18,
+   "present": 18,
+   "value_ok": 18,
+   "kind_ok": 18,
+   "both_ok": 18
+  },
+  "chính|pandas+calamine|file|d4_formula/C2s_電力料金単価表.xlsx": {
+   "n": 18,
+   "present": 18,
+   "value_ok": 18,
+   "kind_ok": 18,
+   "both_ok": 18
+  },
+  "chính|python-calamine|file|d4_formula/C2s_電力料金単価表.xlsx": {
+   "n": 18,
+   "present": 18,
+   "value_ok": 18,
+   "kind_ok": 18,
+   "both_ok": 18
+  },
+  "chính|python-calamine (mặc định)|file|d4_formula/C2s_電力料金単価表.xlsx": {
+   "n": 18,
+   "present": 18,
+   "value_ok": 18,
+   "kind_ok": 18,
+   "both_ok": 18
+  },
+  "mở rộng|openpyxl|file|d4_formula/C2_電気料金請求書_2026年4月分.xlsx": {
+   "n": 55,
+   "present": 55,
+   "value_ok": 55,
+   "kind_ok": 55,
+   "both_ok": 55
+  },
+  "mở rộng|pandas+openpyxl|file|d4_formula/C2_電気料金請求書_2026年4月分.xlsx": {
+   "n": 55,
+   "present": 55,
+   "value_ok": 55,
+   "kind_ok": 55,
+   "both_ok": 55
+  },
+  "mở rộng|pandas+calamine|file|d4_formula/C2_電気料金請求書_2026年4月分.xlsx": {
+   "n": 55,
+   "present": 55,
+   "value_ok": 55,
+   "kind_ok": 55,
+   "both_ok": 55
+  },
+  "mở rộng|python-calamine|file|d4_formula/C2_電気料金請求書_2026年4月分.xlsx": {
+   "n": 55,
+   "present": 55,
+   "value_ok": 55,
+   "kind_ok": 55,
+   "both_ok": 55
+  },
+  "mở rộng|python-calamine (mặc định)|file|d4_formula/C2_電気料金請求書_2026年4月分.xlsx": {
+   "n": 55,
+   "present": 55,
+   "value_ok": 55,
+   "kind_ok": 55,
+   "both_ok": 55
+  },
+  "mở rộng|openpyxl|file|d4_formula/C3_団体所得補償保険_見積書.xlsx": {
+   "n": 39,
+   "present": 39,
+   "value_ok": 39,
+   "kind_ok": 39,
+   "both_ok": 39
+  },
+  "mở rộng|pandas+openpyxl|file|d4_formula/C3_団体所得補償保険_見積書.xlsx": {
+   "n": 39,
+   "present": 39,
+   "value_ok": 39,
+   "kind_ok": 39,
+   "both_ok": 39
+  },
+  "mở rộng|pandas+calamine|file|d4_formula/C3_団体所得補償保険_見積書.xlsx": {
+   "n": 39,
+   "present": 39,
+   "value_ok": 39,
+   "kind_ok": 39,
+   "both_ok": 39
+  },
+  "mở rộng|python-calamine|file|d4_formula/C3_団体所得補償保険_見積書.xlsx": {
+   "n": 39,
+   "present": 39,
+   "value_ok": 39,
+   "kind_ok": 39,
+   "both_ok": 39
+  },
+  "mở rộng|python-calamine (mặc định)|file|d4_formula/C3_団体所得補償保険_見積書.xlsx": {
+   "n": 39,
+   "present": 39,
+   "value_ok": 39,
+   "kind_ok": 39,
+   "both_ok": 39
+  },
+  "mở rộng|openpyxl|file|d4_formula/C4_工事原価管理表_東町公民館.xlsx": {
+   "n": 125,
+   "present": 125,
+   "value_ok": 125,
+   "kind_ok": 125,
+   "both_ok": 125
+  },
+  "mở rộng|pandas+openpyxl|file|d4_formula/C4_工事原価管理表_東町公民館.xlsx": {
+   "n": 125,
+   "present": 125,
+   "value_ok": 125,
+   "kind_ok": 125,
+   "both_ok": 125
+  },
+  "mở rộng|pandas+calamine|file|d4_formula/C4_工事原価管理表_東町公民館.xlsx": {
+   "n": 125,
+   "present": 125,
+   "value_ok": 125,
+   "kind_ok": 125,
+   "both_ok": 125
+  },
+  "mở rộng|python-calamine|file|d4_formula/C4_工事原価管理表_東町公民館.xlsx": {
+   "n": 125,
+   "present": 125,
+   "value_ok": 125,
+   "kind_ok": 125,
+   "both_ok": 125
+  },
+  "mở rộng|python-calamine (mặc định)|file|d4_formula/C4_工事原価管理表_東町公民館.xlsx": {
+   "n": 125,
+   "present": 125,
+   "value_ok": 125,
+   "kind_ok": 125,
+   "both_ok": 125
+  },
+  "mở rộng|openpyxl|file|d4_formula/D1_部門別予算実績_2026年度上期.xlsx": {
+   "n": 44,
+   "present": 44,
+   "value_ok": 44,
+   "kind_ok": 44,
+   "both_ok": 44
+  },
+  "mở rộng|pandas+openpyxl|file|d4_formula/D1_部門別予算実績_2026年度上期.xlsx": {
+   "n": 44,
+   "present": 44,
+   "value_ok": 44,
+   "kind_ok": 44,
+   "both_ok": 44
+  },
+  "mở rộng|pandas+calamine|file|d4_formula/D1_部門別予算実績_2026年度上期.xlsx": {
+   "n": 44,
+   "present": 44,
+   "value_ok": 44,
+   "kind_ok": 44,
+   "both_ok": 44
+  },
+  "mở rộng|python-calamine|file|d4_formula/D1_部門別予算実績_2026年度上期.xlsx": {
+   "n": 44,
+   "present": 44,
+   "value_ok": 44,
+   "kind_ok": 44,
+   "both_ok": 44
+  },
+  "mở rộng|python-calamine (mặc định)|file|d4_formula/D1_部門別予算実績_2026年度上期.xlsx": {
+   "n": 44,
+   "present": 44,
+   "value_ok": 44,
+   "kind_ok": 44,
+   "both_ok": 44
+  },
+  "mở rộng|openpyxl|file|d4_formula/D3_販管費_予算実績ダッシュボード_Q1.xlsx": {
+   "n": 244,
+   "present": 244,
+   "value_ok": 244,
+   "kind_ok": 244,
+   "both_ok": 244
+  },
+  "mở rộng|pandas+openpyxl|file|d4_formula/D3_販管費_予算実績ダッシュボード_Q1.xlsx": {
+   "n": 244,
+   "present": 244,
+   "value_ok": 244,
+   "kind_ok": 244,
+   "both_ok": 244
+  },
+  "mở rộng|pandas+calamine|file|d4_formula/D3_販管費_予算実績ダッシュボード_Q1.xlsx": {
+   "n": 244,
+   "present": 244,
+   "value_ok": 244,
+   "kind_ok": 244,
+   "both_ok": 244
+  },
+  "mở rộng|python-calamine|file|d4_formula/D3_販管費_予算実績ダッシュボード_Q1.xlsx": {
+   "n": 244,
+   "present": 244,
+   "value_ok": 244,
+   "kind_ok": 244,
+   "both_ok": 244
+  },
+  "mở rộng|python-calamine (mặc định)|file|d4_formula/D3_販管費_予算実績ダッシュボード_Q1.xlsx": {
+   "n": 244,
+   "present": 244,
+   "value_ok": 244,
+   "kind_ok": 244,
+   "both_ok": 244
+  },
+  "mở rộng|openpyxl|file|d4_formula/D4_製品原価計算ブック.xlsx": {
+   "n": 114,
+   "present": 114,
+   "value_ok": 114,
+   "kind_ok": 114,
+   "both_ok": 114
+  },
+  "mở rộng|pandas+openpyxl|file|d4_formula/D4_製品原価計算ブック.xlsx": {
+   "n": 114,
+   "present": 114,
+   "value_ok": 114,
+   "kind_ok": 114,
+   "both_ok": 114
+  },
+  "mở rộng|pandas+calamine|file|d4_formula/D4_製品原価計算ブック.xlsx": {
+   "n": 114,
+   "present": 114,
+   "value_ok": 114,
+   "kind_ok": 114,
+   "both_ok": 114
+  },
+  "mở rộng|python-calamine|file|d4_formula/D4_製品原価計算ブック.xlsx": {
+   "n": 114,
+   "present": 114,
+   "value_ok": 114,
+   "kind_ok": 114,
+   "both_ok": 114
+  },
+  "mở rộng|python-calamine (mặc định)|file|d4_formula/D4_製品原価計算ブック.xlsx": {
+   "n": 114,
+   "present": 114,
+   "value_ok": 114,
+   "kind_ok": 114,
+   "both_ok": 114
+  },
+  "chính|openpyxl|ext|.xls": {
+   "n": 1685,
+   "unreadable": 1685
+  },
+  "chính|openpyxl|file|formats/B2_顧客リスト.xls": {
+   "n": 130,
+   "unreadable": 130
+  },
+  "chính|pandas+openpyxl|ext|.xls": {
+   "n": 1685,
+   "unreadable": 1685
+  },
+  "chính|pandas+openpyxl|file|formats/B2_顧客リスト.xls": {
+   "n": 130,
+   "unreadable": 130
+  },
+  "chính|pandas+calamine|ext|.xls": {
+   "n": 1685,
+   "present": 1685,
+   "value_ok": 1685,
+   "kind_ok": 1685,
+   "both_ok": 1685
+  },
+  "chính|pandas+calamine|file|formats/B2_顧客リスト.xls": {
+   "n": 130,
+   "present": 130,
+   "value_ok": 130,
+   "kind_ok": 130,
+   "both_ok": 130
+  },
+  "chính|python-calamine|ext|.xls": {
+   "n": 1685,
+   "present": 1685,
+   "value_ok": 1685,
+   "kind_ok": 1685,
+   "both_ok": 1685
+  },
+  "chính|python-calamine|file|formats/B2_顧客リスト.xls": {
+   "n": 130,
+   "present": 130,
+   "value_ok": 130,
+   "kind_ok": 130,
+   "both_ok": 130
+  },
+  "chính|python-calamine (mặc định)|ext|.xls": {
+   "n": 1685,
+   "present": 1685,
+   "value_ok": 1685,
+   "kind_ok": 1685,
+   "both_ok": 1685
+  },
+  "chính|python-calamine (mặc định)|file|formats/B2_顧客リスト.xls": {
+   "n": 130,
+   "present": 130,
+   "value_ok": 130,
+   "kind_ok": 130,
+   "both_ok": 130
+  },
+  "chính|openpyxl|file|formats/F1_店舗別日次売上_300列.xlsx": {
+   "n": 1851,
+   "present": 1851,
+   "value_ok": 1851,
+   "kind_ok": 1851,
+   "both_ok": 1851
+  },
+  "chính|pandas+openpyxl|file|formats/F1_店舗別日次売上_300列.xlsx": {
+   "n": 1851,
+   "present": 1851,
+   "value_ok": 1851,
+   "kind_ok": 1851,
+   "both_ok": 1851
+  },
+  "chính|pandas+calamine|file|formats/F1_店舗別日次売上_300列.xlsx": {
+   "n": 1851,
+   "present": 1851,
+   "value_ok": 1851,
+   "kind_ok": 1851,
+   "both_ok": 1851
+  },
+  "chính|python-calamine|file|formats/F1_店舗別日次売上_300列.xlsx": {
+   "n": 1851,
+   "present": 1851,
+   "value_ok": 1851,
+   "kind_ok": 1851,
+   "both_ok": 1851
+  },
+  "chính|python-calamine (mặc định)|file|formats/F1_店舗別日次売上_300列.xlsx": {
+   "n": 1851,
+   "present": 1851,
+   "value_ok": 1851,
+   "kind_ok": 1851,
+   "both_ok": 1851
+  },
+  "chính|openpyxl|file|formats/F1_店舗別日次売上_300列.xls": {
+   "n": 1555,
+   "unreadable": 1555
+  },
+  "chính|pandas+openpyxl|file|formats/F1_店舗別日次売上_300列.xls": {
+   "n": 1555,
+   "unreadable": 1555
+  },
+  "chính|pandas+calamine|file|formats/F1_店舗別日次売上_300列.xls": {
+   "n": 1555,
+   "present": 1555,
+   "value_ok": 1555,
+   "kind_ok": 1555,
+   "both_ok": 1555
+  },
+  "chính|python-calamine|file|formats/F1_店舗別日次売上_300列.xls": {
+   "n": 1555,
+   "present": 1555,
+   "value_ok": 1555,
+   "kind_ok": 1555,
+   "both_ok": 1555
+  },
+  "chính|python-calamine (mặc định)|file|formats/F1_店舗別日次売上_300列.xls": {
+   "n": 1555,
+   "present": 1555,
+   "value_ok": 1555,
+   "kind_ok": 1555,
+   "both_ok": 1555
+  },
+  "bẫy|openpyxl|feature|text_plain": {
+   "n": 266,
+   "present": 266,
+   "value_ok": 266,
+   "kind_ok": 266,
+   "both_ok": 266
+  },
+  "bẫy|openpyxl|group|Structured": {
+   "n": 301,
+   "present": 301,
+   "value_ok": 300,
+   "kind_ok": 300,
+   "both_ok": 300
+  },
+  "bẫy|openpyxl|ext|.xlsx": {
+   "n": 506,
+   "present": 506,
+   "value_ok": 505,
+   "kind_ok": 505,
+   "both_ok": 505
+  },
+  "bẫy|openpyxl|file|d2_traps/B1_商品区分コード表_NA値.xlsx": {
+   "n": 62,
+   "present": 62,
+   "value_ok": 62,
+   "kind_ok": 62,
+   "both_ok": 62
+  },
+  "bẫy|openpyxl|display|ok": {
+   "n": 423
+  },
+  "bẫy|openpyxl|display|all": {
+   "n": 506
+  },
+  "bẫy|openpyxl|feature|number_plain": {
+   "n": 93,
+   "present": 93,
+   "value_ok": 93,
+   "kind_ok": 93,
+   "both_ok": 93
+  },
+  "bẫy|openpyxl|feature|text_na_like": {
+   "n": 9,
+   "present": 9,
+   "value_ok": 9,
+   "kind_ok": 9,
+   "both_ok": 9
+  },
+  "bẫy|openpyxl|feature|text_numeric": {
+   "n": 10,
+   "present": 10,
+   "value_ok": 10,
+   "kind_ok": 10,
+   "both_ok": 10
+  },
+  "bẫy|openpyxl|feature|error": {
+   "n": 8,
+   "present": 8,
+   "value_ok": 8,
+   "kind_ok": 8,
+   "both_ok": 8
+  },
+  "bẫy|openpyxl|extra|all": {
+   "n": 0
+  },
+  "bẫy|pandas+openpyxl|feature|text_plain": {
+   "n": 266,
+   "present": 266,
+   "value_ok": 266,
+   "kind_ok": 266,
+   "both_ok": 266
+  },
+  "bẫy|pandas+openpyxl|group|Structured": {
+   "n": 301,
+   "present": 284,
+   "value_ok": 283,
+   "kind_ok": 283,
+   "both_ok": 283
+  },
+  "bẫy|pandas+openpyxl|ext|.xlsx": {
+   "n": 506,
+   "present": 489,
+   "value_ok": 488,
+   "kind_ok": 488,
+   "both_ok": 488
+  },
+  "bẫy|pandas+openpyxl|file|d2_traps/B1_商品区分コード表_NA値.xlsx": {
+   "n": 62,
+   "present": 52,
+   "value_ok": 52,
+   "kind_ok": 52,
+   "both_ok": 52
+  },
+  "bẫy|pandas+openpyxl|display|ok": {
+   "n": 409
+  },
+  "bẫy|pandas+openpyxl|display|all": {
+   "n": 506
+  },
+  "bẫy|pandas+openpyxl|feature|number_plain": {
+   "n": 93,
+   "present": 93,
+   "value_ok": 93,
+   "kind_ok": 93,
+   "both_ok": 93
+  },
+  "bẫy|pandas+openpyxl|feature|text_na_like": {
+   "n": 9,
+   "present": 0,
+   "value_ok": 0,
+   "kind_ok": 0,
+   "both_ok": 0
+  },
+  "bẫy|pandas+openpyxl|feature|text_numeric": {
+   "n": 10,
+   "present": 10,
+   "value_ok": 10,
+   "kind_ok": 10,
+   "both_ok": 10
+  },
+  "bẫy|pandas+openpyxl|feature|error": {
+   "n": 8,
+   "present": 0,
+   "value_ok": 0,
+   "kind_ok": 0,
+   "both_ok": 0
+  },
+  "bẫy|pandas+openpyxl|extra|all": {
+   "n": 0
+  },
+  "bẫy|pandas+calamine|feature|text_plain": {
+   "n": 266,
+   "present": 266,
+   "value_ok": 266,
+   "kind_ok": 266,
+   "both_ok": 266
+  },
+  "bẫy|pandas+calamine|group|Structured": {
+   "n": 301,
+   "present": 284,
+   "value_ok": 283,
+   "kind_ok": 283,
+   "both_ok": 283
+  },
+  "bẫy|pandas+calamine|ext|.xlsx": {
+   "n": 506,
+   "present": 489,
+   "value_ok": 488,
+   "kind_ok": 488,
+   "both_ok": 488
+  },
+  "bẫy|pandas+calamine|file|d2_traps/B1_商品区分コード表_NA値.xlsx": {
+   "n": 62,
+   "present": 52,
+   "value_ok": 52,
+   "kind_ok": 52,
+   "both_ok": 52
+  },
+  "bẫy|pandas+calamine|display|ok": {
+   "n": 409
+  },
+  "bẫy|pandas+calamine|display|all": {
+   "n": 506
+  },
+  "bẫy|pandas+calamine|feature|number_plain": {
+   "n": 93,
+   "present": 93,
+   "value_ok": 93,
+   "kind_ok": 93,
+   "both_ok": 93
+  },
+  "bẫy|pandas+calamine|feature|text_na_like": {
+   "n": 9,
+   "present": 0,
+   "value_ok": 0,
+   "kind_ok": 0,
+   "both_ok": 0
+  },
+  "bẫy|pandas+calamine|feature|text_numeric": {
+   "n": 10,
+   "present": 10,
+   "value_ok": 10,
+   "kind_ok": 10,
+   "both_ok": 10
+  },
+  "bẫy|pandas+calamine|feature|error": {
+   "n": 8,
+   "present": 0,
+   "value_ok": 0,
+   "kind_ok": 0,
+   "both_ok": 0
+  },
+  "bẫy|pandas+calamine|extra|all": {
+   "n": 0
+  },
+  "bẫy|python-calamine|feature|text_plain": {
+   "n": 266,
+   "present": 266,
+   "value_ok": 266,
+   "kind_ok": 266,
+   "both_ok": 266
+  },
+  "bẫy|python-calamine|group|Structured": {
+   "n": 301,
+   "present": 293,
+   "value_ok": 292,
+   "kind_ok": 292,
+   "both_ok": 292
+  },
+  "bẫy|python-calamine|ext|.xlsx": {
+   "n": 506,
+   "present": 498,
+   "value_ok": 497,
+   "kind_ok": 497,
+   "both_ok": 497
+  },
+  "bẫy|python-calamine|file|d2_traps/B1_商品区分コード表_NA値.xlsx": {
+   "n": 62,
+   "present": 61,
+   "value_ok": 61,
+   "kind_ok": 61,
+   "both_ok": 61
+  },
+  "bẫy|python-calamine|display|ok": {
+   "n": 296
+  },
+  "bẫy|python-calamine|display|all": {
+   "n": 506
+  },
+  "bẫy|python-calamine|feature|number_plain": {
+   "n": 93,
+   "present": 93,
+   "value_ok": 93,
+   "kind_ok": 93,
+   "both_ok": 93
+  },
+  "bẫy|python-calamine|feature|text_na_like": {
+   "n": 9,
+   "present": 9,
+   "value_ok": 9,
+   "kind_ok": 9,
+   "both_ok": 9
+  },
+  "bẫy|python-calamine|feature|text_numeric": {
+   "n": 10,
+   "present": 10,
+   "value_ok": 10,
+   "kind_ok": 10,
+   "both_ok": 10
+  },
+  "bẫy|python-calamine|feature|error": {
+   "n": 8,
+   "present": 0,
+   "value_ok": 0,
+   "kind_ok": 0,
+   "both_ok": 0
+  },
+  "bẫy|python-calamine|extra|all": {
+   "n": 0
+  },
+  "bẫy|python-calamine (mặc định)|feature|text_plain": {
+   "n": 266,
+   "present": 266,
+   "value_ok": 266,
+   "kind_ok": 266,
+   "both_ok": 266
+  },
+  "bẫy|python-calamine (mặc định)|group|Structured": {
+   "n": 301,
+   "present": 293,
+   "value_ok": 292,
+   "kind_ok": 292,
+   "both_ok": 292
+  },
+  "bẫy|python-calamine (mặc định)|ext|.xlsx": {
+   "n": 506,
+   "present": 498,
+   "value_ok": 497,
+   "kind_ok": 497,
+   "both_ok": 497
+  },
+  "bẫy|python-calamine (mặc định)|file|d2_traps/B1_商品区分コード表_NA値.xlsx": {
+   "n": 62,
+   "present": 61,
+   "value_ok": 61,
+   "kind_ok": 61,
+   "both_ok": 61
+  },
+  "bẫy|python-calamine (mặc định)|display|ok": {
+   "n": 296
+  },
+  "bẫy|python-calamine (mặc định)|display|all": {
+   "n": 506
+  },
+  "bẫy|python-calamine (mặc định)|feature|number_plain": {
+   "n": 93,
+   "present": 93,
+   "value_ok": 93,
+   "kind_ok": 93,
+   "both_ok": 93
+  },
+  "bẫy|python-calamine (mặc định)|feature|text_na_like": {
+   "n": 9,
+   "present": 9,
+   "value_ok": 9,
+   "kind_ok": 9,
+   "both_ok": 9
+  },
+  "bẫy|python-calamine (mặc định)|feature|text_numeric": {
+   "n": 10,
+   "present": 10,
+   "value_ok": 10,
+   "kind_ok": 10,
+   "both_ok": 10
+  },
+  "bẫy|python-calamine (mặc định)|feature|error": {
+   "n": 8,
+   "present": 0,
+   "value_ok": 0,
+   "kind_ok": 0,
+   "both_ok": 0
+  },
+  "bẫy|python-calamine (mặc định)|extra|all": {
+   "n": 0
+  },
+  "bẫy|openpyxl|file|d2_traps/B2_ロット管理_大きな数値.xlsx": {
+   "n": 30,
+   "present": 30,
+   "value_ok": 30,
+   "kind_ok": 30,
+   "both_ok": 30
+  },
+  "bẫy|openpyxl|feature|scientific": {
+   "n": 8,
+   "present": 8,
+   "value_ok": 8,
+   "kind_ok": 8,
+   "both_ok": 8
+  },
+  "bẫy|openpyxl|feature|number_large": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|openpyxl|feature|text_leading_zero": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|pandas+openpyxl|file|d2_traps/B2_ロット管理_大きな数値.xlsx": {
+   "n": 30,
+   "present": 30,
+   "value_ok": 30,
+   "kind_ok": 30,
+   "both_ok": 30
+  },
+  "bẫy|pandas+openpyxl|feature|scientific": {
+   "n": 8,
+   "present": 8,
+   "value_ok": 8,
+   "kind_ok": 8,
+   "both_ok": 8
+  },
+  "bẫy|pandas+openpyxl|feature|number_large": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|pandas+openpyxl|feature|text_leading_zero": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|pandas+calamine|file|d2_traps/B2_ロット管理_大きな数値.xlsx": {
+   "n": 30,
+   "present": 30,
+   "value_ok": 30,
+   "kind_ok": 30,
+   "both_ok": 30
+  },
+  "bẫy|pandas+calamine|feature|scientific": {
+   "n": 8,
+   "present": 8,
+   "value_ok": 8,
+   "kind_ok": 8,
+   "both_ok": 8
+  },
+  "bẫy|pandas+calamine|feature|number_large": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|pandas+calamine|feature|text_leading_zero": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|python-calamine|file|d2_traps/B2_ロット管理_大きな数値.xlsx": {
+   "n": 30,
+   "present": 30,
+   "value_ok": 30,
+   "kind_ok": 30,
+   "both_ok": 30
+  },
+  "bẫy|python-calamine|feature|scientific": {
+   "n": 8,
+   "present": 8,
+   "value_ok": 8,
+   "kind_ok": 8,
+   "both_ok": 8
+  },
+  "bẫy|python-calamine|feature|number_large": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|python-calamine|feature|text_leading_zero": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|python-calamine (mặc định)|file|d2_traps/B2_ロット管理_大きな数値.xlsx": {
+   "n": 30,
+   "present": 30,
+   "value_ok": 30,
+   "kind_ok": 30,
+   "both_ok": 30
+  },
+  "bẫy|python-calamine (mặc định)|feature|scientific": {
+   "n": 8,
+   "present": 8,
+   "value_ok": 8,
+   "kind_ok": 8,
+   "both_ok": 8
+  },
+  "bẫy|python-calamine (mặc định)|feature|number_large": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|python-calamine (mặc định)|feature|text_leading_zero": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|openpyxl|file|d2_traps/B3_月次集計_数値と文字の混在列.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "bẫy|openpyxl|feature|number_thousands": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 33,
+   "kind_ok": 33,
+   "both_ok": 33
+  },
+  "bẫy|openpyxl|feature|bool": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|openpyxl|feature|date": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 32,
+   "kind_ok": 32,
+   "both_ok": 32
+  },
+  "bẫy|pandas+openpyxl|file|d2_traps/B3_月次集計_数値と文字の混在列.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "bẫy|pandas+openpyxl|feature|number_thousands": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 33,
+   "kind_ok": 33,
+   "both_ok": 33
+  },
+  "bẫy|pandas+openpyxl|feature|bool": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|pandas+openpyxl|feature|date": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 32,
+   "kind_ok": 32,
+   "both_ok": 32
+  },
+  "bẫy|pandas+calamine|file|d2_traps/B3_月次集計_数値と文字の混在列.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "bẫy|pandas+calamine|feature|number_thousands": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 33,
+   "kind_ok": 33,
+   "both_ok": 33
+  },
+  "bẫy|pandas+calamine|feature|bool": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|pandas+calamine|feature|date": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 32,
+   "kind_ok": 32,
+   "both_ok": 32
+  },
+  "bẫy|python-calamine|file|d2_traps/B3_月次集計_数値と文字の混在列.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "bẫy|python-calamine|feature|number_thousands": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 33,
+   "kind_ok": 33,
+   "both_ok": 33
+  },
+  "bẫy|python-calamine|feature|bool": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|python-calamine|feature|date": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 32,
+   "kind_ok": 32,
+   "both_ok": 32
+  },
+  "bẫy|python-calamine (mặc định)|file|d2_traps/B3_月次集計_数値と文字の混在列.xlsx": {
+   "n": 50,
+   "present": 50,
+   "value_ok": 50,
+   "kind_ok": 50,
+   "both_ok": 50
+  },
+  "bẫy|python-calamine (mặc định)|feature|number_thousands": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 33,
+   "kind_ok": 33,
+   "both_ok": 33
+  },
+  "bẫy|python-calamine (mặc định)|feature|bool": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|python-calamine (mặc định)|feature|date": {
+   "n": 33,
+   "present": 33,
+   "value_ok": 32,
+   "kind_ok": 32,
+   "both_ok": 32
+  },
+  "bẫy|openpyxl|file|d2_traps/B4_拠点別売上_ずれた表.xlsx": {
+   "n": 32,
+   "present": 32,
+   "value_ok": 32,
+   "kind_ok": 32,
+   "both_ok": 32
+  },
+  "bẫy|pandas+openpyxl|file|d2_traps/B4_拠点別売上_ずれた表.xlsx": {
+   "n": 32,
+   "present": 32,
+   "value_ok": 32,
+   "kind_ok": 32,
+   "both_ok": 32
+  },
+  "bẫy|pandas+calamine|file|d2_traps/B4_拠点別売上_ずれた表.xlsx": {
+   "n": 32,
+   "present": 32,
+   "value_ok": 32,
+   "kind_ok": 32,
+   "both_ok": 32
+  },
+  "bẫy|python-calamine|file|d2_traps/B4_拠点別売上_ずれた表.xlsx": {
+   "n": 32,
+   "present": 32,
+   "value_ok": 32,
+   "kind_ok": 32,
+   "both_ok": 32
+  },
+  "bẫy|python-calamine (mặc định)|file|d2_traps/B4_拠点別売上_ずれた表.xlsx": {
+   "n": 32,
+   "present": 32,
+   "value_ok": 32,
+   "kind_ok": 32,
+   "both_ok": 32
+  },
+  "bẫy|openpyxl|file|d2_traps/B5_日付システム1904.xlsx": {
+   "n": 24,
+   "present": 24,
+   "value_ok": 23,
+   "kind_ok": 23,
+   "both_ok": 23
+  },
+  "bẫy|openpyxl|feature|datetime": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|openpyxl|feature|time": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|pandas+openpyxl|file|d2_traps/B5_日付システム1904.xlsx": {
+   "n": 24,
+   "present": 24,
+   "value_ok": 23,
+   "kind_ok": 23,
+   "both_ok": 23
+  },
+  "bẫy|pandas+openpyxl|feature|datetime": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|pandas+openpyxl|feature|time": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|pandas+calamine|file|d2_traps/B5_日付システム1904.xlsx": {
+   "n": 24,
+   "present": 24,
+   "value_ok": 23,
+   "kind_ok": 23,
+   "both_ok": 23
+  },
+  "bẫy|pandas+calamine|feature|datetime": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|pandas+calamine|feature|time": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|python-calamine|file|d2_traps/B5_日付システム1904.xlsx": {
+   "n": 24,
+   "present": 24,
+   "value_ok": 23,
+   "kind_ok": 23,
+   "both_ok": 23
+  },
+  "bẫy|python-calamine|feature|datetime": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|python-calamine|feature|time": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|python-calamine (mặc định)|file|d2_traps/B5_日付システム1904.xlsx": {
+   "n": 24,
+   "present": 24,
+   "value_ok": 23,
+   "kind_ok": 23,
+   "both_ok": 23
+  },
+  "bẫy|python-calamine (mặc định)|feature|datetime": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|python-calamine (mặc định)|feature|time": {
+   "n": 5,
+   "present": 5,
+   "value_ok": 5,
+   "kind_ok": 5,
+   "both_ok": 5
+  },
+  "bẫy|openpyxl|file|d2_traps/B6_古い日付と年号境界.xlsx": {
+   "n": 36,
+   "present": 36,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "bẫy|openpyxl|feature|date_old": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|openpyxl|feature|date_wareki": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|pandas+openpyxl|file|d2_traps/B6_古い日付と年号境界.xlsx": {
+   "n": 36,
+   "present": 36,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "bẫy|pandas+openpyxl|feature|date_old": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|pandas+openpyxl|feature|date_wareki": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|pandas+calamine|file|d2_traps/B6_古い日付と年号境界.xlsx": {
+   "n": 36,
+   "present": 36,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "bẫy|pandas+calamine|feature|date_old": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|pandas+calamine|feature|date_wareki": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|python-calamine|file|d2_traps/B6_古い日付と年号境界.xlsx": {
+   "n": 36,
+   "present": 36,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "bẫy|python-calamine|feature|date_old": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|python-calamine|feature|date_wareki": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|python-calamine (mặc định)|file|d2_traps/B6_古い日付と年号境界.xlsx": {
+   "n": 36,
+   "present": 36,
+   "value_ok": 36,
+   "kind_ok": 36,
+   "both_ok": 36
+  },
+  "bẫy|python-calamine (mặc định)|feature|date_old": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|python-calamine (mặc định)|feature|date_wareki": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|openpyxl|group|Knowledge/Text": {
+   "n": 205,
+   "present": 205,
+   "value_ok": 205,
+   "kind_ok": 205,
+   "both_ok": 205
+  },
+  "bẫy|openpyxl|file|d2_traps/A1_特殊文字と空白_備忘録.xlsx": {
+   "n": 58,
+   "present": 58,
+   "value_ok": 58,
+   "kind_ok": 58,
+   "both_ok": 58
+  },
+  "bẫy|openpyxl|feature|text_edge_space": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|openpyxl|feature|text_multiline": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|openpyxl|feature|text_long": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|openpyxl|feature|text_unicode_special": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|openpyxl|feature|text_formula_like": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|pandas+openpyxl|group|Knowledge/Text": {
+   "n": 205,
+   "present": 205,
+   "value_ok": 205,
+   "kind_ok": 205,
+   "both_ok": 205
+  },
+  "bẫy|pandas+openpyxl|file|d2_traps/A1_特殊文字と空白_備忘録.xlsx": {
+   "n": 58,
+   "present": 58,
+   "value_ok": 58,
+   "kind_ok": 58,
+   "both_ok": 58
+  },
+  "bẫy|pandas+openpyxl|feature|text_edge_space": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|pandas+openpyxl|feature|text_multiline": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|pandas+openpyxl|feature|text_long": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|pandas+openpyxl|feature|text_unicode_special": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|pandas+openpyxl|feature|text_formula_like": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|pandas+calamine|group|Knowledge/Text": {
+   "n": 205,
+   "present": 205,
+   "value_ok": 205,
+   "kind_ok": 205,
+   "both_ok": 205
+  },
+  "bẫy|pandas+calamine|file|d2_traps/A1_特殊文字と空白_備忘録.xlsx": {
+   "n": 58,
+   "present": 58,
+   "value_ok": 58,
+   "kind_ok": 58,
+   "both_ok": 58
+  },
+  "bẫy|pandas+calamine|feature|text_edge_space": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|pandas+calamine|feature|text_multiline": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|pandas+calamine|feature|text_long": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|pandas+calamine|feature|text_unicode_special": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|pandas+calamine|feature|text_formula_like": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|python-calamine|group|Knowledge/Text": {
+   "n": 205,
+   "present": 205,
+   "value_ok": 205,
+   "kind_ok": 205,
+   "both_ok": 205
+  },
+  "bẫy|python-calamine|file|d2_traps/A1_特殊文字と空白_備忘録.xlsx": {
+   "n": 58,
+   "present": 58,
+   "value_ok": 58,
+   "kind_ok": 58,
+   "both_ok": 58
+  },
+  "bẫy|python-calamine|feature|text_edge_space": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|python-calamine|feature|text_multiline": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|python-calamine|feature|text_long": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|python-calamine|feature|text_unicode_special": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|python-calamine|feature|text_formula_like": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|python-calamine (mặc định)|group|Knowledge/Text": {
+   "n": 205,
+   "present": 205,
+   "value_ok": 205,
+   "kind_ok": 205,
+   "both_ok": 205
+  },
+  "bẫy|python-calamine (mặc định)|file|d2_traps/A1_特殊文字と空白_備忘録.xlsx": {
+   "n": 58,
+   "present": 58,
+   "value_ok": 58,
+   "kind_ok": 58,
+   "both_ok": 58
+  },
+  "bẫy|python-calamine (mặc định)|feature|text_edge_space": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|python-calamine (mặc định)|feature|text_multiline": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|python-calamine (mặc định)|feature|text_long": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|python-calamine (mặc định)|feature|text_unicode_special": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|python-calamine (mặc định)|feature|text_formula_like": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|openpyxl|file|d2_traps/B7_エラー値一覧.xlsx": {
+   "n": 32,
+   "present": 32,
+   "value_ok": 32,
+   "kind_ok": 32,
+   "both_ok": 32
+  },
+  "bẫy|pandas+openpyxl|file|d2_traps/B7_エラー値一覧.xlsx": {
+   "n": 32,
+   "present": 25,
+   "value_ok": 25,
+   "kind_ok": 25,
+   "both_ok": 25
+  },
+  "bẫy|pandas+calamine|file|d2_traps/B7_エラー値一覧.xlsx": {
+   "n": 32,
+   "present": 25,
+   "value_ok": 25,
+   "kind_ok": 25,
+   "both_ok": 25
+  },
+  "bẫy|python-calamine|file|d2_traps/B7_エラー値一覧.xlsx": {
+   "n": 32,
+   "present": 25,
+   "value_ok": 25,
+   "kind_ok": 25,
+   "both_ok": 25
+  },
+  "bẫy|python-calamine (mặc định)|file|d2_traps/B7_エラー値一覧.xlsx": {
+   "n": 32,
+   "present": 25,
+   "value_ok": 25,
+   "kind_ok": 25,
+   "both_ok": 25
+  },
+  "bẫy|openpyxl|file|d2_traps/B8_表示と値が違う数値.xlsx": {
+   "n": 35,
+   "present": 35,
+   "value_ok": 35,
+   "kind_ok": 35,
+   "both_ok": 35
+  },
+  "bẫy|openpyxl|feature|percent": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|openpyxl|feature|number_decimal": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|openpyxl|feature|duration_long": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|openpyxl|feature|duration": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|pandas+openpyxl|file|d2_traps/B8_表示と値が違う数値.xlsx": {
+   "n": 35,
+   "present": 35,
+   "value_ok": 35,
+   "kind_ok": 35,
+   "both_ok": 35
+  },
+  "bẫy|pandas+openpyxl|feature|percent": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|pandas+openpyxl|feature|number_decimal": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|pandas+openpyxl|feature|duration_long": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|pandas+openpyxl|feature|duration": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|pandas+calamine|file|d2_traps/B8_表示と値が違う数値.xlsx": {
+   "n": 35,
+   "present": 35,
+   "value_ok": 35,
+   "kind_ok": 35,
+   "both_ok": 35
+  },
+  "bẫy|pandas+calamine|feature|percent": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|pandas+calamine|feature|number_decimal": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|pandas+calamine|feature|duration_long": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|pandas+calamine|feature|duration": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|python-calamine|file|d2_traps/B8_表示と値が違う数値.xlsx": {
+   "n": 35,
+   "present": 35,
+   "value_ok": 35,
+   "kind_ok": 35,
+   "both_ok": 35
+  },
+  "bẫy|python-calamine|feature|percent": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|python-calamine|feature|number_decimal": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|python-calamine|feature|duration_long": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|python-calamine|feature|duration": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|python-calamine (mặc định)|file|d2_traps/B8_表示と値が違う数値.xlsx": {
+   "n": 35,
+   "present": 35,
+   "value_ok": 35,
+   "kind_ok": 35,
+   "both_ok": 35
+  },
+  "bẫy|python-calamine (mặc định)|feature|percent": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|python-calamine (mặc định)|feature|number_decimal": {
+   "n": 4,
+   "present": 4,
+   "value_ok": 4,
+   "kind_ok": 4,
+   "both_ok": 4
+  },
+  "bẫy|python-calamine (mặc định)|feature|duration_long": {
+   "n": 3,
+   "present": 3,
+   "value_ok": 3,
+   "kind_ok": 3,
+   "both_ok": 3
+  },
+  "bẫy|python-calamine (mặc định)|feature|duration": {
+   "n": 1,
+   "present": 1,
+   "value_ok": 1,
+   "kind_ok": 1,
+   "both_ok": 1
+  },
+  "bẫy|openpyxl|file|d2_traps/A2_改訂履歴_隠し行と隠し列.xlsx": {
+   "n": 147,
+   "present": 147,
+   "value_ok": 147,
+   "kind_ok": 147,
+   "both_ok": 147
+  },
+  "bẫy|pandas+openpyxl|file|d2_traps/A2_改訂履歴_隠し行と隠し列.xlsx": {
+   "n": 147,
+   "present": 147,
+   "value_ok": 147,
+   "kind_ok": 147,
+   "both_ok": 147
+  },
+  "bẫy|pandas+calamine|file|d2_traps/A2_改訂履歴_隠し行と隠し列.xlsx": {
+   "n": 147,
+   "present": 147,
+   "value_ok": 147,
+   "kind_ok": 147,
+   "both_ok": 147
+  },
+  "bẫy|python-calamine|file|d2_traps/A2_改訂履歴_隠し行と隠し列.xlsx": {
+   "n": 147,
+   "present": 147,
+   "value_ok": 147,
+   "kind_ok": 147,
+   "both_ok": 147
+  },
+  "bẫy|python-calamine (mặc định)|file|d2_traps/A2_改訂履歴_隠し行と隠し列.xlsx": {
+   "n": 147,
+   "present": 147,
+   "value_ok": 147,
+   "kind_ok": 147,
+   "both_ok": 147
+  }
+ },
+ "struct": {
+  "chính|openpyxl|sheets": {
+   "n": 22,
+   "state_ok": 22,
+   "hidden_n": 3,
+   "hidden_found": 3
+  },
+  "chính|pandas+openpyxl|sheets": {
+   "unsupported": 22,
+   "hidden_n": 3
+  },
+  "chính|pandas+openpyxl|hidden_rows": {
+   "unsupported": 22,
+   "expected_sheets": 1
+  },
+  "chính|pandas+openpyxl|hidden_cols": {
+   "unsupported": 22,
+   "expected_sheets": 1
+  },
+  "chính|pandas+calamine|sheets": {
+   "unsupported": 22,
+   "hidden_n": 3
+  },
+  "chính|pandas+calamine|hidden_rows": {
+   "unsupported": 22,
+   "expected_sheets": 1
+  },
+  "chính|pandas+calamine|hidden_cols": {
+   "unsupported": 22,
+   "expected_sheets": 1
+  },
+  "chính|python-calamine|sheets": {
+   "n": 22,
+   "state_ok": 22,
+   "hidden_n": 3,
+   "hidden_found": 3
+  },
+  "chính|python-calamine|hidden_rows": {
+   "unsupported": 22,
+   "expected_sheets": 1,
+   "found": 0
+  },
+  "chính|python-calamine|hidden_cols": {
+   "unsupported": 22,
+   "expected_sheets": 1,
+   "found": 0
+  },
+  "chính|python-calamine (mặc định)|sheets": {
+   "n": 22,
+   "state_ok": 22,
+   "hidden_n": 3,
+   "hidden_found": 3
+  },
+  "chính|python-calamine (mặc định)|hidden_rows": {
+   "unsupported": 22,
+   "expected_sheets": 1,
+   "found": 0
+  },
+  "chính|python-calamine (mặc định)|hidden_cols": {
+   "unsupported": 22,
+   "expected_sheets": 1,
+   "found": 0
+  },
+  "chính|openpyxl|hidden_rows": {
+   "expected_sheets": 1,
+   "found": 1
+  },
+  "mở rộng|openpyxl|sheets": {
+   "n": 113,
+   "state_ok": 113,
+   "hidden_n": 3,
+   "hidden_found": 3
+  },
+  "mở rộng|pandas+openpyxl|sheets": {
+   "unsupported": 113,
+   "hidden_n": 3
+  },
+  "mở rộng|pandas+openpyxl|hidden_rows": {
+   "unsupported": 113,
+   "expected_sheets": 5
+  },
+  "mở rộng|pandas+openpyxl|hidden_cols": {
+   "unsupported": 113
+  },
+  "mở rộng|pandas+calamine|sheets": {
+   "unsupported": 113,
+   "hidden_n": 3
+  },
+  "mở rộng|pandas+calamine|hidden_rows": {
+   "unsupported": 113,
+   "expected_sheets": 5
+  },
+  "mở rộng|pandas+calamine|hidden_cols": {
+   "unsupported": 113
+  },
+  "mở rộng|python-calamine|sheets": {
+   "n": 113,
+   "state_ok": 113,
+   "hidden_n": 3,
+   "hidden_found": 3
+  },
+  "mở rộng|python-calamine|hidden_rows": {
+   "unsupported": 113,
+   "expected_sheets": 5,
+   "found": 0
+  },
+  "mở rộng|python-calamine|hidden_cols": {
+   "unsupported": 113
+  },
+  "mở rộng|python-calamine (mặc định)|sheets": {
+   "n": 113,
+   "state_ok": 113,
+   "hidden_n": 3,
+   "hidden_found": 3
+  },
+  "mở rộng|python-calamine (mặc định)|hidden_rows": {
+   "unsupported": 113,
+   "expected_sheets": 5,
+   "found": 0
+  },
+  "mở rộng|python-calamine (mặc định)|hidden_cols": {
+   "unsupported": 113
+  },
+  "chính|openpyxl|hidden_cols": {
+   "expected_sheets": 1,
+   "found": 1
+  },
+  "mở rộng|openpyxl|hidden_rows": {
+   "expected_sheets": 5,
+   "found": 5
+  },
+  "bẫy|openpyxl|sheets": {
+   "n": 12,
+   "state_ok": 12,
+   "hidden_n": 2,
+   "hidden_found": 2
+  },
+  "bẫy|pandas+openpyxl|sheets": {
+   "unsupported": 12,
+   "hidden_n": 2
+  },
+  "bẫy|pandas+openpyxl|hidden_rows": {
+   "unsupported": 12,
+   "expected_sheets": 1
+  },
+  "bẫy|pandas+openpyxl|hidden_cols": {
+   "unsupported": 12,
+   "expected_sheets": 1
+  },
+  "bẫy|pandas+calamine|sheets": {
+   "unsupported": 12,
+   "hidden_n": 2
+  },
+  "bẫy|pandas+calamine|hidden_rows": {
+   "unsupported": 12,
+   "expected_sheets": 1
+  },
+  "bẫy|pandas+calamine|hidden_cols": {
+   "unsupported": 12,
+   "expected_sheets": 1
+  },
+  "bẫy|python-calamine|sheets": {
+   "n": 12,
+   "state_ok": 12,
+   "hidden_n": 2,
+   "hidden_found": 2
+  },
+  "bẫy|python-calamine|hidden_rows": {
+   "unsupported": 12,
+   "expected_sheets": 1,
+   "found": 0
+  },
+  "bẫy|python-calamine|hidden_cols": {
+   "unsupported": 12,
+   "expected_sheets": 1,
+   "found": 0
+  },
+  "bẫy|python-calamine (mặc định)|sheets": {
+   "n": 12,
+   "state_ok": 12,
+   "hidden_n": 2,
+   "hidden_found": 2
+  },
+  "bẫy|python-calamine (mặc định)|hidden_rows": {
+   "unsupported": 12,
+   "expected_sheets": 1,
+   "found": 0
+  },
+  "bẫy|python-calamine (mặc định)|hidden_cols": {
+   "unsupported": 12,
+   "expected_sheets": 1,
+   "found": 0
+  },
+  "bẫy|openpyxl|hidden_rows": {
+   "expected_sheets": 1,
+   "found": 1
+  },
+  "bẫy|openpyxl|hidden_cols": {
+   "expected_sheets": 1,
+   "found": 1
+  }
+ },
+ "numfmt": {
+  "chính|date": {
+   "n": 358,
+   "ok": 358
+  },
+  "mở rộng|currency": {
+   "n": 63,
+   "ok": 63
+  },
+  "chính|number_thousands": {
+   "n": 1705,
+   "ok": 1705
+  },
+  "chính|zero_padded_number": {
+   "n": 14,
+   "ok": 14
+  },
+  "chính|text_numeric": {
+   "n": 10,
+   "ok": 10
+  },
+  "chính|text_leading_zero": {
+   "n": 14,
+   "ok": 14
+  },
+  "chính|date_wareki": {
+   "n": 24,
+   "ok": 12
+  },
+  "chính|percent": {
+   "n": 39,
+   "ok": 39
+  },
+  "mở rộng|percent": {
+   "n": 55,
+   "ok": 55
+  },
+  "mở rộng|date": {
+   "n": 95,
+   "ok": 95
+  },
+  "mở rộng|number_thousands": {
+   "n": 1649,
+   "ok": 1649
+  },
+  "mở rộng|error": {
+   "n": 2,
+   "ok": 2
+  },
+  "mở rộng|date_wareki": {
+   "n": 16,
+   "ok": 14
+  },
+  "mở rộng|number_decimal": {
+   "n": 81,
+   "ok": 81
+  },
+  "chính|time": {
+   "n": 10,
+   "ok": 10
+  },
+  "chính|number_large": {
+   "n": 7,
+   "ok": 7
+  },
+  "chính|number_plain": {
+   "n": 6,
+   "ok": 6
+  },
+  "chính|scientific": {
+   "n": 7,
+   "ok": 7
+  },
+  "chính|number_decimal": {
+   "n": 13,
+   "ok": 13
+  },
+  "mở rộng|datetime": {
+   "n": 81,
+   "ok": 81
+  },
+  "mở rộng|duration": {
+   "n": 45,
+   "ok": 45
+  },
+  "mở rộng|duration_long": {
+   "n": 89,
+   "ok": 89
+  },
+  "mở rộng|time": {
+   "n": 130,
+   "ok": 130
+  },
+  "chính|text_plain": {
+   "n": 1,
+   "ok": 1
+  },
+  "mở rộng|text_plain": {
+   "n": 14,
+   "ok": 14
+  },
+  "bẫy|number_plain": {
+   "n": 1,
+   "ok": 1
+  },
+  "bẫy|scientific": {
+   "n": 8,
+   "ok": 8
+  },
+  "bẫy|number_large": {
+   "n": 4,
+   "ok": 4
+  },
+  "bẫy|number_thousands": {
+   "n": 33,
+   "ok": 33
+  },
+  "bẫy|date": {
+   "n": 33,
+   "ok": 33
+  },
+  "bẫy|datetime": {
+   "n": 5,
+   "ok": 5
+  },
+  "bẫy|time": {
+   "n": 5,
+   "ok": 5
+  },
+  "bẫy|date_old": {
+   "n": 1,
+   "ok": 1
+  },
+  "bẫy|date_wareki": {
+   "n": 4,
+   "ok": 4
+  },
+  "bẫy|percent": {
+   "n": 4,
+   "ok": 4
+  },
+  "bẫy|number_decimal": {
+   "n": 4,
+   "ok": 4
+  },
+  "bẫy|duration_long": {
+   "n": 3,
+   "ok": 3
+  },
+  "bẫy|duration": {
+   "n": 1,
+   "ok": 1
+  }
+ },
+ "cause_counts": {
+  "chính|openpyxl|date_as_serial": 12,
+  "chính|pandas+openpyxl|date_as_serial": 12,
+  "mở rộng|pandas+openpyxl|error_lost": 2,
+  "mở rộng|pandas+calamine|error_lost": 2,
+  "mở rộng|python-calamine|error_lost": 2,
+  "mở rộng|python-calamine (mặc định)|error_lost": 2,
+  "mở rộng|openpyxl|date_as_serial": 2,
+  "mở rộng|pandas+openpyxl|date_as_serial": 2,
+  "chính|python-calamine (mặc định)|address_shift": 82,
+  "bẫy|pandas+openpyxl|pandas_default_na": 9,
+  "bẫy|pandas+openpyxl|error_lost": 8,
+  "bẫy|pandas+calamine|pandas_default_na": 9,
+  "bẫy|pandas+calamine|error_lost": 8,
+  "bẫy|python-calamine|error_lost": 8,
+  "bẫy|python-calamine (mặc định)|error_lost": 8,
+  "bẫy|openpyxl|date_serial_zero_as_time": 1,
+  "bẫy|pandas+openpyxl|date_serial_zero_as_time": 1,
+  "bẫy|pandas+calamine|date_serial_zero_as_time": 1,
+  "bẫy|python-calamine|date_serial_zero_as_time": 1,
+  "bẫy|python-calamine (mặc định)|date_serial_zero_as_time": 1
+ },
+ "cause_examples": {
+  "chính|openpyxl|date_as_serial": [
+   "core/B2_顧客リスト.xlsx!顧客一覧!E5: đáp án date '2024-08-19', bộ đọc ('number', '45523')",
+   "core/B2_顧客リスト.xlsx!顧客一覧!E6: đáp án date '2025-05-01', bộ đọc ('number', '45778')",
+   "core/B2_顧客リスト.xlsx!顧客一覧!E7: đáp án date '2025-04-21', bộ đọc ('number', '45768')",
+   "core/B2_顧客リスト.xlsx!顧客一覧!E8: đáp án date '2021-07-25', bộ đọc ('number', '44402')"
+  ],
+  "chính|pandas+openpyxl|date_as_serial": [
+   "core/B2_顧客リスト.xlsx!顧客一覧!E5: đáp án date '2024-08-19', bộ đọc ('number', '45523')",
+   "core/B2_顧客リスト.xlsx!顧客一覧!E6: đáp án date '2025-05-01', bộ đọc ('number', '45778')",
+   "core/B2_顧客リスト.xlsx!顧客一覧!E7: đáp án date '2025-04-21', bộ đọc ('number', '45768')",
+   "core/B2_顧客リスト.xlsx!顧客一覧!E8: đáp án date '2021-07-25', bộ đọc ('number', '44402')"
+  ],
+  "nf|date_wareki|built-in 58": [
+   "core/B2_顧客リスト.xlsx!顧客一覧!E5: đáp án 'built-in 58', openpyxl 'General'",
+   "core/B2_顧客リスト.xlsx!顧客一覧!E6: đáp án 'built-in 58', openpyxl 'General'"
+  ],
+  "mở rộng|pandas+openpyxl|error_lost": [
+   "core/B4_アパレル在庫表.xlsx!価格改定!C4: đáp án error '#N/A', bộ đọc None",
+   "core/C4_空調保守見積書_方眼紙.xlsx!御見積書!BG28: đáp án error '#DIV/0!', bộ đọc None"
+  ],
+  "mở rộng|pandas+calamine|error_lost": [
+   "core/B4_アパレル在庫表.xlsx!価格改定!C4: đáp án error '#N/A', bộ đọc None",
+   "core/C4_空調保守見積書_方眼紙.xlsx!御見積書!BG28: đáp án error '#DIV/0!', bộ đọc None"
+  ],
+  "mở rộng|python-calamine|error_lost": [
+   "core/B4_アパレル在庫表.xlsx!価格改定!C4: đáp án error '#N/A', bộ đọc None",
+   "core/C4_空調保守見積書_方眼紙.xlsx!御見積書!BG28: đáp án error '#DIV/0!', bộ đọc None"
+  ],
+  "mở rộng|python-calamine (mặc định)|error_lost": [
+   "core/B4_アパレル在庫表.xlsx!価格改定!C4: đáp án error '#N/A', bộ đọc None",
+   "core/C4_空調保守見積書_方眼紙.xlsx!御見積書!BG28: đáp án error '#DIV/0!', bộ đọc None"
+  ],
+  "mở rộng|openpyxl|date_as_serial": [
+   "core/C2_ケータリング請求書.xlsx!請求書!C4: đáp án date '2025-10-31', bộ đọc ('number', '45961')",
+   "core/C4_空調保守見積書_方眼紙.xlsx!御見積書!AG5: đáp án date '2025-11-14', bộ đọc ('number', '45975')"
+  ],
+  "mở rộng|pandas+openpyxl|date_as_serial": [
+   "core/C2_ケータリング請求書.xlsx!請求書!C4: đáp án date '2025-10-31', bộ đọc ('number', '45961')",
+   "core/C4_空調保守見積書_方眼紙.xlsx!御見積書!AG5: đáp án date '2025-11-14', bộ đọc ('number', '45975')"
+  ],
+  "chính|python-calamine (mặc định)|address_shift": [
+   "d2_basic/B2_試薬マスタ.xlsx!試薬一覧!B1: đáp án text '試薬マスタ（研究棟B・架空）', bộ đọc None",
+   "d2_basic/B2_試薬マスタ.xlsx!試薬一覧!B2: đáp án text '最終更新：2025/10/31\\u3000担当：試薬管理係', bộ đọc None",
+   "d2_basic/B2_試薬マスタ.xlsx!試薬一覧!B4: đáp án text '管理ID', bộ đọc ('text', \"'管理ID(数値)'\")",
+   "d2_basic/B2_試薬マスタ.xlsx!試薬一覧!C4: đáp án text '管理ID(数値)', bộ đọc ('text', \"'JANコード'\")"
+  ],
+  "bẫy|pandas+openpyxl|pandas_default_na": [
+   "d2_traps/B1_商品区分コード表_NA値.xlsx!区分!B2: đáp án text 'NA', bộ đọc None",
+   "d2_traps/B1_商品区分コード表_NA値.xlsx!区分!B3: đáp án text 'N/A', bộ đọc None",
+   "d2_traps/B1_商品区分コード表_NA値.xlsx!区分!B4: đáp án text 'n/a', bộ đọc None",
+   "d2_traps/B1_商品区分コード表_NA値.xlsx!区分!B5: đáp án text 'None', bộ đọc None"
+  ],
+  "bẫy|pandas+openpyxl|error_lost": [
+   "d2_traps/B1_商品区分コード表_NA値.xlsx!区分!B15: đáp án error '#N/A', bộ đọc None",
+   "d2_traps/B7_エラー値一覧.xlsx!エラー!B2: đáp án error '#DIV/0!', bộ đọc None",
+   "d2_traps/B7_エラー値一覧.xlsx!エラー!B3: đáp án error '#VALUE!', bộ đọc None",
+   "d2_traps/B7_エラー値一覧.xlsx!エラー!B4: đáp án error '#REF!', bộ đọc None"
+  ],
+  "bẫy|pandas+calamine|pandas_default_na": [
+   "d2_traps/B1_商品区分コード表_NA値.xlsx!区分!B2: đáp án text 'NA', bộ đọc None",
+   "d2_traps/B1_商品区分コード表_NA値.xlsx!区分!B3: đáp án text 'N/A', bộ đọc None",
+   "d2_traps/B1_商品区分コード表_NA値.xlsx!区分!B4: đáp án text 'n/a', bộ đọc None",
+   "d2_traps/B1_商品区分コード表_NA値.xlsx!区分!B5: đáp án text 'None', bộ đọc None"
+  ],
+  "bẫy|pandas+calamine|error_lost": [
+   "d2_traps/B1_商品区分コード表_NA値.xlsx!区分!B15: đáp án error '#N/A', bộ đọc None",
+   "d2_traps/B7_エラー値一覧.xlsx!エラー!B2: đáp án error '#DIV/0!', bộ đọc None",
+   "d2_traps/B7_エラー値一覧.xlsx!エラー!B3: đáp án error '#VALUE!', bộ đọc None",
+   "d2_traps/B7_エラー値一覧.xlsx!エラー!B4: đáp án error '#REF!', bộ đọc None"
+  ],
+  "bẫy|python-calamine|error_lost": [
+   "d2_traps/B1_商品区分コード表_NA値.xlsx!区分!B15: đáp án error '#N/A', bộ đọc None",
+   "d2_traps/B7_エラー値一覧.xlsx!エラー!B2: đáp án error '#DIV/0!', bộ đọc None",
+   "d2_traps/B7_エラー値一覧.xlsx!エラー!B3: đáp án error '#VALUE!', bộ đọc None",
+   "d2_traps/B7_エラー値一覧.xlsx!エラー!B4: đáp án error '#REF!', bộ đọc None"
+  ],
+  "bẫy|python-calamine (mặc định)|error_lost": [
+   "d2_traps/B1_商品区分コード表_NA値.xlsx!区分!B15: đáp án error '#N/A', bộ đọc None",
+   "d2_traps/B7_エラー値一覧.xlsx!エラー!B2: đáp án error '#DIV/0!', bộ đọc None",
+   "d2_traps/B7_エラー値一覧.xlsx!エラー!B3: đáp án error '#VALUE!', bộ đọc None",
+   "d2_traps/B7_エラー値一覧.xlsx!エラー!B4: đáp án error '#REF!', bộ đọc None"
+  ],
+  "bẫy|openpyxl|date_serial_zero_as_time": [
+   "d2_traps/B5_日付システム1904.xlsx!受注!B2: đáp án date '1904-01-01', bộ đọc ('time', 'datetime.time(0, 0)')"
+  ],
+  "bẫy|pandas+openpyxl|date_serial_zero_as_time": [
+   "d2_traps/B5_日付システム1904.xlsx!受注!B2: đáp án date '1904-01-01', bộ đọc ('time', 'datetime.time(0, 0)')"
+  ],
+  "bẫy|pandas+calamine|date_serial_zero_as_time": [
+   "d2_traps/B5_日付システム1904.xlsx!受注!B2: đáp án date '1904-01-01', bộ đọc ('time', 'datetime.time(0, 0)')"
+  ],
+  "bẫy|python-calamine|date_serial_zero_as_time": [
+   "d2_traps/B5_日付システム1904.xlsx!受注!B2: đáp án date '1904-01-01', bộ đọc ('time', 'datetime.time(0, 0)')"
+  ],
+  "bẫy|python-calamine (mặc định)|date_serial_zero_as_time": [
+   "d2_traps/B5_日付システム1904.xlsx!受注!B2: đáp án date '1904-01-01', bộ đọc ('time', 'datetime.time(0, 0)')"
+  ]
+ },
+ "unreadable": {
+  "openpyxl": [
+   "formats/B2_顧客リスト.xls: InvalidFileException",
+   "formats/F1_店舗別日次売上_300列.xls: InvalidFileException"
+  ],
+  "pandas+openpyxl": [
+   "formats/B2_顧客リスト.xls: BadZipFile",
+   "formats/F1_店舗別日次売上_300列.xls: BadZipFile"
+  ]
+ },
+ "skipped": {
+  "text_empty": 50,
+  "formula_no_cached_value": 5,
+  "empty": 325,
+  "image_in_cell": 5,
+  "number": 5
+ },
+ "timing_median_ms": {
+  "openpyxl": 2.64,
+  "pandas+openpyxl": 4.41,
+  "pandas+calamine": 1.26,
+  "python-calamine": 0.17,
+  "python-calamine (mặc định)": 0.18
+ },
+ "big_file": {
+  "openpyxl": {
+   "seconds": 2.67,
+   "last_row": 50001
+  },
+  "pandas+openpyxl": {
+   "seconds": 2.08,
+   "last_row": 50001
+  },
+  "pandas+calamine": {
+   "seconds": 0.77,
+   "last_row": 50001
+  },
+  "python-calamine": {
+   "seconds": 0.5,
+   "last_row": 50001
+  },
+  "python-calamine (mặc định)": {
+   "seconds": 0.48,
+   "last_row": 50001
+  }
+ }
+}
