@@ -585,7 +585,7 @@ const $v = s => document.getElementById("viewer").querySelector(s);
 const TOOLS = [
   { id: "d2", name: "D2: đáp án và bộ đọc", sub: "openpyxl · pandas · calamine",
     about: "Đáp án đã ghi sẵn khi tạo file. Mỗi ô so với giá trị 5 cách đọc trả về. Tiêu chí viết trước khi chạy: <code>reports/d2_excel_readers_rubric.md</code>.",
-    modes: [["d2bad:", "Chỉ ô có bộ sai"], ["d2all:", "Mọi ô"]] },
+    modes: [["d2bad:", "Chỉ ô có bộ sai"], ["d2all:", "Mọi ô"], ["d2raw:", "JSON thô"]] },
   { id: "combined", name: "calamine + openpyxl", sub: "kết hợp · giá trị từ calamine, còn lại từ openpyxl",
     about: "Giá trị ô lấy từ <code>python-calamine</code> (<code>skip_empty_area=False</code>); công thức, định dạng số, dòng / cột ẩn, ô gộp, vùng in lấy từ <code>openpyxl</code>, ghép theo địa chỉ ô. Công thức hiện màu xanh dương dưới giá trị; dòng / cột ẩn tô xám.",
     modes: [["combo:combined.json", "Lưới"], ["raw:combined.json", "JSON thô"]] },
@@ -891,6 +891,10 @@ async function renderMain() {
   if (!info) { out.innerHTML = `<p class="muted">Công cụ này chưa chạy trên file này. Chạy: <code>.venv/bin/python -m bench.xlsx_tools ${esc(cur.source || "")} --only ${t.id}</code></p>`; return; }
   if (info.error) { out.innerHTML = `<p class="err">${esc(info.error)}</p>`; return; }
   const [kind, name] = mode.split(":");
+  if (kind === "d2raw") {
+    const f = d2Data.files.find(x => x.file === cur.file);
+    out.innerHTML = `<pre class="raw">${esc(JSON.stringify(f, null, 1))}</pre>`; return;
+  }
   if (kind === "d2bad" || kind === "d2all") { out.replaceChildren(d2Cells(cur.file, kind === "d2bad", cur.stem)); return; }
   if (kind === "d3bad" || kind === "d3all") {
     try { await loadEval(); out.replaceChildren(d3Cells(cur.file, kind === "d3bad")); }
@@ -2723,9 +2727,10 @@ function showViewer(sub) {
   if (d.view === "d6" || d.view === "d7") return showD67(box, sub, d.view);
   delete box.dataset.v;
   if (!scope) { box.innerHTML = ""; return; }
-  box.innerHTML = `<details class="tech" open><summary>Chi tiết kỹ thuật <small>từng ô, từng file, đầu ra thô của công cụ</small></summary>${d.view === "d2" ? matrix() : ""}<h3 style="margin:18px 0 10px">Kết quả từng file</h3>` + VIEWER_HTML + `</details>`;
+  box.innerHTML = `<details class="tech" open><summary>Chi tiết kỹ thuật <small>từng ô, từng file, đầu ra thô của công cụ</small></summary>${d.view === "d2" ? matrix() + d2RawAll() : ""}<h3 style="margin:18px 0 10px">Kết quả từng file</h3>` + VIEWER_HTML + `</details>`;
   Viewer.mount(scope, sub, scope === "D2" ? d2 : null);
 }
+const d2RawAll = () => d2 ? `<details class="tech"><summary>JSON thô <small>tổng hợp 5 bộ đọc (không gồm từng ô; từng ô xem ở từng file)</small></summary><pre class="rawj">${esc(JSON.stringify({ ...d2, files: d2.files.map(f => ({ file: f.file, group: f.group, ext: f.ext, sheets: Object.keys(f.sheets || {}).length })) }, null, 1))}</pre></details>` : "";
 const VIEWER_HTML = `<div id="viewer"><div class="layout"><ul class="filelist paper" id="vfiles"><li class="muted">Đang tải…</li></ul><section class="paper" id="vmain"><p class="muted">Chọn một file.</p></section></div>
 <p class="muted">Kết quả do <code>.venv/bin/python -m bench.xlsx_tools [file hoặc thư mục]</code> tạo ra và lưu ở <code>out/ui/xlsx_tools/</code>. Trang này chỉ đọc, không chạy lại công cụ. Đầu ra để nguyên như công cụ ghi ra. Riêng bản vẽ sheet (xlsx2html) bị cắt các dòng trống phía dưới, và có ghi chú khi cắt.</p></div>`;
 
