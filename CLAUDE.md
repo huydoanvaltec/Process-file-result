@@ -128,3 +128,5 @@ Model đọc file (OCR, VLM, LLM) có thể sai, không ổn định giữa các
    - mỗi gạch đầu dòng, mỗi ý "nguyên nhân", "hướng xử lý" chỉ 1–2 câu;
    - ảnh minh hoạ là cặp: trang PDF/file gốc và **đầu ra thật** (bảng dữ liệu), không dùng bản vẽ lại trang.
 8. **Báo cáo giao bằng doc Claude Docs** (xuất được .docx), không tạo trang HTML. Giữ `reports/dN_bao_cao.md` cùng nội dung với doc.
+9. **Ảnh chụp file trong báo cáo phải có link thẳng tới file gốc trên Drive** (ngay trên hoặc dưới ảnh). Ảnh biểu đồ xếp hạng không cần.
+10. **Trang `/days`**: phần chi tiết kỹ thuật (viewer, JSON thô) đứng trước, phần viết gấp lại bên dưới. Viewer mới đọc dữ liệu từ `out/<thư mục>/` thì phải thêm `!out/<thư mục>/` vào `.gitignore`, nếu không bản push thiếu dữ liệu.

@@ -1476,7 +1476,7 @@ function d4fmt(v, nf) {  // a value as Excel shows it with the cell's number for
 const d4nf = (sh, r, c) => (sh.formats || {})[r + "," + c];
 const d4addr = a => { const m = /^(.*)!([A-Z]+)(\d+)$/.exec(a); if (!m) return null; let c = 0; for (const ch of m[2]) c = c * 26 + ch.charCodeAt(0) - 64; return [m[1], +m[3], c]; };
 async function showD4(box, sub) {
-  box.innerHTML = `<details class="tech" open><summary>Xem từng file <small>sheet gốc bên trái; số tính lại, số đang lưu, cờ bên phải</small></summary><h3 style="margin:18px 0 10px">Kết quả từng file</h3>
+  box.innerHTML = `<details class="tech" open><summary>Chi tiết kỹ thuật <small>từng file: sheet gốc bên trái, kết quả bên phải</small></summary>
     <div id="viewer"><div class="layout"><ul class="filelist paper" id="d4files"><li class="muted">Đang tải…</li></ul><section class="paper" id="d4main"><p class="muted">Chọn một file.</p></section></div>
     </div></details>`;
   try {
@@ -1489,8 +1489,7 @@ async function showD4(box, sub) {
 function d4files() {
   const fs = d4shown();
   const d5 = st => ((FNOTES.d4 || {})[st] || {}).d5 || [];
-  $("#d4files").innerHTML = `<li class="head">${fs.length} file tiêu biểu</li><li class="muted" style="font-size:12px;padding:0 8px 6px">Dòng <b>D4</b>: cờ của phép kiểm. Dòng <b style="color:#9a4a00">D5</b>: thứ lần theo công thức thêm vào (gom về ô gốc, tổng bị ảnh hưởng, ô đích của INDIRECT).</li>`
-    + fs.map(f => `<li><button data-d4f="${esc(f.stem)}" class="${f.stem === d4cur ? "on" : ""}">${esc(f.label)}${d5(f.stem).length ? `<span class="d5tag">D5 có tác dụng</span>` : ""}<small style="display:block;color:var(--soft-ink)">${esc(f.file)}</small>${fnote("d4", f.stem)}</button></li>`).join("");
+  $("#d4files").innerHTML = fs.map(f => `<li><button data-d4f="${esc(f.stem)}" class="${f.stem === d4cur ? "on" : ""}">${esc(f.label)}${d5(f.stem).length ? `<span class="d5tag">D5</span>` : ""}<small style="display:block;color:var(--soft-ink)">${esc(f.file)}</small></button></li>`).join("");
 }
 async function d4load() {
   $("#d4main").innerHTML = `<p class="muted">Đang tải…</p>`;
@@ -1508,13 +1507,9 @@ async function d4load() {
 }
 function d4main() {
   const f = d4data, m = f.meta || {}, cnt = k => { const cs = f.cells.filter(c => c[k + "_ok"] != null); return cs.length ? `${cs.filter(c => c[k + "_ok"]).length}/${cs.length}` : "không chạy được"; };
-  const chips = [`${f.cells.length} ô công thức`, `${f.stale} ô số cũ`, `${f.volatile} ô theo ngày`,
-    `tính lại khớp ${cnt("lo_recalc")}`,
-    ...(m.calc && m.calc.calcMode ? [`calcMode: ${m.calc.calcMode}`] : []), ...(m.calc && m.calc.iterate ? ["tính lặp bật"] : []),
-    ...Object.entries(m.defined_names || {}).map(([k, v]) => `tên ${k} = ${v}`), ...(m.external_links || []).map(x => `liên kết ngoài: ${x}`),
-    ...Object.entries(m.sheet_state || {}).filter(([, v]) => v !== "visible").map(([k, v]) => `sheet ${k}: ${v === "hidden" ? "ẩn" : v}`)];
+  const chips = [`${f.cells.length} ô công thức`, `${f.stale} ô số cũ`, `tính lại khớp ${cnt("lo_recalc")}`];
   const warn = c => { const t = /^tính lại khớp (.*)$/.exec(c), q = t && /^(\d+)\/(\d+)$/.exec(t[1]); return !!t && (!q || q[1] !== q[2]) || /^[1-9]\d* ô số cũ/.test(c); };
-  $("#d4main").innerHTML = `<div class="head-row"><h2>${esc(f.file)}</h2></div><p class="about">${esc(f.description)}</p>
+  $("#d4main").innerHTML = `<div class="head-row"><h2>${esc(f.file)}</h2></div>
     <div class="chips">${chips.map(c => `<span class="chip ${warn(c) ? "warn" : ""}">${esc(c)}</span>`).join("")}</div><div id="d4body">${d4body()}</div>`;
 }
 function d4grid(sh, over, rulers, box) {  // sh drawn with Viewer.sheetGrid; `over` replaces value / fill / sub-line of some cells
@@ -1717,8 +1712,7 @@ function d4body() {
   const guide = `<div class="d4guide"><div><b>D4</b> (tính lại + phép kiểm): số tính lại, số đang lưu, công thức, và cờ <span class="sw" style="background:${D4C.bad}"></span>đỏ <span class="sw" style="background:${D4C.day}"></span>vàng <span class="sw" style="background:#e6e9ff"></span>tím nhạt ở tab Phép kiểm và cờ.</div>
     <div><b>D5</b> (lần theo công thức), chỉ ở tab Phép kiểm và cờ: ô <span class="sw" style="background:${D4C.aff}"></span>cam, khung "Ô tổng và ô kết quả cuối", và các dòng nhỏ "Tổng ← …", "INDIRECT → …", "kéo theo …", "bị ảnh hưởng từ …".</div>
     <div class="modes d4only">So sánh: <button data-d4only="0" class="${d4only ? "" : "on"}">D4+5: có lần theo công thức</button><button data-d4only="1" class="${d4only ? "on" : ""}">Chỉ D4: tắt phần của D5</button></div></div>`;
-  return guide + `<div class="pick"><div class="modes">${D4TOOLS.map(x => `<button data-d4t="${x.id}" class="${x.id === d4tool ? "on" : ""}">${esc(x.name)}${DAY[x.id] ? ` <small class="dtag">${DAY[x.id]}</small>` : ""}</button>`).join("")}</div></div>
-    <p class="about">${esc(t.note)}</p>${legend}
+  return `<div class="pick"><div class="modes">${D4TOOLS.map(x => `<button data-d4t="${x.id}" class="${x.id === d4tool ? "on" : ""}">${esc(x.name)}</button>`).join("")}</div></div>
     <div class="d4tabs"><b>File có ${f.sheets.length} sheet${f.sheets.some(s => s.state !== "visible") ? ` (${f.sheets.filter(s => s.state !== "visible").length} ẩn)` : ""}</b>${f.sheets.map((s, i) => `<button data-d4s="${i}" class="${i === d4sheet ? "on" : ""} ${s.state !== "visible" ? "hid" : ""}">${esc(s.name)}${s.state !== "visible" ? " (ẩn)" : ""}${d4d5count(s.name) ? `<span class="d5tag">D5 · ${d4d5count(s.name)} ô</span>` : ""}</button>`).join("")}${f.sheets.length > 1 ? `<button data-d4s="-1" class="all ${d4sheet < 0 ? "on" : ""}">Tất cả sheet</button>` : ""}</div>
     <div class="pair"><section><h3>${d4tool === "compare" ? "Chỉ D4 · tính lại + phép kiểm" : "File gốc · số lưu trong file"}${d4sheet >= 0 ? " · sheet " + esc(shs[0].name) : ""}</h3><div class="scroll">${left}</div></section>
     <section><h3>${d4tool === "compare" ? "D4+5 · thêm lần theo công thức" : `${d4raw ? "JSON thô" : "Đầu ra dựng thành file"} · ${esc(t.name)}`}
