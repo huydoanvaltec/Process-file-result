@@ -8,7 +8,7 @@
       "status": "xong",
       "date": "2026-11-19",
       "summary": "Đã tạo xong bộ dữ liệu: 77 file Excel (.xlsx), 56 PDF xuất từ Excel, 168 bản scan giả lập, 15 PDF phân loại. Đây là dữ liệu giả do agent tạo, holdout để riêng.",
-      "view": "",
+      "view": "d1",
       "items": [
         {
           "id": "d1a",
@@ -149,7 +149,8 @@
             {
               "flag": "bad",
               "text": "82 ô lệch địa chỉ ở 1 file (B2_試薬マスタ: cột A trống, dữ liệu bắt đầu ở cột B)",
-              "link": "#D2/B2_試薬マスタ~d2", "out_link": "#D2/B2_試薬マスタ~calamine_default"
+              "link": "#D2/B2_試薬マスタ~d2",
+              "out_link": "#D2/B2_試薬マスタ~calamine_default"
             },
             {
               "flag": "warn",
@@ -215,7 +216,8 @@
           "got": "B4 = 管理ID(数値) (giá trị của ô C4)",
           "why": "Bảng này bắt đầu ở cột B (cột A trống). Mặc định calamine bỏ phần trống ở đầu sheet nên mọi toạ độ lùi một cột: giá trị vẫn đúng nhưng nằm ở ô khác. Ai tra theo toạ độ sẽ lấy nhầm.",
           "fix": "Đặt skip_empty_area=False để giữ toạ độ.",
-          "link": "#D2/B2_試薬マスタ~d2", "out_link": "#D2/B2_試薬マスタ~calamine_default"
+          "link": "#D2/B2_試薬マスタ~d2",
+          "out_link": "#D2/B2_試薬マスタ~calamine_default"
         }
       ],
       "ranking": [

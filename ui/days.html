@@ -41,6 +41,8 @@ a { color: var(--blue); }
 .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; background: var(--rule); }
 .dot.xong { background: var(--ok); } .dot.đang { background: #e0a100; }
 main { max-width: 1280px; margin: 0 auto; padding: 22px 16px 80px; }
+#head { padding-bottom: 0; } #main { padding-top: 0; }
+details.tech:first-child { margin-top: 10px; }
 main:has(+ #vsection #viewer.d5) { padding-bottom: 4px; }
 .card { background: var(--paper); border-radius: 8px; box-shadow: var(--shadow); padding: 18px 22px; margin-bottom: 18px; }
 .dayhead h2 { font-size: 22px; margin: 0 0 2px; }
@@ -124,6 +126,10 @@ table.tl td.p.na { background: var(--tint); color: var(--soft-ink); }
 .story p { margin: 4px 0; font-size: 14px; }
 .story .fix { background: var(--ok-tint); border-radius: 6px; padding: 6px 10px; }
 details.tech { margin-top: 30px; }
+details.narr { margin: 26px 0 80px; }
+details.narr > summary { cursor: pointer; font-size: 17px; font-weight: 700; padding: 10px 0; }
+details.narr > summary small { font-weight: 400; font-size: 14px; color: var(--soft-ink); margin-left: 6px; }
+details.narr > .goal { color: var(--soft-ink); margin: 0 0 12px; }
 details.tech > summary { cursor: pointer; font-size: 17px; font-weight: 700; padding: 10px 0; }
 details.tech > summary small { font-weight: 400; font-size: 14px; color: var(--soft-ink); margin-left: 6px; }
 h3 { font-size: 17px; margin: 0 0 6px; }
@@ -567,8 +573,9 @@ dialog textarea { height: 55vh; font-family: var(--mono); font-size: 13px; }
     <nav><span id="save"></span><a href="/">Đọc hồ sơ Excel</a><a href="/pdf">Đọc báo giá PDF</a></nav></div>
   <div class="days" id="days" role="tablist"></div>
 </div></div>
+<main id="head"></main>
+<section id="vsection" style="max-width:1600px;margin:0 auto;padding:0 16px 0"></section>
 <main id="main"><p class="muted">Đang tải…</p></main>
-<section id="vsection" style="max-width:1600px;margin:0 auto;padding:0 16px 80px"></section>
 <dialog id="dlg"><h3>Báo cáo ngày (Markdown)</h3><textarea id="md" readonly></textarea>
   <div class="row" style="margin-top:10px"><button class="btn" id="copy">Sao chép</button><button class="btn" id="close" style="border-color:var(--rule);color:var(--ink);background:var(--tint)">Đóng</button><span class="muted" id="copied"></span></div></dialog>
 <script>
@@ -1340,18 +1347,22 @@ function matrix() {
 function render() {
   const d = day();
   $("#days").innerHTML = data.days.filter(x => !x.hidden).map(x => `<button role="tab" class="${x.id === cur ? "on" : ""}" data-day="${x.id}" aria-selected="${x.id === cur}"><b><span class="dot ${x.status}"></span>${esc(x.label || x.id)}</b><small>${esc(x.title)}</small></button>`).join("");
-  $("#main").innerHTML = `
-    <div class="card dayhead"><h2>${esc(d.label || d.id)}: ${esc(d.title)}</h2><p class="goal">${esc(d.goal)}</p>
+  $("#head").innerHTML = `
+    <div class="card dayhead"><h2>${esc(d.label || d.id)}: ${esc(d.title)}</h2>
       <div class="row"><label>Trạng thái <select data-d="status">${["chưa", "đang", "xong"].map(v => `<option ${v === d.status ? "selected" : ""}>${v}</option>`).join("")}</select></label>
         <label>Ngày làm <input type="date" data-d="date" value="${esc(d.date)}"></label>
-        <button class="btn" data-act="report">Xuất báo cáo ngày</button></div></div>
+        <button class="btn" data-act="report">Xuất báo cáo ngày</button></div></div>`;
+  // the technical detail (viewer) comes first, under the head; what is written about it sits below, folded
+  $("#main").innerHTML = `
+    ${d.showcase ? `<div id="viewer" class="showcase"><h2 class="sec">${esc(d.showcase.title)}<small>${esc(d.showcase.sub)}</small></h2><div id="showcase"><p class="muted">Đang tải…</p></div></div>` : ""}
+    <details class="narr"><summary>Kết luận và đánh giá <small>phần viết, gấp lại cho gọn</small></summary>
+    ${d.goal ? `<p class="goal">${esc(d.goal)}</p>` : ""}
     <div class="card hero"><label class="lab" style="margin-top:0">Kết luận của ngày</label>
       <textarea rows="3" data-d="summary" placeholder="Viết 1–2 câu: kết quả chính và công cụ nên dùng">${esc(d.summary)}</textarea></div>
-    ${d.showcase ? `<div id="viewer" class="showcase"><h2 class="sec">${esc(d.showcase.title)}<small>${esc(d.showcase.sub)}</small></h2><div id="showcase"><p class="muted">Đang tải…</p></div></div>` : ""}
     ${d.view === "d5" ? "" : ranking(d)}
     ${d.ranking || d.view === "d5" ? "" : `<h2 class="sec">Nhận xét từng công cụ<small>viết nhận xét, bấm ô vuông để đánh dấu tốt / lưu ý / lỗi / quan trọng</small></h2>
     ${d.items.length ? `<div class="tools">${d.items.map(toolCard).join("")}</div>` : `<div class="card muted">Chưa có công cụ nào cho ngày này. Bấm “+ công cụ” để thêm thẻ kết quả.</div>`}
-    <div class="row" style="margin:14px 0"><button class="btn" data-act="add-item">+ công cụ / mục</button></div>`}`;
+    <div class="row" style="margin:14px 0"><button class="btn" data-act="add-item">+ công cụ / mục</button></div>`}</details>`;
   showcase(d);
 }
 
@@ -1465,7 +1476,7 @@ function d4fmt(v, nf) {  // a value as Excel shows it with the cell's number for
 const d4nf = (sh, r, c) => (sh.formats || {})[r + "," + c];
 const d4addr = a => { const m = /^(.*)!([A-Z]+)(\d+)$/.exec(a); if (!m) return null; let c = 0; for (const ch of m[2]) c = c * 26 + ch.charCodeAt(0) - 64; return [m[1], +m[3], c]; };
 async function showD4(box, sub) {
-  box.innerHTML = `<details class="tech" ${sub ? "open" : ""}><summary>Xem từng file <small>sheet gốc bên trái; số tính lại, số đang lưu, cờ bên phải</small></summary><h3 style="margin:18px 0 10px">Kết quả từng file</h3>
+  box.innerHTML = `<details class="tech" open><summary>Xem từng file <small>sheet gốc bên trái; số tính lại, số đang lưu, cờ bên phải</small></summary><h3 style="margin:18px 0 10px">Kết quả từng file</h3>
     <div id="viewer"><div class="layout"><ul class="filelist paper" id="d4files"><li class="muted">Đang tải…</li></ul><section class="paper" id="d4main"><p class="muted">Chọn một file.</p></section></div>
     </div></details>`;
   try {
@@ -2475,7 +2486,7 @@ const KIND = { quote: "báo giá / hoá đơn", wide: "bảng nhiều cột số
 const pc = (a, b) => b ? `${a}/${b}` : "–";
 async function showD67(box, sub, v) {
   const S = D67[v];
-  box.innerHTML = `<details class="tech" ${sub ? "open" : ""}><summary>Chi tiết kỹ thuật <small>từng trang: ảnh trang bên trái, đầu ra của từng ${v === "d6" ? "công cụ" : "model"} bên phải</small></summary><div id="g67tot"></div><h3 style="margin:18px 0 10px">Kết quả từng trang</h3>
+  box.innerHTML = `<details class="tech" open><summary>Chi tiết kỹ thuật <small>từng trang: ảnh trang bên trái, đầu ra của từng ${v === "d6" ? "công cụ" : "model"} bên phải</small></summary><div id="g67tot"></div><h3 style="margin:18px 0 10px">Kết quả từng trang</h3>
     <div id="viewer" class="d67"><div class="layout"><ul class="filelist paper" id="g67files"><li class="muted">Đang tải…</li></ul><section class="paper" id="g67main"><p class="muted">Chọn một trang.</p></section></div>
     <p class="muted">${v === "d6" ? "Mỗi công cụ chạy 1 lần trên mọi PDF; trang này chỉ hiện các trang đại diện." : "26 trang scan của 12 file, chọn theo tên file trước khi chạy; thêm 3 trang có hai bảng nối nhau, đo riêng (nhóm cuối danh sách). Mỗi model đọc 1 lần qua đúng luồng của LocalAI (LocalAI tự chuyển PDF thành ảnh rồi gọi OCR). Số đúng / sai do người chấm riêng tính."} Trang này chỉ đọc.</p></div></details>`;
   box.dataset.v = v;
@@ -2689,14 +2700,36 @@ document.addEventListener("click", e => {
   else if (t) { S.tool = t.dataset.g67t; g67main(v); }
   else if (m) { S.mode = m.dataset.g67m; g67main(v); }
 });
+// ---- D1: the test sets (data: bench.build_d1_view -> /api/d1-view): one row per set, its files, the raw index ----
+let d1 = null, d1cur = null;
+async function showD1(box) {
+  box.innerHTML = `<h2 class="sec" style="margin-top:6px">Chi tiết kỹ thuật<small>các bộ dữ liệu test, từng file, JSON thô</small></h2><p class="muted">Đang tải…</p>`;
+  if (!d1) { try { d1 = await (await fetch("/api/d1-view")).json(); } catch { d1 = { sets: [] }; } }
+  if (!d1.sets.length) { box.innerHTML = `<p class="err">Chưa có dữ liệu: chạy bench.build_d1_view</p>`; return; }
+  d1cur = d1cur || d1.sets[0].id;
+  const set = d1.sets.find(x => x.id === d1cur), xl = set.kind === "xlsx";
+  const rows = set.files.map(f => xl
+    ? `<tr><td>${esc(f.file)}</td><td>${esc(f.group)}</td><td>${f.level}</td><td>${f.sheets}</td><td>${f.cells}</td><td>${f.formulas}</td><td>${f.tables}</td><td>${esc((f.features || []).join(", "))}</td></tr>`
+    : `<tr><td>${esc(f.file)}</td><td>${esc(f.group)}</td><td>${f.level}</td><td>${f.pages}</td><td>${esc(f.scans.join(", "))}</td></tr>`).join("");
+  box.innerHTML = `<h2 class="sec" style="margin-top:6px">Chi tiết kỹ thuật<small>các bộ dữ liệu test, từng file, JSON thô</small></h2>
+    <div class="card"><table class="tl"><thead><tr><th>Bộ</th><th>Số file</th><th>Dùng cho</th></tr></thead><tbody>
+    ${d1.sets.map(x => `<tr><td class="q"><button class="link" data-d1="${esc(x.id)}" style="${x.id === d1cur ? "font-weight:700;color:var(--blue)" : ""}">${esc(x.folder)}</button></td><td>${x.n}</td><td>${esc(xl0(x))}</td></tr>`).join("")}
+    </tbody></table></div>
+    <div class="card" style="overflow-x:auto"><h3 style="margin:0 0 8px">${esc(set.folder)}</h3><table class="tl"><thead><tr>${xl ? "<th>File</th><th>Nhóm</th><th>Mức</th><th>Sheet</th><th>Ô</th><th>Công thức</th><th>Bảng</th><th>Đặc điểm</th>" : "<th>File</th><th>Nhóm</th><th>Mức</th><th>Trang</th><th>Bản quét</th>"}</tr></thead><tbody>${rows}</tbody></table></div>
+    <details class="tech"><summary>JSON thô <small>index.json của bộ này</small></summary><pre class="rawj">${esc(JSON.stringify(set.raw, null, 1))}</pre></details>`;
+}
+const xl0 = x => x.kind === "pdf" ? "D6 (PDF có lớp chữ), D7 (bản quét), D9" : (x.plan_days || []).length ? x.plan_days.join(", ") : { core: "D2 đến D5", d2_basic: "D2", d2_traps: "D2", d3_complex: "D3, D4, D5", formats: "D2, D3" }[x.folder] || "";
+document.addEventListener("click", e => { const b = e.target.closest("button[data-d1]"); if (b) { d1cur = b.dataset.d1; showD1($("#vsection")); } });
+
 function showViewer(sub) {
   const d = day(), box = $("#vsection"), scope = d.view === "d2" ? "D2" : d.view === "d3" ? "D3" : "";
+  if (d.view === "d1") return showD1(box);
   if (d.view === "d4") return showD4(box, sub);
   if (d.view === "d5") return showD5(box, sub);
   if (d.view === "d6" || d.view === "d7") return showD67(box, sub, d.view);
   delete box.dataset.v;
   if (!scope) { box.innerHTML = ""; return; }
-  box.innerHTML = `<details class="tech" ${sub ? "open" : ""}><summary>Chi tiết kỹ thuật <small>từng ô, từng file, đầu ra thô của công cụ (dành cho ai muốn soi kỹ)</small></summary>${d.view === "d2" ? matrix() : ""}<h3 style="margin:18px 0 10px">Kết quả từng file</h3>` + VIEWER_HTML + `</details>`;
+  box.innerHTML = `<details class="tech" open><summary>Chi tiết kỹ thuật <small>từng ô, từng file, đầu ra thô của công cụ</small></summary>${d.view === "d2" ? matrix() : ""}<h3 style="margin:18px 0 10px">Kết quả từng file</h3>` + VIEWER_HTML + `</details>`;
   Viewer.mount(scope, sub, scope === "D2" ? d2 : null);
 }
 const VIEWER_HTML = `<div id="viewer"><div class="layout"><ul class="filelist paper" id="vfiles"><li class="muted">Đang tải…</li></ul><section class="paper" id="vmain"><p class="muted">Chọn một file.</p></section></div>

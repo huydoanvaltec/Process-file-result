@@ -12,6 +12,7 @@ out/ui/*
 !out/d2_excel_readers/
 !out/d3_excel_readers/
 # what the D3 file viewer on /days shows (bench.build_d3_view)
+!out/d1_view/
 !out/d3_view/
 # what the D4 file viewer on /days shows (bench.build_d4_view)
 !out/d4_view/
