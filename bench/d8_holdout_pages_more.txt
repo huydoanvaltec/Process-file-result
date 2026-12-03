@@ -1,0 +1,8 @@
+# D8 second set (bench/d8_pick_pages_more.py, seed 20261203; file names and page counts only): pages read in
+# neither D7 nor D8, groups A, C, D, at most 3 per file.
+A1_歯科医院_受付FAQ_scan 3
+A2_訪問介護_業務手順書_scan 1
+A3_食品工場_衛生管理規程_scan 1 4 7
+A4_賃貸マンション_入居のしおり_scan 2 3
+C5_イベント機材_レンタル見積_scan 6 9 12
+D2_クリーニング店_料金と規定_scan 3

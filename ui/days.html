@@ -308,6 +308,11 @@ dialog textarea { height: 55vh; font-family: var(--mono); font-size: 13px; }
 #viewer.d67 .filelist li button { font-size: 13px; padding: 5px 10px; }
 #viewer.d67 .filelist li button small { color: var(--soft-ink); }
 #viewer.d67 .ok { color: var(--ok, #1a7f37); } #viewer.d67 .no { color: var(--bad); }
+#viewer.d8 table.g8 td { max-width: 220px; }
+#viewer.d8 table.g8 tr.ax td, #viewer.d8 table.g8 td.ax { background: var(--tint); color: var(--soft-ink); font-family: var(--mono); font-size: 10.5px; text-align: center; }
+#viewer.d8 table.g8 td.bad { background: var(--bad-tint); }
+#viewer.d8 table.g8 td.mg { background: rgba(40, 110, 220, .06); }
+#viewer.d8 table.g8 td.mg.bad { background: var(--bad-tint); }
 #viewer .pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; align-items: start; }
 #viewer .pair > section { border: 1px solid var(--rule); border-radius: 8px; min-width: 0; }
 #viewer .pair h3 { font-size: 14px; margin: 0; padding: 8px 12px; border-bottom: 1px solid var(--rule); color: var(--soft-ink); font-weight: 600; }
@@ -2719,12 +2724,158 @@ async function showD1(box) {
 const xl0 = x => x.kind === "pdf" ? "D6 (PDF có lớp chữ), D7 (bản quét), D9" : (x.plan_days || []).length ? x.plan_days.join(", ") : { core: "D2 đến D5", d2_basic: "D2", d2_traps: "D2", d3_complex: "D3, D4, D5", formats: "D2, D3" }[x.folder] || "";
 document.addEventListener("click", e => { const b = e.target.closest("button[data-d1]"); if (b) { d1cur = b.dataset.d1; showD1($("#vsection")); } });
 
+// ---- D8: the same page read three ways (Excel, PDF, scan): page image beside each reading's tables and misses (data: bench.build_d8_view -> /api/d8/) ----
+const D8 = { sum: null, cur: null, data: null, arm: "scan", mode: "tables" };
+const D8A = { excel: "Excel", pdf: "PDF", scan: "Scan" };
+const D8C = { text: "Chữ", special: "Ký tự đặc biệt", money: "Số tiền", table: "Bảng", header: "Ô đúng tiêu đề", merge: "Ô gộp", region: "Vùng", total_row: "Dòng tổng",
+  formula_expr: "Công thức", formula_check: "Kiểm lại công thức", formula_value: "Giá trị công thức", rowmath: "SL × đơn giá" };
+const D8K = { char_form: "sai dạng ký tự", kanji_swap: "nhầm chữ Hán", char_swap: "nhầm ký tự", not_read: "không đọc ra", part_read: "đọc một phần",
+  no_header: "không có tiêu đề", wrong_header: "sai tiêu đề", cell_not_matched: "không ghép được ô", pdf_has_no_formula: "file không giữ công thức",
+  not_arithmetic: "không kiểm lại được từ số in", parts_not_on_page: "thành phần không cùng trang", not_rechecked: "không kiểm lại được",
+  segments_merged: "hai vùng bị gộp", not_total: "không nhận là dòng tổng", row_not_matched: "không ghép được dòng", not_found: "không tìm thấy" };
+const D8M = [["text", "Chữ", "text_ok", "text"], ["special", "Ký tự đặc biệt", "special_ok", "special"], ["money", "Số tiền", "money_ok", "money"],
+  ["tables", "Bảng tìm thấy", "tb_found", "tb_tables"], ["cells", "Ô bảng khớp", "tb_cells_ok", "tb_cells"], ["header", "Ô đúng tiêu đề", "header_ok", "header"],
+  ["formula", "Công thức giữ được", "formula_expr_ok", "formula"], ["fcheck", "Kiểm lại công thức", "formula_check_ok", "formula_check"], ["total", "Dòng tổng", "total_rows_ok", "total_rows"]];
+const d8sec = x => x >= 1 ? x.toFixed(1) : x.toFixed(2);
+async function showD8(box, sub) {
+  box.innerHTML = `<details class="tech" open><summary>Chi tiết kỹ thuật <small>từng trang: ảnh scan bên trái, bảng đọc ra và lỗi của Excel / PDF / Scan bên phải</small></summary><div id="g8tot"></div><h3 style="margin:18px 0 10px">Kết quả từng trang</h3>
+    <div id="viewer" class="d67 d8"><div class="layout"><ul class="filelist paper" id="g8files"><li class="muted">Đang tải…</li></ul><section class="paper" id="g8main"><p class="muted">Chọn một trang.</p></section></div></div></details>`;
+  box.dataset.v = "d8";
+  try {
+    if (!D8.sum) { const r = await fetch("/api/d8/summary.json"); if (!r.ok) throw new Error("Chưa có dữ liệu. Chạy: .venv/bin/python -m bench.build_d8_view"); D8.sum = await r.json(); }
+    const want = decodeURIComponent(sub || "");
+    D8.cur = D8.sum.pages.some(p => p.name === want) ? want : D8.cur || D8.sum.pages[0].name;
+    g8tot(); g8files(); await g8load();
+  } catch (e) { $("#g8main").innerHTML = `<p class="err">${esc(e.message)}</p>`; }
+}
+function g8tot() {
+  const O = D8.sum.overall, A = Object.keys(D8A), sp = O.speed, n = D8.sum.pages.length, books = new Set(D8.sum.pages.map(p => p.book)).size;
+  const rows = [["", ...A.map(a => D8A[a])], ...D8M.filter(m => O.excel[m[0]]).map(([k, l]) => [l, ...A.map(a => pc(...O[a][k]))]),
+    ["Lỗi loại 1: định dạng không giữ", ...A.map(a => O[a].cls1)], ["Lỗi loại 2: công cụ đọc sai", ...A.map(a => O[a].cls2)]];
+  $("#g8tot").innerHTML = `<h3 style="margin:18px 0 10px">Tổng: ${n} trang của ${books} file</h3>
+    <div id="viewer" class="d67" style="overflow:auto">${t67(rows)}</div>
+    <p class="chips"><span class="chip">Excel ${d8sec(sp.excel_sec_file)} giây / file</span> <span class="chip">PDF ${d8sec(sp.pdf_sec_page)} giây / trang</span> <span class="chip">Scan ${d8sec(sp.scan_sec_page)} giây / trang</span> <span class="chip">GPU: giữ ${sp.gpu_holds_mb} MB, đỉnh +${sp.gpu_peak_over_mb} MB</span></p>`;
+}
+function g8files() {
+  const li = p => `<li><button data-g8="${esc(p.name)}" data-f="${esc(p.name)}" class="${p.name === D8.cur ? "on" : ""}">${esc(p.label)} <small>tr.${p.page} · lỗi loại 1 / 2: Excel ${p.cls.excel["1"]}/${p.cls.excel["2"]} · PDF ${p.cls.pdf["1"]}/${p.cls.pdf["2"]} · Scan ${p.cls.scan["1"]}/${p.cls.scan["2"]}</small></button></li>`;
+  const a = D8.sum.pages.filter(p => !p.wide && !p.more), b = D8.sum.pages.filter(p => p.wide && !p.more), c = D8.sum.pages.filter(p => p.more);
+  $("#g8files").innerHTML = `<li class="head">Trang thường (${a.length})</li>` + a.map(li).join("") + `<li class="head">Sheet rộng hơn khổ giấy (${b.length})</li>` + b.map(li).join("")
+    + (c.length ? `<li class="head">Bộ bổ sung: ô gộp, dòng tổng (${c.length})</li>` + c.map(li).join("") : "");
+}
+async function g8load() {
+  const key = D8.cur;
+  $("#g8main").innerHTML = `<p class="muted">Đang tải…</p>`;
+  const r = await fetch(`/api/d8/${encodeURIComponent(key)}.json`);
+  if (!r.ok) { $("#g8main").innerHTML = `<p class="err">Không tải được ${esc(key)}</p>`; return; }
+  const data = await r.json(); if (D8.cur !== key) return; D8.data = data; g8main();
+}
+const d8rc = a => { const m = /^([A-Z]+)(\d+)$/.exec(a); return m ? [+m[2], [...m[1]].reduce((s, ch) => s * 26 + ch.charCodeAt(0) - 64, 0)] : null; };
+const d8col = c => { let s = ""; for (; c > 0; c = Math.floor((c - 1) / 26)) s = String.fromCharCode(65 + (c - 1) % 26) + s; return s; };
+function d8grid(g, bad) {  // a grid {A1: text} with its merged ranges; an Excel range keeps its sheet's row numbers and column letters
+  const pos = Object.keys(g.cells).map(d8rc).filter(Boolean), span = new Map(), hid = new Set();
+  let R = Math.max(0, ...pos.map(p => p[0])), C = Math.max(0, ...pos.map(p => p[1]));
+  for (const m of g.merged || []) {
+    const [a, b] = m.split(":").map(d8rc); if (!a || !b) continue;
+    R = Math.max(R, b[0]); C = Math.max(C, b[1]); span.set(`${a[0]},${a[1]}`, [b[0] - a[0] + 1, b[1] - a[1] + 1]);
+    for (let r = a[0]; r <= b[0]; r++) for (let c = a[1]; c <= b[1]; c++) if (r !== a[0] || c !== a[1]) hid.add(`${r},${c}`);
+  }
+  if (!R) return `<p class="muted">Bảng trống.</p>`;
+  const o = g.origin, addr = (r, c) => o ? `${d8col(c + o[1] - 1)}${r + o[0] - 1}` : "";
+  let h = `<table class="t67 g8">${o ? `<tr class="ax"><td></td>${Array.from({ length: C }, (_, i) => `<td>${d8col(i + o[1])}</td>`).join("")}</tr>` : ""}`;
+  for (let r = 1; r <= R; r++) {
+    h += `<tr>${o ? `<td class="ax">${r + o[0] - 1}</td>` : ""}`;
+    for (let c = 1; c <= C; c++) {
+      if (hid.has(`${r},${c}`)) continue;
+      const s = span.get(`${r},${c}`), k = `${d8col(c)}${r}`, f = (g.formula || {})[k], x = addr(r, c);
+      h += `<td${s ? ` rowspan="${s[0]}" colspan="${s[1]}"` : ""} class="${bad && bad.has(x) ? "bad" : ""}${s ? " mg" : ""}"${f || x ? ` title="${esc([x, f].filter(Boolean).join(" "))}"` : ""}>${esc(g.cells[k] || "")}</td>`;
+    }
+    h += `</tr>`;
+  }
+  return h + `</table>`;
+}
+function d8miss(ms) {
+  if (!ms.length) return `<p class="muted">Không có.</p>`;
+  return `<table class="t67 miss"><tr><td>Tiêu chí</td><td>Lỗi</td><td>Ô Excel</td><td>Đúng</td><td>Đọc ra</td></tr>${ms.map(x => `<tr><td>${esc(D8C[x.crit] || x.crit)}</td><td>${esc(D8K[x.kind] || x.kind)}</td><td>${esc(x.item)}</td><td>${esc(x.want ?? "")}</td><td>${esc(x.got ?? (x.want != null ? "(không có)" : ""))}</td></tr>`).join("")}</table>`;
+}
+const d8chips = c => D8M.filter(m => c[m[3]]).map(([, l, ok, n]) => `${l} ${pc(c[ok] || 0, c[n])}`);
+function g8main() {
+  const f = D8.data, A = Object.keys(D8A), tabs = [...A.map(a => [a, D8A[a]]), ["cmp", "So 3 cách"]];
+  let chips = [], modes = [], right;
+  if (D8.arm === "cmp") {
+    const rows = [["", ...A.map(a => D8A[a])], ...D8M.filter(m => A.some(a => f.arms[a].counts[m[3]])).map(([, l, ok, n]) => [l, ...A.map(a => pc(f.arms[a].counts[ok] || 0, f.arms[a].counts[n]))]),
+      ["Lỗi loại 1", ...A.map(a => f.arms[a].misses.filter(x => x.cls === 1).length)], ["Lỗi loại 2", ...A.map(a => f.arms[a].misses.filter(x => x.cls === 2).length)]];
+    right = t67(rows);
+  } else {
+    const a = f.arms[D8.arm], m1 = a.misses.filter(x => x.cls === 1), m2 = a.misses.filter(x => x.cls === 2);
+    chips = d8chips(a.counts);
+    modes = [["tables", "Bảng đọc ra"], ["c1", `Lỗi loại 1 (${m1.length})`], ["c2", `Lỗi loại 2 (${m2.length})`]];
+    if (D8.mode === "c1") right = `<h4>Loại 1: định dạng không giữ</h4>` + d8miss(m1);
+    else if (D8.mode === "c2") right = `<h4>Loại 2: công cụ đọc sai</h4>` + d8miss(m2);
+    else {
+      right = a.missing ? `<p class="err">Không có đầu ra.</p>` : a.grids.length ? a.grids.map((g, i) => `<h4>${esc(g.sheet ? g.table : `Bảng ${i + 1}`)}</h4>` + d8grid(g, g.sheet ? new Set(m2.filter(x => x.item.startsWith(g.sheet + "!")).map(x => x.item.split("!").pop())) : null)).join("") : `<p class="muted">Không có bảng.</p>`;
+      if ((a.texts || []).length) right += `<h4>Chữ ngoài bảng</h4><ul class="outtext">${a.texts.map(t => `<li>${esc(t)}</li>`).join("")}</ul>`;
+    }
+  }
+  $("#g8main").innerHTML = `<div class="head-row"><h2>${esc(f.label)}</h2></div><p class="about">${esc(f.name)} · trang ${f.page}${f.wide ? " · sheet rộng hơn khổ giấy" : ""}</p>
+    <div class="pick"><div class="modes">${tabs.map(([k, n]) => `<button data-g8t="${k}" class="${k === D8.arm ? "on" : ""}">${esc(n)}</button>`).join("")}</div></div>
+    <div class="chips" style="margin:10px 0">${chips.map(c => `<span class="chip">${esc(c)}</span>`).join(" ")}</div>
+    <div class="pair"><section><h3>Ảnh scan</h3><div class="scroll"><img class="pimg" src="/api/d8/${f.img.split("/").map(encodeURIComponent).join("/")}" alt="${esc(f.label)}"></div></section>
+    <section><h3>${modes.length ? `<span class="modes">${modes.map(([k, n]) => `<button data-g8m="${k}" class="${k === D8.mode ? "on" : ""}">${esc(n)}</button>`).join("")}</span>` : "Từng tiêu chí trên trang này"}</h3><div class="scroll">${right}</div></section></div>`;
+}
+// ---- D9: the kind of each PDF page (ingest/pdf_classify): page image beside what the classifier said (data: bench.build_d9_view -> /api/d9/) ----
+const D9 = { sum: null, cur: null };
+const D9K = { native: "Native → đọc lớp chữ", scan: "Scan → OCR", mixed: "Mixed → OCR", blank: "Trống → bỏ qua" };
+async function showD9(box, sub) {
+  box.innerHTML = `<details class="tech" open><summary>Chi tiết kỹ thuật <small>từng trang: ảnh trang bên trái, loại trang bộ phân loại trả ra bên phải</small></summary><div id="g9tot"></div><h3 style="margin:18px 0 10px">Trang đại diện</h3>
+    <div id="viewer" class="d67 d8"><div class="layout"><ul class="filelist paper" id="g9files"><li class="muted">Đang tải…</li></ul><section class="paper" id="g9main"><p class="muted">Chọn một trang.</p></section></div></div></details>`;
+  box.dataset.v = "d9";
+  try {
+    if (!D9.sum) { const r = await fetch("/api/d9/summary.json"); if (!r.ok) throw new Error("Chưa có dữ liệu. Chạy: .venv/bin/python -m bench.build_d9_view"); D9.sum = await r.json(); }
+    const want = decodeURIComponent(sub || "");
+    D9.cur = D9.sum.pages.some(p => p.name === want) ? want : D9.cur || D9.sum.pages[0].name;
+    g9tot(); g9files(); g9main();
+  } catch (e) { $("#g9main").innerHTML = `<p class="err">${esc(e.message)}</p>`; }
+}
+function g9tot() {
+  const S = D9.sum, T = S.total, B = S.table;
+  const rows = [["Loại trang (cách dựng)", "Đúng"], ...S.by_kind.map(k => [k.label, `${k.ok}/${k.n}`]), ["Tổng", `${T.ok}/${T.pages}`]];
+  $("#g9tot").innerHTML = `<h3 style="margin:18px 0 10px">Tổng: ${T.pages} trang của ${T.files} file</h3>
+    <div id="viewer" class="d67" style="overflow:auto">${t67(rows)}</div>
+    <p class="chips"><span class="chip">Loại trang đúng ${T.ok}/${T.pages}</span> <span class="chip">File đúng mọi trang ${T.files_ok}/${T.files}</span> <span class="chip">${T.ms_page} ms / trang, không GPU</span> <span class="chip">Table-heavy ${B.ok}/${B.n} (sót ${B.miss}, báo nhầm ${B.false})</span></p>`;
+}
+function g9files() {
+  $("#g9files").innerHTML = D9.sum.pages.map(p => `<li><button data-g9="${esc(p.name)}" data-f="${esc(p.file.replace(/\.pdf$/, ""))}" class="${p.name === D9.cur ? "on" : ""}">${esc(p.label)} <small>${esc(p.file)} tr.${p.page} · ${p.kind === p.expected ? "đúng" : "SAI"}: ${esc(p.kind)}</small></button></li>`).join("");
+}
+function g9main() {
+  const f = D9.sum.pages.find(p => p.name === D9.cur), o = f.output;
+  const rows = [["", "Bộ phân loại"], ["Loại trang", D9K[o.kind] || o.kind], ["Lý do", o.why], ["Ký tự trong lớp chữ", String(o.chars)]];
+  if (o.hidden !== undefined) rows.push(["Chữ bị ẩn (dưới ảnh / chế độ ẩn)", `${Math.round(o.hidden * 100)}%`]);
+  if (o.table_share !== undefined) rows.push(["Chữ nằm trong bảng kẻ khung", `${Math.round(o.table_share * 100)}%`], ["Table-heavy", `${o.table_heavy ? "có" : "không"} (nhãn: ${f.table_expected ? "có" : "không"})`]);
+  $("#g9main").innerHTML = `<div class="head-row"><h2>${esc(f.label)}</h2></div><p class="about">${esc(f.file)} · trang ${f.page} · đáp án: ${esc(f.expected)}</p>
+    <div class="pair"><section><h3>Trang PDF</h3><div class="scroll"><img class="pimg" src="/api/d9/${f.img.split("/").map(encodeURIComponent).join("/")}" alt="${esc(f.label)}"></div></section>
+    <section><h3>Đầu ra</h3><div class="scroll">${t67(rows)}<h4>JSON thô</h4><pre class="raw">${esc(JSON.stringify(o, null, 1))}</pre></div></section></div>`;
+}
+document.addEventListener("click", e => {
+  const box = $("#vsection"); if (!box || box.dataset.v !== "d9" || !D9.sum) return;
+  const f = e.target.closest("[data-g9]");
+  if (f) { D9.cur = f.dataset.g9; history.replaceState(null, "", `#D9/${D9.cur}`); g9files(); g9main(); }
+});
+document.addEventListener("click", e => {
+  const box = $("#vsection"); if (!box || box.dataset.v !== "d8" || !D8.sum) return;
+  const f = e.target.closest("[data-g8]"), t = e.target.closest("[data-g8t]"), m = e.target.closest("[data-g8m]");
+  if (f) { D8.cur = f.dataset.g8; history.replaceState(null, "", `#D8/${D8.cur}`); g8files(); g8load(); }
+  else if (t) { D8.arm = t.dataset.g8t; g8main(); }
+  else if (m) { D8.mode = m.dataset.g8m; g8main(); }
+});
+
 function showViewer(sub) {
   const d = day(), box = $("#vsection"), scope = d.view === "d2" ? "D2" : d.view === "d3" ? "D3" : "";
   if (d.view === "d1") return showD1(box);
   if (d.view === "d4") return showD4(box, sub);
   if (d.view === "d5") return showD5(box, sub);
   if (d.view === "d6" || d.view === "d7") return showD67(box, sub, d.view);
+  if (d.view === "d8") return showD8(box, sub);
+  if (d.view === "d9") return showD9(box, sub);
   delete box.dataset.v;
   if (!scope) { box.innerHTML = ""; return; }
   box.innerHTML = `<details class="tech" open><summary>Chi tiết kỹ thuật <small>từng ô, từng file, đầu ra thô của công cụ</small></summary>${d.view === "d2" ? matrix() + d2RawAll() : ""}<h3 style="margin:18px 0 10px">Kết quả từng file</h3>` + VIEWER_HTML + `</details>`;
@@ -2817,6 +2968,12 @@ const DRIVE = {
   "B1_文具商品マスタ": "1uteY6z-DMygFnX3u55Xx0kRT3mmQUOty",
   "D2_フィットネス勤務集計": "1FmyWjkoVtZkpnsfAKFMSwKfKwj-NHf5O"
  },
+ "D8": {
+  "B4_農業資材_出荷実績_scan": "158EO2486BU6WZ7BbC9aud23xkwd21fCU",
+  "A4_賃貸マンション_入居のしおり_scan": "1qLwx9l2iuqlEqxTUpZwVmYePTZBvoW4l",
+  "C2_精密板金_注文書_scan": "10Q3I-96tw_6tlW0hapZzEWJpRBxYU2gz",
+  "B5_楽器店_商品マスタ_scan": "1yTZzNCDLtC6BtL4iu57MJkINWzTFdkXR"
+ },
  "D7": {
   "B3_建材卸_価格表": "1PDq1YCcptoIRvwt_PAH8S3XYg5wR8cVj",
   "C3_食品卸_請求書": "1ciKnkWyHxAIP78ZUjHHUoofEN6HTBar_",
@@ -2830,6 +2987,7 @@ const DRIVE = {
  }
 };
 for (const [d, m] of Object.entries({"D3": {"D4_外来予約枠ルール": "14v4W6Hzt_3hbCvnCr1rqprIno3NO3M84", "C7_展示会ブース施工_御見積書": "1dRzA7PxBJgLzz1lZcI1J0SHIoFfdgmxG", "D3_農産物出荷実績_ピボット": "12jV4NKxcOwX5hK4TTDhmXUIaNxB3B25f", "A3_農薬散布作業基準": "1PGtS5y2bPoKnR15BMoYj0bp4jhNp49fa", "B4_生徒名簿_部活動": "1LXAQLalDL3omQZ1f7NLwY3StDeLJt79v", "C4_設備定期点検見積書": "1Ux_LXxBnyrshaGz_WymmZaWdbHnaEkjP", "D5_福祉用具レンタル_料金表と規約": "1ImsKqybXTIWIwYT_osGjBPtQjLB3O0ie", "A4_ホテル客室清掃マニュアル": "1F11V9IWv1XdcLQCwSTTI982LfTeqrA8S", "C3_動物病院_診療明細書": "1PykjPn8lbxsqYcMU0urSheAl7SqESKmq", "B3_部品寸法検査記録": "11Z78EKip3Pbo8fdytvG4QmpxNMq1CxI6"}, "D4": {"A1_団体傷害保険_保険料のご案内": "1dZJmgFP2d5cYuGqMsWtZZlZm6wVOg5ZB", "D1_部門別予算実績_2026年度上期": "1eqmgbnKk8TPODTHEm-hPW0-fT4CMyP0R", "A2_低圧電力需給約款_料金編": "1zgwr8J3hy_PWI8g6aYXaU1ivvEBjOEM1", "D4_製品原価計算ブック": "1fD4xQ1bwgM5Q-bX3h0OwkByAbK-QkyGO", "B4_保険契約台帳_集計": "1_P-D1bCfd3eYb905kZFbEOfBkbPTCqtf", "D3_販管費_予算実績ダッシュボード_Q1": "1nh7bDH2cvWMZY4WnfbG9N_VWeihGjggg", "C3_団体所得補償保険_見積書": "1n7LNMkV7r9Wr0CHWZAzL4F9GX9cxMpTR", "C1_工事出来高請求書_第3回": "1WqQFpuPhY9T6MizIZ60LYp0-h_I_627s", "B3_電力使用量_上期集計": "13t8STQN75jvTn3ROhoPQVmNJ1xc1wFSN", "B1_送風機_部品構成表": "1cxGD1wT6VPj4-UJ6Bt40aFK1dbHqVn2I"}, "D5": {"S4_事務用品_御見積書": "1yojYkLrhDJCmP5p2LEHJ6fZdb0Yc8y5R", "S3_印刷_請求書": "1M_5ji8mz4n0ac-dAlAY8v4sl6wBWH8qL", "S4s_共通単価表": "1eV1z67F5KweLeQliJPRXzBjMZ11Ju2a8"}})) Object.assign(DRIVE[d], m);
+DRIVE.D9 = {"d9h_01": "1zpK4TLHCGTJjtaYFmOgQ1CtFKBBryMB9", "d9h_02": "10OwfltUZYoSTd-3VlRZt5RlgarYlbhNY", "d9h_03": "1cRzSd6ZtkpUwa2NoDDu_OSljc14MRGw-", "d9h_04": "1rHI800DYRx7z63-fHRFrMOZddVoztIgl", "d9h_05": "1ml5dKjvJ1-CT1LAgUvqQdBMD0oUDwgJ1", "d9h_06": "1sePCbuNd63bxDN88Pt5KZ5VvIQ1yuuAD", "d9h_07": "1wI1AVKEJMPKM1E6Kew3-epWj4619mv2b", "d9h_08": "1ByBgIYnnZOFX88XnmXKPGHkqShfaQuT3", "d9h_09": "1ANjr9B6TWc3VwUU0Eb7sU8WKCsz4w2fy", "d9h_10": "1wfhv_MxPwIWV68KVNoGtehM4r5dMuRBc"};
 const driveOf = day => day === "D4" || day === "D5" ? { ...DRIVE.D4, ...DRIVE.D5 } : DRIVE[day] || {};
 function addDriveLinks() {
   const m = driveOf(cur);

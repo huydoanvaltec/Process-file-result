@@ -21,3 +21,6 @@ out/ui/pdf_runs/*/progress.json
 llm.env
 # what the D6 / D7 page viewers on /days show (bench.build_d67_view)
 !out/d67_view/
+# what the D8 page viewer on /days shows (bench.build_d8_view)
+!out/d8_view/
+!out/d9_view/

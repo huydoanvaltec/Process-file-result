@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đọc bảng từ tài liệu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+JP:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #f2f4f8; --surface: #ffffff; --sunk: #f7f8fb; --ink: #17202e; --muted: #5b6678; --faint: #8a94a5;
+  --rule: #dce2ea; --rule-strong: #c4ccd8;
+  --ai: #24477a; --ai-soft: #e6edf7; --moss: #2e7a5f; --moss-soft: #e3f1ea; --xl: #1e7145; --xl-soft: #e2f0e7;
+  --blank: #b7c0cc; --amber: #a86d00; --amber-bg: #fff3d6; --red: #b3372f; --red-bg: #fde9e7;
+  --shadow: 0 1px 2px rgba(23, 32, 46, .06), 0 4px 16px rgba(23, 32, 46, .05);
+  --sans: "IBM Plex Sans", "IBM Plex Sans JP", "Hiragino Sans", "Yu Gothic UI", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #12161d; --surface: #1a1f28; --sunk: #161b23; --ink: #e5e9f0; --muted: #a3adbd; --faint: #737e90;
+    --rule: #2b3340; --rule-strong: #3a4454;
+    --ai: #8fb0e6; --ai-soft: #1f2b40; --moss: #7cc7a6; --moss-soft: #183027; --xl: #7cc79a; --xl-soft: #17301f;
+    --blank: #4d5666; --amber: #f0c060; --amber-bg: #3a2f14; --red: #f09a92; --red-bg: #3d1d1b;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3); color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--paper); color: var(--ink); font: 15px/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--ai); outline-offset: 2px; }
+.mono { font-family: var(--mono); }
+
+/* top bar */
+.bar { display: flex; align-items: center; gap: 12px; padding: 0 24px; height: 56px; background: var(--surface);
+  border-bottom: 1px solid var(--rule); position: sticky; top: 0; z-index: 20; }
+.mark { width: 26px; height: 26px; display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); gap: 2px; }
+.mark i { background: var(--rule-strong); border-radius: 1px; }
+.mark i:nth-child(1), .mark i:nth-child(2), .mark i:nth-child(3) { background: var(--ai); }
+.mark i:nth-child(5) { background: var(--amber); }
+.bar h1 { font-size: 16px; font-weight: 600; margin: 0; letter-spacing: .01em; }
+.bar .sp { flex: 1; }
+.bar h1 a { color: inherit; text-decoration: none; }
+.lang { display: flex; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+.lang button { border: 0; background: none; padding: 4px 12px; font-size: 13px; color: var(--muted); white-space: nowrap; }
+.lang button[aria-pressed="true"] { background: var(--ai); color: var(--surface); }
+
+/* layout */
+.wrap { display: grid; grid-template-columns: 300px minmax(0, 1fr); min-height: calc(100vh - 56px); }
+.rail { border-right: 1px solid var(--rule); background: var(--surface); padding: 20px 16px; display: flex; flex-direction: column; gap: 20px; }
+main { padding: 28px 32px 64px; min-width: 0; }
+
+/* upload */
+.drop { border: 1.5px dashed var(--rule-strong); border-radius: 12px; padding: 22px 16px; text-align: center; background: var(--sunk);
+  transition: border-color .15s, background .15s; }
+.drop.over { border-color: var(--ai); background: var(--ai-soft); }
+.drop strong { display: block; font-weight: 600; margin-bottom: 4px; }
+.drop .types { color: var(--faint); font-size: 12.5px; margin-top: 8px; }
+.btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--rule-strong); background: var(--surface);
+  border-radius: 8px; padding: 6px 14px; font-size: 14px; font-weight: 500; }
+.btn:hover { border-color: var(--ai); color: var(--ai); }
+.btn.primary { background: var(--ai); border-color: var(--ai); color: var(--surface); }
+.btn.primary:hover { filter: brightness(1.08); color: var(--surface); }
+.btn.small { padding: 3px 10px; font-size: 13px; }
+.opt { display: flex; gap: 8px; align-items: flex-start; font-size: 13.5px; color: var(--muted); margin-top: 12px; text-align: left; }
+.opt input { margin-top: 3px; accent-color: var(--ai); }
+
+/* my files */
+.rail h2 { font-size: 13px; font-weight: 600; color: var(--muted); margin: 0 0 8px; }
+.files { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.files li { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 7px 8px; border-radius: 8px; cursor: pointer; }
+.files li:hover { background: var(--sunk); }
+.files li[aria-current="true"] { background: var(--ai-soft); }
+.files .nm { font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.files .st { font-size: 12px; color: var(--faint); }
+.files .st.err { color: var(--red); }
+.files .x { border: 0; background: none; color: var(--faint); font-size: 16px; line-height: 1; padding: 2px 4px; visibility: hidden; }
+.files li:hover .x, .files li:focus-within .x { visibility: visible; }
+.ftype { width: 30px; height: 36px; border-radius: 4px; display: grid; place-items: center; font: 600 10px var(--sans); color: #fff; position: relative; }
+.ftype.excel { background: var(--xl); } .ftype.pdf { background: var(--ai); } .ftype.image { background: var(--moss); }
+@media (prefers-color-scheme: dark) { .ftype { color: #12161d; } }
+.mini-bar { height: 3px; background: var(--rule); border-radius: 2px; margin-top: 4px; overflow: hidden; }
+.mini-bar i { display: block; height: 100%; background: var(--ai); transition: width .3s; }
+.mini-bar.indet i { width: 35% !important; animation: slide 1.1s ease-in-out infinite; }
+@keyframes slide { from { transform: translateX(-100%); } to { transform: translateX(300%); } }
+.note { font-size: 12.5px; color: var(--faint); line-height: 1.5; margin-top: auto; }
+
+/* empty state */
+.hello { max-width: 980px; }
+.hello h2 { font-size: 30px; line-height: 1.25; font-weight: 600; margin: 8px 0 10px; letter-spacing: -.01em; }
+.hello > p { color: var(--muted); max-width: 62ch; margin: 0 0 28px; font-size: 16px; }
+.ways { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); overflow: hidden; }
+.way { padding: 20px 20px 18px; border-left: 1px solid var(--rule); position: relative; }
+.way:first-child { border-left: 0; }
+.way::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--c); }
+.way h3 { margin: 4px 0 6px; font-size: 16px; font-weight: 600; }
+.way .ext { font-family: var(--mono); font-size: 12px; color: var(--c); }
+.way p { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
+.way .speed { font-size: 13px; color: var(--ink); }
+.legend { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 13.5px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.sw { width: 14px; height: 14px; border-radius: 3px; border: 1px solid var(--rule-strong); display: inline-block; }
+.sw.flag { background: var(--amber-bg); border-color: var(--amber); } .sw.unc { background: var(--red-bg); border-color: var(--red); }
+.sw.fx { background: linear-gradient(135deg, var(--ai) 0 35%, var(--surface) 35%); }
+
+/* job header */
+.head { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 24px; margin-bottom: 18px; }
+.head h2 { font-size: 22px; font-weight: 600; margin: 0; word-break: break-all; }
+.facts { display: flex; flex-wrap: wrap; gap: 6px; }
+.fact { font-size: 13px; padding: 2px 10px; border-radius: 999px; background: var(--surface); border: 1px solid var(--rule); color: var(--muted); }
+.fact b { color: var(--ink); font-weight: 600; }
+.fact.warn { background: var(--amber-bg); border-color: transparent; color: var(--amber); }
+.fact.warn b { color: var(--amber); }
+
+/* page ribbon: the one memorable piece — how each page or sheet was read */
+.ribbon { display: flex; gap: 6px; overflow-x: auto; padding: 2px 2px 10px; margin-bottom: 14px; scrollbar-width: thin; }
+.tile { flex: 0 0 auto; min-width: 64px; max-width: 200px; border: 1px solid var(--rule); background: var(--surface); border-radius: 8px;
+  padding: 10px 10px 7px; text-align: left; position: relative; overflow: hidden; }
+.tile::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--c, var(--blank)); }
+.tile .n { font-weight: 600; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+.tile .k { font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+.tile .k b { color: var(--amber); font-weight: 600; }
+.tile[aria-pressed="true"] { border-color: var(--c, var(--ink)); box-shadow: inset 0 0 0 1px var(--c, var(--ink)); }
+.tile.text { --c: var(--ai); } .tile.ocr { --c: var(--moss); } .tile.none { --c: var(--blank); } .tile.sheet { --c: var(--xl); }
+.tile.hidden .n { color: var(--faint); }
+
+/* tabs + tools */
+.tabs { display: flex; align-items: center; gap: 4px; border-bottom: 1px solid var(--rule); margin-bottom: 18px; flex-wrap: wrap; }
+.tab { border: 0; background: none; padding: 9px 14px; font-weight: 500; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ai); }
+.tabs .sp { flex: 1; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; margin: 4px 0; background: var(--surface); }
+.seg button { border: 0; background: none; padding: 4px 12px; font-size: 13px; color: var(--muted); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+.tools { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+
+/* page body */
+.page { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; align-items: start; --pvh: calc(100vh - 116px); }
+.page.L-split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.pimg { position: sticky; top: 68px; border: 1px solid var(--rule-strong); border-radius: 10px; background: var(--surface); overflow: hidden; }
+.pbar { display: flex; align-items: center; gap: 6px; padding: 6px 8px 6px 12px; border-bottom: 1px solid var(--rule); font-size: 13px; color: var(--muted); background: var(--sunk); }
+.pbar b { color: var(--ink); font-weight: 600; }
+.pbar .sp { flex: 1; }
+.pbar button { border: 1px solid var(--rule-strong); background: var(--surface); border-radius: 6px; width: 28px; height: 26px; line-height: 1; font-size: 16px; }
+.pbar .zv { min-width: 44px; text-align: center; font-variant-numeric: tabular-nums; }
+.pview { height: var(--pvh); overflow: auto; background: #fff; }
+.pview img { display: block; width: 100%; height: auto; }
+.pview iframe { display: block; border: 0; background: #fff; transform-origin: 0 0; }
+.page.L-orig .content { display: none; }
+.head > .btn { margin-left: auto; text-decoration: none; }
+.used { display: flex; flex-wrap: wrap; border: 1px solid var(--rule); border-radius: 10px; background: var(--surface); margin-bottom: 14px; overflow: hidden; }
+.used .lbl { padding: 8px 12px; font-size: 12.5px; color: var(--muted); background: var(--sunk); border-right: 1px solid var(--rule); display: flex; align-items: center; }
+.used .it { padding: 6px 14px; border-right: 1px solid var(--rule); }
+.used .it small { display: block; font-size: 11.5px; color: var(--muted); }
+.used .it b { font-weight: 600; font-size: 13.5px; }
+.used .it .v { font: 11.5px var(--mono); color: var(--faint); margin-left: 4px; }
+.used .it .pg { display: block; font-size: 11.5px; color: var(--ai); }
+.content { min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+.why { font-size: 13.5px; color: var(--muted); }
+.txt { padding: 2px 0 2px 12px; border-left: 3px solid var(--rule-strong); white-space: pre-wrap; font-size: 14px; line-height: 1.65; }
+.empty-page { padding: 32px; text-align: center; color: var(--muted); border: 1px dashed var(--rule-strong); border-radius: 10px; }
+
+/* checks */
+.checks { border: 1px solid var(--amber); background: var(--amber-bg); border-radius: 10px; padding: 10px 14px; }
+.checks summary { cursor: pointer; font-weight: 600; color: var(--amber); font-size: 14px; }
+.checks ul { list-style: none; margin: 8px 0 2px; padding: 0; display: flex; flex-direction: column; gap: 4px; max-height: 260px; overflow: auto; }
+.checks li button { border: 0; background: none; padding: 3px 4px; text-align: left; width: 100%; border-radius: 6px; font-size: 13.5px; display: flex; gap: 10px; align-items: baseline; }
+.checks li button:hover { background: rgba(0, 0, 0, .05); }
+.checks .addr { font-family: var(--mono); font-size: 12px; color: var(--muted); white-space: nowrap; }
+.checks .rs { color: var(--muted); font-size: 12.5px; }
+
+/* tables */
+.tcard { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; box-shadow: var(--shadow); overflow: hidden; }
+.thead { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-bottom: 1px solid var(--rule); font-size: 13px; color: var(--muted); }
+.thead b { color: var(--ink); font-weight: 600; font-size: 14px; }
+.thead .sp { flex: 1; }
+.thead .warnhdr { color: var(--red); }
+.caption { padding: 8px 12px 0; font-weight: 600; font-size: 14px; }
+.scroll { overflow: auto; max-height: 70vh; }
+table.g { border-collapse: separate; border-spacing: 0; font-size: 13.5px; min-width: 100%; }
+table.g th, table.g td { border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 4px 8px; vertical-align: top; }
+table.g td { white-space: pre; }  /* as in a spreadsheet: a short text runs on instead of wrapping in a narrow column */
+table.g td.long { white-space: pre-wrap; word-break: break-word; min-width: 22em; max-width: 420px; }
+table.g thead th { position: sticky; top: 0; background: var(--sunk); font: 500 11px var(--mono); color: var(--faint); text-align: center; z-index: 2; padding: 3px 6px; }
+table.g td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+table.g td.fx { background-image: linear-gradient(135deg, var(--ai) 0 5px, transparent 5px); }
+table.g td.flag { background-color: var(--amber-bg); box-shadow: inset 0 0 0 1px var(--amber); }
+table.g td.unc { background-color: var(--red-bg); box-shadow: inset 0 0 0 1px var(--red); }
+table.g td.pulse { animation: pulse 1.6s ease-out 1; }
+@keyframes pulse { 0%, 40% { outline: 3px solid var(--ai); outline-offset: -1px; } 100% { outline: 3px solid transparent; } }
+table.n thead th.col { font: 600 13px var(--sans); color: var(--ink); text-align: left; white-space: nowrap; }
+table.n tr.total td { font-weight: 600; border-top: 1.5px solid var(--ink); }
+table.n tr.section td { background: var(--sunk); font-weight: 600; }
+table.n tr.note td { color: var(--muted); font-style: italic; }
+table.n tr.struck td { text-decoration: line-through; color: var(--faint); }
+.more { padding: 8px 12px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--muted); }
+
+/* json */
+.jtools { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; align-items: center; }
+.jtools .size { color: var(--faint); font-size: 13px; }
+.json { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; font: 12.5px/1.6 var(--mono); overflow: auto; max-height: 78vh; }
+.json details { padding-left: 16px; }
+.json > details { padding-left: 0; }
+.json summary { cursor: pointer; list-style: none; margin-left: -14px; }
+.json summary::before { content: "▸"; display: inline-block; width: 14px; color: var(--faint); }
+.json details[open] > summary::before { content: "▾"; }
+.json .row { padding-left: 16px; white-space: pre-wrap; word-break: break-all; }
+.json .k { color: var(--ai); } .json .s { color: var(--moss); } .json .num { color: var(--amber); } .json .b { color: var(--red); }
+.json .c { color: var(--faint); }
+
+/* progress */
+.work { max-width: 640px; background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 22px 24px; box-shadow: var(--shadow); }
+.work h3 { margin: 0 0 4px; font-size: 17px; font-weight: 600; }
+.work p { margin: 0 0 14px; color: var(--muted); }
+.bigbar { height: 6px; background: var(--rule); border-radius: 3px; overflow: hidden; }
+.bigbar i { display: block; height: 100%; background: var(--ai); transition: width .4s; }
+.bigbar.indet i { width: 30% !important; animation: slide 1.2s ease-in-out infinite; }
+.err-box { max-width: 640px; border: 1px solid var(--red); background: var(--red-bg); color: var(--ink); border-radius: 12px; padding: 18px 22px; }
+.err-box h3 { margin: 0 0 6px; color: var(--red); font-size: 16px; }
+.err-box p { margin: 0; }
+
+/* key gate */
+.gate { position: fixed; inset: 0; background: var(--paper); display: grid; place-items: center; z-index: 50; padding: 16px; }
+.gate form { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 24px; width: min(360px, 100%); box-shadow: var(--shadow); }
+.gate h2 { margin: 0 0 12px; font-size: 18px; }
+.gate input { width: 100%; padding: 8px 10px; border: 1px solid var(--rule-strong); border-radius: 8px; background: var(--sunk); margin-bottom: 12px; }
+.gate .e { color: var(--red); font-size: 13px; min-height: 18px; }
+
+.toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--surface); padding: 8px 16px; border-radius: 8px; font-size: 14px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 60; }
+.toast.on { opacity: 1; }
+[hidden] { display: none !important; }
+
+@media (max-width: 900px) {
+  .wrap { grid-template-columns: minmax(0, 1fr); }
+  .rail { border-right: 0; border-bottom: 1px solid var(--rule); }
+  main { padding: 20px 16px 48px; }
+  .bar { padding: 0 16px; }
+  .ways { grid-template-columns: minmax(0, 1fr); }
+  .way { border-left: 0; border-top: 1px solid var(--rule); }
+  .way:first-child { border-top: 0; }
+  .page.L-split { grid-template-columns: minmax(0, 1fr); }
+  .page { --pvh: 60vh; }
+  .pimg { position: static; }
+  .hello h2 { font-size: 24px; }
+  .note { margin-top: 0; }
+  .bar h1 { font-size: 14px; }
+  .lang button { padding: 4px 8px; }
+  .used .lbl, .used .it { flex: 1 1 100%; border-right: 0; }
+  .used .it { border-top: 1px solid var(--rule); }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <h1><a href="/" id="home" data-t="app"></a></h1>
+  <span class="sp"></span>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-lang="vi">Tiếng Việt</button><button data-lang="ja">日本語</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <aside class="rail">
+    <section>
+      <div class="drop" id="drop">
+        <strong data-t="drop"></strong>
+        <button class="btn primary" id="pick" data-t="pick"></button>
+        <input type="file" id="file" hidden multiple>
+        <div class="types" data-t="anyFile"></div>
+        <label class="opt"><input type="checkbox" id="ocr"><span data-t="ocrAll"></span></label>
+      </div>
+    </section>
+    <section>
+      <h2 data-t="mine"></h2>
+      <ul class="files" id="files"></ul>
+      <p class="st" id="nofiles" data-t="nofiles" style="font-size:13px;color:var(--faint);margin:0"></p>
+    </section>
+    <p class="note" data-t="privacy"></p>
+  </aside>
+  <main id="main"></main>
+</div>
+
+<div class="gate" id="gate" hidden>
+  <form id="gateForm">
+    <h2 data-t="keyTitle"></h2>
+    <input type="password" id="keyIn" autocomplete="current-password">
+    <div class="e" id="keyErr"></div>
+    <button class="btn primary" data-t="keyGo"></button>
+  </form>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+const T = {
+  vi: {
+    app: "Đọc bảng từ tài liệu",
+    drop: "Kéo file vào đây", pick: "Chọn file", anyFile: "Excel, PDF hoặc ảnh scan. Loại file và từng trang được nhận ra tự động.",
+    ocrAll: "Đọc mọi trang PDF bằng OCR, kể cả trang có lớp chữ",
+    mine: "File của bạn", nofiles: "Chưa có file nào.",
+    privacy: "File được lưu trên máy chủ 7 ngày rồi tự xoá. Chỉ trình duyệt đã tải file lên mới mở được kết quả.",
+    helloTitle: "Đưa một file vào, nhận lại các bảng",
+    helloSub: "Hệ thống tự nhận loại file và từng trang, đọc theo cách phù hợp, rồi dựng lại bảng từ dữ liệu đọc được. Bên cạnh là JSON gốc để dùng tiếp.",
+    wExcel: "Excel", wExcelP: "Đọc giá trị, công thức và ô gộp; tính lại bằng LibreOffice để so với số đã lưu; tách các bảng nằm chung một sheet.", wExcelS: "Khoảng 1–3 giây mỗi file",
+    wText: "PDF có lớp chữ", wTextP: "Camelot đọc bảng, pdfplumber đọc chữ ngoài bảng. Mỗi số giữ vị trí của nó trên trang.", wTextS: "Khoảng 1 giây mỗi trang",
+    wScan: "PDF scan, ảnh chụp", wScanP: "OvisOCR3 đọc ảnh trang ra chữ và bảng, qua đúng luồng đọc tài liệu của LocalAI. Trang scan trong một PDF lẫn được nhận ra tự động.", wScanS: "Khoảng 5–10 giây mỗi trang",
+    lgFlag: "Phép kiểm báo cần xem lại (cộng không khớp, số lưu khác số tính lại…)", lgUnc: "Hai bộ đọc ra khác nhau, có thể đọc sai", lgFx: "Ô có công thức (Excel)",
+    tabTable: "Bảng", tabJson: "JSON gốc",
+    usedBy: "Công cụ đã xử lý file này", ownCode: "Code của hệ thống", pagesOf: "trang {p}",
+    roles: { convert: "Chuyển .xls sang .xlsx", values: "Đọc giá trị ô", formulas: "Công thức, ô gộp, định dạng", recalc: "Tính lại công thức",
+      blocks: "Tách khối", tables: "Dựng bảng chuẩn hoá", classify: "Phân loại trang", text: "Đọc lớp chữ", ocr: "OCR ảnh trang" },
+    lSplit: "So sánh", lOrig: "File gốc", lData: "Kết quả", openFile: "Mở file gốc", noOriginal: "Không dựng được hình sheet này.",
+    pages: "trang", sheets: "sheet", tables: "bảng", checks: "điểm cần kiểm", sec: "giây",
+    rText: "Lớp chữ", rOcr: "OCR", rNone: "Trống", rSheet: "Sheet", rHidden: "ẩn",
+    kNative: "Trang có lớp chữ: đọc bằng Camelot + pdfplumber.", kScan: "Trang scan: đọc bằng OvisOCR3 qua luồng đọc tài liệu của LocalAI.",
+    kMixed: "Trang có lớp chữ ẩn dưới ảnh scan: đọc ảnh bằng OvisOCR3 qua luồng của LocalAI.", kBlank: "Trang trống, không có gì để đọc.",
+    kForced: "Trang có lớp chữ, đọc bằng OvisOCR3 (luồng của LocalAI) theo lựa chọn khi tải lên.", kImage: "Ảnh chụp: đọc bằng OvisOCR3 qua luồng của LocalAI.",
+    kSheet: "Sheet Excel: bảng do bộ đọc dựng lại từ giá trị, công thức và ô gộp, có tên cột và loại dòng (dữ liệu, tổng, mục).",
+    table: "Bảng", rows: "dòng", cols: "cột", copy: "Sao chép", copied: "Đã sao chép, dán được vào Excel",
+    hdrUnsure: "Tên cột có thể sai", nothing: "Không đọc được bảng hay chữ nào trên trang này.",
+    showAll: "Hiện tất cả {n} dòng", shown: "Đang hiện {a} / {n} dòng.",
+    checksTitle: "{n} điểm cần kiểm",
+    download: "Tải JSON", copyJson: "Sao chép JSON", collapse: "Thu gọn hết", expand: "Mở 5 tầng",
+    queued: "Đang chờ", queuedN: "Đang chờ, còn {n} file trước", running: "Đang đọc", done: "Xong", error: "Lỗi",
+    stExcel: "Đang đọc Excel: giá trị, công thức, tính lại bằng LibreOffice, tách bảng",
+    stClassify: "Đang xác định loại từng trang", stText: "Đang đọc lớp chữ bằng Camelot + pdfplumber",
+    stOcr: "Đang OCR trang {a} / {n} bằng OvisOCR3 trong LocalAI", uploading: "Đang tải lên {p}%",
+    workSub: "Trang này tự cập nhật. Có thể tải thêm file khác trong lúc chờ.",
+    errTitle: "Không đọc được file này",
+    e_type: "Nội dung file không phải Excel, PDF hay ảnh nên chưa đọc được.",
+    e_encrypted: "File Excel có mật khẩu. Bỏ mật khẩu rồi tải lên lại.",
+    e_too_big: "File lớn hơn {mb} MB.", e_empty: "File rỗng hoặc tải lên bị ngắt. Thử tải lại.",
+    e_key: "Mã truy cập không đúng.", e_ocr_down: "Máy OCR đang không chạy. Báo người quản lý trang này.",
+    e_pdf_password: "PDF có mật khẩu. Mở khoá rồi tải lên lại.", e_pdf_broken: "Không mở được file PDF này.",
+    e_image_broken: "Không mở được ảnh này.", e_too_many_pages: "PDF dài quá 60 trang. Tách thành file ngắn hơn rồi tải lên.",
+    e_timeout: "Đọc quá 30 phút nên đã dừng.", e_failed: "Bộ đọc gặp lỗi với file này.",
+    e_restarted: "Máy chủ khởi động lại khi đang đọc. Tải file lên lại.", e_lost: "Không còn kết quả của file này.",
+    e_no_job: "Không còn kết quả của file này (đã quá 7 ngày hoặc bị xoá).", e_net: "Mất kết nối tới máy chủ.",
+    keyTitle: "Nhập mã truy cập", keyGo: "Vào", remove: "Bỏ khỏi danh sách",
+    kinds: {
+      row_math: "Số lượng × đơn giá khác thành tiền", total_sum: "Cộng các dòng khác số tổng in trên trang",
+      two_amounts: "Một ô có hai số tiền", two_readers: "Camelot và pdfplumber đọc ra khác nhau",
+      formula_odd: "Công thức khác các ô cùng cột", percent_mixed: "Cột lẫn ô dạng % và ô số thường",
+      type_odd: "Kiểu giá trị khác phần còn lại của cột", number_as_text: "Số được lưu dạng chữ",
+      typed_over: "Số gõ đè lên chỗ đáng lẽ là công thức", override: "Số gõ đè lên chỗ đáng lẽ là công thức",
+      uncached: "Công thức chưa có số lưu", strikethrough: "Chữ gạch ngang", hidden: "Nằm ở dòng, cột hoặc sheet ẩn",
+      comment: "Ô có chú thích", mark_unpaired: "Ký hiệu chú thích không tìm thấy cặp", layout_ambiguous: "Không thấy dòng tiêu đề, khó xác định cột",
+      stale: "Số lưu khác số tính lại", volatile: "Phụ thuộc ngày giờ (TODAY, NOW)", external: "Lấy số từ file khác",
+      circular: "Tham chiếu vòng", indirect: "INDIRECT / OFFSET: ô đích tính lúc chạy", recalc_failed: "LibreOffice không tính lại được",
+      error: "Ô lỗi (#N/A, #REF!…)", masked_error: "Lỗi bị IFERROR che", not_in_excel: "Không thấy trong file Excel",
+    },
+    rowKinds: { total: "tổng", section: "mục", note: "ghi chú", data: "" },
+  },
+  ja: {
+    app: "帳票から表を読み取る",
+    drop: "ここにファイルをドロップ", pick: "ファイルを選択", anyFile: "Excel、PDF、スキャン画像に対応。ファイルの種類とページごとの状態は自動で判定します。",
+    ocrAll: "テキスト層のあるページも含め、PDFの全ページをOCRで読む",
+    mine: "アップロードしたファイル", nofiles: "まだファイルはありません。",
+    privacy: "ファイルはサーバーに7日間保存された後、自動で削除されます。結果はアップロードしたブラウザからのみ開けます。",
+    helloTitle: "ファイルを入れると、表になって返ってきます",
+    helloSub: "ファイルの種類とページごとの状態を自動で判定し、適した方法で読み取って表を組み立て直します。元のJSONもそのまま確認できます。",
+    wExcel: "Excel", wExcelP: "値・数式・結合セルを読み取り、LibreOfficeで再計算して保存値と比較します。1つのシートにある複数の表も分けます。", wExcelS: "1ファイルあたり約1〜3秒",
+    wText: "テキスト層のあるPDF", wTextP: "表はCamelot、表の外の文字はpdfplumberで読みます。数値ごとにページ上の位置を保持します。", wTextS: "1ページあたり約1秒",
+    wScan: "スキャンPDF・画像", wScanP: "LocalAI の読み取り処理で、OvisOCR3がページ画像から文字と表を読み取ります。PDF内のスキャンページは自動で判定します。", wScanS: "1ページあたり約5〜10秒",
+    lgFlag: "チェックで要確認（合計不一致、保存値と再計算値の差など）", lgUnc: "2つの読み取り結果が異なり、誤読の可能性あり", lgFx: "数式のあるセル（Excel）",
+    tabTable: "表", tabJson: "元のJSON",
+    usedBy: "このファイルを処理したツール", ownCode: "システム内のコード", pagesOf: "{p} ページ",
+    roles: { convert: ".xls を .xlsx に変換", values: "セル値の読み取り", formulas: "数式・結合セル・書式", recalc: "数式の再計算",
+      blocks: "ブロック分割", tables: "正規化した表の作成", classify: "ページ種類の判定", text: "テキスト層の読み取り", ocr: "ページ画像のOCR" },
+    lSplit: "比較", lOrig: "元のファイル", lData: "読み取り結果", openFile: "元のファイルを開く", noOriginal: "このシートの表示を作成できませんでした。",
+    pages: "ページ", sheets: "シート", tables: "表", checks: "要確認", sec: "秒",
+    rText: "テキスト層", rOcr: "OCR", rNone: "空白", rSheet: "シート", rHidden: "非表示",
+    kNative: "テキスト層のあるページ：Camelot + pdfplumber で読み取り。", kScan: "スキャンページ：LocalAI の読み取り処理で OvisOCR3 により読み取り。",
+    kMixed: "スキャン画像の下にテキスト層が隠れたページ：画像を LocalAI の処理で OvisOCR3 により読み取り。", kBlank: "空白ページ：読み取る内容はありません。",
+    kForced: "テキスト層のあるページですが、アップロード時の指定により LocalAI の OvisOCR3 で読み取り。", kImage: "画像：LocalAI の処理で OvisOCR3 により読み取り。",
+    kSheet: "Excelシート：値・数式・結合セルから組み立てた表。列名と行の種類（明細・合計・見出し）付き。",
+    table: "表", rows: "行", cols: "列", copy: "コピー", copied: "コピーしました。Excelに貼り付けできます",
+    hdrUnsure: "列名が誤っている可能性あり", nothing: "このページから表や文字は読み取れませんでした。",
+    showAll: "全{n}行を表示", shown: "{n}行中{a}行を表示中。",
+    checksTitle: "要確認：{n}件",
+    download: "JSONをダウンロード", copyJson: "JSONをコピー", collapse: "すべて閉じる", expand: "5階層まで開く",
+    queued: "待機中", queuedN: "待機中（前に{n}件）", running: "読み取り中", done: "完了", error: "エラー",
+    stExcel: "Excelを読み取り中：値、数式、LibreOfficeで再計算、表の分割",
+    stClassify: "ページごとの種類を判定中", stText: "Camelot + pdfplumber でテキスト層を読み取り中",
+    stOcr: "LocalAI の OvisOCR3 でOCR中：{a} / {n} ページ", uploading: "アップロード中 {p}%",
+    workSub: "この画面は自動で更新されます。待っている間に別のファイルもアップロードできます。",
+    errTitle: "このファイルは読み取れませんでした",
+    e_type: "ファイルの中身がExcel・PDF・画像のいずれでもないため、読み取れません。",
+    e_encrypted: "パスワード付きのExcelファイルです。パスワードを解除してからアップロードしてください。",
+    e_too_big: "{mb} MBを超えています。", e_empty: "ファイルが空か、アップロードが中断されました。もう一度お試しください。",
+    e_key: "アクセスキーが違います。", e_ocr_down: "OCRサーバーが停止しています。管理者に連絡してください。",
+    e_pdf_password: "パスワード付きPDFです。解除してからアップロードしてください。", e_pdf_broken: "このPDFを開けません。",
+    e_image_broken: "この画像を開けません。", e_too_many_pages: "60ページを超えるPDFです。分割してからアップロードしてください。",
+    e_timeout: "30分を超えたため停止しました。", e_failed: "このファイルの読み取り中にエラーが発生しました。",
+    e_restarted: "読み取り中にサーバーが再起動しました。もう一度アップロードしてください。", e_lost: "このファイルの結果はありません。",
+    e_no_job: "このファイルの結果はありません（7日を過ぎたか削除済み）。", e_net: "サーバーに接続できません。",
+    keyTitle: "アクセスキーを入力", keyGo: "開く", remove: "一覧から外す",
+    kinds: {
+      row_math: "数量×単価が金額と一致しない", total_sum: "明細の合計が記載の合計と一致しない",
+      two_amounts: "1つのセルに金額が2つ", two_readers: "Camelot と pdfplumber の読み取りが異なる",
+      formula_odd: "同じ列の他のセルと数式が異なる", percent_mixed: "%表示と通常の数値が混在する列",
+      type_odd: "列の他のセルと値の型が異なる", number_as_text: "数値が文字列として保存されている",
+      typed_over: "数式があるべき場所に値を直接入力", override: "数式があるべき場所に値を直接入力",
+      uncached: "数式の保存値がない", strikethrough: "取り消し線", hidden: "非表示の行・列・シート",
+      comment: "コメント付きのセル", mark_unpaired: "注記記号の対応先がない", layout_ambiguous: "見出し行が見つからず、列を特定しにくい",
+      stale: "保存値と再計算値が異なる", volatile: "日付に依存（TODAY、NOW）", external: "他のファイルを参照",
+      circular: "循環参照", indirect: "INDIRECT / OFFSET：参照先は実行時に決まる", recalc_failed: "LibreOfficeで再計算できない",
+      error: "エラー値（#N/A、#REF! など）", masked_error: "IFERRORで隠れたエラー", not_in_excel: "Excelファイルに見当たらない",
+    },
+    rowKinds: { total: "合計", section: "見出し", note: "注記", data: "" },
+  },
+};
+
+// ---------- small helpers ----------
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+let lang = store.get("demo.lang", (navigator.language || "").startsWith("ja") ? "ja" : "vi");
+const t = (k, vars) => {
+  let s = T[lang][k] ?? T.vi[k] ?? k;
+  for (const [a, b] of Object.entries(vars || {})) s = s.replace(`{${a}}`, b);
+  return s;
+};
+const kindLabel = k => T[lang].kinds[k] || T.vi.kinds[k] || k;
+const colNum = s => [...s].reduce((a, c) => a * 26 + c.charCodeAt(0) - 64, 0) - 1;
+const parseAddr = a => { const m = /^\$?([A-Z]+)\$?(\d+)$/.exec(a); return m ? [Number(m[2]) - 1, colNum(m[1])] : null; };
+const parseRange = r => { const [a, b] = r.split(":"); const p = parseAddr(a), q = parseAddr(b || a); return p && q ? [p[0], p[1], q[0], q[1]] : null; };
+const splitKey = k => { const i = k.lastIndexOf("!"); return [k.slice(0, i), k.slice(i + 1)]; };
+const isNumText = s => /^[¥￥$€▲△(+\-−]?\s*[0-9][0-9,.]*\s*[%)]?$/.test(String(s).trim());
+function fmtVal(v) {
+  if (v === null || v === undefined) return "";
+  if (typeof v === "number") return Number.isInteger(v) ? v.toLocaleString("en-US") : String(+v.toFixed(10));
+  if (typeof v === "boolean") return v ? "TRUE" : "FALSE";
+  return String(v);
+}
+// 1234567.5 -> 1,234,567.5, from the text so that no digit is lost to floating point
+const groupNum = s => { const m = /^(-?)(\d+)(\.\d+)?$/.exec(s); return m ? m[1] + m[2].replace(/\B(?=(\d{3})+(?!\d))/g, ",") + (m[3] || "") : s; };
+const pct = v => { const n = Number(v) * 100; return Number.isFinite(n) ? `${+n.toFixed(2)}%` : String(v ?? ""); };
+function toast(msg) { const el = $("#toast"); el.textContent = msg; el.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove("on"), 1800); }
+async function copyText(s, msg) {
+  try { await navigator.clipboard.writeText(s); }
+  catch { const ta = document.createElement("textarea"); ta.value = s; document.body.append(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+  toast(msg || t("copied"));
+}
+
+// ---------- state ----------
+let jobs = store.get("demo.jobs", []);  // [{id, name, type}]
+const status = {};       // id -> server status
+const results = {};      // id -> result.json
+const uploads = {};      // temp id -> percent
+let current = store.get("demo.current", null);
+let ui = { tab: "table", layout: store.get("demo.layout", "split"), part: null, zoom: { excel: 1.3, pdf: 1 } };
+let info = { max_mb: 40 };
+
+function saveJobs() { store.set("demo.jobs", jobs); }
+
+// ---------- language ----------
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.title = t("app");
+  document.querySelectorAll("[data-t]").forEach(el => { el.textContent = t(el.dataset.t); });
+  document.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+  renderFiles(); renderMain();
+}
+document.querySelectorAll("[data-lang]").forEach(b => b.onclick = () => { lang = b.dataset.lang; store.set("demo.lang", lang); applyLang(); });
+
+// ---------- upload ----------
+const drop = $("#drop");
+$("#pick").onclick = () => $("#file").click();
+$("#file").onchange = e => { [...e.target.files].forEach(upload); e.target.value = ""; };
+["dragenter", "dragover"].forEach(ev => document.addEventListener(ev, e => { e.preventDefault(); drop.classList.add("over"); }));
+["dragleave", "drop"].forEach(ev => document.addEventListener(ev, e => { e.preventDefault(); if (ev === "drop" || !e.relatedTarget) drop.classList.remove("over"); }));
+document.addEventListener("drop", e => { [...(e.dataTransfer?.files || [])].forEach(upload); });
+
+function upload(file) {
+  const tmp = "up_" + Math.random().toString(36).slice(2);
+  const ext = (file.name.split(".").pop() || "").toLowerCase();
+  const type = ext === "pdf" ? "pdf" : ["xlsx", "xlsm", "xls"].includes(ext) ? "excel" : "image";  // until the server says
+  jobs.unshift({ id: tmp, name: file.name, type }); uploads[tmp] = 0; current = tmp; renderFiles(); renderMain();
+  const xhr = new XMLHttpRequest();
+  xhr.open("POST", `/api/upload?name=${encodeURIComponent(file.name)}&ocr=${$("#ocr").checked ? 1 : 0}`);
+  xhr.upload.onprogress = e => { if (e.lengthComputable) { uploads[tmp] = Math.round(e.loaded / e.total * 100); renderFiles(); if (current === tmp) renderMain(); } };
+  xhr.onload = () => {
+    let r = {}; try { r = JSON.parse(xhr.responseText); } catch {}
+    delete uploads[tmp];
+    const j = jobs.find(x => x.id === tmp);
+    if (xhr.status === 200 && r.id) {
+      j.id = r.id; j.type = r.type; status[r.id] = r; if (current === tmp) current = r.id; saveJobs(); poll();
+    } else {
+      if (xhr.status === 401) showGate();
+      status[tmp] = { state: "error", error: r.error || "net" };
+    }
+    store.set("demo.current", current); renderFiles(); renderMain();
+  };
+  xhr.onerror = () => { delete uploads[tmp]; status[tmp] = { state: "error", error: "net" }; renderFiles(); renderMain(); };
+  xhr.send(file);
+}
+
+// ---------- polling ----------
+let polling = false;
+async function poll() {
+  if (polling) return; polling = true;
+  try {
+    while (true) {
+      const live = jobs.filter(j => !j.id.startsWith("up_") && (!status[j.id] || ["queued", "running"].includes(status[j.id].state)));
+      if (!live.length) break;
+      for (const j of live) {
+        try {
+          const r = await fetch(`/api/job/${j.id}`);
+          if (r.status === 401) { showGate(); return; }
+          status[j.id] = r.ok ? await r.json() : { state: "error", error: "no_job" };
+        } catch { status[j.id] = { ...(status[j.id] || {}), state: status[j.id]?.state || "queued" }; }
+      }
+      renderFiles();
+      if (live.some(j => j.id === current)) renderMain();
+      await new Promise(r => setTimeout(r, 1200));
+    }
+  } finally { polling = false; }
+}
+
+// ---------- file list ----------
+function stateText(id) {
+  if (uploads[id] !== undefined) return [t("uploading", { p: uploads[id] }), uploads[id], false];
+  const s = status[id];
+  if (!s) return ["…", null, false];
+  if (s.state === "queued") return [s.ahead ? t("queuedN", { n: s.ahead }) : t("queued"), null, false];
+  if (s.state === "running") {
+    const p = s.progress || {};
+    return [t("running"), p.total ? Math.round(p.done / p.total * 100) : null, false];
+  }
+  if (s.state === "done") return [`${t("done")} · ${s.seconds ?? "–"} ${t("sec")}`, undefined, false];
+  return [t("error"), undefined, true];
+}
+function renderFiles() {
+  const ul = $("#files");
+  $("#nofiles").hidden = jobs.length > 0;
+  ul.innerHTML = jobs.map(j => {
+    const [txt, pct, err] = stateText(j.id);
+    const bar = pct === undefined ? "" : `<div class="mini-bar ${pct == null ? "indet" : ""}"><i style="width:${pct || 0}%"></i></div>`;
+    const ext = /\.\w{2,4}$/.test(j.name) ? j.name.split(".").pop().toUpperCase() : { excel: "XLS", pdf: "PDF", image: "IMG" }[j.type];
+    return `<li data-id="${esc(j.id)}" tabindex="0" aria-current="${j.id === current}">
+      <span class="ftype ${esc(j.type)}">${esc(ext)}</span>
+      <span style="min-width:0"><div class="nm" title="${esc(j.name)}">${esc(j.name)}</div><div class="st ${err ? "err" : ""}">${esc(txt)}</div>${bar}</span>
+      <button class="x" title="${esc(t("remove"))}" aria-label="${esc(t("remove"))}">×</button></li>`;
+  }).join("");
+  ul.querySelectorAll("li").forEach(li => {
+    const id = li.dataset.id;
+    li.onclick = e => {
+      if (e.target.closest(".x")) { jobs = jobs.filter(j => j.id !== id); saveJobs(); if (current === id) current = jobs[0]?.id || null; store.set("demo.current", current); renderFiles(); renderMain(); return; }
+      current = id; ui.part = null; store.set("demo.current", current); renderFiles(); renderMain();
+      if (matchMedia("(max-width: 900px)").matches) $("#main").scrollIntoView({ behavior: "smooth" });
+    };
+    li.onkeydown = e => { if (e.key === "Enter") li.click(); };
+  });
+}
+
+// ---------- main area ----------
+function renderMain() {
+  const main = $("#main");
+  const j = jobs.find(x => x.id === current);
+  if (!j) return renderHello(main);
+  const s = status[j.id];
+  if (uploads[j.id] !== undefined) return renderWork(main, j, t("uploading", { p: uploads[j.id] }), uploads[j.id]);
+  if (!s || s.state === "queued") return renderWork(main, j, s?.ahead ? t("queuedN", { n: s.ahead }) : t("queued"), null);
+  if (s.state === "running") {
+    const p = s.progress || {};
+    const msg = { excel: t("stExcel"), classify: t("stClassify"), text: t("stText"), ocr: t("stOcr", { a: Math.min((p.done || 0) + 1, p.total || 1), n: p.total }) }[p.stage] || t("running");
+    return renderWork(main, j, msg, p.total ? Math.round(p.done / p.total * 100) : null);
+  }
+  if (s.state === "error") return renderError(main, j, s.error);
+  if (!results[j.id]) {
+    main.innerHTML = `<div class="work"><h3>${esc(j.name)}</h3><div class="bigbar indet"><i></i></div></div>`;
+    fetch(`/api/job/${j.id}/result`).then(r => r.ok ? r.json() : Promise.reject()).then(r => {
+      results[j.id] = r;
+      if (r.status === "error") status[j.id] = { ...status[j.id], state: "error", error: r.error };
+      if (current === j.id) renderMain();
+    }).catch(() => { status[j.id] = { state: "error", error: "no_job" }; renderMain(); });
+    return;
+  }
+  renderResult(main, j, results[j.id]);
+}
+
+function renderHello(main) {
+  main.innerHTML = `<div class="hello">
+    <h2>${esc(t("helloTitle"))}</h2><p>${esc(t("helloSub"))}</p>
+    <div class="ways">
+      <div class="way" style="--c:var(--xl)"><span class="ext">.xlsx .xlsm .xls</span><h3>${esc(t("wExcel"))}</h3><p>${esc(t("wExcelP"))}</p><div class="speed">${esc(t("wExcelS"))}</div></div>
+      <div class="way" style="--c:var(--ai)"><span class="ext">.pdf</span><h3>${esc(t("wText"))}</h3><p>${esc(t("wTextP"))}</p><div class="speed">${esc(t("wTextS"))}</div></div>
+      <div class="way" style="--c:var(--moss)"><span class="ext">.pdf .png .jpg .tif</span><h3>${esc(t("wScan"))}</h3><p>${esc(t("wScanP"))}</p><div class="speed">${esc(t("wScanS"))}</div></div>
+    </div>
+    <div class="legend"><span><i class="sw flag"></i>${esc(t("lgFlag"))}</span><span><i class="sw unc"></i>${esc(t("lgUnc"))}</span><span><i class="sw fx"></i>${esc(t("lgFx"))}</span></div>
+  </div>`;
+}
+function renderWork(main, j, msg, pct) {
+  main.innerHTML = `<div class="work"><h3>${esc(j.name)}</h3><p>${esc(msg)}</p>
+    <div class="bigbar ${pct == null ? "indet" : ""}"><i style="width:${pct || 0}%"></i></div>
+    <p style="margin:14px 0 0;font-size:13.5px">${esc(t("workSub"))}</p></div>`;
+}
+function renderError(main, j, code) {
+  main.innerHTML = `<div class="err-box"><h3>${esc(t("errTitle"))}</h3><p><b>${esc(j.name)}</b></p><p>${esc(t("e_" + (code || "failed"), { mb: info.max_mb }))}</p></div>`;
+}
+
+// ---------- result: model of parts (sheets or pages) ----------
+function partsOf(res) {
+  const o = res.output;
+  if (res.meta.type === "excel") {
+    const order = Object.keys(o.merged || {});
+    (o.store?.sheets || []).forEach(s => { if (!order.includes(s.name)) order.push(s.name); });
+    const st = Object.fromEntries((o.store?.sheets || []).map(s => [s.name, s]));
+    const fl = excelFlags(o);
+    return order.map(name => ({ id: name, label: name, kind: "sheet", hidden: st[name] && st[name].state !== "visible",
+      tables: st[name]?.blocks.length || 0, flags: fl.filter(f => f.sheet === name) }));
+  }
+  return o.pages.map(p => ({ id: String(p.page), label: `${p.page}`, kind: p.read_by, pageKind: p.kind,
+    tables: (p.blocks || []).length, flags: pdfFlags(o).filter(f => f.sheet.startsWith(`p${p.page}.`)) }));
+}
+function excelFlags(o) {
+  const out = (o.store?.flags || []).map(f => ({ kind: f.kind, sheet: f.sheet, cells: f.cells || [], reason: detailText(f), level: f.level }));
+  for (const c of o.layers?.cells || []) for (const k of c.flags || []) {
+    if (out.some(f => f.kind === k && f.sheet === c.sheet && f.cells.includes(c.cell))) continue;
+    out.push({ kind: k, sheet: c.sheet, cells: [c.cell], reason: c.formula ? `${c.formula}  →  ${fmtVal(c.saved)} / ${fmtVal(c.recalculated)}` : "", level: "warn" });
+  }
+  return out;
+}
+function pdfFlags(o) { return (o.flags || []).map(f => ({ kind: f.kind, sheet: f.sheet, cells: f.cells || [], reason: detailText(f), level: f.level })); }
+// the numbers behind a flag, without the code's English wording
+function detailText(f) {
+  const d = f.detail || {};
+  if (f.kind === "row_math") return `${d.a} × ${d.b} ≠ ${d.c}`;
+  if (f.kind === "total_sum") return `${d.printed} ≠ Σ ${d.sum}`;
+  if (f.kind === "two_amounts") return String(d.values || "");
+  if (f.kind === "two_readers") return `Camelot “${d.camelot}”  pdfplumber “${d.pdfplumber}”`;
+  if (f.kind === "formula_odd") return d.formula || "";
+  return "";
+}
+
+function renderResult(main, j, res) {
+  const parts = partsOf(res);
+  if (!ui.part || !parts.some(p => p.id === ui.part)) ui.part = (parts.find(p => p.tables) || parts[0])?.id;
+  const isExcel = res.meta.type === "excel";
+  const nTables = parts.reduce((a, p) => a + p.tables, 0), nFlags = parts.reduce((a, p) => a + p.flags.length, 0);
+  const label = p => p.kind === "sheet" ? (p.hidden ? t("rHidden") : t("rSheet")) : p.kind === "text" ? t("rText") : p.kind === "ocr" ? t("rOcr") : t("rNone");
+  main.innerHTML = `
+    <div class="head"><h2>${esc(res.meta.name)}</h2>
+      <div class="facts">
+        <span class="fact"><b>${parts.length}</b> ${esc(isExcel ? t("sheets") : t("pages"))}</span>
+        <span class="fact"><b>${nTables}</b> ${esc(t("tables"))}</span>
+        ${nFlags ? `<span class="fact warn"><b>${nFlags}</b> ${esc(t("checks"))}</span>` : ""}
+        <span class="fact"><b>${res.meta.seconds}</b> ${esc(t("sec"))}</span>
+      </div><a class="btn small" href="/api/job/${encodeURIComponent(j.id)}/file" target="_blank" rel="noopener">${esc(t("openFile"))}</a></div>
+    ${usedBox(res.view?.tools)}
+    <nav class="ribbon" aria-label="${esc(isExcel ? t("sheets") : t("pages"))}">${parts.map(p => `
+      <button class="tile ${p.kind === "sheet" ? "sheet" : p.kind} ${p.hidden ? "hidden" : ""}" data-part="${esc(p.id)}" aria-pressed="${p.id === ui.part}">
+        <span class="n" title="${esc(p.label)}">${esc(p.label)}</span>
+        <span class="k">${esc(label(p))}${p.flags.length ? ` <b>· ${p.flags.length}</b>` : ""}</span></button>`).join("")}
+    </nav>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-tab="table" aria-selected="${ui.tab === "table"}">${esc(t("tabTable"))}</button>
+      <button class="tab" role="tab" data-tab="json" aria-selected="${ui.tab === "json"}">${esc(t("tabJson"))}</button>
+      <span class="sp"></span>
+      <div class="tools" ${ui.tab === "table" ? "" : "hidden"}>
+        <div class="seg">${["split", "orig", "data"].map(l => `<button data-layout="${l}" aria-pressed="${ui.layout === l}">${esc(t("l" + l[0].toUpperCase() + l.slice(1)))}</button>`).join("")}</div>
+      </div>
+    </div>
+    <div id="body"></div>`;
+  main.querySelectorAll("[data-part]").forEach(b => b.onclick = () => { ui.part = b.dataset.part; renderResult(main, j, res); });
+  main.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => { ui.tab = b.dataset.tab; renderResult(main, j, res); });
+  main.querySelectorAll("[data-layout]").forEach(b => b.onclick = () => { ui.layout = b.dataset.layout; store.set("demo.layout", ui.layout); renderResult(main, j, res); });
+  const body = $("#body", main);
+  if (ui.tab === "json") return renderJson(body, res, j);
+  const part = parts.find(p => p.id === ui.part);
+  if (!part) return;
+  if (isExcel) renderSheet(body, res, j, part);
+  else renderPage(body, res, j, part);
+}
+
+// ---------- the tools that worked on the file, as the job recorded them ----------
+const pageList = ps => {  // [1,2,3,5] -> "1–3, 5"
+  const out = [];
+  for (let i = 0; i < ps.length; i++) {
+    let k = i; while (k + 1 < ps.length && ps[k + 1] === ps[k] + 1) k++;
+    out.push(k > i ? `${ps[i]}–${ps[k]}` : `${ps[i]}`); i = k;
+  }
+  return out.join(", ");
+};
+function usedBox(tools) {
+  if (!tools?.length) return "";
+  return `<div class="used"><span class="lbl">${esc(t("usedBy"))}</span>${tools.map(x => `<span class="it">
+    <small>${esc(T[lang].roles[x.role] || x.role)}</small><b>${esc(x.name === "store.load" ? t("ownCode") : x.name)}</b>${x.version ? `<span class="v">${esc(x.version)}</span>` : ""}
+    ${x.pages ? `<span class="pg">${esc(t("pagesOf", { p: pageList(x.pages) }))}</span>` : ""}</span>`).join("")}</div>`;
+}
+
+// ---------- checks list ----------
+function checksBox(flags, keyOf, showAddr = true) {
+  if (!flags.length) return "";
+  return `<details class="checks" ${flags.length <= 3 ? "open" : ""}><summary>${esc(t("checksTitle", { n: flags.length }))}</summary><ul>${flags.map(f => `
+    <li><button data-goto="${esc(keyOf(f) + "!" + (f.cells[0] || "").split(":")[0])}">${showAddr ? `<span class="addr">${esc(f.cells.slice(0, 3).join(", "))}</span>` : ""}
+    <span>${esc(kindLabel(f.kind))}${f.reason ? ` <span class="rs">${esc(f.reason)}</span>` : ""}</span></button></li>`).join("")}</ul></details>`;
+}
+function wireChecks(el) {
+  el.querySelectorAll("[data-goto]").forEach(b => b.onclick = () => {
+    const td = el.querySelector(`td[data-k="${CSS.escape(b.dataset.goto)}"]`);
+    if (!td) return;
+    td.scrollIntoView({ block: "center", inline: "center", behavior: "smooth" });
+    td.classList.remove("pulse"); void td.offsetWidth; td.classList.add("pulse");
+  });
+}
+
+// ---------- table card ----------
+const ROW_CAP = 300;
+function tableCard({ title, sub, warn, html, tsv, cut, onAll, caption }) {
+  const card = document.createElement("section");
+  card.className = "tcard";
+  card.innerHTML = `<div class="thead"><b>${esc(title)}</b><span>${esc(sub)}</span>${warn ? `<span class="warnhdr">${esc(warn)}</span>` : ""}<span class="sp"></span>
+    <button class="btn small" data-copy>${esc(t("copy"))}</button></div>${caption ? `<div class="caption">${esc(caption)}</div>` : ""}
+    <div class="scroll">${html}</div>${cut ? `<div class="more">${esc(t("shown", { a: cut[0], n: cut[1] }))} <button class="btn small" data-all>${esc(t("showAll", { n: cut[1] }))}</button></div>` : ""}`;
+  $("[data-copy]", card).onclick = () => copyText(tsv());
+  const a = $("[data-all]", card); if (a) a.onclick = onAll;
+  return card;
+}
+const tsvOf = rows => rows.map(r => r.map(v => String(v ?? "").replace(/[\t\n]/g, " ")).join("\t")).join("\n");
+
+// ---------- page frame: the original (sheet or page image, with zoom) beside what was read ----------
+function shell(body, kind, label, inner) {
+  body.innerHTML = `<div class="page L-${ui.layout}">${ui.layout === "data" ? "" : `<div class="pimg">
+    <div class="pbar"><b>${esc(label)}</b><span class="sp"></span><button data-z="-1" aria-label="−">−</button><span class="zv"></span><button data-z="1" aria-label="+">+</button></div>
+    <div class="pview">${inner}</div></div>`}<div class="content"></div></div>`;
+  const zoom = () => {
+    const z = ui.zoom[kind], v = $(".pview", body);
+    if (!v) return;
+    $(".zv", body).textContent = Math.round(z * 100) + "%";
+    const img = $("img", v), fr = $("iframe", v);
+    if (img) img.style.width = z * 100 + "%";
+    if (fr) Object.assign(fr.style, { width: `calc(100% / ${z})`, height: `calc(var(--pvh) / ${z})`, transform: `scale(${z})` });
+  };
+  body.querySelectorAll("[data-z]").forEach(b => b.onclick = () => {
+    ui.zoom[kind] = Math.min(3, Math.max(0.5, Math.round((ui.zoom[kind] + 0.1 * b.dataset.z) * 10) / 10)); zoom();
+  });
+  zoom();
+  return $(".content", body);
+}
+
+// ---------- Excel sheet ----------
+function renderSheet(body, res, j, part) {
+  const o = res.output, sheet = part.id;
+  const orig = res.view?.original || {};
+  const page = orig[sheet] || (Object.keys(orig).length === 1 && Object.keys(o.merged || {}).length === 1 ? Object.values(orig)[0] : null);
+  const flagged = {};
+  for (const f of part.flags) for (const c of f.cells) (flagged[c] = flagged[c] || []).push(kindLabel(f.kind));
+  const wrap = shell(body, "excel", sheet, page
+    ? `<iframe sandbox title="${esc(sheet)}" src="/api/job/${encodeURIComponent(j.id)}/original/${encodeURIComponent(page)}"></iframe>`
+    : `<div class="empty-page">${esc(t("noOriginal"))}</div>`);
+  wrap.innerHTML = `<div class="why">${esc(t("kSheet"))}</div>` + checksBox(part.flags, () => sheet);
+  const s = (o.store?.sheets || []).find(x => x.name === sheet);
+  if (!s || (!s.blocks.length && !s.texts.length)) wrap.insertAdjacentHTML("beforeend", `<div class="empty-page">${esc(t("nothing"))}</div>`);
+  const items = [...(s?.texts || []).map(x => ({ at: parseAddr(x.cell)?.[0] ?? 0, text: x.text })),
+                 ...(s?.blocks || []).map(b => ({ at: parseRange(b.range)?.[0] ?? 0, block: b }))].sort((a, b) => a.at - b.at);
+  const lines = [];
+  const flush = () => { if (lines.length) wrap.insertAdjacentHTML("beforeend", `<div class="txt">${esc(lines.join("\n"))}</div>`); lines.length = 0; };
+  let n = 0;
+  for (const it of items) {
+    if (it.text !== undefined) { lines.push(it.text); continue; }
+    flush();
+    n++; wrap.append(normCard(it.block, `${t("table")} ${n}`, sheet, flagged));
+  }
+  flush();
+  wireChecks(wrap);
+}
+
+// ---------- normalized block (store.load shape, the same for Excel, PDF and scan) ----------
+function normCard(b, title, key, flagged) {
+  const cols = b.columns || [];
+  const build = all => {
+    const recs = all ? b.records : b.records.slice(0, ROW_CAP);
+    let h = `<table class="g n"><thead><tr>${cols.map(c => `<th class="col" title="${esc((c.header_cells || []).join(", "))}">${esc(c.header || c.letter)}</th>`).join("")}</tr></thead><tbody>`;
+    for (const r of recs) {
+      h += `<tr class="${esc(r.kind)} ${r.struck ? "struck" : ""}" title="${esc(T[lang].rowKinds[r.kind] || "")}">`;
+      for (const c of cols) {
+        const v = r.values[c.letter];
+        if (!v) { h += `<td></td>`; continue; }
+        const num = v.norm_type === "decimal" || v.norm_type === "percent" || isNumText(v.raw);
+        const fl = flagged[v.cell];
+        const cls = [num ? "num" : "", v.formula ? "fx" : "", v.status === "uncertain" ? "unc" : (fl || v.flags?.length) ? "flag" : ""].join(" ");
+        const shown = v.norm_type === "percent" ? pct(v.norm) : v.norm_type === "decimal" ? groupNum(String(v.raw ?? v.norm)) : typeof v.raw === "number" ? fmtVal(v.raw) : (v.raw ?? v.norm ?? "");
+        const title = [v.cell, v.formula, v.norm !== undefined && String(v.norm) !== String(v.raw) ? `→ ${v.norm}` : "", fl && fl.join("\n"),
+          v.source?.excel ? `Excel ${v.source.excel}` : ""].filter(Boolean).join("\n");
+        h += `<td class="${cls}${String(shown).length > 40 ? " long" : ""}" data-k="${esc(key + "!" + v.cell)}" title="${esc(title)}">${esc(shown)}</td>`;
+      }
+      h += `</tr>`;
+    }
+    h += `</tbody></table>`;
+    const cap = (b.captions || []).map(x => x.text).join("  ");
+    return tableCard({ title, sub: `${b.records.length} ${t("rows")} × ${cols.length} ${t("cols")}`, warn: b.header_status === "uncertain" ? t("hdrUnsure") : "",
+      caption: cap, html: h, cut: !all && b.records.length > ROW_CAP ? [ROW_CAP, b.records.length] : null,
+      tsv: () => tsvOf([cols.map(c => c.header || c.letter), ...b.records.map(r => cols.map(c => r.values[c.letter]?.raw ?? ""))]),
+      onAll: () => card.replaceWith(card = build(true)) });
+  };
+  let card = build(false);
+  return card;
+}
+
+// ---------- PDF page ----------
+function renderPage(body, res, j, part) {
+  const o = res.output, p = o.pages.find(x => String(x.page) === part.id);
+  const why = res.meta.type === "image" ? t("kImage") : p.read_by === "ocr" && p.kind === "native" ? t("kForced")
+    : ({ native: t("kNative"), scan: t("kScan"), mixed: t("kMixed"), blank: t("kBlank") })[p.kind] || "";
+  const wrap = shell(body, "pdf", `${t("pages")} ${p.page}`, `<img alt="" src="/api/job/${encodeURIComponent(j.id)}/page/${p.page}">`);
+  const flagged = {};
+  for (const f of part.flags) for (const c of f.cells) { const k = `${f.sheet}!${c}`; (flagged[k] = flagged[k] || []).push(f); }
+  const layout = res.view?.layout?.[p.page] || [];
+  const grids = Object.fromEntries((p.grids || []).map(g => [g.table, g]));
+  // a PDF table's cells are addressed in the reader's own grid, which means nothing beside the page: no address
+  // in the list, a click shows the cell
+  wrap.innerHTML = `<div class="why">${esc(why)}</div>` + checksBox(part.flags, f => f.sheet, false);
+  let n = 0;
+  if (!layout.length) wrap.insertAdjacentHTML("beforeend", `<div class="empty-page">${esc(t("nothing"))}</div>`);
+  const lines = [];
+  const flush = () => { if (lines.length) wrap.insertAdjacentHTML("beforeend", `<div class="txt">${esc(lines.join("\n"))}</div>`); lines.length = 0; };
+  for (const it of layout) {
+    if (it.text !== undefined) { lines.push(it.text); continue; }
+    const g = grids[it.table];
+    if (!g) continue;
+    flush();
+    const bl = p.blocks.filter(b => b.table === it.table);
+    const capt = p.texts.filter(x => x.table === it.table).map(x => x.text);
+    if (capt.length) wrap.insertAdjacentHTML("beforeend", `<div class="txt">${esc(capt.join("\n"))}</div>`);
+    const fl = {}; for (const [k, v] of Object.entries(flagged)) { const [s, a] = splitKey(k); if (s === it.table) fl[a] = v.map(f => kindLabel(f.kind)); }
+    bl.forEach(b => wrap.append(normCard(b, `${t("table")} ${++n}`, it.table, fl)));
+  }
+  flush();
+  wireChecks(wrap);
+}
+// ---------- JSON tree (children built only when opened) ----------
+function renderJson(body, res, j) {
+  const data = res.output;
+  const text = JSON.stringify(data, null, 1);
+  const kb = new Blob([text]).size / 1024;
+  body.innerHTML = `<div class="jtools"><button class="btn small" id="jDl">${esc(t("download"))}</button><button class="btn small" id="jCp">${esc(t("copyJson"))}</button>
+    <button class="btn small" id="jEx">${esc(t("expand"))}</button><button class="btn small" id="jCo">${esc(t("collapse"))}</button>
+    <span class="size">${kb > 1024 ? (kb / 1024).toFixed(1) + " MB" : Math.round(kb) + " KB"}</span></div><div class="json" id="jt"></div>`;
+  const root = $("#jt", body);
+  const draw = depth => { root.innerHTML = ""; root.append(jNode(null, data, 0, depth)); };
+  draw(3);
+  $("#jDl", body).onclick = () => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: "application/json" }));
+    a.download = j.name.replace(/\.[^.]+$/, "") + ".json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  $("#jCp", body).onclick = () => copyText(JSON.stringify(data, null, 2), "JSON ✓");
+  $("#jEx", body).onclick = () => draw(5);
+  $("#jCo", body).onclick = () => draw(1);
+}
+function jLeaf(v) {
+  if (v === null) return `<span class="b">null</span>`;
+  if (typeof v === "string") return `<span class="s">${esc(JSON.stringify(v))}</span>`;
+  if (typeof v === "number") return `<span class="num">${v}</span>`;
+  if (typeof v === "boolean") return `<span class="b">${v}</span>`;
+  return esc(String(v));
+}
+function jNode(key, v, depth, open) {
+  const k = key === null ? "" : `<span class="k">${esc(JSON.stringify(key))}</span>: `;
+  if (v === null || typeof v !== "object") { const d = document.createElement("div"); d.className = "row"; d.innerHTML = k + jLeaf(v); return d; }
+  const arr = Array.isArray(v), entries = arr ? v.map((x, i) => [i, x]) : Object.entries(v);
+  const det = document.createElement("details");
+  const sum = document.createElement("summary");
+  // a few plain fields of an object as its preview, so a list of pages or tables can be told apart closed
+  const peek = arr ? "" : entries.filter(([, x]) => x === null || typeof x !== "object").slice(0, 3)
+    .map(([kk, x]) => `${esc(kk)}: ${esc(String(x).slice(0, 40))}`).join(", ");
+  sum.innerHTML = `${k}${arr ? "[" : "{"} <span class="c">${peek || `${entries.length} ${arr ? "items" : "keys"}`}</span> ${arr ? "]" : "}"}`;
+  det.append(sum);
+  let built = false;
+  const fill = () => {
+    if (built) return; built = true;
+    const CH = 200;
+    const add = from => {
+      for (const [kk, vv] of entries.slice(from, from + CH)) det.append(jNode(arr ? null : kk, vv, depth + 1, open));
+      if (from + CH < entries.length) {
+        const more = document.createElement("div"); more.className = "row";
+        more.innerHTML = `<button class="btn small">+ ${entries.length - from - CH}</button>`;
+        more.firstChild.onclick = () => { more.remove(); add(from + CH); };
+        det.append(more);
+      }
+    };
+    add(0);
+  };
+  det.addEventListener("toggle", () => { if (det.open) fill(); });
+  if (depth < open && entries.length) { det.open = true; fill(); }
+  return det;
+}
+
+$("#home").onclick = e => { e.preventDefault(); current = null; store.set("demo.current", null); renderFiles(); renderMain(); };
+
+// ---------- access key ----------
+function showGate() { $("#gate").hidden = false; $("#keyIn").focus(); }
+$("#gateForm").onsubmit = async e => {
+  e.preventDefault();
+  const r = await fetch("/api/key", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ key: $("#keyIn").value }) });
+  if (!r.ok) { $("#keyErr").textContent = t("e_key"); return; }
+  $("#gate").hidden = true; $("#keyErr").textContent = "";
+  await addShared(); renderFiles(); renderMain(); poll();
+};
+
+// a shared link: /#job=<id>[,<id>...] adds those results to this browser's list. It runs once the key is in: before
+// that every job answers 401, and the link is kept until then
+async function addShared() {
+  const ids = (new URLSearchParams(location.hash.slice(1)).get("job") || "").split(",").filter(Boolean);
+  if (!ids.length) return;
+  for (const id of ids.reverse()) {
+    try {
+      const r = await fetch(`/api/job/${encodeURIComponent(id)}`);
+      if (r.status === 401) return;
+      if (!r.ok) continue;
+      const s = await r.json();
+      status[id] = s;
+      if (!jobs.some(j => j.id === id)) jobs.unshift({ id, name: s.name, type: s.type });
+      current = id;
+    } catch { return; }
+  }
+  saveJobs(); store.set("demo.current", current); history.replaceState(null, "", "/");
+}
+
+// ---------- start ----------
+(async () => {
+  let locked = false;
+  try { info = await (await fetch("/api/me")).json(); locked = info.key && !info.ok; } catch {}
+  jobs = jobs.filter(j => !j.id.startsWith("up_"));
+  if (locked) showGate(); else await addShared();
+  if (current && !jobs.some(j => j.id === current)) current = jobs[0]?.id || null;
+  applyLang();
+  if (!locked) poll();
+})();
+</script>
+</body>
+</html>

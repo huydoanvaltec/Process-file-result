@@ -1,0 +1,999 @@
+{
+ "pages": [
+  {
+   "name": "A2_訪問介護_業務手順書_scan__p2",
+   "book": "A2_訪問介護_業務手順書",
+   "page": 2,
+   "label": "A2 訪問介護 業務手順書",
+   "wide": false,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 0
+    },
+    "scan": {
+     "1": 0,
+     "2": 0
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "A2_訪問介護_業務手順書_scan__p3",
+   "book": "A2_訪問介護_業務手順書",
+   "page": 3,
+   "label": "A2 訪問介護 業務手順書",
+   "wide": false,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 0
+    },
+    "scan": {
+     "1": 0,
+     "2": 5
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "A3_食品工場_衛生管理規程_scan__p2",
+   "book": "A3_食品工場_衛生管理規程",
+   "page": 2,
+   "label": "A3 食品工場 衛生管理規程",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 2,
+     "2": 7
+    },
+    "scan": {
+     "1": 2,
+     "2": 9
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "A3_食品工場_衛生管理規程_scan__p3",
+   "book": "A3_食品工場_衛生管理規程",
+   "page": 3,
+   "label": "A3 食品工場 衛生管理規程",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 20
+    },
+    "pdf": {
+     "1": 0,
+     "2": 9
+    },
+    "scan": {
+     "1": 0,
+     "2": 31
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "A3_食品工場_衛生管理規程_scan__p5",
+   "book": "A3_食品工場_衛生管理規程",
+   "page": 5,
+   "label": "A3 食品工場 衛生管理規程",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 0
+    },
+    "scan": {
+     "1": 0,
+     "2": 0
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "A4_賃貸マンション_入居のしおり_scan__p1",
+   "book": "A4_賃貸マンション_入居のしおり",
+   "page": 1,
+   "label": "A4 賃貸マンション 入居のしおり",
+   "wide": false,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 26
+    },
+    "pdf": {
+     "1": 0,
+     "2": 0
+    },
+    "scan": {
+     "1": 0,
+     "2": 29
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "A5_Inn_Housekeeping_SOP_scan__p2",
+   "book": "A5_Inn_Housekeeping_SOP",
+   "page": 2,
+   "label": "A5 Inn Housekeeping SOP",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 2
+    },
+    "scan": {
+     "1": 0,
+     "2": 4
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "A5_Inn_Housekeeping_SOP_scan__p3",
+   "book": "A5_Inn_Housekeeping_SOP",
+   "page": 3,
+   "label": "A5 Inn Housekeeping SOP",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 2
+    },
+    "pdf": {
+     "1": 3,
+     "2": 3
+    },
+    "scan": {
+     "1": 3,
+     "2": 3
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "B1_自動車部品_品番マスタ_scan__p3",
+   "book": "B1_自動車部品_品番マスタ",
+   "page": 3,
+   "label": "B1 自動車部品 品番マスタ",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 0
+    },
+    "scan": {
+     "1": 0,
+     "2": 0
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "B1_自動車部品_品番マスタ_scan__p4",
+   "book": "B1_自動車部品_品番マスタ",
+   "page": 4,
+   "label": "B1 自動車部品 品番マスタ",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 54
+    },
+    "scan": {
+     "1": 0,
+     "2": 54
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "B2_酒類卸_取引先一覧_scan__p3",
+   "book": "B2_酒類卸_取引先一覧",
+   "page": 3,
+   "label": "B2 酒類卸 取引先一覧",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 5
+    },
+    "scan": {
+     "1": 0,
+     "2": 4
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "B4_農業資材_出荷実績_scan__p6",
+   "book": "B4_農業資材_出荷実績",
+   "page": 6,
+   "label": "B4 農業資材 出荷実績",
+   "wide": false,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 74,
+     "2": 88
+    },
+    "scan": {
+     "1": 74,
+     "2": 51
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "B4_農業資材_出荷実績_scan__p9",
+   "book": "B4_農業資材_出荷実績",
+   "page": 9,
+   "label": "B4 農業資材 出荷実績",
+   "wide": false,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 74,
+     "2": 95
+    },
+    "scan": {
+     "1": 74,
+     "2": 58
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "B5_楽器店_商品マスタ_scan__p3",
+   "book": "B5_楽器店_商品マスタ",
+   "page": 3,
+   "label": "B5 楽器店 商品マスタ",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 14,
+     "2": 0
+    },
+    "scan": {
+     "1": 14,
+     "2": 0
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "B5_楽器店_商品マスタ_scan__p7",
+   "book": "B5_楽器店_商品マスタ",
+   "page": 7,
+   "label": "B5 楽器店 商品マスタ",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 14,
+     "2": 0
+    },
+    "scan": {
+     "1": 14,
+     "2": 0
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "C2_精密板金_注文書_scan__p4",
+   "book": "C2_精密板金_注文書",
+   "page": 4,
+   "label": "C2 精密板金 注文書",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 8
+    },
+    "scan": {
+     "1": 0,
+     "2": 7
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "C5_イベント機材_レンタル見積_scan__p7",
+   "book": "C5_イベント機材_レンタル見積",
+   "page": 7,
+   "label": "C5 イベント機材 レンタル見積",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 4,
+     "2": 4
+    },
+    "scan": {
+     "1": 4,
+     "2": 7
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "C5_イベント機材_レンタル見積_scan__p10",
+   "book": "C5_イベント機材_レンタル見積",
+   "page": 10,
+   "label": "C5 イベント機材 レンタル見積",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 2
+    },
+    "pdf": {
+     "1": 15,
+     "2": 3
+    },
+    "scan": {
+     "1": 15,
+     "2": 3
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "C5_イベント機材_レンタル見積_scan__p11",
+   "book": "C5_イベント機材_レンタル見積",
+   "page": 11,
+   "label": "C5 イベント機材 レンタル見積",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 5,
+     "2": 5
+    },
+    "scan": {
+     "1": 5,
+     "2": 7
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "D1_ペットホテル_料金表_scan__p1",
+   "book": "D1_ペットホテル_料金表",
+   "page": 1,
+   "label": "D1 ペットホテル 料金表",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 3
+    },
+    "scan": {
+     "1": 0,
+     "2": 18
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "D1_ペットホテル_料金表_scan__p2",
+   "book": "D1_ペットホテル_料金表",
+   "page": 2,
+   "label": "D1 ペットホテル 料金表",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 12
+    },
+    "scan": {
+     "1": 0,
+     "2": 12
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "D2_クリーニング店_料金と規定_scan__p1",
+   "book": "D2_クリーニング店_料金と規定",
+   "page": 1,
+   "label": "D2 クリーニング店 料金と規定",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 44,
+     "2": 1
+    },
+    "scan": {
+     "1": 44,
+     "2": 3
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "D2_クリーニング店_料金と規定_scan__p2",
+   "book": "D2_クリーニング店_料金と規定",
+   "page": 2,
+   "label": "D2 クリーニング店 料金と規定",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 1
+    },
+    "scan": {
+     "1": 0,
+     "2": 1
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "D2_クリーニング店_料金と規定_scan__p4",
+   "book": "D2_クリーニング店_料金と規定",
+   "page": 4,
+   "label": "D2 クリーニング店 料金と規定",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 6,
+     "2": 0
+    },
+    "scan": {
+     "1": 6,
+     "2": 18
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "D3_産廃処理_料金と見積計算_scan__p4",
+   "book": "D3_産廃処理_料金と見積計算",
+   "page": 4,
+   "label": "D3 産廃処理 料金と見積計算",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 1
+    },
+    "scan": {
+     "1": 0,
+     "2": 2
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "D3_産廃処理_料金と見積計算_scan__p5",
+   "book": "D3_産廃処理_料金と見積計算",
+   "page": 5,
+   "label": "D3 産廃処理 料金と見積計算",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 1
+    },
+    "scan": {
+     "1": 0,
+     "2": 3
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "D4_電気工事_積算書_scan__p4",
+   "book": "D4_電気工事_積算書",
+   "page": 4,
+   "label": "D4 電気工事 積算書",
+   "wide": false,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 6,
+     "2": 0
+    },
+    "scan": {
+     "1": 6,
+     "2": 0
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "D5_Bakery_Wholesale_Terms_scan__p2",
+   "book": "D5_Bakery_Wholesale_Terms",
+   "page": 2,
+   "label": "D5 Bakery Wholesale Terms",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 16,
+     "2": 0
+    },
+    "scan": {
+     "1": 16,
+     "2": 0
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "D5_Bakery_Wholesale_Terms_scan__p3",
+   "book": "D5_Bakery_Wholesale_Terms",
+   "page": 3,
+   "label": "D5 Bakery Wholesale Terms",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 1
+    },
+    "scan": {
+     "1": 0,
+     "2": 1
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "D5_Bakery_Wholesale_Terms_scan__p4",
+   "book": "D5_Bakery_Wholesale_Terms",
+   "page": 4,
+   "label": "D5 Bakery Wholesale Terms",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 2,
+     "2": 1
+    },
+    "scan": {
+     "1": 2,
+     "2": 1
+    }
+   },
+   "more": false
+  },
+  {
+   "name": "A1_歯科医院_受付FAQ_scan__p3",
+   "book": "A1_歯科医院_受付FAQ",
+   "page": 3,
+   "label": "A1 歯科医院 受付FAQ",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 17
+    },
+    "scan": {
+     "1": 0,
+     "2": 17
+    }
+   },
+   "more": true
+  },
+  {
+   "name": "A2_訪問介護_業務手順書_scan__p1",
+   "book": "A2_訪問介護_業務手順書",
+   "page": 1,
+   "label": "A2 訪問介護 業務手順書",
+   "wide": false,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 6,
+     "2": 0
+    },
+    "scan": {
+     "1": 6,
+     "2": 3
+    }
+   },
+   "more": true
+  },
+  {
+   "name": "A3_食品工場_衛生管理規程_scan__p1",
+   "book": "A3_食品工場_衛生管理規程",
+   "page": 1,
+   "label": "A3 食品工場 衛生管理規程",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 34
+    },
+    "pdf": {
+     "1": 0,
+     "2": 5
+    },
+    "scan": {
+     "1": 0,
+     "2": 39
+    }
+   },
+   "more": true
+  },
+  {
+   "name": "A3_食品工場_衛生管理規程_scan__p4",
+   "book": "A3_食品工場_衛生管理規程",
+   "page": 4,
+   "label": "A3 食品工場 衛生管理規程",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 2,
+     "2": 4
+    },
+    "scan": {
+     "1": 2,
+     "2": 7
+    }
+   },
+   "more": true
+  },
+  {
+   "name": "A3_食品工場_衛生管理規程_scan__p7",
+   "book": "A3_食品工場_衛生管理規程",
+   "page": 7,
+   "label": "A3 食品工場 衛生管理規程",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 2
+    },
+    "scan": {
+     "1": 0,
+     "2": 12
+    }
+   },
+   "more": true
+  },
+  {
+   "name": "A4_賃貸マンション_入居のしおり_scan__p2",
+   "book": "A4_賃貸マンション_入居のしおり",
+   "page": 2,
+   "label": "A4 賃貸マンション 入居のしおり",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 1
+    },
+    "scan": {
+     "1": 0,
+     "2": 1
+    }
+   },
+   "more": true
+  },
+  {
+   "name": "A4_賃貸マンション_入居のしおり_scan__p3",
+   "book": "A4_賃貸マンション_入居のしおり",
+   "page": 3,
+   "label": "A4 賃貸マンション 入居のしおり",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 10,
+     "2": 1
+    },
+    "scan": {
+     "1": 10,
+     "2": 2
+    }
+   },
+   "more": true
+  },
+  {
+   "name": "C5_イベント機材_レンタル見積_scan__p6",
+   "book": "C5_イベント機材_レンタル見積",
+   "page": 6,
+   "label": "C5 イベント機材 レンタル見積",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 2
+    },
+    "pdf": {
+     "1": 17,
+     "2": 6
+    },
+    "scan": {
+     "1": 17,
+     "2": 4
+    }
+   },
+   "more": true
+  },
+  {
+   "name": "C5_イベント機材_レンタル見積_scan__p9",
+   "book": "C5_イベント機材_レンタル見積",
+   "page": 9,
+   "label": "C5 イベント機材 レンタル見積",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 9,
+     "2": 5
+    },
+    "scan": {
+     "1": 9,
+     "2": 8
+    }
+   },
+   "more": true
+  },
+  {
+   "name": "C5_イベント機材_レンタル見積_scan__p12",
+   "book": "C5_イベント機材_レンタル見積",
+   "page": 12,
+   "label": "C5 イベント機材 レンタル見積",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 2
+    },
+    "pdf": {
+     "1": 15,
+     "2": 3
+    },
+    "scan": {
+     "1": 15,
+     "2": 3
+    }
+   },
+   "more": true
+  },
+  {
+   "name": "D2_クリーニング店_料金と規定_scan__p3",
+   "book": "D2_クリーニング店_料金と規定",
+   "page": 3,
+   "label": "D2 クリーニング店 料金と規定",
+   "wide": true,
+   "cls": {
+    "excel": {
+     "1": 0,
+     "2": 0
+    },
+    "pdf": {
+     "1": 0,
+     "2": 9
+    },
+    "scan": {
+     "1": 0,
+     "2": 9
+    }
+   },
+   "more": true
+  }
+ ],
+ "overall": {
+  "excel": {
+   "text": [
+    1166,
+    1166
+   ],
+   "special": [
+    311,
+    311
+   ],
+   "money": [
+    72,
+    72
+   ],
+   "tables": [
+    41,
+    41
+   ],
+   "header": [
+    740,
+    820
+   ],
+   "formula": [
+    183,
+    183
+   ],
+   "cls1": 0,
+   "cls2": 88
+  },
+  "pdf": {
+   "text": [
+    1166,
+    1166
+   ],
+   "special": [
+    307,
+    311
+   ],
+   "money": [
+    67,
+    68
+   ],
+   "tables": [
+    35,
+    41
+   ],
+   "header": [
+    501,
+    820
+   ],
+   "formula": [
+    0,
+    183
+   ],
+   "cls1": 338,
+   "cls2": 357
+  },
+  "scan": {
+   "text": [
+    1144,
+    1166
+   ],
+   "special": [
+    281,
+    311
+   ],
+   "money": [
+    68,
+    68
+   ],
+   "tables": [
+    37,
+    41
+   ],
+   "header": [
+    466,
+    820
+   ],
+   "formula": [
+    0,
+    183
+   ],
+   "cls1": 338,
+   "cls2": 436
+  },
+  "speed": {
+   "excel_sec_file": 2.12,
+   "pdf_sec_page": 0.61,
+   "scan_sec_page": 11.13,
+   "gpu_holds_mb": 3973,
+   "gpu_peak_over_mb": 4498
+  }
+ }
+}

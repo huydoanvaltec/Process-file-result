@@ -984,22 +984,114 @@
     {
       "id": "D8",
       "title": "Bộ ba Excel / PDF / scan",
-      "goal": "So cùng một nội dung qua ba dạng.",
-      "status": "chưa",
-      "date": "",
-      "summary": "",
-      "view": "",
-      "items": []
+      "goal": "So cùng một nội dung qua ba dạng trên 6 tiêu chí; xếp mỗi lỗi vào nhóm định dạng không lưu hoặc công cụ đọc sai.",
+      "status": "xong",
+      "date": "2026-12-02",
+      "summary": "Đọc cùng 41 trang của 16 file ở 3 dạng: Excel, PDF có lớp chữ, bản scan.\nKết quả: có Excel thì dùng Excel. PDF đọc chữ và số gần như đúng như Excel (chữ 1166/1166, số tiền 67/68); scan đúng 1144/1166 chữ, 68/68 số tiền, chậm hơn PDF 18 lần và cần thêm 4 GB VRAM.\nCòn yếu: ô nằm đúng dưới tiêu đề cột chỉ 501/820 (PDF) và 466/820 (scan), Excel 740/820; PDF và scan không nhận ra dòng tổng nào (0/10), nhất là ở trang nối của báo giá in sang 2 trang.",
+      "view": "d8",
+      "items": [],
+      "best": "Excel → PDF có lớp chữ (Camelot + pdfplumber) → scan (OvisOCR3); cả 3 đổi về cùng một dạng bảng",
+      "ranking": [
+        {
+          "name": "Excel",
+          "sub": "% = ô đúng dưới tiêu đề cột (740/820)",
+          "score": 90.2,
+          "level": "Tốt",
+          "best": true,
+          "what": "calamine, openpyxl, ks-xlsx-parser, LibreOffice.",
+          "does": "Chữ 1166/1166, ký tự đặc biệt 311/311, số tiền 72/72, 41/41 bảng, giữ 183/183 công thức, ô gộp 8/8. 2,1 giây/file, CPU.",
+          "not": "80 ô sai tiêu đề, đều ở 2 file văn bản có tiêu đề gộp ô: dòng dữ liệu đầu bị lấy vào tiêu đề. Nhận ra 3/10 dòng tổng."
+        },
+        {
+          "name": "PDF có lớp chữ",
+          "sub": "% = ô đúng dưới tiêu đề cột (501/820)",
+          "score": 61.1,
+          "level": "Trung bình",
+          "best": false,
+          "what": "Camelot + pdfplumber.",
+          "does": "Chữ 1166/1166, số tiền 67/68, phép số lượng × đơn giá đạt 74/74 dòng, ô gộp 4/4. 0,6 giây/trang, CPU.",
+          "not": "Mất công thức (338 lỗi do định dạng). Bảng không kẻ khung bị gộp cột, mất tiêu đề; không ra 6/41 bảng; không nhận ra dòng tổng nào (0/10); mất dấu ▲ khi lớp chữ ghi dấu sau số."
+        },
+        {
+          "name": "Scan (OvisOCR3)",
+          "sub": "% = ô đúng dưới tiêu đề cột (466/820)",
+          "score": 56.8,
+          "level": "Trung bình",
+          "best": false,
+          "what": "OvisOCR3 trong bước đọc ảnh của LocalAI, rồi đổi sang cùng dạng bảng.",
+          "does": "Chữ 1144/1166, số tiền 68/68, tìm 37/41 bảng (hơn PDF ở trang nối), ô gộp 4/4. Không cắt trang nào.",
+          "not": "Sai 30/311 ô có ký tự đặc biệt (冷蔵 thành 冷藏, ４０℃ thành 40℃). Giá trị lệch cột ở bảng không kẻ khung; bảng toàn chữ lấy dòng dữ liệu vào tiêu đề; không nhận ra dòng tổng nào (0/10). 11,1 giây/trang, 4,0 GB VRAM."
+        }
+      ],
+      "stories": [
+        {
+          "title": "Bảng không kẻ khung: giá trị lệch cột",
+          "tools": "PDF, scan",
+          "excel": "Danh sách xuất hàng 143 trang, dòng đầu trang 9: SH25-000297 · 2025/4/27 9:15 · C0012 · みどり野ファーム · … · 2 · 165 · 330",
+          "expected": "330 dưới 金額",
+          "got": "PDF: 3 cột gộp làm một, bảng không có tiêu đề; scan: 金額 dưới 単価 (17 ô trên trang)",
+          "why": "Cột đặt sát nhau, không có đường kẻ.",
+          "fix": "So số ô mỗi dòng với số tiêu đề; khác thì gắn cờ."
+        },
+        {
+          "title": "Bảng toàn chữ: dòng dữ liệu vào tiêu đề",
+          "tools": "Excel, scan",
+          "excel": "Sổ tay cư dân, bảng ゴミ収集日: 種別 · 曜日 · 時間",
+          "expected": "種別",
+          "got": "種別 / 燃やすゴミ / 燃やさないゴミ (Excel và scan; PDF đúng)",
+          "why": "Bảng không có số, tiêu đề chỉ dừng khi định dạng đổi; scan không có định dạng, Excel bỏ qua phép so định dạng khi tiêu đề là ô gộp.",
+          "fix": "Excel vẫn so định dạng khi tiêu đề gộp ô; scan với bảng toàn chữ lấy 1 dòng tiêu đề và gắn cờ."
+        },
+        {
+          "title": "Trang nối: PDF không ra bảng",
+          "tools": "PDF",
+          "excel": "Đơn đặt hàng trang 4: bảng 1 cột 内容, 6 điều khoản",
+          "expected": "bảng 1 cột, 7 dòng",
+          "got": "PDF: 7 dòng chữ, không bảng; scan: đúng bảng",
+          "why": "Camelot không nhận phần bảng quá nhỏ (1 cột hoặc 1 dòng).",
+          "fix": "Trang có chữ mà không có bảng thì gắn cờ."
+        },
+        {
+          "title": "Trang nối của báo giá: khối số tổng không nhãn",
+          "tools": "Excel, PDF, scan",
+          "excel": "Báo giá cho thuê thiết bị in sang 2 trang; trang 6 chỉ có cột 金額, 備考 và 5 số tổng: 281,200 · ▲28,120 · 253,080 · 25,308 · 278,388",
+          "expected": "3 dòng tổng; ▲28,120 là số âm",
+          "got": "Không luồng nào nhận ra dòng tổng trên trang (Excel bỏ sót 4/6 trên 2 trang); PDF đọc \"28,120 ▲\" và lưu +28.120",
+          "why": "Nhãn dòng tổng in ở trang trước; trong lớp chữ PDF dấu ▲ đứng sau số.",
+          "fix": "Ghép trang nối với trang trước theo dòng Excel trước khi xác định dòng tổng; ▲ đứng sau số thì gắn cờ, không tự đổi dấu."
+        }
+      ]
     },
     {
       "id": "D9",
-      "title": "Phân loại PDF",
-      "goal": "Phân loại từng trang PDF (native, scan, trống…).",
-      "status": "chưa",
-      "date": "",
-      "summary": "",
-      "view": "",
-      "items": []
+      "title": "Phân loại trang PDF",
+      "goal": "Phân loại từng trang PDF thành Native, Scan, Mixed (lớp chữ dưới ảnh scan) hoặc trống bằng chỉ số đo được trong file, rồi đưa mỗi loại tới bộ đọc phù hợp.",
+      "status": "xong",
+      "date": "2026-12-02",
+      "summary": "Phân loại 48 trang của 10 file PDF chỉ bằng code, không model: mỗi trang có lớp chữ hay không, và lớp chữ có hiện ra trên trang không.\nKết quả: loại trang đúng 48/48, file đúng 10/10, 43 ms/trang không cần GPU. Native đọc lớp chữ (Camelot + pdfplumber); Scan và Mixed đọc bằng OvisOCR3; trang trống bỏ qua.\nCòn yếu: Table-heavy (≥ 2/3 chữ trong bảng) chỉ đúng 12/20 trang native; bảng không kẻ khung đo ra 0% chữ trong bảng.",
+      "view": "d9",
+      "items": [],
+      "best": "Phân loại bằng lớp chữ và độ hiện của chữ (pdfplumber + pypdfium2) → Native: Camelot + pdfplumber; Scan / Mixed: OvisOCR3; trang trống: bỏ qua",
+      "stories": [
+        {
+          "title": "Bảng không kẻ khung: Table-heavy đo ra 0%",
+          "tools": "Bộ phân loại",
+          "excel": "Danh sách xuất hàng 143 trang, khoảng 37 dòng mỗi trang, không đường kẻ",
+          "expected": "Table-heavy",
+          "got": "0% chữ trong bảng → không Table-heavy (3 trang như vậy)",
+          "why": "Mật độ bảng chỉ tính bảng có đường kẻ.",
+          "fix": "Không đổi đường đi của trang; giữ làm thông tin phụ."
+        },
+        {
+          "title": "Ảnh có chữ: Table-heavy báo nhầm",
+          "tools": "Bộ phân loại",
+          "excel": "Danh sách thiết bị 5 dòng + sơ đồ mặt bằng dạng ảnh",
+          "expected": "không Table-heavy (chữ trong ảnh nhiều)",
+          "got": "74% chữ của lớp chữ trong bảng → Table-heavy",
+          "why": "Chữ trong ảnh không có trong lớp chữ nên không được đếm.",
+          "fix": "Không đổi đường đi của trang."
+        }
+      ]
     },
     {
       "id": "D10",

@@ -166,16 +166,15 @@ def build_pdf(pdf: Path, xlsx: Path | None = None, domain: str | None = "sales")
     import pdfplumber
 
     from ingest.pdf_excel import map_pages, shown_cells
-    from ingest.pdf_pages import probe, read_text_pages
+    from ingest.pdf_classify import text_pages
+    from ingest.pdf_pages import read_text_pages
 
-    with pdfplumber.open(pdf) as doc:
-        text_pages = [i + 1 for i, pg in enumerate(doc.pages) if probe(pg)["route"] in ("text", "both")]
-    pages = read_text_pages(pdf, text_pages)
+    pages = read_text_pages(pdf, text_pages(pdf))
     excel = map_pages(pages, shown_cells(xlsx)) if xlsx else {}
     totals = total_words(total_labels(domain) if domain else ())
     words = _label_words(domain)
 
-    sheets, meta, extra = [], {}, []  # meta: sheet name -> (page, where, anchor_of); extra: PDF flags
+    sheets, meta, extra, grids = [], {}, [], {}  # meta: sheet name -> (page, where, anchor_of); extra: PDF flags
     with pdfplumber.open(pdf) as doc:
         for pno, blocks in pages.items():
             page = doc.pages[pno - 1]
@@ -207,6 +206,8 @@ def build_pdf(pdf: Path, xlsx: Path | None = None, domain: str | None = "sales")
                                   {k: str(v) for k, v in f.items() if k not in ("kind", "block", "row", "col", "cols")}))
                 sheets.append(sheet)
                 meta[name] = (pno, where)
+                grids.setdefault(pno, []).append({"table": name, "cells": {a: w["text"] for a, w in where.items()},
+                                                  "merged": sorted(span_of.values())})
     wb = Workbook(source=pdf.name, kind="pdf", sheets=sheets)
     data = build(wb, hashlib.md5(pdf.read_bytes()).hexdigest())
 
@@ -262,6 +263,7 @@ def build_pdf(pdf: Path, xlsx: Path | None = None, domain: str | None = "sales")
                     pg["texts"].append({"text": ln["text"], "kind": "text", "source": {
                         "page": pno, "bbox": ln["bbox"], **({"excel": lines[li]} if lines and lines[li] else {})}})
         pg["texts"].sort(key=lambda t: (t["source"]["bbox"] or [0, 0])[1])
+        pg["grids"] = grids.get(pno, [])  # each table's cells as read (header cells too) and its merges
     return {"source": data["source"], "md5": data["md5"], "kind": "pdf",
             "pages": [out_pages[p] for p in sorted(out_pages)], "flags": data["flags"]}
 

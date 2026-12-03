@@ -362,7 +362,7 @@ const countKinds = bs => { const c = {}; for (const b of bs) c[kind(b)] = (c[kin
 let bySource = false;
 const OTHER = () => bySource ? "nguồn kia" : "lần kia";
 const runName = (x, i) => x.source || `Lần ${i + 1}`;
-const ROUTES = {text: "lớp chữ", image: "ảnh", both: "cả lớp chữ lẫn ảnh"};
+const ROUTES = {text: "lớp chữ", ocr: "ảnh (OCR)", skip: "không đọc (trang trống)", image: "ảnh", both: "cả lớp chữ lẫn ảnh"};
 const routeFacts = r => { const c = {}; for (const x of r.routes || []) c[x.route] = (c[x.route] || 0) + 1;
   return Object.entries(c).map(([k, n]) => `${n} trang đọc từ ${ROUTES[k] || k}`).join(", "); };
 
@@ -503,13 +503,14 @@ function viewSystem(r) {
       <li><b>Ảnh trang</b> bên cạnh là bản LibreOffice in ra PDF, mỗi sheet một trang, chỉ để nhìn, không đọc ảnh. Ảnh có cả phần ngoài vùng in; dữ liệu bên phải chỉ lấy trong vùng in, như bản in thật (sheet không đặt vùng in thì lấy cả sheet).</li>
     </ul>
     <p style="margin:0">Sau đó code kiểm phép nhân, cộng dòng tổng như với PDF. Mỗi sheet là một trang.${r.note ? ` <b>${esc(r.note)}</b>` : ""}</p></div>`;
-  const how = {text: "lớp chữ: Camelot + pdfplumber", image: "ảnh: MinerU", both: "cả hai (Camelot + pdfplumber và MinerU), rồi so"};
+  const how = {text: "lớp chữ: Camelot + pdfplumber", ocr: "ảnh: OvisOCR3", skip: "không đọc", image: "ảnh: MinerU", both: "cả hai (Camelot + pdfplumber và MinerU), rồi so"};
   return `<div class="box" style="margin-top:0"><b>File này được đọc thế nào</b>
-    <p style="margin:6px 0 4px">Cách đọc PDF đang dùng (<code>ingest/pdf_pages.py</code>), ghép các công cụ tốt nhất đã thử. Mỗi trang được xem trước, rồi đọc theo loại trang:</p>
+    <p style="margin:6px 0 4px">Cách đọc PDF đang dùng (<code>ingest/pdf_pages.py</code>). Mỗi trang được phân loại trước (chỉ bằng code, không model), rồi đọc theo loại trang:</p>
     <ul class="texts" style="margin:0 0 6px">
-      <li><b>Trang có lớp chữ</b> (PDF xuất từ Excel, Word…): <b>Camelot</b> tìm bảng, <b>pdfplumber</b> đọc chữ ngoài bảng. Không cần GPU, khoảng 1 giây.</li>
-      <li><b>Trang scan, FAX, ảnh chụp</b> (không có lớp chữ, hoặc lớp chữ hỏng): <b>MinerU</b> đọc ảnh trên máy này. Khoảng 3 GB GPU, 10–15 giây.</li>
-      <li><b>Trang có lớp chữ nằm trên ảnh scan, hoặc có hình</b> (ô tích, con dấu, logo): đọc <b>cả hai cách rồi so</b>; chỗ hai cách khác nhau được tô vàng. Bảng bên dưới hiện cách có ít điểm sai hơn.</li>
+      <li><b>Native</b> (có lớp chữ hiện trên trang: PDF xuất từ Excel, Word…): <b>Camelot</b> tìm bảng, <b>pdfplumber</b> đọc chữ ngoài bảng. Không cần GPU.</li>
+      <li><b>Scan</b> (không có lớp chữ, hoặc lớp chữ hỏng: scan, FAX, ảnh chụp, chữ đã chuyển thành nét vẽ): <b>OvisOCR3</b> đọc ảnh trên máy này.</li>
+      <li><b>Mixed</b> (lớp chữ bị ảnh scan che hoặc đặt ẩn, như phần mềm OCR của máy quét để lại): đọc ảnh bằng <b>OvisOCR3</b>, không tin lớp chữ.</li>
+      <li><b>Trang trống</b>: bỏ qua.</li>
     </ul>
     <p style="margin:0 0 4px">Sau đó code kiểm phép nhân trong từng dòng, cộng các dòng tổng, và ô chứa hai số tiền; chỗ không khớp được tô vàng. Chưa có bước LLM gắn nghĩa (loại khối, vai trò cột, kỳ tính tiền).</p>
     <p class="muted" style="margin:0"><b>File này:</b> ${(r.routes || []).map(x => `trang ${x.page} đọc từ ${esc(how[x.route] || x.route)} (${esc(x.why)})`).join("; ")}.</p></div>`;

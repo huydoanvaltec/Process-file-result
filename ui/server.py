@@ -59,6 +59,8 @@ D5_VIEW = ROOT / "out" / "d5_view"  # bench.build_d5_view: each dev workbook wit
 D5_OUT = ROOT / "out" / "d5_probe" / "proposed_resolve"  # bench.run_d5_tools: what the proposed method (ingest.relations) wrote for each workbook
 D1_VIEW = ROOT / "out" / "d1_view" / "summary.json"  # bench.build_d1_view: the test sets and their index
 D67_VIEW = ROOT / "out" / "d67_view"  # bench.build_d67_view: D6 / D7 pages, image beside each reader's output
+D8_VIEW = ROOT / "out" / "d8_view"  # bench.build_d8_view: D8 pages, scan image beside the Excel / PDF / scan readings
+D9_VIEW = ROOT / "out" / "d9_view"  # bench.build_d9_view: D9 pages, page image beside the page kind found
 XLSX_D2 = ROOT / "out" / "d2_excel_readers" / "ui.json"  # bench.eval_excel_basic: every scored cell, answer next to each reader
 XLSX_TOOL_FILE = re.compile(r"[a-z_]+\.(json|md|html|png)")
 KIND_OF = {"json": "application/json; charset=utf-8", "md": "text/plain; charset=utf-8", "html": "text/html; charset=utf-8", "png": "image/png"}
@@ -622,6 +624,16 @@ class Handler(BaseHTTPRequestHandler):
         if m:
             f = (D67_VIEW / m[1] / urllib.parse.unquote(m[2])).resolve()
             if f.is_relative_to(D67_VIEW.resolve() / m[1]) and f.is_file() and f.suffix in (".json", ".png"):
+                return self.send(200, f.read_bytes(), "image/png" if f.suffix == ".png" else "application/json; charset=utf-8")
+        m = re.fullmatch(r"/api/d8/(.+)", path)
+        if m:
+            f = (D8_VIEW / urllib.parse.unquote(m[1])).resolve()
+            if f.is_relative_to(D8_VIEW.resolve()) and f.is_file() and f.suffix in (".json", ".png"):
+                return self.send(200, f.read_bytes(), "image/png" if f.suffix == ".png" else "application/json; charset=utf-8")
+        m = re.fullmatch(r"/api/d9/(.+)", path)
+        if m:
+            f = (D9_VIEW / urllib.parse.unquote(m[1])).resolve()
+            if f.is_relative_to(D9_VIEW.resolve()) and f.is_file() and f.suffix in (".json", ".png"):
                 return self.send(200, f.read_bytes(), "image/png" if f.suffix == ".png" else "application/json; charset=utf-8")
         if path == "/days":
             return self.send(200, DAYS_PAGE.read_bytes(), "text/html; charset=utf-8")

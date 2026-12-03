@@ -1,17 +1,15 @@
-"""Read a PDF's own data without a large vision model. Each page is looked at first, then read from what it
-has:
+"""Read a PDF's own data. Each page's kind is found first (ingest.pdf_classify, from what the file stores), then
+the page is read the one way its kind calls for:
 
-  text   a text layer whose characters map to text: Camelot finds the tables (cells from the ruling lines,
-         or from the alignment when there are none) and pdfplumber the lines outside them
-  image  no text layer, or one whose characters do not map to text: MinerU (on this machine, small models
-         and a 1.2B VLM) reads the page image into text blocks and HTML tables
-  both   a text layer over a picture that fills the page, as a scanner's OCR leaves it, or a text layer
-         with pictures on the page (a ticked box, a stamp, a logo: what they show is not in the layer): read
-         both ways and compared, since the layer need not say what the page shows
+  native  its text layer: Camelot finds the tables (cells from the ruling lines, or from the alignment when
+          there are none) and pdfplumber the lines outside them
+  scan    its image, by OvisOCR3 (0.8B, vLLM on this machine): text in reading order, tables as HTML
+  mixed   a text layer hidden under a scanned picture: the image, by OvisOCR3, as a scan
+  blank   nothing to read
 
 The result is the page_blocks result of ingest.vlm_pdf, so the /pdf screen shows it and ingest/page_checks.py
-checks it; each read names its source, and with two sources the differences are flagged for a person (the
-read shown is the one with the fewest failed checks, as in vlm_pdf). Nothing is corrected here.
+checks it; each read names its source, and Camelot's cells that pdfplumber reads otherwise are flagged for a
+person. Nothing is corrected here.
 
 Output: <out>/result.json, <out>/pages/p<N>.png, and <out>/progress.json while it runs.
 
@@ -20,58 +18,33 @@ Output: <out>/result.json, <out>/pages/p<N>.png, and <out>/progress.json while i
 
 from __future__ import annotations
 
+import base64
+import io
 import json
-import re
 import os
-import subprocess
+import re
 import sys
-import tempfile
 import time
-import zipfile
-from html.parser import HTMLParser
+import urllib.request
 from pathlib import Path
 
 import pdfplumber
 import pypdfium2 as pdfium
 
+from ingest.pdf_classify import classify_page
 from ingest.vlm_pdf import FORMAT, PdfError, check_reads
 
 DPI = 200  # page images for the screen (the image reads render their own)
-# A share of a page's characters that do not map to text ((cid:N), private-use or replacement characters) past
-# which the layer is not read as text: a few odd symbols are normal, a tenth of all characters is not a text.
-BROKEN_SHARE = 0.1
-# A picture under the text covering half the page or more is a page image (a scan with its OCR layer);
-# logos, stamps and photos in a document are far smaller.
-PAGE_IMAGE_SHARE = 0.5
 LINE_GAP = 0.9  # a gap between two lines above this share of the line height starts a new paragraph
-MINERU = os.environ.get("MINERU_KIT", str(Path.home() / "venvs/mineru/bin/mineru-kit"))
-MINERU_TIER = "standard"
+# OvisOCR3 as D7 and D8 measured it: the page at 300 dpi (as LocalAI renders it), the model's own document
+# prompt, temperature 0, up to 16384 tokens, no thinking. The server: bash bench/d8_ocr_holdout.sh serve
+OCR_URL = os.environ.get("OVIS_URL", "http://127.0.0.1:8032/v1")
+OCR_MODEL = os.environ.get("OVIS_MODEL", "m")  # the name the server gives the model (LocalAI's vLLM: /workspace/OvisOCR3)
+OCR_PROMPT = Path(os.environ.get("OVIS_PROMPT", Path.home() / "models/OvisOCR3/prompts/document_markdown.txt"))
+OCR_DPI = 300
 TEXT_SOURCE = "Lớp chữ (Camelot + pdfplumber)"
-IMAGE_SOURCE = "Ảnh (MinerU)"
-
-
-# ---------- looking at a page ----------
-def _broken(ch: str) -> bool:
-    return "(cid:" in ch or ch == "�" or any(0xE000 <= ord(c) <= 0xF8FF for c in ch)
-
-
-def probe(page) -> dict:
-    """How a page is to be read, and why (said to the person who checks)."""
-    chars = [c["text"] for c in page.chars if c["text"].strip()]
-    area = float(page.width * page.height) or 1.0
-    cover = sum(max(0.0, min(i["x1"], page.width) - max(i["x0"], 0)) * max(0.0, min(i["bottom"], page.height) - max(i["top"], 0))
-                for i in page.images) / area
-    if not chars:
-        return {"route": "image", "why": "trang không có lớp chữ (ảnh scan, FAX, ảnh chụp)"}
-    broken = sum(map(_broken, chars)) / len(chars)
-    if broken > BROKEN_SHARE:
-        return {"route": "image", "why": f"lớp chữ có {broken:.0%} ký tự không đổi được thành chữ"}
-    if cover >= PAGE_IMAGE_SHARE:
-        return {"route": "both", "why": f"lớp chữ nằm trên một ảnh phủ {cover:.0%} trang: đọc cả lớp chữ lẫn ảnh rồi so"}
-    if page.images:
-        return {"route": "both", "why": f"trang có lớp chữ và {len(page.images)} hình (ô tích, con dấu, logo...): nội dung trong hình "
-                                        "không có trong lớp chữ, nên đọc thêm ảnh rồi so"}
-    return {"route": "text", "why": "trang có lớp chữ"}
+IMAGE_SOURCE = "Ảnh (OvisOCR3)"
+BLANK_SOURCE = "Trang trống"
 
 
 # ---------- text layer ----------
@@ -185,102 +158,40 @@ def read_text_pages(pdf: Path, pages: list[int]) -> dict[int, list[dict]]:
 
 
 # ---------- page image ----------
-class _Grid(HTMLParser):
-    """HTML tables → grids (a spanned cell's text in its top-left cell, the rest empty)."""
+def ocr_blocks(text: str) -> list[dict]:
+    """OvisOCR3's markdown as blocks: its HTML and markdown tables as tables, every other line as a text."""
+    from ingest.scan_store import parts  # the same reading of OCR text as the scan store (D8)
 
-    def __init__(self):
-        super().__init__()
-        self.tables, self.t, self.cell = [], None, None
-
-    def handle_starttag(self, tag, attrs):
-        a = dict(attrs)
-        if tag == "table":
-            self.t = {"rows": 0, "taken": {}}
-        elif tag == "tr" and self.t is not None:
-            self.t["rows"] += 1
-        elif tag in ("td", "th") and self.t is not None and self.t["rows"]:
-            self.cell = {"text": "", "rs": int(a.get("rowspan") or 1), "cs": int(a.get("colspan") or 1)}
-
-    def handle_data(self, d):
-        if self.cell is not None:
-            self.cell["text"] += d
-
-    def handle_endtag(self, tag):
-        if tag in ("td", "th") and self.cell is not None:
-            t, r, col = self.t, self.t["rows"] - 1, 0
-            while (r, col) in t["taken"]:
-                col += 1
-            for dr in range(self.cell["rs"]):
-                for dc in range(self.cell["cs"]):
-                    t["taken"][(r + dr, col + dc)] = self.cell["text"].strip() if dr == dc == 0 else ""
-            self.cell = None
-        elif tag == "table" and self.t is not None:
-            keys = self.t["taken"]
-            n, w = max([r for r, _ in keys] + [-1]) + 1, max([c for _, c in keys] + [-1]) + 1
-            self.tables.append([[keys.get((r, c), "") for c in range(w)] for r in range(n)])
-            self.t = None
+    return [{"type": "table", "title": None, "header": [], "rows": p["rows"]} if p["type"] == "table"
+            else {"type": "text", "title": None, "text": p["text"]} for p in parts(text)]
 
 
-def html_rows(html: str) -> list[list[str]]:
-    """The cells of the first table in an HTML string; markup cut off before its end keeps what was read."""
-    g = _Grid()
-    g.feed(html)
-    if g.cell is not None:
-        g.handle_endtag("td")
-    if g.t is not None:
-        g.handle_endtag("table")
-    return g.tables[0] if g.tables else []
+def ocr_image(image) -> str:
+    """OvisOCR3's text of one page image (PIL), as D7 and D8 measured it."""
+    buf = io.BytesIO()
+    image.save(buf, "PNG")
+    img = "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
+    body = {"model": OCR_MODEL, "max_tokens": 16384, "temperature": 0.0, "chat_template_kwargs": {"enable_thinking": False},
+            "messages": [{"role": "user", "content": [{"type": "image_url", "image_url": {"url": img}},
+                                                      {"type": "text", "text": OCR_PROMPT.read_text(encoding="utf-8")}]}]}
+    req = urllib.request.Request(f"{OCR_URL}/chat/completions", json.dumps(body).encode(),
+                                 {"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=3600) as r:
+            return json.load(r)["choices"][0]["message"]["content"] or ""
+    except OSError as e:
+        raise RuntimeError(f"OvisOCR3 ({OCR_URL}) không trả lời: {e}") from e
 
 
-KIND = {"doc_title": "heading", "paragraph_title": "heading", "title": "heading", "header": "header",
-        "footer": "footer", "page_number": "footer", "page_footnote": "note"}
-
-
-def _parts(b: dict) -> list[dict]:
-    c = b.get("content")
-    return c if isinstance(c, list) else [{"type": "text", "content": c or ""}]
-
-
-def _flat(c) -> str:
-    """A part's content: a text, or (in captions and footnotes) a list of parts holding texts."""
-    if isinstance(c, list):
-        return "\n".join(filter(None, (_flat(x.get("content") if isinstance(x, dict) else x) for x in c)))
-    return "" if c is None else str(c)
-
-
-def mineru_blocks(page: dict) -> list[dict]:
-    """A page of MinerU's middle_json as blocks."""
-    out = []
-    for b in sorted(page.get("blocks") or [], key=lambda b: b.get("index", 0)):
-        parts = _parts(b)
-        if b["type"] == "table":
-            body = next((p for p in parts if p.get("type") == "table_body"), None)
-            cap = " ".join(_flat(p.get("content")) for p in parts if p.get("type") == "table_caption").strip()
-            out.append({"type": "table", "title": cap or None, "header": [], "rows": html_rows(_flat(body.get("content"))) if body else []})
-            out += [{"type": "note", "title": None, "text": _flat(p.get("content"))} for p in parts if p.get("type") == "table_footnote" and p.get("content")]
-        elif b["type"] == "image":
-            out += [{"type": "note", "title": None, "text": _flat(p.get("content"))} for p in parts
-                    if p.get("type") in ("image_caption", "image_footnote") and p.get("content")]
-        else:
-            text = "\n".join(_flat(p.get("content")) for p in parts).strip()
-            if text:
-                out.append({"type": KIND.get(b["type"], "text"), "title": None, "text": text})
+def read_image_pages(pdf: Path, pages: list[int], tick=None) -> dict[int, list[dict]]:
+    """Blocks of each page from its image, by OvisOCR3 on this machine; tick(n) after the n-th page."""
+    doc = pdfium.PdfDocument(str(pdf))
+    out = {}
+    for pno in pages:
+        out[pno] = ocr_blocks(ocr_image(doc[pno - 1].render(scale=OCR_DPI / 72).to_pil()))
+        if tick:
+            tick(len(out))
     return out
-
-
-def read_image_pages(pdf: Path, pages: list[int]) -> dict[int, list[dict]]:
-    """Blocks of each page from its image, by MinerU on this machine (never its remote service; no telemetry)."""
-    env = {**os.environ, "MINERU_TELEMETRY_DISABLED": "1"}
-    with tempfile.TemporaryDirectory() as tmp:
-        r = subprocess.run([MINERU, "parse", str(pdf), "-o", tmp, "--tier", MINERU_TIER, "--ocr-mode", "ocr", "-f", "zip"],
-                           capture_output=True, text=True, env=env)
-        z = next(Path(tmp).glob("*.zip"), None)
-        if r.returncode != 0 or z is None:
-            raise RuntimeError(f"MinerU: {(r.stderr or r.stdout).strip()[-300:]}")
-        with zipfile.ZipFile(z) as f:
-            mid = json.loads(f.read("middle_json.json"))
-    by_page = {p["page_idx"] + 1: p for p in mid.get("pages") or []}
-    return {pno: mineru_blocks(by_page.get(pno, {})) for pno in pages}
 
 
 # ---------- one file ----------
@@ -302,27 +213,29 @@ def read_pdf(pdf: Path, out: Path, domain: str | None = "sales") -> dict:
     prog = out / "progress.json"
     step = lambda stage, done=0, total=0: prog.write_text(json.dumps({"stage": stage, "done": done, "total": total}), encoding="utf-8")
     res = {"format": FORMAT, "reader": "pages", "file": pdf.name, "dpi": DPI, "runs_asked": 1, "started": time.time(),
-           "model": f"lớp chữ: Camelot + pdfplumber; ảnh: MinerU ({MINERU_TIER}, trên máy này)"}
+           "model": "lớp chữ: Camelot + pdfplumber; ảnh: OvisOCR3 (trên máy này)"}
     try:
         step("probe")
         res["pages"] = render(pdf, out / "pages")
+        fdoc = pdfium.PdfDocument(str(pdf))
         with pdfplumber.open(pdf) as doc:
-            routes = [probe(p) for p in doc.pages]
+            routes = [classify_page(p, fdoc[i]) for i, p in enumerate(doc.pages)]
         res["routes"] = [{"page": i + 1, **r} for i, r in enumerate(routes)]
         step("read", 0, res["pages"])
-        text_pages = [i + 1 for i, r in enumerate(routes) if r["route"] in ("text", "both")]
-        image_pages = [i + 1 for i, r in enumerate(routes) if r["route"] in ("image", "both")]
+        text_pages = [i + 1 for i, r in enumerate(routes) if r["kind"] == "native"]
+        image_pages = [i + 1 for i, r in enumerate(routes) if r["kind"] in ("scan", "mixed")]
         t0 = time.time()
         text = read_text_pages(pdf, text_pages) if text_pages else {}
         t_text = (time.time() - t0) / max(1, len(text_pages))
         t0 = time.time()
-        image = read_image_pages(pdf, image_pages) if image_pages else {}
+        image = read_image_pages(pdf, image_pages, lambda n: step("ocr", n, len(image_pages))) if image_pages else {}
         t_image = (time.time() - t0) / max(1, len(image_pages))
         step("check")
         reads = []
         for pno in range(1, res["pages"] + 1):
             srcs = [(TEXT_SOURCE, text[pno], t_text)] if pno in text else []
             srcs += [(IMAGE_SOURCE, image[pno], t_image)] if pno in image else []
+            srcs = srcs or [(BLANK_SOURCE, [], 0.0)]
             pg = check_reads(pno, [{"answer": json.dumps({"blocks": b}, ensure_ascii=False), "sec": round(s, 1)} for _, b, s in srcs], domain)
             for run, (name, _, _) in zip(pg["runs"], srcs):
                 run["source"] = name

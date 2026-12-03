@@ -1,0 +1,18 @@
+# D8 on the unopened workbook set: the pages read as xlsx, native PDF and scan (bench/d8_pick_pages.py,
+# seed 20261202; picked from file names and page counts only, before any output was seen). Pages not read in D7,
+# at most 3 per file, 15 from groups C/D and 15 from groups A/B.
+A2_訪問介護_業務手順書_scan 2 3
+A3_食品工場_衛生管理規程_scan 2 3 5
+A4_賃貸マンション_入居のしおり_scan 1
+A5_Inn_Housekeeping_SOP_scan 2 3
+B1_自動車部品_品番マスタ_scan 3 4
+B2_酒類卸_取引先一覧_scan 3
+B4_農業資材_出荷実績_scan 6 9
+B5_楽器店_商品マスタ_scan 3 7
+C2_精密板金_注文書_scan 4
+C5_イベント機材_レンタル見積_scan 7 10 11
+D1_ペットホテル_料金表_scan 1 2
+D2_クリーニング店_料金と規定_scan 1 2 4
+D3_産廃処理_料金と見積計算_scan 4 5
+D4_電気工事_積算書_scan 4
+D5_Bakery_Wholesale_Terms_scan 2 3 4

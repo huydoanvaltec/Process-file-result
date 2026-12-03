@@ -1,0 +1,207 @@
+{
+ "pages": [
+  {
+   "name": "d9h_04_p1",
+   "file": "d9h_04.pdf",
+   "page": 1,
+   "label": "Native",
+   "construction": "native",
+   "expected": "native",
+   "kind": "native",
+   "table_expected": true,
+   "img": "pages/d9h_04_p1.png",
+   "output": {
+    "kind": "native",
+    "route": "text",
+    "why": "có lớp chữ hiện trên trang",
+    "chars": 741,
+    "hidden": 0.0,
+    "table_share": 1.0,
+    "table_heavy": true
+   }
+  },
+  {
+   "name": "d9h_08_p1",
+   "file": "d9h_08.pdf",
+   "page": 1,
+   "label": "Scan",
+   "construction": "scan",
+   "expected": "scan",
+   "kind": "scan",
+   "table_expected": null,
+   "img": "pages/d9h_08_p1.png",
+   "output": {
+    "kind": "scan",
+    "route": "ocr",
+    "why": "không có lớp chữ",
+    "chars": 0
+   }
+  },
+  {
+   "name": "d9h_01_p7",
+   "file": "d9h_01.pdf",
+   "page": 7,
+   "label": "Mixed: ảnh scan vẽ đè lên lớp chữ",
+   "construction": "sandwich",
+   "expected": "mixed",
+   "kind": "mixed",
+   "table_expected": null,
+   "img": "pages/d9h_01_p7.png",
+   "output": {
+    "kind": "mixed",
+    "route": "ocr",
+    "why": "100% chữ của lớp chữ bị ẩn hoặc nằm dưới ảnh, không hiện ra",
+    "chars": 2640,
+    "hidden": 1.0
+   }
+  },
+  {
+   "name": "d9h_02_p2",
+   "file": "d9h_02.pdf",
+   "page": 2,
+   "label": "Mixed: lớp chữ ẩn kiểu phần mềm OCR",
+   "construction": "ocr_layer",
+   "expected": "mixed",
+   "kind": "mixed",
+   "table_expected": null,
+   "img": "pages/d9h_02_p2.png",
+   "output": {
+    "kind": "mixed",
+    "route": "ocr",
+    "why": "100% chữ của lớp chữ bị ẩn hoặc nằm dưới ảnh, không hiện ra",
+    "chars": 2696,
+    "hidden": 1.0
+   }
+  },
+  {
+   "name": "d9h_09_p1",
+   "file": "d9h_09.pdf",
+   "page": 1,
+   "label": "Table-heavy: bảng không kẻ khung, đo 0%",
+   "construction": "native",
+   "expected": "native",
+   "kind": "native",
+   "table_expected": true,
+   "img": "pages/d9h_09_p1.png",
+   "output": {
+    "kind": "native",
+    "route": "text",
+    "why": "có lớp chữ hiện trên trang",
+    "chars": 2764,
+    "hidden": 0.0,
+    "table_share": 0.0,
+    "table_heavy": false
+   }
+  },
+  {
+   "name": "d9h_07_p5",
+   "file": "d9h_07.pdf",
+   "page": 5,
+   "label": "Table-heavy: một nửa chữ ngoài bảng",
+   "construction": "native",
+   "expected": "native",
+   "kind": "native",
+   "table_expected": true,
+   "img": "pages/d9h_07_p5.png",
+   "output": {
+    "kind": "native",
+    "route": "text",
+    "why": "có lớp chữ hiện trên trang",
+    "chars": 235,
+    "hidden": 0.0,
+    "table_share": 0.498,
+    "table_heavy": false
+   }
+  },
+  {
+   "name": "d9h_01_p15",
+   "file": "d9h_01.pdf",
+   "page": 15,
+   "label": "Table-heavy: báo nhầm",
+   "construction": "native_big_image",
+   "expected": "native",
+   "kind": "native",
+   "table_expected": false,
+   "img": "pages/d9h_01_p15.png",
+   "output": {
+    "kind": "native",
+    "route": "text",
+    "why": "có lớp chữ hiện trên trang",
+    "chars": 178,
+    "hidden": 0.0,
+    "table_share": 0.742,
+    "table_heavy": true
+   }
+  }
+ ],
+ "total": {
+  "pages": 48,
+  "ok": 48,
+  "files": 10,
+  "files_ok": 10,
+  "ms_page": 43
+ },
+ "by_kind": [
+  {
+   "construction": "native",
+   "label": "Native",
+   "ok": 14,
+   "n": 14
+  },
+  {
+   "construction": "native_rot90",
+   "label": "Native, trang xoay 90°",
+   "ok": 3,
+   "n": 3
+  },
+  {
+   "construction": "native_big_image",
+   "label": "Native có ảnh lớn đè lên",
+   "ok": 3,
+   "n": 3
+  },
+  {
+   "construction": "scan",
+   "label": "Scan",
+   "ok": 12,
+   "n": 12
+  },
+  {
+   "construction": "scan_rot90",
+   "label": "Scan, giấy đặt ngang",
+   "ok": 2,
+   "n": 2
+  },
+  {
+   "construction": "sandwich",
+   "label": "Mixed: ảnh scan vẽ đè lên lớp chữ",
+   "ok": 5,
+   "n": 5
+  },
+  {
+   "construction": "ocr_layer",
+   "label": "Mixed: lớp chữ ẩn kiểu phần mềm OCR",
+   "ok": 5,
+   "n": 5
+  },
+  {
+   "construction": "blank",
+   "label": "Trang trống",
+   "ok": 2,
+   "n": 2
+  },
+  {
+   "construction": "blank_scan",
+   "label": "Scan tờ giấy trắng",
+   "ok": 2,
+   "n": 2
+  }
+ ],
+ "table": {
+  "n": 20,
+  "ok": 12,
+  "hit": 11,
+  "miss": 7,
+  "false": 1
+ }
+}

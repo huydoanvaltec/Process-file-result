@@ -127,12 +127,10 @@ def map_pages(pages: dict[int, list[dict]], shown: dict[str, dict[tuple[int, int
 
 
 def main(args: list[str]) -> int:
-    import pdfplumber
-    from ingest.pdf_pages import probe, read_text_pages
+    from ingest.pdf_classify import text_pages
+    from ingest.pdf_pages import read_text_pages
     pdf, xlsx = Path(args[0]), Path(args[1])
-    with pdfplumber.open(pdf) as doc:
-        text = [i + 1 for i, pg in enumerate(doc.pages) if probe(pg)["route"] in ("text", "both")]
-    m = map_pages(read_text_pages(pdf, text), shown_cells(xlsx))
+    m = map_pages(read_text_pages(pdf, text_pages(pdf)), shown_cells(xlsx))
     print(json.dumps(m, ensure_ascii=False, indent=1))
     return 0
 
