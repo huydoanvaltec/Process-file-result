@@ -1,0 +1,1853 @@
+{
+ "file": "C4_リフォーム_見積書.xlsx",
+ "pdf": "C4_リフォーム_見積書.pdf",
+ "renderer": "LibreOffice 26.2 headless, recalculate-always profile, ja-JP locale",
+ "pages": 3,
+ "scan_pages": 3,
+ "printed_sheets": [
+  "見積_浴室",
+  "見積_キッチン",
+  "見積_外壁"
+ ],
+ "not_printed_sheets": [],
+ "notes": [
+  "Every visible sheet is printed in order; sheets without a print area print their used range.",
+  "Text in merged cells may wrap over several lines; match ignoring whitespace.",
+  "Built-in date format 58 is rendered by LibreOffice with zero-padded month/day (Excel ja-JP does not pad).",
+  "Scan PDF is image-only (200 dpi, grey, ~1 degree skew, noise, JPEG q60)."
+ ],
+ "must_appear": [
+  {
+   "sheet": "見積_浴室",
+   "addr": "B2",
+   "text": "御　見　積　書"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Y5",
+   "text": "見積番号"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AC5",
+   "text": "RF-25-1043"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B6",
+   "text": "朝倉 様"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Y6",
+   "text": "見積日"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AC6",
+   "text": "令和７年１０月２０日"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "U8",
+   "text": "株式会社 すみれ住設\n若葉台市中央4-1-7\nTEL 000-321-0987\n担当：宮下"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B9",
+   "text": "件名：浴室改修工事（ユニットバス交換）"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B10",
+   "text": "工事場所：若葉台市北町3-5-12"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B11",
+   "text": "有効期限：見積日より30日"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B13",
+   "text": "御見積金額"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "I13",
+   "text": "¥1,178,540"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Q13",
+   "text": "（税込）"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B16",
+   "text": "No"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "D16",
+   "text": "品名・仕様"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "P16",
+   "text": "数量"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "S16",
+   "text": "単位"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "U16",
+   "text": "単価"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z16",
+   "text": "金額"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B17",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "D17",
+   "text": "既存ユニットバス解体・撤去"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "P17",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "S17",
+   "text": "式"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "U17",
+   "text": "85,000"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z17",
+   "text": "85,000"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B18",
+   "text": "2"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "D18",
+   "text": "ユニットバス 1616サイズ 本体"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "P18",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "S18",
+   "text": "台"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "U18",
+   "text": "698,000"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z18",
+   "text": "698,000"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B19",
+   "text": "3"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "D19",
+   "text": "ユニットバス組立工事"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "P19",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "S19",
+   "text": "式"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "U19",
+   "text": "120,000"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z19",
+   "text": "120,000"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B20",
+   "text": "4"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "D20",
+   "text": "給排水接続工事"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "P20",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "S20",
+   "text": "式"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "U20",
+   "text": "68,000"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z20",
+   "text": "68,000"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B21",
+   "text": "5"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "D21",
+   "text": "電気工事（換気扇・照明）"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "P21",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "S21",
+   "text": "式"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "U21",
+   "text": "45,000"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z21",
+   "text": "45,000"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B22",
+   "text": "6"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "D22",
+   "text": "入口ドア枠補修・内装"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "P22",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "S22",
+   "text": "式"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "U22",
+   "text": "38,000"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z22",
+   "text": "38,000"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B23",
+   "text": "7"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "D23",
+   "text": "産業廃棄物処理費"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "P23",
+   "text": "1.5"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "S23",
+   "text": "㎥"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "U23",
+   "text": "18,000"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z23",
+   "text": "27,000"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B24",
+   "text": "8"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "D24",
+   "text": "既存浴槽撤去 サービス"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "P24",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "S24",
+   "text": "式"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "U24",
+   "text": "0"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z24",
+   "text": "0"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B25",
+   "text": "9"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "D25",
+   "text": "端数値引き"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "P25",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "S25",
+   "text": "式"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "U25",
+   "text": "▲9,600"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z25",
+   "text": "▲9,600"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "U30",
+   "text": "小計"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z30",
+   "text": "1,071,400"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "U31",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z31",
+   "text": "107,140"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "U32",
+   "text": "合計"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z32",
+   "text": "1,178,540"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B34",
+   "text": "備考"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "B35",
+   "text": "・工期：約5日（うち浴室使用不可 4日間）\n・既存の床下に腐食がある場合は別途お見積りとなります。\n・お支払い：着工時50%、完了時50%"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B2",
+   "text": "御　見　積　書"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Y5",
+   "text": "見積番号"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AC5",
+   "text": "RF-25-1051"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B6",
+   "text": "二宮 様"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Y6",
+   "text": "見積日"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AC6",
+   "text": "令和７年１０月２４日"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "U8",
+   "text": "株式会社 すみれ住設\n若葉台市中央4-1-7\nTEL 000-321-0987\n担当：宮下"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B9",
+   "text": "件名：キッチン入替工事"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B10",
+   "text": "工事場所：白鷺市本町1-14-2"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B11",
+   "text": "有効期限：見積日より30日"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B13",
+   "text": "御見積金額"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "I13",
+   "text": "¥1,169,190",
+   "note": "stale cell: PDF rendered by LibreOffice after recalculation shows the recalculated value; cached value differs"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Q13",
+   "text": "（税込）"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B16",
+   "text": "No"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "D16",
+   "text": "品名・仕様"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "P16",
+   "text": "数量"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "S16",
+   "text": "単位"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "U16",
+   "text": "単価"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z16",
+   "text": "金額"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B17",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "D17",
+   "text": "システムキッチン I型2550 本体"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "P17",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "S17",
+   "text": "台"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "U17",
+   "text": "780,000"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z17",
+   "text": "780,000"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B18",
+   "text": "2"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "D18",
+   "text": "既存キッチン解体・撤去"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "P18",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "S18",
+   "text": "式"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "U18",
+   "text": "58,000"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z18",
+   "text": "58,000"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B19",
+   "text": "3"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "D19",
+   "text": "キッチン組付け工事"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "P19",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "S19",
+   "text": "式"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "U19",
+   "text": "96,000"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z19",
+   "text": "96,000"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B20",
+   "text": "4"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "D20",
+   "text": "給排水・ガス接続"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "P20",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "S20",
+   "text": "式"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "U20",
+   "text": "72,000"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z20",
+   "text": "72,000"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B21",
+   "text": "5"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "D21",
+   "text": "キッチンパネル貼り"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "P21",
+   "text": "6.5"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "S21",
+   "text": "㎡"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "U21",
+   "text": "9,800"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z21",
+   "text": "63,700"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B22",
+   "text": "6"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "D22",
+   "text": "床クッションフロア張替"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "P22",
+   "text": "8"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "S22",
+   "text": "㎡"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "U22",
+   "text": "5,400"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z22",
+   "text": "43,200"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B23",
+   "text": "7"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "D23",
+   "text": "値引き（キャンペーン）"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "P23",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "S23",
+   "text": "式"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "U23",
+   "text": "▲50,000"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z23",
+   "text": "▲50,000"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "U30",
+   "text": "小計"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z30",
+   "text": "1,062,900",
+   "note": "stale cell: PDF rendered by LibreOffice after recalculation shows the recalculated value; cached value differs"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "U31",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z31",
+   "text": "106,290",
+   "note": "stale cell: PDF rendered by LibreOffice after recalculation shows the recalculated value; cached value differs"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "U32",
+   "text": "合計"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z32",
+   "text": "1,169,190",
+   "note": "stale cell: PDF rendered by LibreOffice after recalculation shows the recalculated value; cached value differs"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B34",
+   "text": "備考"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "B35",
+   "text": "・工期：約3日\n・ガス工事は提携業者が行います。\n・キャンペーン値引きは2025年11月末までのご契約に適用。"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B2",
+   "text": "御　見　積　書"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Y5",
+   "text": "見積番号"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AC5",
+   "text": "RF-25-1060"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B6",
+   "text": "有限会社 ひばり荘 様"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Y6",
+   "text": "見積日"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AC6",
+   "text": "令和７年１１月２日"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "U8",
+   "text": "株式会社 すみれ住設\n若葉台市中央4-1-7\nTEL 000-321-0987\n担当：大森"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B9",
+   "text": "件名：外壁塗装工事（第２期）"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B10",
+   "text": "工事場所：月見野町4-2"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B11",
+   "text": "有効期限：見積日より30日"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B13",
+   "text": "御見積金額"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "I13",
+   "text": "¥1,249,765",
+   "note": "formula had no cached value; rendered after recalculation"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Q13",
+   "text": "（税込）"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B16",
+   "text": "No"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "D16",
+   "text": "品名・仕様"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "P16",
+   "text": "数量"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "S16",
+   "text": "単位"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "U16",
+   "text": "単価"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z16",
+   "text": "金額"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B17",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "D17",
+   "text": "仮設足場"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "P17",
+   "text": "182"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "S17",
+   "text": "㎡"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "U17",
+   "text": "950"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z17",
+   "text": "172,900",
+   "note": "formula had no cached value; rendered after recalculation"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B18",
+   "text": "2"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "D18",
+   "text": "高圧洗浄"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "P18",
+   "text": "165"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "S18",
+   "text": "㎡"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "U18",
+   "text": "250"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z18",
+   "text": "41,250",
+   "note": "formula had no cached value; rendered after recalculation"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B19",
+   "text": "3"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "D19",
+   "text": "下地補修（クラック）"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "P19",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "S19",
+   "text": "式"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "U19",
+   "text": "48,000"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z19",
+   "text": "48,000",
+   "note": "formula had no cached value; rendered after recalculation"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B20",
+   "text": "4"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "D20",
+   "text": "シーリング打ち替え"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "P20",
+   "text": "210"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "S20",
+   "text": "m"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "U20",
+   "text": "1,100"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z20",
+   "text": "231,000",
+   "note": "formula had no cached value; rendered after recalculation"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B21",
+   "text": "5"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "D21",
+   "text": "外壁塗装 シリコン 3回塗り"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "P21",
+   "text": "165"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "S21",
+   "text": "㎡"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "U21",
+   "text": "3,200"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z21",
+   "text": "528,000",
+   "note": "formula had no cached value; rendered after recalculation"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B22",
+   "text": "6"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "D22",
+   "text": "付帯部塗装（雨樋・破風）"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "P22",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "S22",
+   "text": "式"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "U22",
+   "text": "85,000"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z22",
+   "text": "85,000",
+   "note": "formula had no cached value; rendered after recalculation"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B23",
+   "text": "7"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "D23",
+   "text": "養生・清掃"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "P23",
+   "text": "1"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "S23",
+   "text": "式"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "U23",
+   "text": "30,000"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z23",
+   "text": "30,000",
+   "note": "formula had no cached value; rendered after recalculation"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "U30",
+   "text": "小計"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z30",
+   "text": "1,136,150",
+   "note": "formula had no cached value; rendered after recalculation"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "U31",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z31",
+   "text": "113,615",
+   "note": "formula had no cached value; rendered after recalculation"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "U32",
+   "text": "合計"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z32",
+   "text": "1,249,765",
+   "note": "formula had no cached value; rendered after recalculation"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B34",
+   "text": "備考"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "B35",
+   "text": "・足場設置期間：約14日\n・雨天時は工期が延長になります。\n・色は色見本（3案）からお選びください。"
+  }
+ ],
+ "absent": [
+  {
+   "sheet": "見積_浴室",
+   "addr": "AJ16",
+   "text": "原価(社内)",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM16",
+   "text": "粗利率",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AJ17",
+   "text": "52,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM17",
+   "text": "38.8%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AJ18",
+   "text": "489,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM18",
+   "text": "29.9%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AJ19",
+   "text": "80,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM19",
+   "text": "33.3%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AJ20",
+   "text": "41,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM20",
+   "text": "39.7%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AJ21",
+   "text": "27,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM21",
+   "text": "40.0%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AJ22",
+   "text": "22,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM22",
+   "text": "42.1%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AJ23",
+   "text": "12,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM23",
+   "text": "55.6%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AJ24",
+   "text": "6,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM24",
+   "text": "#DIV/0!",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AJ25",
+   "text": "0",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM25",
+   "text": "100.0%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AD38",
+   "text": "社内メモ：値引き上限は5%まで（部長承認済）",
+   "reason": "value in a covered cell of a merged range (not rendered)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "image_at": "AC8",
+   "text": "すみれ住設 / 之印",
+   "reason": "text exists only inside an image: visible on the page, absent from the PDF text layer (needs OCR)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "I13",
+   "text": "=Z32",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z17",
+   "text": "=ROUNDDOWN(P17*U17,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM17",
+   "text": "=1-AJ17/Z17",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z18",
+   "text": "=ROUNDDOWN(P18*U18,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM18",
+   "text": "=1-AJ18/Z18",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z19",
+   "text": "=ROUNDDOWN(P19*U19,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM19",
+   "text": "=1-AJ19/Z19",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z20",
+   "text": "=ROUNDDOWN(P20*U20,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM20",
+   "text": "=1-AJ20/Z20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z21",
+   "text": "=ROUNDDOWN(P21*U21,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM21",
+   "text": "=1-AJ21/Z21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z22",
+   "text": "=ROUNDDOWN(P22*U22,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM22",
+   "text": "=1-AJ22/Z22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z23",
+   "text": "=ROUNDDOWN(P23*U23,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM23",
+   "text": "=1-AJ23/Z23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z24",
+   "text": "=ROUNDDOWN(P24*U24,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM24",
+   "text": "=1-AJ24/Z24",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z25",
+   "text": "=ROUNDDOWN(P25*U25,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "AM25",
+   "text": "=1-AJ25/Z25",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z30",
+   "text": "=SUM(Z17:Z28)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z31",
+   "text": "=ROUNDDOWN(Z30*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_浴室",
+   "addr": "Z32",
+   "text": "=Z30+Z31",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AJ16",
+   "text": "原価(社内)",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM16",
+   "text": "粗利率",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AJ17",
+   "text": "546,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM17",
+   "text": "30.0%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AJ18",
+   "text": "35,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM18",
+   "text": "39.7%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AJ19",
+   "text": "64,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM19",
+   "text": "33.3%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AJ20",
+   "text": "45,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM20",
+   "text": "37.5%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AJ21",
+   "text": "5,200",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM21",
+   "text": "91.8%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AJ22",
+   "text": "2,900",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM22",
+   "text": "93.3%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AJ23",
+   "text": "0",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM23",
+   "text": "100.0%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AJ30",
+   "text": "足場行",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM30",
+   "text": "#N/A",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "image_at": "AC8",
+   "text": "すみれ住設 / 之印",
+   "reason": "text exists only inside an image: visible on the page, absent from the PDF text layer (needs OCR)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "I13",
+   "text": "=Z32",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z17",
+   "text": "=ROUNDDOWN(P17*U17,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM17",
+   "text": "=1-AJ17/Z17",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z18",
+   "text": "=ROUNDDOWN(P18*U18,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM18",
+   "text": "=1-AJ18/Z18",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z19",
+   "text": "=ROUNDDOWN(P19*U19,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM19",
+   "text": "=1-AJ19/Z19",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z20",
+   "text": "=ROUNDDOWN(P20*U20,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM20",
+   "text": "=1-AJ20/Z20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z21",
+   "text": "=ROUNDDOWN(P21*U21,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM21",
+   "text": "=1-AJ21/Z21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z22",
+   "text": "=ROUNDDOWN(P22*U22,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM22",
+   "text": "=1-AJ22/Z22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z23",
+   "text": "=ROUNDDOWN(P23*U23,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM23",
+   "text": "=1-AJ23/Z23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z30",
+   "text": "=SUM(Z17:Z28)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "AM30",
+   "text": "=MATCH(\"仮設足場*\",D17:D28,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z31",
+   "text": "=ROUNDDOWN(Z30*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_キッチン",
+   "addr": "Z32",
+   "text": "=Z30+Z31",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AJ16",
+   "text": "原価(社内)",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM16",
+   "text": "粗利率",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AJ17",
+   "text": "600",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM17",
+   "text": "99.7%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AJ18",
+   "text": "120",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM18",
+   "text": "99.7%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AJ19",
+   "text": "25,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM19",
+   "text": "47.9%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AJ20",
+   "text": "650",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM20",
+   "text": "99.7%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AJ21",
+   "text": "1,900",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM21",
+   "text": "99.6%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AJ22",
+   "text": "52,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM22",
+   "text": "38.8%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AJ23",
+   "text": "15,000",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM23",
+   "text": "50.0%",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AJ30",
+   "text": "足場行",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM30",
+   "text": "1",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "見積_外壁",
+   "image_at": "AC8",
+   "text": "すみれ住設 / 之印",
+   "reason": "text exists only inside an image: visible on the page, absent from the PDF text layer (needs OCR)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "I13",
+   "text": "=Z32",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z17",
+   "text": "=ROUNDDOWN(P17*U17,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM17",
+   "text": "=1-AJ17/Z17",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z18",
+   "text": "=ROUNDDOWN(P18*U18,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM18",
+   "text": "=1-AJ18/Z18",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z19",
+   "text": "=ROUNDDOWN(P19*U19,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM19",
+   "text": "=1-AJ19/Z19",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z20",
+   "text": "=ROUNDDOWN(P20*U20,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM20",
+   "text": "=1-AJ20/Z20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z21",
+   "text": "=ROUNDDOWN(P21*U21,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM21",
+   "text": "=1-AJ21/Z21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z22",
+   "text": "=ROUNDDOWN(P22*U22,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM22",
+   "text": "=1-AJ22/Z22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z23",
+   "text": "=ROUNDDOWN(P23*U23,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM23",
+   "text": "=1-AJ23/Z23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z30",
+   "text": "=SUM(Z17:Z28)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "AM30",
+   "text": "=MATCH(\"仮設足場*\",D17:D28,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z31",
+   "text": "=ROUNDDOWN(Z30*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "見積_外壁",
+   "addr": "Z32",
+   "text": "=Z30+Z31",
+   "reason": "formula text is not printed (only its result)"
+  }
+ ]
+}

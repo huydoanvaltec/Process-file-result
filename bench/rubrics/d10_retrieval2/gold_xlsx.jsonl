@@ -1,0 +1,29 @@
+{"id": "q01", "type": "exact", "file": "D1_ペットホテル_料金表.xlsx", "sheet": "料金表", "answer": "9000", "note": "exact: size name; xlsx"}
+{"id": "q02", "type": "exact", "file": "C4_リフォーム_見積書.xlsx", "sheet": "見積_キッチン", "answer": "白鷺市本町1-14-2", "note": "exact: quote number; xlsx"}
+{"id": "q03", "type": "header_info", "file": "A4_賃貸マンション_入居のしおり.xlsx", "sheet": "入居のしおり", "answer": "令和7年4月1日", "note": "header info: issue date; xlsx"}
+{"id": "q04", "type": "paraphrase", "file": "A1_歯科医院_受付FAQ.xlsx", "sheet": "FAQ", "answer": "前日の診療終了時刻", "note": "paraphrase of FAQ no.2 answer; xlsx"}
+{"id": "q05", "type": "exact", "file": "B5_楽器店_商品マスタ.xlsx", "sheet": "ギター", "answer": "83600", "note": "exact: product code; xlsx"}
+{"id": "q06", "type": "header_info", "file": "C2_精密板金_注文書.xlsx", "sheet": "注文書", "answer": "森下", "note": "header info: person in charge (発注元); xlsx"}
+{"id": "q07", "type": "paraphrase", "file": "A5_Inn_Housekeeping_SOP.xlsx", "sheet": "Checklist", "answer": "24C", "note": "paraphrase of step 10 standard; xlsx"}
+{"id": "q08", "type": "paraphrase", "file": "C1_ビル清掃_請求明細.xlsx", "sheet": "請求明細", "answer": "8500", "note": "paraphrase of 粗大ゴミ搬出 unit price; xlsx"}
+{"id": "q09", "type": "deep_row", "file": "B1_自動車部品_品番マスタ.xlsx", "sheet": "品番マスタ", "answer": "LMP-4144", "note": "deep row (47th data row); xlsx"}
+{"id": "q10", "type": "list", "answers": [{"file": "C1_ビル清掃_請求明細.xlsx", "sheet": "請求明細", "answer": "床洗浄ワックス 1F"}, {"file": "C1_ビル清掃_請求明細.xlsx", "sheet": "請求明細", "answer": "床洗浄ワックス 2F"}, {"file": "C1_ビル清掃_請求明細.xlsx", "sheet": "請求明細", "answer": "排水管高圧洗浄"}], "note": "list: unit price > 30000 (38000/34000/42000); xlsx"}
+{"id": "q11", "type": "paraphrase", "file": "A4_賃貸マンション_入居のしおり.xlsx", "sheet": "入居のしおり", "answer": "1か月前", "note": "paraphrase of 退去 notice period; xlsx"}
+{"id": "q12", "type": "deep_row", "file": "B1_自動車部品_品番マスタ.xlsx", "sheet": "品番マスタ", "answer": "BLT-4806", "note": "deep row (46th data row); xlsx"}
+{"id": "q13", "type": "list", "answers": [{"file": "D3_産廃処理_料金と見積計算.xlsx", "sheet": "料金表", "answer": "廃酸"}, {"file": "D3_産廃処理_料金と見積計算.xlsx", "sheet": "料金表", "answer": "廃アルカリ"}, {"file": "D3_産廃処理_料金と見積計算.xlsx", "sheet": "料金表", "answer": "引火性廃油"}, {"file": "D3_産廃処理_料金と見積計算.xlsx", "sheet": "料金表", "answer": "感染性廃棄物"}], "note": "list: minimum fee >= 8000 (8000/8000/15000/12000); xlsx"}
+{"id": "q14", "type": "exact", "file": "D3_産廃処理_料金と見積計算.xlsx", "sheet": "料金表", "answer": "15000", "note": "exact: waste type; xlsx"}
+{"id": "q15", "type": "list", "answers": [{"file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "IN-XPS30"}, {"file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "IN-XPS50"}, {"file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "IN-PF45"}], "note": "list: insulation, general tax-incl price > 8000 (8162/9856/16280); xlsx"}
+{"id": "q16", "type": "deep_row", "file": "B2_酒類卸_取引先一覧.xls", "sheet": "取引先一覧", "answer": "181-7893", "note": "deep row (~55th); xlsx"}
+{"id": "q17", "type": "paraphrase", "file": "A2_訪問介護_業務手順書.xlsx", "sheet": "手順一覧", "answer": "看護師の指示がある場合のみ", "note": "paraphrase of 服薬確認 remark (点眼補助); xlsx"}
+{"id": "q18", "type": "exact", "file": "A3_食品工場_衛生管理規程.xlsx", "sheet": "衛生管理規程", "answer": "-25", "note": "exact: table 3 freezer lower limit; xlsx"}
+{"id": "q19", "type": "note", "file": "C2_精密板金_注文書.xlsx", "sheet": "注意事項", "answer": "月末締め翌月末払い", "note": "note: payment terms (rule no.4); xlsx"}
+{"id": "q20", "type": "header_info", "file": "C3_食品卸_請求書.xlsx", "sheet": "請求書", "answer": "INV-2510-0087", "note": "header info: invoice number; xlsx"}
+{"id": "q21", "type": "list", "answers": [{"file": "A2_訪問介護_業務手順書.xlsx", "sheet": "手順一覧", "answer": "入浴介助"}, {"file": "A2_訪問介護_業務手順書.xlsx", "sheet": "手順一覧", "answer": "移乗介助"}, {"file": "A2_訪問介護_業務手順書.xlsx", "sheet": "手順一覧", "answer": "緊急時対応"}], "note": "list: 2名対応 TRUE rows (004/006/017); xlsx"}
+{"id": "q22", "type": "header_info", "file": "C5_イベント機材_レンタル見積.xlsx", "sheet": "No.005", "answer": "千葉", "note": "header info: person in charge; xlsx"}
+{"id": "q23", "type": "note", "file": "D4_電気工事_積算書.xlsx", "sheet": "積算", "answer": "夜間割増", "note": "note: night work remark; xlsx (text box on sheet 積算)"}
+{"id": "q25", "type": "note", "file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "市内配送無料", "note": "note: footnote on free delivery; xlsx"}
+{"id": "q26", "type": "exact", "file": "B5_楽器店_商品マスタ.xlsx", "sheet": "管楽器", "answer": "168000", "note": "exact: product name; xlsx"}
+{"id": "q27", "type": "paraphrase", "file": "D2_クリーニング店_料金と規定.xlsx", "sheet": "規定", "answer": "90", "note": "paraphrase of 保管期限 rule; xlsx"}
+{"id": "q28", "type": "note", "file": "D5_Bakery_Wholesale_Terms.xlsx", "sheet": "Terms", "answer": "JPY 1,500 fee", "note": "note: Saturday delivery fee (term no.1); xlsx"}
+{"id": "q29", "type": "header_info", "file": "C4_リフォーム_見積書.xlsx", "sheet": "見積_外壁", "answer": "大森", "note": "header info: person in charge on 見積_外壁; xlsx"}
+{"id": "q30", "type": "list", "answers": [{"file": "D2_クリーニング店_料金と規定.xlsx", "sheet": "料金表", "answer": "着物（正絹）"}, {"file": "D2_クリーニング店_料金と規定.xlsx", "sheet": "料金表", "answer": "羽毛布団（シングル）"}, {"file": "D2_クリーニング店_料金と規定.xlsx", "sheet": "料金表", "answer": "ぬいぐるみ"}], "note": "list: 仕上がり日数 >= 10 (21/14/10); xlsx"}

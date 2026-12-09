@@ -1,0 +1,1555 @@
+{
+ "file": "D3_産廃処理_料金と見積計算.xlsx",
+ "generated_from": null,
+ "group": "D",
+ "level": 3,
+ "route": "DB (料金表) + Rules (見積計算) + RAG (注意事項)",
+ "features": [
+  "multi-level header (2 rows)",
+  "merged cells (category vertical)",
+  "named ranges (one per waste type)",
+  "INDIRECT",
+  "OFFSET",
+  "INDEX/MATCH",
+  "data validation (list from named range, fixed list)",
+  "hyperlinks (external, internal)",
+  "comments",
+  "outline grouping",
+  "subtotal + tax + total",
+  "MAX minimum-charge rule"
+ ],
+ "difficulty_notes": "Price table with a 2-row header (処分費 → 持込/収集運搬込) and categories merged vertically; each waste type has its own named range used by INDIRECT on the calculator sheet, minimum charges come via OFFSET. Calculator inputs are validated drop-downs. Special-management rows are outline-grouped.",
+ "defined_names": {
+  "料金_汚泥": {
+   "refers_to": "料金表!$D$6:$E$6",
+   "meaning": "prices for 汚泥 (持込, 収集運搬込)"
+  },
+  "料金_廃油": {
+   "refers_to": "料金表!$D$7:$E$7",
+   "meaning": "prices for 廃油 (持込, 収集運搬込)"
+  },
+  "料金_廃酸": {
+   "refers_to": "料金表!$D$8:$E$8",
+   "meaning": "prices for 廃酸 (持込, 収集運搬込)"
+  },
+  "料金_廃アルカリ": {
+   "refers_to": "料金表!$D$9:$E$9",
+   "meaning": "prices for 廃アルカリ (持込, 収集運搬込)"
+  },
+  "料金_廃プラスチック類": {
+   "refers_to": "料金表!$D$10:$E$10",
+   "meaning": "prices for 廃プラスチック類 (持込, 収集運搬込)"
+  },
+  "料金_木くず": {
+   "refers_to": "料金表!$D$11:$E$11",
+   "meaning": "prices for 木くず (持込, 収集運搬込)"
+  },
+  "料金_金属くず": {
+   "refers_to": "料金表!$D$12:$E$12",
+   "meaning": "prices for 金属くず (持込, 収集運搬込)"
+  },
+  "料金_がれき類": {
+   "refers_to": "料金表!$D$13:$E$13",
+   "meaning": "prices for がれき類 (持込, 収集運搬込)"
+  },
+  "料金_引火性廃油": {
+   "refers_to": "料金表!$D$14:$E$14",
+   "meaning": "prices for 引火性廃油 (持込, 収集運搬込)"
+  },
+  "料金_感染性廃棄物": {
+   "refers_to": "料金表!$D$15:$E$15",
+   "meaning": "prices for 感染性廃棄物 (持込, 収集運搬込)"
+  },
+  "料金_可燃ごみ": {
+   "refers_to": "料金表!$D$16:$E$16",
+   "meaning": "prices for 可燃ごみ (持込, 収集運搬込)"
+  },
+  "品目リスト": {
+   "refers_to": "料金表!$B$6:$B$16",
+   "meaning": "list of waste types"
+  }
+ },
+ "excel_tables": [],
+ "sheets": [
+  {
+   "name": "料金表",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {
+    "14": 1,
+    "15": 1
+   },
+   "outline_cols": {},
+   "merged": [
+    "A1:G1",
+    "A2:G2",
+    "A4:A5",
+    "B4:B5",
+    "C4:C5",
+    "D4:E4",
+    "F4:F5",
+    "G4:G5",
+    "A6:A13",
+    "A14:A15"
+   ],
+   "images": [],
+   "textboxes": [],
+   "comments": [
+    {
+     "addr": "B15",
+     "author": "営業部",
+     "text": "専用容器（段ボール・プラ）代は1箱あたり別途 600円"
+    },
+    {
+     "addr": "D12",
+     "author": "営業部",
+     "text": "2025年7月の相場で設定。四半期ごとに見直し。"
+    }
+   ],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "産業廃棄物 処理料金表",
+     "display": "産業廃棄物 処理料金表",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "単位：円（税抜）　2025年7月1日改定　株式会社 白鷺クリーンサービス",
+     "display": "単位：円（税抜）　2025年7月1日改定　株式会社 白鷺クリーンサービス",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "区分",
+     "display": "区分",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "廃棄物の種類",
+     "display": "廃棄物の種類",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "単位",
+     "display": "単位",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D4",
+     "type": "text",
+     "value": "処分費",
+     "display": "処分費",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F4",
+     "type": "text",
+     "value": "最低料金",
+     "display": "最低料金",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G4",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D5",
+     "type": "text",
+     "value": "持込",
+     "display": "持込",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "収集運搬込",
+     "display": "収集運搬込",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "産業廃棄物",
+     "display": "産業廃棄物",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "汚泥",
+     "display": "汚泥",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "kg",
+     "display": "kg",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 28,
+     "display": "28",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E6",
+     "type": "number",
+     "value": 45,
+     "display": "45",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F6",
+     "type": "number",
+     "value": 5000,
+     "display": "5,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G6",
+     "type": "text",
+     "value": "含水率85%以下",
+     "display": "含水率85%以下",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "廃油",
+     "display": "廃油",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C7",
+     "type": "text",
+     "value": "L",
+     "display": "L",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 35,
+     "display": "35",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 52,
+     "display": "52",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F7",
+     "type": "number",
+     "value": 5000,
+     "display": "5,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "廃酸",
+     "display": "廃酸",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "kg",
+     "display": "kg",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": 48,
+     "display": "48",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 70,
+     "display": "70",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F8",
+     "type": "number",
+     "value": 8000,
+     "display": "8,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G8",
+     "type": "text",
+     "value": "pH2以下は要相談",
+     "display": "pH2以下は要相談",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "廃アルカリ",
+     "display": "廃アルカリ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "kg",
+     "display": "kg",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 46,
+     "display": "46",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 68,
+     "display": "68",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "number",
+     "value": 8000,
+     "display": "8,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "廃プラスチック類",
+     "display": "廃プラスチック類",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "text",
+     "value": "kg",
+     "display": "kg",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 42,
+     "display": "42",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 60,
+     "display": "60",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F10",
+     "type": "number",
+     "value": 3000,
+     "display": "3,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G10",
+     "type": "text",
+     "value": "金属付着物は別料金",
+     "display": "金属付着物は別料金",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "木くず",
+     "display": "木くず",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "text",
+     "value": "kg",
+     "display": "kg",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 18,
+     "display": "18",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 32,
+     "display": "32",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F11",
+     "type": "number",
+     "value": 3000,
+     "display": "3,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G11",
+     "type": "text",
+     "value": "建設系のみ",
+     "display": "建設系のみ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "金属くず",
+     "display": "金属くず",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "text",
+     "value": "kg",
+     "display": "kg",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 5,
+     "display": "5",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 15,
+     "display": "15",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F12",
+     "type": "number",
+     "value": 2000,
+     "display": "2,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G12",
+     "type": "text",
+     "value": "相場により変動",
+     "display": "相場により変動",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "がれき類",
+     "display": "がれき類",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "text",
+     "value": "t",
+     "display": "t",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 4500,
+     "display": "4,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 9800,
+     "display": "9,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F13",
+     "type": "number",
+     "value": 4500,
+     "display": "4,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "特別管理",
+     "display": "特別管理",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "text",
+     "value": "引火性廃油",
+     "display": "引火性廃油",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C14",
+     "type": "text",
+     "value": "L",
+     "display": "L",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 120,
+     "display": "120",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 160,
+     "display": "160",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F14",
+     "type": "number",
+     "value": 15000,
+     "display": "15,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G14",
+     "type": "text",
+     "value": "専用容器で搬入",
+     "display": "専用容器で搬入",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B15",
+     "type": "text",
+     "value": "感染性廃棄物",
+     "display": "感染性廃棄物",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C15",
+     "type": "text",
+     "value": "箱",
+     "display": "箱",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D15",
+     "type": "number",
+     "value": 2400,
+     "display": "2,400",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E15",
+     "type": "number",
+     "value": 3200,
+     "display": "3,200",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F15",
+     "type": "number",
+     "value": 12000,
+     "display": "12,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G15",
+     "type": "text",
+     "value": "容器代別途",
+     "display": "容器代別途",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A16",
+     "type": "text",
+     "value": "事業系一般",
+     "display": "事業系一般",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B16",
+     "type": "text",
+     "value": "可燃ごみ",
+     "display": "可燃ごみ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C16",
+     "type": "text",
+     "value": "kg",
+     "display": "kg",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D16",
+     "type": "number",
+     "value": 25,
+     "display": "25",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E16",
+     "type": "number",
+     "value": 40,
+     "display": "40",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F16",
+     "type": "number",
+     "value": 2000,
+     "display": "2,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G16",
+     "type": "text",
+     "value": "市の許可区域のみ",
+     "display": "市の許可区域のみ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A18",
+     "type": "text",
+     "value": "※収集運搬込は当社収集エリア（白鷺市・若葉台市）の料金です。エリア外は別途お見積り。",
+     "display": "※収集運搬込は当社収集エリア（白鷺市・若葉台市）の料金です。エリア外は別途お見積り。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "見積計算",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [
+    {
+     "addr": "G3",
+     "author": "営業部",
+     "text": "数量×単価が最低料金を下回る場合は最低料金を適用（MAX）"
+    }
+   ],
+   "validations": [
+    {
+     "range": "B4:B7",
+     "meaning": "waste type from named range",
+     "validate": "list",
+     "source": "=品目リスト"
+    },
+    {
+     "range": "C4:C7",
+     "meaning": "delivery mode",
+     "validate": "list",
+     "source": [
+      "持込",
+      "収集運搬込"
+     ]
+    },
+    {
+     "range": "D4:D7",
+     "meaning": "quantity > 0",
+     "validate": "decimal",
+     "criteria": ">",
+     "value": 0
+    }
+   ],
+   "hyperlinks": [
+    {
+     "addr": "A14",
+     "target": "https://example.jp/sangyo/manifest",
+     "text": "マニフェスト（産業廃棄物管理票）制度の説明"
+    },
+    {
+     "addr": "A15",
+     "target": "internal:注意事項!A1",
+     "text": "注意事項を確認する"
+    }
+   ],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "処理料金 見積計算",
+     "display": "処理料金 見積計算",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "※黄色セルを選択・入力してください。単価・最低料金は料金表から自動参照。",
+     "display": "※黄色セルを選択・入力してください。単価・最低料金は料金表から自動参照。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "No",
+     "display": "No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "廃棄物の種類",
+     "display": "廃棄物の種類",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "区分",
+     "display": "区分",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "単位",
+     "display": "単位",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "text",
+     "value": "単価",
+     "display": "単価",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G3",
+     "type": "text",
+     "value": "最低料金",
+     "display": "最低料金",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H3",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "汚泥",
+     "display": "汚泥",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "収集運搬込",
+     "display": "収集運搬込",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D4",
+     "type": "number",
+     "value": 1200,
+     "display": "1,200",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E4",
+     "type": "text",
+     "value": "kg",
+     "display": "kg",
+     "number_format": "General",
+     "formula": "=INDEX(料金表!$C$6:$C$16,MATCH(B4,品目リスト,0))",
+     "refs": [
+      "料金表!$C$6:$C$16",
+      "B4",
+      "品目リスト"
+     ]
+    },
+    {
+     "addr": "F4",
+     "type": "number",
+     "value": 45,
+     "display": "45",
+     "number_format": "#,##0",
+     "formula": "=INDEX(INDIRECT(\"料金_\"&B4),1,IF(C4=\"持込\",1,2))",
+     "refs": [
+      "B4",
+      "C4"
+     ]
+    },
+    {
+     "addr": "G4",
+     "type": "number",
+     "value": 5000,
+     "display": "5,000",
+     "number_format": "#,##0",
+     "formula": "=OFFSET(料金表!$F$5,MATCH(B4,品目リスト,0),0)",
+     "refs": [
+      "料金表!$F$5",
+      "B4",
+      "品目リスト"
+     ]
+    },
+    {
+     "addr": "H4",
+     "type": "number",
+     "value": 54000,
+     "display": "54,000",
+     "number_format": "#,##0",
+     "formula": "=MAX(D4*F4,G4)",
+     "refs": [
+      "D4",
+      "F4",
+      "G4"
+     ]
+    },
+    {
+     "addr": "A5",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "廃プラスチック類",
+     "display": "廃プラスチック類",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "持込",
+     "display": "持込",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D5",
+     "type": "number",
+     "value": 40,
+     "display": "40",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "kg",
+     "display": "kg",
+     "number_format": "General",
+     "formula": "=INDEX(料金表!$C$6:$C$16,MATCH(B5,品目リスト,0))",
+     "refs": [
+      "料金表!$C$6:$C$16",
+      "B5",
+      "品目リスト"
+     ]
+    },
+    {
+     "addr": "F5",
+     "type": "number",
+     "value": 42,
+     "display": "42",
+     "number_format": "#,##0",
+     "formula": "=INDEX(INDIRECT(\"料金_\"&B5),1,IF(C5=\"持込\",1,2))",
+     "refs": [
+      "B5",
+      "C5"
+     ]
+    },
+    {
+     "addr": "G5",
+     "type": "number",
+     "value": 3000,
+     "display": "3,000",
+     "number_format": "#,##0",
+     "formula": "=OFFSET(料金表!$F$5,MATCH(B5,品目リスト,0),0)",
+     "refs": [
+      "料金表!$F$5",
+      "B5",
+      "品目リスト"
+     ]
+    },
+    {
+     "addr": "H5",
+     "type": "number",
+     "value": 3000,
+     "display": "3,000",
+     "number_format": "#,##0",
+     "formula": "=MAX(D5*F5,G5)",
+     "refs": [
+      "D5",
+      "F5",
+      "G5"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "がれき類",
+     "display": "がれき類",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "持込",
+     "display": "持込",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 3.5,
+     "display": "3.5",
+     "number_format": "#,##0.0",
+     "formula": null
+    },
+    {
+     "addr": "E6",
+     "type": "text",
+     "value": "t",
+     "display": "t",
+     "number_format": "General",
+     "formula": "=INDEX(料金表!$C$6:$C$16,MATCH(B6,品目リスト,0))",
+     "refs": [
+      "料金表!$C$6:$C$16",
+      "B6",
+      "品目リスト"
+     ]
+    },
+    {
+     "addr": "F6",
+     "type": "number",
+     "value": 4500,
+     "display": "4,500",
+     "number_format": "#,##0",
+     "formula": "=INDEX(INDIRECT(\"料金_\"&B6),1,IF(C6=\"持込\",1,2))",
+     "refs": [
+      "B6",
+      "C6"
+     ]
+    },
+    {
+     "addr": "G6",
+     "type": "number",
+     "value": 4500,
+     "display": "4,500",
+     "number_format": "#,##0",
+     "formula": "=OFFSET(料金表!$F$5,MATCH(B6,品目リスト,0),0)",
+     "refs": [
+      "料金表!$F$5",
+      "B6",
+      "品目リスト"
+     ]
+    },
+    {
+     "addr": "H6",
+     "type": "number",
+     "value": 15750,
+     "display": "15,750",
+     "number_format": "#,##0",
+     "formula": "=MAX(D6*F6,G6)",
+     "refs": [
+      "D6",
+      "F6",
+      "G6"
+     ]
+    },
+    {
+     "addr": "A7",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "感染性廃棄物",
+     "display": "感染性廃棄物",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C7",
+     "type": "text",
+     "value": "収集運搬込",
+     "display": "収集運搬込",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 6,
+     "display": "6",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E7",
+     "type": "text",
+     "value": "箱",
+     "display": "箱",
+     "number_format": "General",
+     "formula": "=INDEX(料金表!$C$6:$C$16,MATCH(B7,品目リスト,0))",
+     "refs": [
+      "料金表!$C$6:$C$16",
+      "B7",
+      "品目リスト"
+     ]
+    },
+    {
+     "addr": "F7",
+     "type": "number",
+     "value": 3200,
+     "display": "3,200",
+     "number_format": "#,##0",
+     "formula": "=INDEX(INDIRECT(\"料金_\"&B7),1,IF(C7=\"持込\",1,2))",
+     "refs": [
+      "B7",
+      "C7"
+     ]
+    },
+    {
+     "addr": "G7",
+     "type": "number",
+     "value": 12000,
+     "display": "12,000",
+     "number_format": "#,##0",
+     "formula": "=OFFSET(料金表!$F$5,MATCH(B7,品目リスト,0),0)",
+     "refs": [
+      "料金表!$F$5",
+      "B7",
+      "品目リスト"
+     ]
+    },
+    {
+     "addr": "H7",
+     "type": "number",
+     "value": 19200,
+     "display": "19,200",
+     "number_format": "#,##0",
+     "formula": "=MAX(D7*F7,G7)",
+     "refs": [
+      "D7",
+      "F7",
+      "G7"
+     ]
+    },
+    {
+     "addr": "G9",
+     "type": "text",
+     "value": "小計",
+     "display": "小計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H9",
+     "type": "number",
+     "value": 91950,
+     "display": "91,950",
+     "number_format": "#,##0",
+     "formula": "=SUM(H4:H7)",
+     "refs": [
+      "H4:H7"
+     ]
+    },
+    {
+     "addr": "G10",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H10",
+     "type": "number",
+     "value": 9195,
+     "display": "9,195",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(H9*0.1,0)",
+     "refs": [
+      "H9"
+     ]
+    },
+    {
+     "addr": "G11",
+     "type": "text",
+     "value": "合計",
+     "display": "合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H11",
+     "type": "number",
+     "value": 101145,
+     "display": "101,145",
+     "number_format": "#,##0",
+     "formula": "=H9+H10",
+     "refs": [
+      "H9",
+      "H10"
+     ]
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "マニフェスト（産業廃棄物管理票）制度の説明",
+     "display": "マニフェスト（産業廃棄物管理票）制度の説明",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A15",
+     "type": "text",
+     "value": "注意事項を確認する",
+     "display": "注意事項を確認する",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "注意事項",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [
+    {
+     "addr": "B10",
+     "target": "internal:見積計算!A1",
+     "text": "見積計算シートへ戻る"
+    }
+   ],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "ご依頼時の注意事項",
+     "display": "ご依頼時の注意事項",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "マニフェスト（紙または電子）の交付が必要です。電子マニフェストの場合は加入者番号をお知らせください。",
+     "display": "マニフェスト（紙または電子）の交付が必要です。電子マニフェストの場合は加入者番号をお知らせください。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "汚泥は含水率85%を超える場合、処理できないことがあります。事前に分析結果をご提出ください。",
+     "display": "汚泥は含水率85%を超える場合、処理できないことがあります。事前に分析結果をご提出ください。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "特別管理産業廃棄物は、特別管理産業廃棄物管理責任者の設置が必要です。",
+     "display": "特別管理産業廃棄物は、特別管理産業廃棄物管理責任者の設置が必要です。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "収集運搬は平日8:00〜17:00。土曜は追加料金（1回 8,000円）で対応します。",
+     "display": "収集運搬は平日8:00〜17:00。土曜は追加料金（1回 8,000円）で対応します。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "number",
+     "value": 5,
+     "display": "5",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "料金は税抜です。重量は当社計量器の値を正とします。",
+     "display": "料金は税抜です。重量は当社計量器の値を正とします。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A8",
+     "type": "number",
+     "value": 6,
+     "display": "6",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "見積の有効期限は発行日から60日です。",
+     "display": "見積の有効期限は発行日から60日です。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "見積計算シートへ戻る",
+     "display": "見積計算シートへ戻る",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "sheet": "料金表",
+   "range": "A4:G16",
+   "header_rows": [
+    4,
+    5
+   ],
+   "columns": [
+    "区分",
+    "廃棄物の種類",
+    "単位",
+    "処分費/持込",
+    "処分費/収集運搬込",
+    "最低料金",
+    "備考"
+   ],
+   "data_rows": 11,
+   "title": "産業廃棄物 処理料金表",
+   "route": "DB",
+   "note": "区分 merged vertically; 特別管理 rows outline level 1"
+  },
+  {
+   "sheet": "見積計算",
+   "range": "A3:H7",
+   "header_rows": [
+    3
+   ],
+   "columns": [
+    "No",
+    "廃棄物の種類",
+    "区分",
+    "数量",
+    "単位",
+    "単価",
+    "最低料金",
+    "金額"
+   ],
+   "data_rows": 4,
+   "title": "処理料金 見積計算",
+   "route": "Rules (calculator; inputs B:D)"
+  },
+  {
+   "sheet": "注意事項",
+   "range": "A3:B8",
+   "header_rows": [],
+   "columns": [
+    "No",
+    "内容"
+   ],
+   "data_rows": 6,
+   "title": "ご依頼時の注意事項",
+   "route": "RAG"
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "料金表",
+   "range": "A1:G2",
+   "kind": "title + unit/revision",
+   "route": "JSON metadata"
+  },
+  {
+   "sheet": "料金表",
+   "range": "A18",
+   "kind": "area rule note",
+   "route": "Rules"
+  },
+  {
+   "sheet": "見積計算",
+   "range": "G9:H11",
+   "kind": "totals",
+   "route": "Rules/JSON"
+  },
+  {
+   "sheet": "見積計算",
+   "range": "A14:A15",
+   "kind": "hyperlinks",
+   "route": "RAG"
+  }
+ ],
+ "relations": [
+  {
+   "target": "見積計算!E4:E7",
+   "sources": [
+    "見積計算!B",
+    "料金表!C6:C16",
+    "品目リスト"
+   ],
+   "meaning": "unit"
+  },
+  {
+   "target": "見積計算!F4:F7",
+   "sources": [
+    "見積計算!B",
+    "見積計算!C",
+    "料金_<種類> (INDIRECT)"
+   ],
+   "meaning": "unit price by mode"
+  },
+  {
+   "target": "見積計算!G4:G7",
+   "sources": [
+    "見積計算!B",
+    "料金表!F5 (OFFSET)",
+    "品目リスト"
+   ],
+   "meaning": "minimum charge"
+  },
+  {
+   "target": "見積計算!H4:H7",
+   "sources": [
+    "D",
+    "F",
+    "G"
+   ],
+   "meaning": "MAX(qty x price, minimum)"
+  },
+  {
+   "target": "見積計算!H9:H11",
+   "sources": [
+    "H4:H7"
+   ],
+   "meaning": "subtotal → tax → total"
+  }
+ ]
+}

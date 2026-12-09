@@ -1,0 +1,36 @@
+{
+ "recalc": {
+  "matched": 223,
+  "mismatched": 0,
+  "accepted": 1,
+  "extra_unrecorded": 0,
+  "mismatches": [],
+  "accepted_list": [
+   {
+    "sheet": "積算",
+    "addr": "B35",
+    "got": "#NAME?",
+    "want": "#REF!",
+    "reason": "LibreOffice imports a literal #REF! token in an OOXML formula as #NAME?; Excel shows #REF!"
+   }
+  ],
+  "extra": []
+ },
+ "cached": {
+  "matched": 223,
+  "mismatched": 0,
+  "accepted": 1,
+  "extra_unrecorded": 0,
+  "mismatches": [],
+  "accepted_list": [
+   {
+    "sheet": "積算",
+    "addr": "B35",
+    "got": "#NAME?",
+    "want": "#REF!",
+    "reason": "LibreOffice imports a literal #REF! token in an OOXML formula as #NAME?; Excel shows #REF!"
+   }
+  ],
+  "extra": []
+ }
+}

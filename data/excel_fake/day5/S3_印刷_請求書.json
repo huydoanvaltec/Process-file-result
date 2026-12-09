@@ -1,0 +1,783 @@
+{
+ "file": "S3_印刷_請求書.xlsx",
+ "group": "Semi-structured",
+ "level": 2,
+ "level_rule": "Trung bình: nhiều sheet / sheet ẩn, header không ở dòng 1, kiểu dữ liệu dễ đọc sai (ngày 和暦, số 0 ở đầu, %, bool), dòng/cột ẩn, công thức đơn giản hoặc khác sheet",
+ "title": "印刷 請求書",
+ "description": "Hoá đơn 2 sheet: tên hàng và đơn giá trên hoá đơn tra từ sheet 商品マスタ bằng VLOOKUP theo mã hàng; tiểu kế, thuế 10%, tổng.",
+ "route": "JSON",
+ "features": [
+  "tra bảng ở sheet khác",
+  "thuế 10%"
+ ],
+ "tool_notes": [],
+ "plan_days": [
+  "D5"
+ ],
+ "title_vi": "Hoá đơn in ấn",
+ "sheet_vi": {
+  "請求書": "Hoá đơn",
+  "商品マスタ": "Danh mục hàng"
+ },
+ "calc": {
+  "mode": "auto",
+  "iterate": false
+ },
+ "named_ranges": [],
+ "names": [],
+ "external_links": [],
+ "shared_formulas": [],
+ "sheets": [
+  {
+   "name": "請求書",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "御請求書",
+     "display": "御請求書"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "ご請求金額",
+     "display": "ご請求金額"
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 176440,
+     "display": "176,440",
+     "number_format": "#,##0",
+     "formula": "=E15",
+     "refs": [
+      "請求書!E15"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "品番",
+     "display": "品番"
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "品名",
+     "display": "品名"
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "数量",
+     "display": "数量"
+    },
+    {
+     "addr": "D6",
+     "type": "text",
+     "value": "単価",
+     "display": "単価"
+    },
+    {
+     "addr": "E6",
+     "type": "text",
+     "value": "金額",
+     "display": "金額"
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "P-01",
+     "display": "P-01"
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "名刺（100枚）",
+     "display": "名刺（100枚）",
+     "formula": "=VLOOKUP(A7,商品マスタ!$A$2:$C$7,2,FALSE)",
+     "refs": [
+      "商品マスタ!A2:C7",
+      "請求書!A7"
+     ]
+    },
+    {
+     "addr": "C7",
+     "type": "number",
+     "value": 5,
+     "display": "5",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 1800,
+     "display": "1,800",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(A7,商品マスタ!$A$2:$C$7,3,FALSE)",
+     "refs": [
+      "商品マスタ!A2:C7",
+      "請求書!A7"
+     ]
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 9000,
+     "display": "9,000",
+     "number_format": "#,##0",
+     "formula": "=C7*D7",
+     "refs": [
+      "請求書!C7",
+      "請求書!D7"
+     ]
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "P-02",
+     "display": "P-02"
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "チラシA4（1,000枚）",
+     "display": "チラシA4（1,000枚）",
+     "formula": "=VLOOKUP(A8,商品マスタ!$A$2:$C$7,2,FALSE)",
+     "refs": [
+      "商品マスタ!A2:C7",
+      "請求書!A8"
+     ]
+    },
+    {
+     "addr": "C8",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": 9800,
+     "display": "9,800",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(A8,商品マスタ!$A$2:$C$7,3,FALSE)",
+     "refs": [
+      "商品マスタ!A2:C7",
+      "請求書!A8"
+     ]
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 29400,
+     "display": "29,400",
+     "number_format": "#,##0",
+     "formula": "=C8*D8",
+     "refs": [
+      "請求書!C8",
+      "請求書!D8"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "P-04",
+     "display": "P-04"
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "ポスターB2",
+     "display": "ポスターB2",
+     "formula": "=VLOOKUP(A9,商品マスタ!$A$2:$C$7,2,FALSE)",
+     "refs": [
+      "商品マスタ!A2:C7",
+      "請求書!A9"
+     ]
+    },
+    {
+     "addr": "C9",
+     "type": "number",
+     "value": 10,
+     "display": "10",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 2400,
+     "display": "2,400",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(A9,商品マスタ!$A$2:$C$7,3,FALSE)",
+     "refs": [
+      "商品マスタ!A2:C7",
+      "請求書!A9"
+     ]
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 24000,
+     "display": "24,000",
+     "number_format": "#,##0",
+     "formula": "=C9*D9",
+     "refs": [
+      "請求書!C9",
+      "請求書!D9"
+     ]
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "P-05",
+     "display": "P-05"
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "パンフレット（500部）",
+     "display": "パンフレット（500部）",
+     "formula": "=VLOOKUP(A10,商品マスタ!$A$2:$C$7,2,FALSE)",
+     "refs": [
+      "商品マスタ!A2:C7",
+      "請求書!A10"
+     ]
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 68000,
+     "display": "68,000",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(A10,商品マスタ!$A$2:$C$7,3,FALSE)",
+     "refs": [
+      "商品マスタ!A2:C7",
+      "請求書!A10"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 68000,
+     "display": "68,000",
+     "number_format": "#,##0",
+     "formula": "=C10*D10",
+     "refs": [
+      "請求書!C10",
+      "請求書!D10"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "P-06",
+     "display": "P-06"
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "デザイン料",
+     "display": "デザイン料",
+     "formula": "=VLOOKUP(A11,商品マスタ!$A$2:$C$7,2,FALSE)",
+     "refs": [
+      "商品マスタ!A2:C7",
+      "請求書!A11"
+     ]
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 30000,
+     "display": "30,000",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(A11,商品マスタ!$A$2:$C$7,3,FALSE)",
+     "refs": [
+      "商品マスタ!A2:C7",
+      "請求書!A11"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 30000,
+     "display": "30,000",
+     "number_format": "#,##0",
+     "formula": "=C11*D11",
+     "refs": [
+      "請求書!C11",
+      "請求書!D11"
+     ]
+    },
+    {
+     "addr": "D13",
+     "type": "text",
+     "value": "小計",
+     "display": "小計"
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 160400,
+     "display": "160,400",
+     "number_format": "#,##0",
+     "formula": "=SUM(E7:E11)",
+     "refs": [
+      "請求書!E7:E11"
+     ]
+    },
+    {
+     "addr": "D14",
+     "type": "text",
+     "value": "消費税",
+     "display": "消費税"
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 16040,
+     "display": "16,040",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E13*0.1,0)",
+     "refs": [
+      "請求書!E13"
+     ]
+    },
+    {
+     "addr": "D15",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "E15",
+     "type": "number",
+     "value": 176440,
+     "display": "176,440",
+     "number_format": "#,##0",
+     "formula": "=E13+E14",
+     "refs": [
+      "請求書!E13",
+      "請求書!E14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "商品マスタ",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "品番",
+     "display": "品番"
+    },
+    {
+     "addr": "B1",
+     "type": "text",
+     "value": "品名",
+     "display": "品名"
+    },
+    {
+     "addr": "C1",
+     "type": "text",
+     "value": "単価",
+     "display": "単価"
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "P-01",
+     "display": "P-01"
+    },
+    {
+     "addr": "B2",
+     "type": "text",
+     "value": "名刺（100枚）",
+     "display": "名刺（100枚）"
+    },
+    {
+     "addr": "C2",
+     "type": "number",
+     "value": 1800,
+     "display": "1,800",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "P-02",
+     "display": "P-02"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "チラシA4（1,000枚）",
+     "display": "チラシA4（1,000枚）"
+    },
+    {
+     "addr": "C3",
+     "type": "number",
+     "value": 9800,
+     "display": "9,800",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "P-03",
+     "display": "P-03"
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "封筒（500枚）",
+     "display": "封筒（500枚）"
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 7500,
+     "display": "7,500",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "P-04",
+     "display": "P-04"
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "ポスターB2",
+     "display": "ポスターB2"
+    },
+    {
+     "addr": "C5",
+     "type": "number",
+     "value": 2400,
+     "display": "2,400",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "P-05",
+     "display": "P-05"
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "パンフレット（500部）",
+     "display": "パンフレット（500部）"
+    },
+    {
+     "addr": "C6",
+     "type": "number",
+     "value": 68000,
+     "display": "68,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "P-06",
+     "display": "P-06"
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "デザイン料",
+     "display": "デザイン料"
+    },
+    {
+     "addr": "C7",
+     "type": "number",
+     "value": 30000,
+     "display": "30,000",
+     "number_format": "#,##0"
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "T1",
+   "sheet": "商品マスタ",
+   "range": "A1:C7",
+   "header_rows": 1,
+   "columns": [
+    "品番",
+    "品名",
+    "単価"
+   ],
+   "data_rows": 6,
+   "title": "商品マスタ",
+   "route": "DB",
+   "note": ""
+  },
+  {
+   "id": "T1",
+   "sheet": "請求書",
+   "range": "A6:E11",
+   "header_rows": 1,
+   "columns": [
+    "品番",
+    "品名",
+    "数量",
+    "単価",
+    "金額"
+   ],
+   "data_rows": 5,
+   "title": "請求明細",
+   "route": "JSON",
+   "note": ""
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "請求書",
+   "range": "D13:E15",
+   "kind": "totals",
+   "route": "JSON",
+   "note": "小計 / 消費税 / 合計 (cách bảng 1 dòng trống)"
+  },
+  {
+   "sheet": "請求書",
+   "range": "A4:B4",
+   "kind": "summary_box",
+   "route": "JSON",
+   "note": "B4 = 合計"
+  }
+ ],
+ "relations": [
+  {
+   "target": "請求書!B4",
+   "meaning": "Số tiền cần trả ghi ở đầu trang, chép từ ô tổng",
+   "formula": "=E15",
+   "sources": [
+    "請求書!E15"
+   ],
+   "dependency_depth": 6,
+   "kind": "reference_copy",
+   "same_as": "請求書!E15"
+  },
+  {
+   "target": "請求書!B7",
+   "meaning": "Tên hàng, tra từ danh mục hàng theo mã hàng",
+   "formula": "=VLOOKUP(A7,商品マスタ!$A$2:$C$7,2,FALSE)",
+   "sources": [
+    "商品マスタ!A2:C7",
+    "請求書!A7"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "請求書!D7",
+   "meaning": "Đơn giá, tra từ danh mục hàng theo mã hàng",
+   "formula": "=VLOOKUP(A7,商品マスタ!$A$2:$C$7,3,FALSE)",
+   "sources": [
+    "商品マスタ!A2:C7",
+    "請求書!A7"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "請求書!E7",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=C7*D7",
+   "sources": [
+    "請求書!C7",
+    "請求書!D7"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "請求書!B8",
+   "meaning": "Tên hàng, tra từ danh mục hàng theo mã hàng",
+   "formula": "=VLOOKUP(A8,商品マスタ!$A$2:$C$7,2,FALSE)",
+   "sources": [
+    "商品マスタ!A2:C7",
+    "請求書!A8"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "請求書!D8",
+   "meaning": "Đơn giá, tra từ danh mục hàng theo mã hàng",
+   "formula": "=VLOOKUP(A8,商品マスタ!$A$2:$C$7,3,FALSE)",
+   "sources": [
+    "商品マスタ!A2:C7",
+    "請求書!A8"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "請求書!E8",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=C8*D8",
+   "sources": [
+    "請求書!C8",
+    "請求書!D8"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "請求書!B9",
+   "meaning": "Tên hàng, tra từ danh mục hàng theo mã hàng",
+   "formula": "=VLOOKUP(A9,商品マスタ!$A$2:$C$7,2,FALSE)",
+   "sources": [
+    "商品マスタ!A2:C7",
+    "請求書!A9"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "請求書!D9",
+   "meaning": "Đơn giá, tra từ danh mục hàng theo mã hàng",
+   "formula": "=VLOOKUP(A9,商品マスタ!$A$2:$C$7,3,FALSE)",
+   "sources": [
+    "商品マスタ!A2:C7",
+    "請求書!A9"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "請求書!E9",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=C9*D9",
+   "sources": [
+    "請求書!C9",
+    "請求書!D9"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "請求書!B10",
+   "meaning": "Tên hàng, tra từ danh mục hàng theo mã hàng",
+   "formula": "=VLOOKUP(A10,商品マスタ!$A$2:$C$7,2,FALSE)",
+   "sources": [
+    "商品マスタ!A2:C7",
+    "請求書!A10"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "請求書!D10",
+   "meaning": "Đơn giá, tra từ danh mục hàng theo mã hàng",
+   "formula": "=VLOOKUP(A10,商品マスタ!$A$2:$C$7,3,FALSE)",
+   "sources": [
+    "商品マスタ!A2:C7",
+    "請求書!A10"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "請求書!E10",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=C10*D10",
+   "sources": [
+    "請求書!C10",
+    "請求書!D10"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "請求書!B11",
+   "meaning": "Tên hàng, tra từ danh mục hàng theo mã hàng",
+   "formula": "=VLOOKUP(A11,商品マスタ!$A$2:$C$7,2,FALSE)",
+   "sources": [
+    "商品マスタ!A2:C7",
+    "請求書!A11"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "請求書!D11",
+   "meaning": "Đơn giá, tra từ danh mục hàng theo mã hàng",
+   "formula": "=VLOOKUP(A11,商品マスタ!$A$2:$C$7,3,FALSE)",
+   "sources": [
+    "商品マスタ!A2:C7",
+    "請求書!A11"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "請求書!E11",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=C11*D11",
+   "sources": [
+    "請求書!C11",
+    "請求書!D11"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "請求書!E13",
+   "meaning": "Tiểu kế: cộng các dòng hàng",
+   "formula": "=SUM(E7:E11)",
+   "sources": [
+    "請求書!E7:E11"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "請求書!E14",
+   "meaning": "Thuế 10% của tiểu kế",
+   "formula": "=ROUNDDOWN(E13*0.1,0)",
+   "sources": [
+    "請求書!E13"
+   ],
+   "dependency_depth": 4
+  },
+  {
+   "target": "請求書!E15",
+   "meaning": "Tổng tiền hoá đơn có thuế",
+   "formula": "=E13+E14",
+   "sources": [
+    "請求書!E13",
+    "請求書!E14"
+   ],
+   "dependency_depth": 5
+  }
+ ],
+ "table_relations": []
+}

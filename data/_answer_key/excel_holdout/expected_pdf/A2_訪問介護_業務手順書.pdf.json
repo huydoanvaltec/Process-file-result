@@ -1,0 +1,1156 @@
+{
+ "file": "A2_訪問介護_業務手順書.xlsx",
+ "pdf": "A2_訪問介護_業務手順書.pdf",
+ "renderer": "LibreOffice 26.2 headless, recalculate-always profile, ja-JP locale",
+ "pages": 3,
+ "scan_pages": 3,
+ "printed_sheets": [
+  "表紙",
+  "手順一覧"
+ ],
+ "not_printed_sheets": [
+  {
+   "name": "改訂履歴",
+   "state": "hidden"
+  }
+ ],
+ "notes": [
+  "Every visible sheet is printed in order; sheets without a print area print their used range.",
+  "Text in merged cells may wrap over several lines; match ignoring whitespace.",
+  "Built-in date format 58 is rendered by LibreOffice with zero-padded month/day (Excel ja-JP does not pad).",
+  "Scan PDF is image-only (200 dpi, grey, ~1 degree skew, noise, JPEG q60)."
+ ],
+ "must_appear": [
+  {
+   "sheet": "表紙",
+   "addr": "A1",
+   "text": "訪問介護 業務手順書"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "A3",
+   "text": "事業所名"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "B3",
+   "text": "ひだまり訪問介護ステーション北杜"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "A4",
+   "text": "版数"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "B4",
+   "text": "第３版"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "A5",
+   "text": "作成日"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "B5",
+   "text": "令和7年4月1日"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "A6",
+   "text": "改訂日"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "B6",
+   "text": "令和7年10月1日"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "A7",
+   "text": "掲載手順数"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "B7",
+   "text": "18"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "A8",
+   "text": "うち2名対応"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "B8",
+   "text": "3"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "A9",
+   "text": "標準所要時間合計"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "B9",
+   "text": "5:50"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "A11",
+   "text": "※本書は事業所内での研修・業務用です。手順の変更はサービス提供責任者の承認を得てください。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A1",
+   "text": "訪問介護 手順一覧"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A2",
+   "text": "※廃止した手順は行を非表示にしています。所要時間は1回あたりの目安。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A4",
+   "text": "手順No"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B4",
+   "text": "区分"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C4",
+   "text": "作業名"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D4",
+   "text": "手順内容"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E4",
+   "text": "開始目安時刻"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F4",
+   "text": "所要時間"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G4",
+   "text": "担当資格"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H4",
+   "text": "2名対応"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I4",
+   "text": "改訂日"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "J4",
+   "text": "備考"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A5",
+   "text": "001"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B5",
+   "text": "共通"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C5",
+   "text": "訪問前準備"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D5",
+   "text": "利用者情報・前回記録を確認し、必要物品（手袋・エプロン・記録用端末）を準備する。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E5",
+   "text": "8:30"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F5",
+   "text": "0:10"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G5",
+   "text": "全職員"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H5",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I5",
+   "text": "2025/4/1"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A6",
+   "text": "002"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B6",
+   "text": "共通"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C6",
+   "text": "到着時の確認"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D6",
+   "text": "挨拶後、顔色・表情・室温を確認する。体温を測定し記録する。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E6",
+   "text": "9:00"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F6",
+   "text": "0:05"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G6",
+   "text": "全職員"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H6",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I6",
+   "text": "2025/4/1"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "J6",
+   "text": "体温３７．５℃以上はサ責へ連絡"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A7",
+   "text": "003"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B7",
+   "text": "身体介護"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C7",
+   "text": "排せつ介助"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D7",
+   "text": "トイレ誘導またはおむつ交換を行う。皮膚の発赤・ただれの有無を確認する。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E7",
+   "text": "9:05"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F7",
+   "text": "0:20"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G7",
+   "text": "初任者研修以上"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H7",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I7",
+   "text": "2025年4月1日"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A8",
+   "text": "004"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B8",
+   "text": "身体介護"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C8",
+   "text": "入浴介助（一般浴）"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D8",
+   "text": "湯温を確認（目安４０℃）し、浴室・脱衣室の温度差を少なくする。入浴前後に血圧を測る。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E8",
+   "text": "10:00"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F8",
+   "text": "0:45"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G8",
+   "text": "初任者研修以上"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H8",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I8",
+   "text": "R7.6.1"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "J8",
+   "text": "血圧が基準外の場合は清拭に変更"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A9",
+   "text": "005"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B9",
+   "text": "身体介護"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C9",
+   "text": "清拭"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D9",
+   "text": "蒸しタオルで顔・上肢・背部・下肢の順に拭き、すぐに乾いたタオルで水分を取る。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E9",
+   "text": "10:00"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F9",
+   "text": "0:30"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G9",
+   "text": "初任者研修以上"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H9",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I9",
+   "text": "2025/4/1"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A10",
+   "text": "006"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B10",
+   "text": "身体介護"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C10",
+   "text": "移乗介助"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D10",
+   "text": "ベッドから車いすへの移乗。ブレーキ・フットレストを確認してから実施する。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E10",
+   "text": "10:45"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F10",
+   "text": "0:10"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G10",
+   "text": "初任者研修以上"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H10",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I10",
+   "text": "2025/6/1"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "J10",
+   "text": "スライディングボード使用可"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A11",
+   "text": "007"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B11",
+   "text": "身体介護"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C11",
+   "text": "食事介助"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D11",
+   "text": "姿勢を整え、一口量を少なくする。むせ込みがあれば中止し記録する。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E11",
+   "text": "12:00"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F11",
+   "text": "0:30"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G11",
+   "text": "初任者研修以上"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H11",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I11",
+   "text": "2025/4/1"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A12",
+   "text": "008"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B12",
+   "text": "身体介護"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C12",
+   "text": "服薬確認"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D12",
+   "text": "お薬カレンダーで日付と時間帯を確認し、服薬を見守る。介護職は薬の仕分けをしない。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E12",
+   "text": "12:30"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F12",
+   "text": "0:05"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G12",
+   "text": "全職員"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H12",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I12",
+   "text": "２０２５／１０／１"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "J12",
+   "text": "看護師の指示がある場合のみ点眼補助可"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A14",
+   "text": "010"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B14",
+   "text": "身体介護"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C14",
+   "text": "口腔ケア"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D14",
+   "text": "うがいまたはスポンジブラシで口腔内を清拭する。入れ歯は外して洗浄する。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E14",
+   "text": "12:35"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F14",
+   "text": "0:10"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G14",
+   "text": "全職員"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H14",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I14",
+   "text": "2025/4/1"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A15",
+   "text": "011"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B15",
+   "text": "生活援助"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C15",
+   "text": "掃除"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D15",
+   "text": "居室・トイレ・台所の掃除。利用者の私物は動かす前に声をかける。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E15",
+   "text": "14:00"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F15",
+   "text": "0:30"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G15",
+   "text": "全職員"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H15",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I15",
+   "text": "2025/4/1"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "J15",
+   "text": "大掃除・窓拭きは対象外"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A16",
+   "text": "012"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B16",
+   "text": "生活援助"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C16",
+   "text": "洗濯"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D16",
+   "text": "洗濯機で洗い、干す・取り込む・たたむ。乾燥機の利用は利用者の希望による。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E16",
+   "text": "14:30"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F16",
+   "text": "0:20"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G16",
+   "text": "全職員"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H16",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I16",
+   "text": "2025/4/1"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A17",
+   "text": "013"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B17",
+   "text": "生活援助"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C17",
+   "text": "調理"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D17",
+   "text": "献立に沿って１食分を調理する。塩分制限のある利用者は計量スプーンを使用する。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E17",
+   "text": "16:00"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F17",
+   "text": "0:40"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G17",
+   "text": "全職員"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H17",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I17",
+   "text": "2025年10月1日"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "J17",
+   "text": "家族分の調理は対象外"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A18",
+   "text": "014"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B18",
+   "text": "生活援助"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C18",
+   "text": "買い物代行"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D18",
+   "text": "預かり金は封筒に金額を記入し、レシートと釣り銭を利用者と一緒に確認する。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E18",
+   "text": "15:00"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F18",
+   "text": "0:30"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G18",
+   "text": "全職員"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H18",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I18",
+   "text": "2025/4/1"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A20",
+   "text": "016"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B20",
+   "text": "共通"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C20",
+   "text": "記録"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D20",
+   "text": "サービス内容・バイタル・特記事項を端末に入力する。手書きの場合は黒ボールペンで記入する。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E20",
+   "text": "17:00"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F20",
+   "text": "0:10"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G20",
+   "text": "全職員"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H20",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I20",
+   "text": "2025/4/1"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A21",
+   "text": "017"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B21",
+   "text": "共通"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C21",
+   "text": "緊急時対応"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D21",
+   "text": "意識がない・呼吸がおかしい場合は１１９番通報し、サービス提供責任者へ連絡する。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E21",
+   "text": "9:00"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F21",
+   "text": "0:15"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G21",
+   "text": "全職員"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H21",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I21",
+   "text": "R7.10.1"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "J21",
+   "text": "AED設置場所を事前確認"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A22",
+   "text": "018"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B22",
+   "text": "共通"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C22",
+   "text": "事故・ヒヤリハット報告"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D22",
+   "text": "当日中に報告書を作成し提出する。家族への連絡はサービス提供責任者が行う。"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E22",
+   "text": "17:10"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F22",
+   "text": "0:15"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G22",
+   "text": "全職員"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H22",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I22",
+   "text": "2025/4/1"
+  }
+ ],
+ "absent": [
+  {
+   "sheet": "表紙",
+   "addr": "B7",
+   "text": "=COUNTA(手順一覧!C5:C40)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "B8",
+   "text": "=COUNTIF(手順一覧!H5:H40,TRUE)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "表紙",
+   "addr": "B9",
+   "text": "=SUM(手順一覧!F5:F40)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A13",
+   "text": "009",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B13",
+   "text": "身体介護",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C13",
+   "text": "口腔ケア（旧）",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D13",
+   "text": "旧手順。新手順No.010に統合。",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E13",
+   "text": "12:35",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F13",
+   "text": "0:10",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G13",
+   "text": "全職員",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H13",
+   "text": "FALSE",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I13",
+   "text": "2024/4/1",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "J13",
+   "text": "廃止",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "A19",
+   "text": "015",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "B19",
+   "text": "生活援助",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "C19",
+   "text": "布団干し（旧）",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "D19",
+   "text": "旧手順。転倒リスクのため実施しない。",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "E19",
+   "text": "15:30",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "F19",
+   "text": "0:15",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "G19",
+   "text": "全職員",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "H19",
+   "text": "FALSE",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "I19",
+   "text": "2024/4/1",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "手順一覧",
+   "addr": "J19",
+   "text": "廃止",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "A1",
+   "text": "版",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "B1",
+   "text": "改訂日時",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "C1",
+   "text": "改訂者",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "D1",
+   "text": "内容",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "A2",
+   "text": "1",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "B2",
+   "text": "2023/4/1 9:00",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "C2",
+   "text": "佐野",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "D2",
+   "text": "初版作成",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "A3",
+   "text": "2",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "B3",
+   "text": "2024/4/1 13:30",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "C3",
+   "text": "佐野",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "D3",
+   "text": "口腔ケア・布団干しの手順を見直し（旧手順は非表示化）",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "A4",
+   "text": "3",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "B4",
+   "text": "2025/10/1 10:15",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "C4",
+   "text": "大川",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "addr": "D4",
+   "text": "服薬確認・調理・緊急時対応の記述を改訂",
+   "reason": "sheet is hidden"
+  }
+ ]
+}

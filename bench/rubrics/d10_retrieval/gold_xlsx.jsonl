@@ -1,0 +1,29 @@
+{"id": "q01", "type": "header_info", "file": "C3_食品卸_請求書.xlsx", "sheet": "請求書", "answer": "INV-2510-0087", "note": "xlsx: 請求書 / INV-2510-0087"}
+{"id": "q02", "type": "list", "answers": [{"file": "D1_ペットホテル_料金表.xlsx", "sheet": "料金表", "answer": "シャンプー"}, {"file": "D1_ペットホテル_料金表.xlsx", "sheet": "料金表", "answer": "お迎え送迎"}, {"file": "D1_ペットホテル_料金表.xlsx", "sheet": "料金表", "answer": "投薬"}], "note": "xlsx: 料金表:シャンプー, 料金表:お迎え送迎, 料金表:投薬"}
+{"id": "q03", "type": "deep_row", "file": "B1_自動車部品_品番マスタ.xlsx", "sheet": "品番マスタ", "answer": "19800", "note": "xlsx: 品番マスタ / 19800"}
+{"id": "q04", "type": "header_info", "file": "C2_精密板金_注文書.xlsx", "sheet": "注文書", "answer": "PO-2025-0418", "note": "xlsx: 注文書 / PO-2025-0418"}
+{"id": "q05", "type": "exact", "file": "A2_訪問介護_業務手順書.xlsx", "sheet": "手順一覧", "answer": "AED設置場所を事前確認", "note": "xlsx: 手順一覧 / AED設置場所を事前確認"}
+{"id": "q06", "type": "list", "answers": [{"file": "D5_Bakery_Wholesale_Terms.xlsx", "sheet": "Price List", "answer": "Butter croissant"}, {"file": "D5_Bakery_Wholesale_Terms.xlsx", "sheet": "Price List", "answer": "Almond croissant"}, {"file": "D5_Bakery_Wholesale_Terms.xlsx", "sheet": "Price List", "answer": "Brioche bun"}], "note": "xlsx: Price List:Butter croissant, Price List:Almond croissant, Price List:Brioche bun"}
+{"id": "q07", "type": "note", "file": "A3_食品工場_衛生管理規程.xlsx", "sheet": "衛生管理規程", "answer": "製造日から2年間保存", "note": "xlsx: 衛生管理規程 / 製造日から2年間保存"}
+{"id": "q09", "type": "paraphrase", "file": "A4_賃貸マンション_入居のしおり.xlsx", "sheet": "入居のしおり", "answer": "000-555-6666", "note": "xlsx: 入居のしおり / 000-555-6666"}
+{"id": "q10", "type": "header_info", "file": "C5_イベント機材_レンタル見積.xlsx", "sheet": "No.007", "answer": "2025-07-26", "note": "xlsx: No.007 / 2025-07-26"}
+{"id": "q11", "type": "list", "answers": [{"file": "B5_楽器店_商品マスタ.xlsx", "sheet": "ギター", "answer": "エレキギター ST-300"}, {"file": "B5_楽器店_商品マスタ.xlsx", "sheet": "管楽器", "answer": "フルート FL-300"}, {"file": "B5_楽器店_商品マスタ.xlsx", "sheet": "管楽器", "answer": "クラリネット CL-150"}, {"file": "B5_楽器店_商品マスタ.xlsx", "sheet": "周辺機器", "answer": "リード アルトサックス 10枚"}], "note": "xlsx: ギター:エレキギター ST-300, 管楽器:フルート FL-300, 管楽器:クラリネット CL-150, 周辺機器:リード アルトサックス 10枚"}
+{"id": "q12", "type": "paraphrase", "file": "A1_歯科医院_受付FAQ.xlsx", "sheet": "FAQ", "answer": "医院裏に3台分", "note": "xlsx: FAQ / 医院裏に3台分"}
+{"id": "q13", "type": "paraphrase", "file": "D2_クリーニング店_料金と規定.xlsx", "sheet": "料金表", "answer": "4460", "note": "xlsx: 料金表 / 4460"}
+{"id": "q14", "type": "list", "answers": [{"file": "C5_イベント機材_レンタル見積.xlsx", "sheet": "No.009", "answer": "トランシーバー"}, {"file": "C5_イベント機材_レンタル見積.xlsx", "sheet": "No.009", "answer": "スクリーン 120インチ"}, {"file": "C5_イベント機材_レンタル見積.xlsx", "sheet": "No.009", "answer": "テント 2間×3間"}, {"file": "C5_イベント機材_レンタル見積.xlsx", "sheet": "No.009", "answer": "PAスピーカー（ペア）"}, {"file": "C5_イベント機材_レンタル見積.xlsx", "sheet": "No.009", "answer": "発電機 2.8kVA"}], "note": "xlsx: No.009:トランシーバー, No.009:スクリーン 120インチ, No.009:テント 2間×3間, No.009:PAスピーカー（ペア）, No.009:発電機 2.8kVA"}
+{"id": "q15", "type": "note", "file": "A4_賃貸マンション_入居のしおり.xlsx", "sheet": "入居のしおり", "answer": "48時間以内", "note": "xlsx: 入居のしおり / 48時間以内"}
+{"id": "q16", "type": "exact", "file": "C1_ビル清掃_請求明細.xlsx", "sheet": "請求明細", "answer": "25200", "note": "xlsx: 請求明細 / 25200"}
+{"id": "q17", "type": "header_info", "file": "C4_リフォーム_見積書.xlsx", "sheet": "見積_キッチン", "answer": "RF-25-1051", "note": "xlsx: 見積_キッチン / RF-25-1051"}
+{"id": "q18", "type": "exact", "file": "C3_食品卸_請求書.xlsx", "sheet": "請求書", "answer": "7480", "note": "xlsx: 請求書 / 7480"}
+{"id": "q19", "type": "deep_row", "file": "B2_酒類卸_取引先一覧.xls", "sheet": "取引先一覧", "answer": "朔楓酒場", "note": "xlsx: 取引先一覧 / 朔楓酒場"}
+{"id": "q20", "type": "paraphrase", "file": "A1_歯科医院_受付FAQ.xlsx", "sheet": "FAQ", "answer": "半径16km以内", "note": "xlsx: FAQ / 半径16km以内"}
+{"id": "q21", "type": "exact", "file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "9856", "note": "xlsx: 価格表 / 9856"}
+{"id": "q22", "type": "list", "answers": [{"file": "A2_訪問介護_業務手順書.xlsx", "sheet": "手順一覧", "answer": "入浴介助（一般浴）"}, {"file": "A2_訪問介護_業務手順書.xlsx", "sheet": "手順一覧", "answer": "移乗介助"}, {"file": "A2_訪問介護_業務手順書.xlsx", "sheet": "手順一覧", "answer": "緊急時対応"}], "note": "xlsx: 手順一覧:入浴介助（一般浴）, 手順一覧:移乗介助, 手順一覧:緊急時対応"}
+{"id": "q23", "type": "exact", "file": "D3_産廃処理_料金と見積計算.xlsx", "sheet": "料金表", "answer": "9800", "note": "xlsx: 料金表 / 9800"}
+{"id": "q24", "type": "note", "file": "D3_産廃処理_料金と見積計算.xlsx", "sheet": "注意事項", "answer": "土曜は追加料金", "note": "xlsx: 注意事項 / 土曜は追加料金"}
+{"id": "q25", "type": "header_info", "file": "A5_Inn_Housekeeping_SOP.xlsx", "sheet": "Cover", "answer": "2025-05-01", "note": "xlsx: Cover / 2025-05-01"}
+{"id": "q26", "type": "exact", "file": "A5_Inn_Housekeeping_SOP.xlsx", "sheet": "Checklist", "answer": "24C", "note": "xlsx: Checklist / 24C"}
+{"id": "q27", "type": "paraphrase", "file": "C1_ビル清掃_請求明細.xlsx", "sheet": "請求明細", "answer": "21000", "note": "xlsx: 請求明細 / 21000"}
+{"id": "q28", "type": "paraphrase", "file": "D2_クリーニング店_料金と規定.xlsx", "sheet": "規定", "answer": "90", "note": "xlsx: 規定 / 90"}
+{"id": "q29", "type": "paraphrase", "file": "D4_電気工事_積算書.xlsx", "sheet": "積算", "answer": "481200", "note": "xlsx: 積算 / 481200 (cùng sheet: I9 労務費計 và B26 積算集計)"}
+{"id": "q30", "type": "note", "file": "D5_Bakery_Wholesale_Terms.xlsx", "sheet": "Terms", "answer": "within 2 hours", "note": "xlsx: Terms / within 2 hours"}

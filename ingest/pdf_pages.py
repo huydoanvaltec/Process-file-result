@@ -36,12 +36,12 @@ from ingest.vlm_pdf import FORMAT, PdfError, check_reads
 
 DPI = 200  # page images for the screen (the image reads render their own)
 LINE_GAP = 0.9  # a gap between two lines above this share of the line height starts a new paragraph
-# OvisOCR3 as D7 and D8 measured it: the page at 300 dpi (as LocalAI renders it), the model's own document
-# prompt, temperature 0, up to 16384 tokens, no thinking. The server: bash bench/d8_ocr_holdout.sh serve
+# OvisOCR3 as D7 and D8 measured it: the page at 200 dpi (as LocalAI's ai.vision_toc renders it), the model's own
+# document prompt, temperature 0, up to 16384 tokens, no thinking. The server: bash bench/d8_ocr_holdout.sh serve
 OCR_URL = os.environ.get("OVIS_URL", "http://127.0.0.1:8032/v1")
 OCR_MODEL = os.environ.get("OVIS_MODEL", "m")  # the name the server gives the model (LocalAI's vLLM: /workspace/OvisOCR3)
 OCR_PROMPT = Path(os.environ.get("OVIS_PROMPT", Path.home() / "models/OvisOCR3/prompts/document_markdown.txt"))
-OCR_DPI = 300
+OCR_DPI = 200
 TEXT_SOURCE = "Lớp chữ (Camelot + pdfplumber)"
 IMAGE_SOURCE = "Ảnh (OvisOCR3)"
 BLANK_SOURCE = "Trang trống"

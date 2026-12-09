@@ -1,0 +1,27 @@
+{"id": "q01", "type": "header_info", "file": "C3_食品卸_請求書_scan.pdf", "sheet": "1", "answer": "INV-2510-0087", "note": "scan: 1 / INV-2510-0087"}
+{"id": "q02", "type": "list", "answers": [{"file": "D1_ペットホテル_料金表_scan.pdf", "sheet": "1", "answer": "シャンプー"}, {"file": "D1_ペットホテル_料金表_scan.pdf", "sheet": "1", "answer": "お迎え送迎"}, {"file": "D1_ペットホテル_料金表_scan.pdf", "sheet": "1", "answer": "投薬"}], "note": "scan: 1:シャンプー, 1:お迎え送迎, 1:投薬"}
+{"id": "q03", "type": "deep_row", "file": "B1_自動車部品_品番マスタ_scan.pdf", "sheet": "4", "answer": "19,800", "note": "scan: 4 / 19,800"}
+{"id": "q04", "type": "header_info", "file": "C2_精密板金_注文書_scan.pdf", "sheet": "1", "answer": "PO-2025-0418", "note": "scan: 1 / PO-2025-0418"}
+{"id": "q05", "type": "exact", "file": "A2_訪問介護_業務手順書_scan.pdf", "sheet": "3", "answer": "AED設置場所を事前確認", "note": "scan: 3 / AED設置場所を事前確認"}
+{"id": "q06", "type": "list", "answers": [{"file": "D5_Bakery_Wholesale_Terms_scan.pdf", "sheet": "1", "answer": "Butter croissant"}, {"file": "D5_Bakery_Wholesale_Terms_scan.pdf", "sheet": "1", "answer": "Almond croissant"}, {"file": "D5_Bakery_Wholesale_Terms_scan.pdf", "sheet": "1", "answer": "Brioche bun"}], "note": "scan: 1:Butter croissant, 1:Almond croissant, 1:Brioche bun"}
+{"id": "q07", "type": "note", "file": "A3_食品工場_衛生管理規程_scan.pdf", "sheet": "3", "answer": "製造日から2年間保存", "note": "scan: 3 / 製造日から2年間保存"}
+{"id": "q09", "type": "paraphrase", "file": "A4_賃貸マンション_入居のしおり_scan.pdf", "sheet": "1", "answer": "000-555-6666", "note": "scan: 1 / 000-555-6666"}
+{"id": "q11", "type": "list", "answers": [{"file": "B5_楽器店_商品マスタ_scan.pdf", "sheet": "2", "answer": "エレキギター ST-300"}, {"file": "B5_楽器店_商品マスタ_scan.pdf", "sheet": "4", "answer": "フルート FL-300"}, {"file": "B5_楽器店_商品マスタ_scan.pdf", "sheet": "4", "answer": "クラリネット CL-150"}, {"file": "B5_楽器店_商品マスタ_scan.pdf", "sheet": "6", "answer": "リード アルトサックス 10枚"}], "note": "scan: 2:エレキギター ST-300, 4:フルート FL-300, 4:クラリネット CL-150, 6:リード アルトサックス 10枚"}
+{"id": "q12", "type": "paraphrase", "file": "A1_歯科医院_受付FAQ_scan.pdf", "sheet": "2", "answer": "医院裏に3台分", "note": "scan: 2 / 医院裏に3台分"}
+{"id": "q13", "type": "paraphrase", "file": "D2_クリーニング店_料金と規定_scan.pdf", "sheet": "1", "answer": "4,460", "note": "scan: 1 / 4,460"}
+{"id": "q15", "type": "note", "file": "A4_賃貸マンション_入居のしおり_scan.pdf", "sheet": "1", "answer": "48時間以内", "note": "scan: 1 / 48時間以内"}
+{"id": "q16", "type": "exact", "file": "C1_ビル清掃_請求明細_scan.pdf", "sheet": "2", "answer": "25,200", "note": "scan: 2 / 25,200"}
+{"id": "q17", "type": "header_info", "file": "C4_リフォーム_見積書_scan.pdf", "sheet": "2", "answer": "RF-25-1051", "note": "scan: 2 / RF-25-1051"}
+{"id": "q18", "type": "exact", "file": "C3_食品卸_請求書_scan.pdf", "sheet": "1", "answer": "7,480", "note": "scan: 1 / 7,480"}
+{"id": "q19", "type": "deep_row", "file": "B2_酒類卸_取引先一覧_scan.pdf", "sheet": "2", "answer": "朔楓酒場", "note": "scan: 2 / 朔楓酒場"}
+{"id": "q20", "type": "paraphrase", "file": "A1_歯科医院_受付FAQ_scan.pdf", "sheet": "2", "answer": "半径16km以内", "note": "scan: 2 / 半径16km以内"}
+{"id": "q21", "type": "exact", "file": "B3_建材卸_価格表_scan.pdf", "sheet": "1", "answer": "9,856", "note": "scan: 1 / 9,856"}
+{"id": "q22", "type": "list", "answers": [{"file": "A2_訪問介護_業務手順書_scan.pdf", "sheet": "3", "answer": "入浴介助（一般浴）"}, {"file": "A2_訪問介護_業務手順書_scan.pdf", "sheet": "3", "answer": "移乗介助"}, {"file": "A2_訪問介護_業務手順書_scan.pdf", "sheet": "3", "answer": "緊急時対応"}], "note": "scan: 3:入浴介助（一般浴）, 3:移乗介助, 3:緊急時対応"}
+{"id": "q23", "type": "exact", "file": "D3_産廃処理_料金と見積計算_scan.pdf", "sheet": "1", "answer": "9,800", "note": "scan: 1 / 9,800"}
+{"id": "q24", "type": "note", "file": "D3_産廃処理_料金と見積計算_scan.pdf", "sheet": "5", "answer": "土曜は追加料金", "note": "scan: 5 / 土曜は追加料金"}
+{"id": "q25", "type": "header_info", "file": "A5_Inn_Housekeeping_SOP_scan.pdf", "sheet": "1", "answer": "2025-05-01", "note": "scan: 1 / 2025-05-01"}
+{"id": "q26", "type": "exact", "file": "A5_Inn_Housekeeping_SOP_scan.pdf", "sheet": "3", "answer": "24C", "note": "scan: 3 / 24C"}
+{"id": "q27", "type": "paraphrase", "file": "C1_ビル清掃_請求明細_scan.pdf", "sheet": "2", "answer": "21,000", "note": "scan: 2 / 21,000"}
+{"id": "q28", "type": "paraphrase", "file": "D2_クリーニング店_料金と規定_scan.pdf", "sheet": "4", "answer": "90", "note": "scan: 4 / 90"}
+{"id": "q29", "type": "paraphrase", "file": "D4_電気工事_積算書_scan.pdf", "sheet": "2", "answer": "481,200", "alt": [{"sheet": "1", "answer": "481,200"}], "note": "scan: 2 / 481,200 (alt p1 積算集計 労務費)"}
+{"id": "q30", "type": "note", "file": "D5_Bakery_Wholesale_Terms_scan.pdf", "sheet": "4", "answer": "within 2 hours", "note": "scan: 4 / within 2 hours"}

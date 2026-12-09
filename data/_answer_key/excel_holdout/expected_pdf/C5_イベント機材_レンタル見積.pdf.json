@@ -1,0 +1,5231 @@
+{
+ "file": "C5_イベント機材_レンタル見積.xlsx",
+ "pdf": "C5_イベント機材_レンタル見積.pdf",
+ "renderer": "LibreOffice 26.2 headless, recalculate-always profile, ja-JP locale",
+ "pages": 26,
+ "scan_pages": 12,
+ "printed_sheets": [
+  "集計",
+  "No.001",
+  "No.002",
+  "No.003",
+  "No.004",
+  "No.005",
+  "No.006",
+  "No.007",
+  "No.008",
+  "No.009",
+  "No.010",
+  "No.011",
+  "No.012"
+ ],
+ "not_printed_sheets": [],
+ "notes": [
+  "Every visible sheet is printed in order; sheets without a print area print their used range.",
+  "Text in merged cells may wrap over several lines; match ignoring whitespace.",
+  "Built-in date format 58 is rendered by LibreOffice with zero-padded month/day (Excel ja-JP does not pad).",
+  "Scan PDF is image-only (200 dpi, grey, ~1 degree skew, noise, JPEG q60); only the first 12 of 26 pages were scanned."
+ ],
+ "must_appear": [
+  {
+   "sheet": "集計",
+   "addr": "A1",
+   "text": "レンタル見積 集計（2025年度）"
+  },
+  {
+   "sheet": "集計",
+   "addr": "A3",
+   "text": "シート"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B3",
+   "text": "見積No"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C3",
+   "text": "お客様"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D3",
+   "text": "税抜合計"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E3",
+   "text": "総合計"
+  },
+  {
+   "sheet": "集計",
+   "addr": "A4",
+   "text": "No.001"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B4",
+   "text": "EV-25-001"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C4",
+   "text": "若葉台商店会 様"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D4",
+   "text": "53,000"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E4",
+   "text": "58,300"
+  },
+  {
+   "sheet": "集計",
+   "addr": "A5",
+   "text": "No.002"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B5",
+   "text": "EV-25-002"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C5",
+   "text": "白鷺市観光協会 様"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D5",
+   "text": "253,080"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E5",
+   "text": "278,388"
+  },
+  {
+   "sheet": "集計",
+   "addr": "A6",
+   "text": "No.003"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B6",
+   "text": "EV-25-003"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C6",
+   "text": "月見野まつり実行委員会 様"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D6",
+   "text": "82,080"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E6",
+   "text": "90,288"
+  },
+  {
+   "sheet": "集計",
+   "addr": "A7",
+   "text": "No.004"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B7",
+   "text": "EV-25-004"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C7",
+   "text": "株式会社 こもれび企画 様"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D7",
+   "text": "29,900"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E7",
+   "text": "32,890"
+  },
+  {
+   "sheet": "集計",
+   "addr": "A8",
+   "text": "No.005"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B8",
+   "text": "EV-25-005"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C8",
+   "text": "桜川高校PTA 様"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D8",
+   "text": "57,800"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E8",
+   "text": "63,580"
+  },
+  {
+   "sheet": "集計",
+   "addr": "A9",
+   "text": "No.006"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B9",
+   "text": "EV-25-006"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C9",
+   "text": "白鷺港マルシェ事務局 様"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D9",
+   "text": "18,650"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E9",
+   "text": "20,515"
+  },
+  {
+   "sheet": "集計",
+   "addr": "A10",
+   "text": "No.007"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B10",
+   "text": "EV-25-007"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C10",
+   "text": "若葉台スポーツクラブ 様"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D10",
+   "text": "60,800"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E10",
+   "text": "66,880"
+  },
+  {
+   "sheet": "集計",
+   "addr": "A11",
+   "text": "No.008"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B11",
+   "text": "EV-25-008"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C11",
+   "text": "合同会社 ほたる舎 様"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D11",
+   "text": "86,300"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E11",
+   "text": "94,930"
+  },
+  {
+   "sheet": "集計",
+   "addr": "A12",
+   "text": "No.009"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B12",
+   "text": "EV-25-009"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C12",
+   "text": "北町自治会 様"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D12",
+   "text": "128,000"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E12",
+   "text": "140,800"
+  },
+  {
+   "sheet": "集計",
+   "addr": "A13",
+   "text": "No.010"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B13",
+   "text": "EV-25-010"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C13",
+   "text": "そよかぜ保育園 様"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D13",
+   "text": "133,110"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E13",
+   "text": "146,421"
+  },
+  {
+   "sheet": "集計",
+   "addr": "A14",
+   "text": "No.011"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B14",
+   "text": "EV-25-011"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C14",
+   "text": "株式会社 ひなた広告 様"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D14",
+   "text": "199,800"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E14",
+   "text": "219,780"
+  },
+  {
+   "sheet": "集計",
+   "addr": "A15",
+   "text": "No.012"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B15",
+   "text": "EV-25-012"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C15",
+   "text": "桜川市文化振興財団 様"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D15",
+   "text": "51,100"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E15",
+   "text": "56,210"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C16",
+   "text": "合計（3-D参照）"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D16",
+   "text": "1,153,620"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E16",
+   "text": "1,268,982"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C17",
+   "text": "件数"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D17",
+   "text": "12"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "A1",
+   "text": "機材レンタル御見積書"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "A3",
+   "text": "見積No"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "B3",
+   "text": "EV-25-001"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E3",
+   "text": "見積日"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "F3",
+   "text": "2025/6/2"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "A4",
+   "text": "お客様"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "B4",
+   "text": "若葉台商店会 様"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "A5",
+   "text": "イベント名"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "B5",
+   "text": "秋の商店街フェア"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E5",
+   "text": "担当"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "F5",
+   "text": "小松"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "A6",
+   "text": "使用期間"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "B6",
+   "text": "2025/6/24"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "C6",
+   "text": "～"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "D6",
+   "text": "2025/6/24"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "A7",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "B7",
+   "text": "1"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "A9",
+   "text": "品目"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "B9",
+   "text": "数量"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "C9",
+   "text": "単価(日額)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "D9",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E9",
+   "text": "金額"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "F9",
+   "text": "備考"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "A10",
+   "text": "ワイヤレスマイク"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "B10",
+   "text": "2"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "C10",
+   "text": "3,500"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "D10",
+   "text": "1"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E10",
+   "text": "7,000"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "A11",
+   "text": "ミキサー 12ch"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "B11",
+   "text": "2"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "C11",
+   "text": "8,000"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "D11",
+   "text": "1"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E11",
+   "text": "16,000"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "A12",
+   "text": "プロジェクター 5000lm"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "B12",
+   "text": "1"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "C12",
+   "text": "15,000"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "D12",
+   "text": "1"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E12",
+   "text": "15,000"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "A13",
+   "text": "トランシーバー"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "B13",
+   "text": "6"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "C13",
+   "text": "1,500"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "D13",
+   "text": "1"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E13",
+   "text": "9,000"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "A14",
+   "text": "スクリーン 120インチ"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "B14",
+   "text": "1"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "C14",
+   "text": "6,000"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "D14",
+   "text": "1"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E14",
+   "text": "6,000"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "C19",
+   "text": "小計"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E19",
+   "text": "53,000"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "C20",
+   "text": "長期割引(3日以上10%)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E20",
+   "text": "0"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "C21",
+   "text": "税抜合計"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E21",
+   "text": "53,000"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "C22",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E22",
+   "text": "5,300"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "C23",
+   "text": "総合計"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E23",
+   "text": "58,300"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "A25",
+   "text": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "A1",
+   "text": "機材レンタル御見積書"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "A3",
+   "text": "見積No"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "B3",
+   "text": "EV-25-002"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E3",
+   "text": "見積日"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "F3",
+   "text": "2025/6/11"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "A4",
+   "text": "お客様"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "B4",
+   "text": "白鷺市観光協会 様"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "A5",
+   "text": "イベント名"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "B5",
+   "text": "港まつり"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E5",
+   "text": "担当"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "F5",
+   "text": "有田"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "A6",
+   "text": "使用期間"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "B6",
+   "text": "2025/7/13"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "C6",
+   "text": "～"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "D6",
+   "text": "2025/7/16"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "A7",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "B7",
+   "text": "4"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "A9",
+   "text": "品目"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "B9",
+   "text": "数量"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "C9",
+   "text": "単価(日額)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "D9",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E9",
+   "text": "金額"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "F9",
+   "text": "備考"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "A10",
+   "text": "トランシーバー"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "B10",
+   "text": "1"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "C10",
+   "text": "1,500"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "D10",
+   "text": "4"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E10",
+   "text": "6,000"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "A11",
+   "text": "折りたたみテーブル"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "B11",
+   "text": "2"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "C11",
+   "text": "900"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "D11",
+   "text": "4"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E11",
+   "text": "7,200"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "A12",
+   "text": "テント 2間×3間"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "B12",
+   "text": "2"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "C12",
+   "text": "14,000"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "D12",
+   "text": "4"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E12",
+   "text": "112,000"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "F12",
+   "text": "設営込み"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "A13",
+   "text": "PAスピーカー（ペア）"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "B13",
+   "text": "2"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "C13",
+   "text": "12,000"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "D13",
+   "text": "4"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E13",
+   "text": "96,000"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "A14",
+   "text": "プロジェクター 5000lm"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "B14",
+   "text": "1"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "C14",
+   "text": "15,000"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "D14",
+   "text": "4"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E14",
+   "text": "60,000"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "C19",
+   "text": "小計"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E19",
+   "text": "281,200"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "C20",
+   "text": "長期割引(3日以上10%)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E20",
+   "text": "▲28,120"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "C21",
+   "text": "税抜合計"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E21",
+   "text": "253,080"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "C22",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E22",
+   "text": "25,308"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "C23",
+   "text": "総合計"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E23",
+   "text": "278,388"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "A25",
+   "text": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "A1",
+   "text": "機材レンタル御見積書"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "A3",
+   "text": "見積No"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "B3",
+   "text": "EV-25-003"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E3",
+   "text": "見積日"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "F3",
+   "text": "2025/6/20"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "A4",
+   "text": "お客様"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "B4",
+   "text": "月見野まつり実行委員会 様"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "A5",
+   "text": "イベント名"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "B5",
+   "text": "夏まつり"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E5",
+   "text": "担当"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "F5",
+   "text": "小松"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "A6",
+   "text": "使用期間"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "B6",
+   "text": "2025/7/28"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "C6",
+   "text": "～"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "D6",
+   "text": "2025/7/30"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "A7",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "B7",
+   "text": "3"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "A9",
+   "text": "品目"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "B9",
+   "text": "数量"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "C9",
+   "text": "単価(日額)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "D9",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E9",
+   "text": "金額"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "F9",
+   "text": "備考"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "A10",
+   "text": "折りたたみテーブル"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "B10",
+   "text": "6"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "C10",
+   "text": "900"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "D10",
+   "text": "3"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E10",
+   "text": "16,200"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "A11",
+   "text": "LEDパーライト"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "B11",
+   "text": "10"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "C11",
+   "text": "1,800"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "D11",
+   "text": "3"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E11",
+   "text": "54,000"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "A12",
+   "text": "ワイヤレスマイク"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "B12",
+   "text": "2"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "C12",
+   "text": "3,500"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "D12",
+   "text": "3"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E12",
+   "text": "21,000"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "C19",
+   "text": "小計"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E19",
+   "text": "91,200"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "C20",
+   "text": "長期割引(3日以上10%)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E20",
+   "text": "▲9,120"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "C21",
+   "text": "税抜合計"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E21",
+   "text": "82,080"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "C22",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E22",
+   "text": "8,208"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "C23",
+   "text": "総合計"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E23",
+   "text": "90,288"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "A25",
+   "text": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "A1",
+   "text": "機材レンタル御見積書"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "A3",
+   "text": "見積No"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "B3",
+   "text": "EV-25-004"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E3",
+   "text": "見積日"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "F3",
+   "text": "2025/6/29"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "A4",
+   "text": "お客様"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "B4",
+   "text": "株式会社 こもれび企画 様"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "A5",
+   "text": "イベント名"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "B5",
+   "text": "新商品発表会"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E5",
+   "text": "担当"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "F5",
+   "text": "小松"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "A6",
+   "text": "使用期間"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "B6",
+   "text": "2025/8/1"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "C6",
+   "text": "～"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "D6",
+   "text": "2025/8/1"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "A7",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "B7",
+   "text": "1"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "A9",
+   "text": "品目"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "B9",
+   "text": "数量"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "C9",
+   "text": "単価(日額)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "D9",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E9",
+   "text": "金額"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "F9",
+   "text": "備考"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "A10",
+   "text": "折りたたみテーブル"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "B10",
+   "text": "1"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "C10",
+   "text": "900"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "D10",
+   "text": "1"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E10",
+   "text": "900"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "A11",
+   "text": "ミキサー 12ch"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "B11",
+   "text": "1"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "C11",
+   "text": "8,000"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "D11",
+   "text": "1"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E11",
+   "text": "8,000"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "A12",
+   "text": "プロジェクター 5000lm"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "B12",
+   "text": "1"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "C12",
+   "text": "15,000"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "D12",
+   "text": "1"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E12",
+   "text": "15,000"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "A13",
+   "text": "スクリーン 120インチ"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "B13",
+   "text": "1"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "C13",
+   "text": "6,000"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "D13",
+   "text": "1"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E13",
+   "text": "6,000"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "C19",
+   "text": "小計"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E19",
+   "text": "29,900"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "C20",
+   "text": "長期割引(3日以上10%)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E20",
+   "text": "0"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "C21",
+   "text": "税抜合計"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E21",
+   "text": "29,900"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "C22",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E22",
+   "text": "2,990"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "C23",
+   "text": "総合計"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E23",
+   "text": "32,890"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "A25",
+   "text": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "A1",
+   "text": "機材レンタル御見積書"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "A3",
+   "text": "見積No"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "B3",
+   "text": "EV-25-005"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E3",
+   "text": "見積日"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "F3",
+   "text": "2025/7/8"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "A4",
+   "text": "お客様"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "B4",
+   "text": "桜川高校PTA 様"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "A5",
+   "text": "イベント名"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "B5",
+   "text": "文化祭"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E5",
+   "text": "担当"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "F5",
+   "text": "千葉"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "A6",
+   "text": "使用期間"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "B6",
+   "text": "2025/8/7"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "C6",
+   "text": "～"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "D6",
+   "text": "2025/8/8"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "A7",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "B7",
+   "text": "2"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "A9",
+   "text": "品目"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "B9",
+   "text": "数量"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "C9",
+   "text": "単価(日額)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "D9",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E9",
+   "text": "金額"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "F9",
+   "text": "備考"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "A10",
+   "text": "LEDパーライト"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "B10",
+   "text": "2"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "C10",
+   "text": "1,800"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "D10",
+   "text": "2"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E10",
+   "text": "7,200"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "A11",
+   "text": "パイプ椅子"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "B11",
+   "text": "2"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "C11",
+   "text": "150"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "D11",
+   "text": "2"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E11",
+   "text": "600"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "A12",
+   "text": "ミキサー 12ch"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "B12",
+   "text": "2"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "C12",
+   "text": "8,000"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "D12",
+   "text": "2"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E12",
+   "text": "32,000"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "A13",
+   "text": "発電機 2.8kVA"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "B13",
+   "text": "1"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "C13",
+   "text": "9,000"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "D13",
+   "text": "2"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E13",
+   "text": "18,000"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "C19",
+   "text": "小計"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E19",
+   "text": "57,800"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "C20",
+   "text": "長期割引(3日以上10%)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E20",
+   "text": "0"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "C21",
+   "text": "税抜合計"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E21",
+   "text": "57,800"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "C22",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E22",
+   "text": "5,780"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "C23",
+   "text": "総合計"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E23",
+   "text": "63,580"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "A25",
+   "text": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "A1",
+   "text": "機材レンタル御見積書"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "A3",
+   "text": "見積No"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "B3",
+   "text": "EV-25-006"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E3",
+   "text": "見積日"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "F3",
+   "text": "2025/7/17"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "A4",
+   "text": "お客様"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "B4",
+   "text": "白鷺港マルシェ事務局 様"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "A5",
+   "text": "イベント名"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "B5",
+   "text": "マルシェ"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E5",
+   "text": "担当"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "F5",
+   "text": "有田"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "A6",
+   "text": "使用期間"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "B6",
+   "text": "2025/8/20"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "C6",
+   "text": "～"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "D6",
+   "text": "2025/8/20"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "A7",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "B7",
+   "text": "1"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "A9",
+   "text": "品目"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "B9",
+   "text": "数量"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "C9",
+   "text": "単価(日額)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "D9",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E9",
+   "text": "金額"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "F9",
+   "text": "備考"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "A10",
+   "text": "トランシーバー"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "B10",
+   "text": "4"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "C10",
+   "text": "1,500"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "D10",
+   "text": "1"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E10",
+   "text": "6,000"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "A11",
+   "text": "折りたたみテーブル"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "B11",
+   "text": "10"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "C11",
+   "text": "900"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "D11",
+   "text": "1"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E11",
+   "text": "9,000"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "A12",
+   "text": "パイプ椅子"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "B12",
+   "text": "1"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "C12",
+   "text": "150"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "D12",
+   "text": "1"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E12",
+   "text": "150"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "A13",
+   "text": "ワイヤレスマイク"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "B13",
+   "text": "1"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "C13",
+   "text": "3,500"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "D13",
+   "text": "1"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E13",
+   "text": "3,500"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "C19",
+   "text": "小計"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E19",
+   "text": "18,650"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "C20",
+   "text": "長期割引(3日以上10%)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E20",
+   "text": "0"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "C21",
+   "text": "税抜合計"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E21",
+   "text": "18,650"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "C22",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E22",
+   "text": "1,865"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "C23",
+   "text": "総合計"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E23",
+   "text": "20,515"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "A25",
+   "text": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "A1",
+   "text": "機材レンタル御見積書"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "A3",
+   "text": "見積No"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "B3",
+   "text": "EV-25-007"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E3",
+   "text": "見積日"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "F3",
+   "text": "2025/7/26"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "A4",
+   "text": "お客様"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "B4",
+   "text": "若葉台スポーツクラブ 様"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "A5",
+   "text": "イベント名"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "B5",
+   "text": "記念式典"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E5",
+   "text": "担当"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "F5",
+   "text": "有田"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "A6",
+   "text": "使用期間"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "B6",
+   "text": "2025/8/16"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "C6",
+   "text": "～"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "D6",
+   "text": "2025/8/17"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "A7",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "B7",
+   "text": "2"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "A9",
+   "text": "品目"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "B9",
+   "text": "数量"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "C9",
+   "text": "単価(日額)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "D9",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E9",
+   "text": "金額"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "F9",
+   "text": "備考"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "A10",
+   "text": "プロジェクター 5000lm"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "B10",
+   "text": "1"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "C10",
+   "text": "15,000"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "D10",
+   "text": "2"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E10",
+   "text": "30,000"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "A11",
+   "text": "ミキサー 12ch"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "B11",
+   "text": "1"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "C11",
+   "text": "8,000"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "D11",
+   "text": "2"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E11",
+   "text": "16,000"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "A12",
+   "text": "ワイヤレスマイク"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "B12",
+   "text": "1"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "C12",
+   "text": "3,500"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "D12",
+   "text": "2"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E12",
+   "text": "7,000"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "A13",
+   "text": "折りたたみテーブル"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "B13",
+   "text": "4"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "C13",
+   "text": "900"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "D13",
+   "text": "2"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E13",
+   "text": "7,200"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "A14",
+   "text": "パイプ椅子"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "B14",
+   "text": "2"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "C14",
+   "text": "150"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "D14",
+   "text": "2"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E14",
+   "text": "600"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "C19",
+   "text": "小計"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E19",
+   "text": "60,800"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "C20",
+   "text": "長期割引(3日以上10%)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E20",
+   "text": "0"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "C21",
+   "text": "税抜合計"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E21",
+   "text": "60,800"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "C22",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E22",
+   "text": "6,080"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "C23",
+   "text": "総合計"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E23",
+   "text": "66,880"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "A25",
+   "text": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "A1",
+   "text": "機材レンタル御見積書"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "A3",
+   "text": "見積No"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "B3",
+   "text": "EV-25-008"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E3",
+   "text": "見積日"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "F3",
+   "text": "2025/8/4"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "A4",
+   "text": "お客様"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "B4",
+   "text": "合同会社 ほたる舎 様"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "A5",
+   "text": "イベント名"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "B5",
+   "text": "ワークショップ"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E5",
+   "text": "担当"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "F5",
+   "text": "小松"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "A6",
+   "text": "使用期間"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "B6",
+   "text": "2025/9/10"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "C6",
+   "text": "～"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "D6",
+   "text": "2025/9/11"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "A7",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "B7",
+   "text": "2"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "A9",
+   "text": "品目"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "B9",
+   "text": "数量"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "C9",
+   "text": "単価(日額)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "D9",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E9",
+   "text": "金額"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "F9",
+   "text": "備考"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "A10",
+   "text": "LEDパーライト"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "B10",
+   "text": "6"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "C10",
+   "text": "1,800"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "D10",
+   "text": "2"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E10",
+   "text": "21,600"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "A11",
+   "text": "折りたたみテーブル"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "B11",
+   "text": "2"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "C11",
+   "text": "900"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "D11",
+   "text": "2"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E11",
+   "text": "3,600"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "A12",
+   "text": "テント 2間×3間"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "B12",
+   "text": "2"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "C12",
+   "text": "14,000"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "D12",
+   "text": "2"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E12",
+   "text": "56,000"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "F12",
+   "text": "設営込み"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "A13",
+   "text": "照明スタンド"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "B13",
+   "text": "2"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "C13",
+   "text": "1,200"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "D13",
+   "text": "2"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E13",
+   "text": "4,800"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "A14",
+   "text": "パイプ椅子"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "B14",
+   "text": "1"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "C14",
+   "text": "150"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "D14",
+   "text": "2"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E14",
+   "text": "300"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "C19",
+   "text": "小計"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E19",
+   "text": "86,300"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "C20",
+   "text": "長期割引(3日以上10%)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E20",
+   "text": "0"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "C21",
+   "text": "税抜合計"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E21",
+   "text": "86,300"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "C22",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E22",
+   "text": "8,630"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "C23",
+   "text": "総合計"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E23",
+   "text": "94,930"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "A25",
+   "text": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "A1",
+   "text": "機材レンタル御見積書"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "A3",
+   "text": "見積No"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "B3",
+   "text": "EV-25-009"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E3",
+   "text": "見積日"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "F3",
+   "text": "2025/8/13"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "A4",
+   "text": "お客様"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "B4",
+   "text": "北町自治会 様"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "A5",
+   "text": "イベント名"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "B5",
+   "text": "防災訓練"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E5",
+   "text": "担当"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "F5",
+   "text": "有田"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "A6",
+   "text": "使用期間"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "B6",
+   "text": "2025/9/9"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "C6",
+   "text": "～"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "D6",
+   "text": "2025/9/10"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "A7",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "B7",
+   "text": "2"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "A9",
+   "text": "品目"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "B9",
+   "text": "数量"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "C9",
+   "text": "単価(日額)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "D9",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E9",
+   "text": "金額"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "F9",
+   "text": "備考"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "A10",
+   "text": "トランシーバー"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "B10",
+   "text": "2"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "C10",
+   "text": "1,500"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "D10",
+   "text": "2"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E10",
+   "text": "6,000"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "A11",
+   "text": "スクリーン 120インチ"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "B11",
+   "text": "2"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "C11",
+   "text": "6,000"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "D11",
+   "text": "2"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E11",
+   "text": "24,000"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "A12",
+   "text": "テント 2間×3間"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "B12",
+   "text": "2"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "C12",
+   "text": "14,000"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "D12",
+   "text": "2"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E12",
+   "text": "56,000"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "F12",
+   "text": "設営込み"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "A13",
+   "text": "PAスピーカー（ペア）"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "B13",
+   "text": "1"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "C13",
+   "text": "12,000"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "D13",
+   "text": "2"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E13",
+   "text": "24,000"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "A14",
+   "text": "発電機 2.8kVA"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "B14",
+   "text": "1"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "C14",
+   "text": "9,000"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "D14",
+   "text": "2"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E14",
+   "text": "18,000"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "C19",
+   "text": "小計"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E19",
+   "text": "128,000"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "C20",
+   "text": "長期割引(3日以上10%)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E20",
+   "text": "0"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "C21",
+   "text": "税抜合計"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E21",
+   "text": "128,000"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "C22",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E22",
+   "text": "12,800"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "C23",
+   "text": "総合計"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E23",
+   "text": "140,800"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "A25",
+   "text": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "A1",
+   "text": "機材レンタル御見積書"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "A3",
+   "text": "見積No"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "B3",
+   "text": "EV-25-010"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E3",
+   "text": "見積日"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "F3",
+   "text": "2025/8/22"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "A4",
+   "text": "お客様"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "B4",
+   "text": "そよかぜ保育園 様"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "A5",
+   "text": "イベント名"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "B5",
+   "text": "運動会"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E5",
+   "text": "担当"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "F5",
+   "text": "千葉"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "A6",
+   "text": "使用期間"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "B6",
+   "text": "2025/9/21"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "C6",
+   "text": "～"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "D6",
+   "text": "2025/9/23"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "A7",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "B7",
+   "text": "3"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "A9",
+   "text": "品目"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "B9",
+   "text": "数量"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "C9",
+   "text": "単価(日額)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "D9",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E9",
+   "text": "金額"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "F9",
+   "text": "備考"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "A10",
+   "text": "テント 2間×3間"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "B10",
+   "text": "2"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "C10",
+   "text": "14,000"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "D10",
+   "text": "3"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E10",
+   "text": "84,000"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "F10",
+   "text": "設営込み"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "A11",
+   "text": "折りたたみテーブル"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "B11",
+   "text": "2"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "C11",
+   "text": "900"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "D11",
+   "text": "3"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E11",
+   "text": "5,400"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "A12",
+   "text": "プロジェクター 5000lm"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "B12",
+   "text": "1"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "C12",
+   "text": "15,000"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "D12",
+   "text": "3"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E12",
+   "text": "45,000"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "A13",
+   "text": "パイプ椅子"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "B13",
+   "text": "6"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "C13",
+   "text": "150"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "D13",
+   "text": "3"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E13",
+   "text": "2,700"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "A14",
+   "text": "LEDパーライト"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "B14",
+   "text": "2"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "C14",
+   "text": "1,800"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "D14",
+   "text": "3"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E14",
+   "text": "10,800"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "C19",
+   "text": "小計"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E19",
+   "text": "147,900"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "C20",
+   "text": "長期割引(3日以上10%)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E20",
+   "text": "▲14,790"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "C21",
+   "text": "税抜合計"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E21",
+   "text": "133,110"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "C22",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E22",
+   "text": "13,311"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "C23",
+   "text": "総合計"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E23",
+   "text": "146,421"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "A25",
+   "text": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "A1",
+   "text": "機材レンタル御見積書"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "A3",
+   "text": "見積No"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "B3",
+   "text": "EV-25-011"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E3",
+   "text": "見積日"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "F3",
+   "text": "2025/8/31"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "A4",
+   "text": "お客様"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "B4",
+   "text": "株式会社 ひなた広告 様"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "A5",
+   "text": "イベント名"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "B5",
+   "text": "展示会"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E5",
+   "text": "担当"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "F5",
+   "text": "千葉"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "A6",
+   "text": "使用期間"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "B6",
+   "text": "2025/10/1"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "C6",
+   "text": "～"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "D6",
+   "text": "2025/10/3"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "A7",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "B7",
+   "text": "3"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "A9",
+   "text": "品目"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "B9",
+   "text": "数量"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "C9",
+   "text": "単価(日額)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "D9",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E9",
+   "text": "金額"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "F9",
+   "text": "備考"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "A10",
+   "text": "PAスピーカー（ペア）"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "B10",
+   "text": "1"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "C10",
+   "text": "12,000"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "D10",
+   "text": "3"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E10",
+   "text": "36,000"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "A11",
+   "text": "トランシーバー"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "B11",
+   "text": "2"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "C11",
+   "text": "1,500"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "D11",
+   "text": "3"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E11",
+   "text": "9,000"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "A12",
+   "text": "テント 2間×3間"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "B12",
+   "text": "2"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "C12",
+   "text": "14,000"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "D12",
+   "text": "3"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E12",
+   "text": "84,000"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "F12",
+   "text": "設営込み"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "A13",
+   "text": "ワイヤレスマイク"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "B13",
+   "text": "2"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "C13",
+   "text": "3,500"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "D13",
+   "text": "3"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E13",
+   "text": "21,000"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "A14",
+   "text": "プロジェクター 5000lm"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "B14",
+   "text": "1"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "C14",
+   "text": "15,000"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "D14",
+   "text": "3"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E14",
+   "text": "45,000"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "A15",
+   "text": "発電機 2.8kVA"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "B15",
+   "text": "1"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "C15",
+   "text": "9,000"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "D15",
+   "text": "3"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E15",
+   "text": "27,000"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "C19",
+   "text": "小計"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E19",
+   "text": "222,000"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "C20",
+   "text": "長期割引(3日以上10%)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E20",
+   "text": "▲22,200"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "C21",
+   "text": "税抜合計"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E21",
+   "text": "199,800"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "C22",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E22",
+   "text": "19,980"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "C23",
+   "text": "総合計"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E23",
+   "text": "219,780"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "A25",
+   "text": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "A1",
+   "text": "機材レンタル御見積書"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "A3",
+   "text": "見積No"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "B3",
+   "text": "EV-25-012"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E3",
+   "text": "見積日"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "F3",
+   "text": "2025/9/9"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "A4",
+   "text": "お客様"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "B4",
+   "text": "桜川市文化振興財団 様"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "A5",
+   "text": "イベント名"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "B5",
+   "text": "市民コンサート"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E5",
+   "text": "担当"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "F5",
+   "text": "有田"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "A6",
+   "text": "使用期間"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "B6",
+   "text": "2025/10/12"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "C6",
+   "text": "～"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "D6",
+   "text": "2025/10/12"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "A7",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "B7",
+   "text": "1"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "A9",
+   "text": "品目"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "B9",
+   "text": "数量"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "C9",
+   "text": "単価(日額)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "D9",
+   "text": "日数"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E9",
+   "text": "金額"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "F9",
+   "text": "備考"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "A10",
+   "text": "テント 2間×3間"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "B10",
+   "text": "2"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "C10",
+   "text": "14,000"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "D10",
+   "text": "1"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E10",
+   "text": "28,000"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "F10",
+   "text": "設営込み"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "A11",
+   "text": "PAスピーカー（ペア）"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "B11",
+   "text": "1"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "C11",
+   "text": "12,000"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "D11",
+   "text": "1"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E11",
+   "text": "12,000"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "A12",
+   "text": "LEDパーライト"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "B12",
+   "text": "6"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "C12",
+   "text": "1,800"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "D12",
+   "text": "1"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E12",
+   "text": "10,800"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "A13",
+   "text": "パイプ椅子"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "B13",
+   "text": "2"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "C13",
+   "text": "150"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "D13",
+   "text": "1"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E13",
+   "text": "300"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "C19",
+   "text": "小計"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E19",
+   "text": "51,100"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "C20",
+   "text": "長期割引(3日以上10%)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E20",
+   "text": "0"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "C21",
+   "text": "税抜合計"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E21",
+   "text": "51,100"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "C22",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E22",
+   "text": "5,110"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "C23",
+   "text": "総合計"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E23",
+   "text": "56,210"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "A25",
+   "text": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。"
+  }
+ ],
+ "absent": [
+  {
+   "sheet": "集計",
+   "addr": "B4",
+   "text": "='No.001'!B3",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C4",
+   "text": "='No.001'!B4",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D4",
+   "text": "='No.001'!E21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E4",
+   "text": "='No.001'!E23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B5",
+   "text": "='No.002'!B3",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C5",
+   "text": "='No.002'!B4",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D5",
+   "text": "='No.002'!E21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E5",
+   "text": "='No.002'!E23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B6",
+   "text": "='No.003'!B3",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C6",
+   "text": "='No.003'!B4",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D6",
+   "text": "='No.003'!E21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E6",
+   "text": "='No.003'!E23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B7",
+   "text": "='No.004'!B3",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C7",
+   "text": "='No.004'!B4",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D7",
+   "text": "='No.004'!E21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E7",
+   "text": "='No.004'!E23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B8",
+   "text": "='No.005'!B3",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C8",
+   "text": "='No.005'!B4",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D8",
+   "text": "='No.005'!E21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E8",
+   "text": "='No.005'!E23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B9",
+   "text": "='No.006'!B3",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C9",
+   "text": "='No.006'!B4",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D9",
+   "text": "='No.006'!E21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E9",
+   "text": "='No.006'!E23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B10",
+   "text": "='No.007'!B3",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C10",
+   "text": "='No.007'!B4",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D10",
+   "text": "='No.007'!E21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E10",
+   "text": "='No.007'!E23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B11",
+   "text": "='No.008'!B3",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C11",
+   "text": "='No.008'!B4",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D11",
+   "text": "='No.008'!E21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E11",
+   "text": "='No.008'!E23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B12",
+   "text": "='No.009'!B3",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C12",
+   "text": "='No.009'!B4",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D12",
+   "text": "='No.009'!E21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E12",
+   "text": "='No.009'!E23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B13",
+   "text": "='No.010'!B3",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C13",
+   "text": "='No.010'!B4",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D13",
+   "text": "='No.010'!E21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E13",
+   "text": "='No.010'!E23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B14",
+   "text": "='No.011'!B3",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C14",
+   "text": "='No.011'!B4",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D14",
+   "text": "='No.011'!E21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E14",
+   "text": "='No.011'!E23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "B15",
+   "text": "='No.012'!B3",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "C15",
+   "text": "='No.012'!B4",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D15",
+   "text": "='No.012'!E21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E15",
+   "text": "='No.012'!E23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D16",
+   "text": "=SUM('No.001:No.012'!E21)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "E16",
+   "text": "=SUM('No.001:No.012'!E23)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "集計",
+   "addr": "D17",
+   "text": "=COUNTA(B4:B15)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "B7",
+   "text": "=D6-B6+1",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "D10",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E10",
+   "text": "=B10*C10*D10",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "D11",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E11",
+   "text": "=B11*C11*D11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "D12",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E12",
+   "text": "=B12*C12*D12",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "D13",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E13",
+   "text": "=B13*C13*D13",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "D14",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E14",
+   "text": "=B14*C14*D14",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E19",
+   "text": "=SUM(E10:E17)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E20",
+   "text": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E21",
+   "text": "=E19+E20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E22",
+   "text": "=ROUNDDOWN(E21*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.001",
+   "addr": "E23",
+   "text": "=E21+E22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "B7",
+   "text": "=D6-B6+1",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "D10",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E10",
+   "text": "=B10*C10*D10",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "D11",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E11",
+   "text": "=B11*C11*D11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "D12",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E12",
+   "text": "=B12*C12*D12",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "D13",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E13",
+   "text": "=B13*C13*D13",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "D14",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E14",
+   "text": "=B14*C14*D14",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E19",
+   "text": "=SUM(E10:E17)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E20",
+   "text": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E21",
+   "text": "=E19+E20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E22",
+   "text": "=ROUNDDOWN(E21*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.002",
+   "addr": "E23",
+   "text": "=E21+E22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "B7",
+   "text": "=D6-B6+1",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "D10",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E10",
+   "text": "=B10*C10*D10",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "D11",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E11",
+   "text": "=B11*C11*D11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "D12",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E12",
+   "text": "=B12*C12*D12",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E19",
+   "text": "=SUM(E10:E17)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E20",
+   "text": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E21",
+   "text": "=E19+E20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E22",
+   "text": "=ROUNDDOWN(E21*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.003",
+   "addr": "E23",
+   "text": "=E21+E22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "B7",
+   "text": "=D6-B6+1",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "D10",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E10",
+   "text": "=B10*C10*D10",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "D11",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E11",
+   "text": "=B11*C11*D11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "D12",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E12",
+   "text": "=B12*C12*D12",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "D13",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E13",
+   "text": "=B13*C13*D13",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E19",
+   "text": "=SUM(E10:E17)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E20",
+   "text": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E21",
+   "text": "=E19+E20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E22",
+   "text": "=ROUNDDOWN(E21*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.004",
+   "addr": "E23",
+   "text": "=E21+E22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "B7",
+   "text": "=D6-B6+1",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "D10",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E10",
+   "text": "=B10*C10*D10",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "D11",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E11",
+   "text": "=B11*C11*D11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "D12",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E12",
+   "text": "=B12*C12*D12",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "D13",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E13",
+   "text": "=B13*C13*D13",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E19",
+   "text": "=SUM(E10:E17)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E20",
+   "text": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E21",
+   "text": "=E19+E20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E22",
+   "text": "=ROUNDDOWN(E21*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.005",
+   "addr": "E23",
+   "text": "=E21+E22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "B7",
+   "text": "=D6-B6+1",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "D10",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E10",
+   "text": "=B10*C10*D10",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "D11",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E11",
+   "text": "=B11*C11*D11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "D12",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E12",
+   "text": "=B12*C12*D12",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "D13",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E13",
+   "text": "=B13*C13*D13",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E19",
+   "text": "=SUM(E10:E17)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E20",
+   "text": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E21",
+   "text": "=E19+E20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E22",
+   "text": "=ROUNDDOWN(E21*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.006",
+   "addr": "E23",
+   "text": "=E21+E22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "B7",
+   "text": "=D6-B6+1",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "D10",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E10",
+   "text": "=B10*C10*D10",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "D11",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E11",
+   "text": "=B11*C11*D11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "D12",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E12",
+   "text": "=B12*C12*D12",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "D13",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E13",
+   "text": "=B13*C13*D13",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "D14",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E14",
+   "text": "=B14*C14*D14",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E19",
+   "text": "=SUM(E10:E17)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E20",
+   "text": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E21",
+   "text": "=E19+E20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E22",
+   "text": "=ROUNDDOWN(E21*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.007",
+   "addr": "E23",
+   "text": "=E21+E22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "B7",
+   "text": "=D6-B6+1",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "D10",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E10",
+   "text": "=B10*C10*D10",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "D11",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E11",
+   "text": "=B11*C11*D11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "D12",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E12",
+   "text": "=B12*C12*D12",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "D13",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E13",
+   "text": "=B13*C13*D13",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "D14",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E14",
+   "text": "=B14*C14*D14",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E19",
+   "text": "=SUM(E10:E17)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E20",
+   "text": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E21",
+   "text": "=E19+E20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E22",
+   "text": "=ROUNDDOWN(E21*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.008",
+   "addr": "E23",
+   "text": "=E21+E22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "B7",
+   "text": "=D6-B6+1",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "D10",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E10",
+   "text": "=B10*C10*D10",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "D11",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E11",
+   "text": "=B11*C11*D11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "D12",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E12",
+   "text": "=B12*C12*D12",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "D13",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E13",
+   "text": "=B13*C13*D13",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "D14",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E14",
+   "text": "=B14*C14*D14",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E19",
+   "text": "=SUM(E10:E17)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E20",
+   "text": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E21",
+   "text": "=E19+E20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E22",
+   "text": "=ROUNDDOWN(E21*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.009",
+   "addr": "E23",
+   "text": "=E21+E22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "B7",
+   "text": "=D6-B6+1",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "D10",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E10",
+   "text": "=B10*C10*D10",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "D11",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E11",
+   "text": "=B11*C11*D11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "D12",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E12",
+   "text": "=B12*C12*D12",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "D13",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E13",
+   "text": "=B13*C13*D13",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "D14",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E14",
+   "text": "=B14*C14*D14",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E19",
+   "text": "=SUM(E10:E17)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E20",
+   "text": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E21",
+   "text": "=E19+E20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E22",
+   "text": "=ROUNDDOWN(E21*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.010",
+   "addr": "E23",
+   "text": "=E21+E22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "B7",
+   "text": "=D6-B6+1",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "D10",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E10",
+   "text": "=B10*C10*D10",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "D11",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E11",
+   "text": "=B11*C11*D11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "D12",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E12",
+   "text": "=B12*C12*D12",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "D13",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E13",
+   "text": "=B13*C13*D13",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "D14",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E14",
+   "text": "=B14*C14*D14",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "D15",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E15",
+   "text": "=B15*C15*D15",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E19",
+   "text": "=SUM(E10:E17)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E20",
+   "text": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E21",
+   "text": "=E19+E20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E22",
+   "text": "=ROUNDDOWN(E21*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.011",
+   "addr": "E23",
+   "text": "=E21+E22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "B7",
+   "text": "=D6-B6+1",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "D10",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E10",
+   "text": "=B10*C10*D10",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "D11",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E11",
+   "text": "=B11*C11*D11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "D12",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E12",
+   "text": "=B12*C12*D12",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "D13",
+   "text": "=$B$7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E13",
+   "text": "=B13*C13*D13",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E19",
+   "text": "=SUM(E10:E17)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E20",
+   "text": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E21",
+   "text": "=E19+E20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E22",
+   "text": "=ROUNDDOWN(E21*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "No.012",
+   "addr": "E23",
+   "text": "=E21+E22",
+   "reason": "formula text is not printed (only its result)"
+  }
+ ]
+}

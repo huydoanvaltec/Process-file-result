@@ -1,0 +1,434 @@
+{
+ "file": "S4_事務用品_御見積書.xlsx",
+ "group": "Semi-structured",
+ "level": 2,
+ "level_rule": "Trung bình: nhiều sheet / sheet ẩn, header không ở dòng 1, kiểu dữ liệu dễ đọc sai (ngày 和暦, số 0 ở đầu, %, bool), dòng/cột ẩn, công thức đơn giản hoặc khác sheet",
+ "title": "事務用品 御見積書",
+ "description": "Báo giá 1 sheet: đơn giá từng dòng lấy từ file bảng giá chung 「S4s_共通単価表.xlsx」 (có trong bộ) qua liên kết ngoài; tiểu kế, thuế 10%, tổng.",
+ "route": "JSON",
+ "features": [
+  "lấy số từ file khác (liên kết ngoài thật)",
+  "thuế 10%"
+ ],
+ "tool_notes": [],
+ "plan_days": [
+  "D5"
+ ],
+ "title_vi": "Báo giá văn phòng phẩm",
+ "sheet_vi": {
+  "見積書": "Báo giá"
+ },
+ "calc": {
+  "mode": "auto",
+  "iterate": false
+ },
+ "named_ranges": [],
+ "names": [],
+ "external_links": [
+  {
+   "index": 1,
+   "target": "S4s_共通単価表.xlsx",
+   "sheet": "単価",
+   "present_in_set": true,
+   "cached_values": {
+    "C2": 980,
+    "C3": 450,
+    "C4": 1200,
+    "C5": 3600
+   },
+   "source_values_now": {},
+   "note": "Cache trong externalLink1.xml = giá trị hiện tại của file nguồn."
+  }
+ ],
+ "shared_formulas": [],
+ "sheets": [
+  {
+   "name": "見積書",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "御見積書（事務用品）",
+     "display": "御見積書（事務用品）"
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "品名",
+     "display": "品名"
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "数量",
+     "display": "数量"
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "単価",
+     "display": "単価"
+    },
+    {
+     "addr": "D5",
+     "type": "text",
+     "value": "金額",
+     "display": "金額"
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "コピー用紙A4（500枚）",
+     "display": "コピー用紙A4（500枚）"
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 40,
+     "display": "40",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "C6",
+     "type": "number",
+     "value": 980,
+     "display": "980",
+     "number_format": "#,##0",
+     "formula": "='[1]単価'!$C$2",
+     "refs": [
+      "[1]単価!C2"
+     ]
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 39200,
+     "display": "39,200",
+     "number_format": "#,##0",
+     "formula": "=B6*C6",
+     "refs": [
+      "見積書!B6",
+      "見積書!C6"
+     ]
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "ボールペン（10本）",
+     "display": "ボールペン（10本）"
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 20,
+     "display": "20",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "C7",
+     "type": "number",
+     "value": 450,
+     "display": "450",
+     "number_format": "#,##0",
+     "formula": "='[1]単価'!$C$3",
+     "refs": [
+      "[1]単価!C3"
+     ]
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 9000,
+     "display": "9,000",
+     "number_format": "#,##0",
+     "formula": "=B7*C7",
+     "refs": [
+      "見積書!B7",
+      "見積書!C7"
+     ]
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "クリアファイル（50枚）",
+     "display": "クリアファイル（50枚）"
+    },
+    {
+     "addr": "B8",
+     "type": "number",
+     "value": 10,
+     "display": "10",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "C8",
+     "type": "number",
+     "value": 1200,
+     "display": "1,200",
+     "number_format": "#,##0",
+     "formula": "='[1]単価'!$C$4",
+     "refs": [
+      "[1]単価!C4"
+     ]
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": 12000,
+     "display": "12,000",
+     "number_format": "#,##0",
+     "formula": "=B8*C8",
+     "refs": [
+      "見積書!B8",
+      "見積書!C8"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "トナーカートリッジ",
+     "display": "トナーカートリッジ"
+    },
+    {
+     "addr": "B9",
+     "type": "number",
+     "value": 5,
+     "display": "5",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "C9",
+     "type": "number",
+     "value": 3600,
+     "display": "3,600",
+     "number_format": "#,##0",
+     "formula": "='[1]単価'!$C$5",
+     "refs": [
+      "[1]単価!C5"
+     ]
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 18000,
+     "display": "18,000",
+     "number_format": "#,##0",
+     "formula": "=B9*C9",
+     "refs": [
+      "見積書!B9",
+      "見積書!C9"
+     ]
+    },
+    {
+     "addr": "C11",
+     "type": "text",
+     "value": "小計",
+     "display": "小計"
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 78200,
+     "display": "78,200",
+     "number_format": "#,##0",
+     "formula": "=SUM(D6:D9)",
+     "refs": [
+      "見積書!D6:D9"
+     ]
+    },
+    {
+     "addr": "C12",
+     "type": "text",
+     "value": "消費税",
+     "display": "消費税"
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 7820,
+     "display": "7,820",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D11*0.1,0)",
+     "refs": [
+      "見積書!D11"
+     ]
+    },
+    {
+     "addr": "C13",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 86020,
+     "display": "86,020",
+     "number_format": "#,##0",
+     "formula": "=D11+D12",
+     "refs": [
+      "見積書!D11",
+      "見積書!D12"
+     ]
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "T1",
+   "sheet": "見積書",
+   "range": "A5:D9",
+   "header_rows": 1,
+   "columns": [
+    "品名",
+    "数量",
+    "単価",
+    "金額"
+   ],
+   "data_rows": 4,
+   "title": "見積明細",
+   "route": "JSON",
+   "note": ""
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "見積書",
+   "range": "C11:D13",
+   "kind": "totals",
+   "route": "JSON",
+   "note": "小計 / 消費税 / 合計"
+  }
+ ],
+ "relations": [
+  {
+   "target": "見積書!C6",
+   "meaning": "Đơn giá của コピー用紙A4（500枚）, lấy từ file bảng giá chung",
+   "formula": "='[1]単価'!$C$2",
+   "sources": [
+    "[1]単価!C2"
+   ],
+   "dependency_depth": 1,
+   "external": [
+    "S4s_共通単価表.xlsx"
+   ]
+  },
+  {
+   "target": "見積書!D6",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=B6*C6",
+   "sources": [
+    "見積書!B6",
+    "見積書!C6"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積書!C7",
+   "meaning": "Đơn giá của ボールペン（10本）, lấy từ file bảng giá chung",
+   "formula": "='[1]単価'!$C$3",
+   "sources": [
+    "[1]単価!C3"
+   ],
+   "dependency_depth": 1,
+   "external": [
+    "S4s_共通単価表.xlsx"
+   ]
+  },
+  {
+   "target": "見積書!D7",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=B7*C7",
+   "sources": [
+    "見積書!B7",
+    "見積書!C7"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積書!C8",
+   "meaning": "Đơn giá của クリアファイル（50枚）, lấy từ file bảng giá chung",
+   "formula": "='[1]単価'!$C$4",
+   "sources": [
+    "[1]単価!C4"
+   ],
+   "dependency_depth": 1,
+   "external": [
+    "S4s_共通単価表.xlsx"
+   ]
+  },
+  {
+   "target": "見積書!D8",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=B8*C8",
+   "sources": [
+    "見積書!B8",
+    "見積書!C8"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積書!C9",
+   "meaning": "Đơn giá của トナーカートリッジ, lấy từ file bảng giá chung",
+   "formula": "='[1]単価'!$C$5",
+   "sources": [
+    "[1]単価!C5"
+   ],
+   "dependency_depth": 1,
+   "external": [
+    "S4s_共通単価表.xlsx"
+   ]
+  },
+  {
+   "target": "見積書!D9",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=B9*C9",
+   "sources": [
+    "見積書!B9",
+    "見積書!C9"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積書!D11",
+   "meaning": "Tiểu kế: cộng các dòng hàng",
+   "formula": "=SUM(D6:D9)",
+   "sources": [
+    "見積書!D6:D9"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "見積書!D12",
+   "meaning": "Thuế 10% của tiểu kế",
+   "formula": "=ROUNDDOWN(D11*0.1,0)",
+   "sources": [
+    "見積書!D11"
+   ],
+   "dependency_depth": 4
+  },
+  {
+   "target": "見積書!D13",
+   "meaning": "Tổng tiền báo giá có thuế",
+   "formula": "=D11+D12",
+   "sources": [
+    "見積書!D11",
+    "見積書!D12"
+   ],
+   "dependency_depth": 5
+  }
+ ],
+ "table_relations": []
+}

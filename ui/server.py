@@ -50,6 +50,7 @@ PDF_PAGE = Path(__file__).with_name("pdf.html")
 XLSX_TOOLS = ROOT / "out" / "ui" / "xlsx_tools"
 XLSX_EVAL = ROOT / "out" / "d3_excel_readers" / "result.json"  # bench.eval_xlsx_readers: openpyxl / pandas / calamine scored
 DAYS_PAGE = Path(__file__).with_name("days.html")
+DB_PAGE = Path(__file__).with_name("db.html")  # /db: the D10 store in SQLite as it is kept (ui.db_view)
 D2_DOC_KS = ROOT / "out" / "d2_docling_ks" / "result.json"  # bench.eval_d2_docling_ks
 XLSX_VIEW = ROOT / "out" / "d3_view"  # bench.build_d3_view: each D3 workbook's cells and what the tools drew as tables
 DAYS_FILE = ROOT / "reports" / "days" / "days.json"  # the daily research log: edited on /days, kept in git
@@ -589,6 +590,39 @@ class Handler(BaseHTTPRequestHandler):
     def json(self, obj, code: int = 200) -> None:
         self.send(code, json.dumps(obj, ensure_ascii=False, default=str).encode("utf-8"), "application/json; charset=utf-8")
 
+    def db_api(self, path: str) -> None:
+        from ui import db_view
+        q = urllib.parse.parse_qs(urllib.parse.urlsplit(self.path).query)
+        arg = lambda k, d=None: int(q[k][0]) if k in q and q[k][0].lstrip("-").isdigit() else d
+        try:
+            if path == "/api/db/summary":
+                return self.json(db_view.summary())
+            if m := re.fullmatch(r"/api/db/file/(\d+)", path):
+                return self.json(db_view.file(int(m[1])))
+            if m := re.fullmatch(r"/api/db/tables/(\d+)", path):
+                return self.json(db_view.tables(int(m[1])))
+            if m := re.fullmatch(r"/api/db/sheet/(\d+)", path):
+                return self.json(db_view.sheet(int(m[1])))
+            if m := re.fullmatch(r"/api/db/block/(\d+)", path):
+                return self.json(db_view.block(None, int(m[1]), arg("offset", 0), 200))
+            if m := re.fullmatch(r"/api/db/table/(\w+)", path):
+                return self.json(db_view.table(m[1], arg("file"), arg("offset", 0), 50))
+            if path == "/api/db/search" and q.get("q"):
+                return self.json(db_view.search(q["q"][0], arg("k", 8)))
+            if m := re.fullmatch(r"/api/db/regions/(\d+)", path):
+                return self.json(db_view.regions(int(m[1])))
+            if m := re.fullmatch(r"/api/db/grid/(\d+)", path):
+                return self.json(db_view.grid(int(m[1]), q["sheet"][0]))
+            if m := re.fullmatch(r"/api/db/region/(block|text)/(\d+)", path):
+                return self.json((db_view.region_block if m[1] == "block" else db_view.region_text)(int(m[2])))
+            if m := re.fullmatch(r"/api/db/page/(\d+)/(\d+)\.png", path):
+                png = db_view.page_png(int(m[1]), int(m[2]))
+                if png:
+                    return self.send(200, png, "image/png")
+        except (ValueError, TypeError) as e:
+            return self.json({"error": str(e)}, 400)
+        return self.send(404, b"not found", "text/plain")
+
     def do_GET(self) -> None:
         path = self.path.split("?")[0]
         if path == "/":
@@ -635,6 +669,10 @@ class Handler(BaseHTTPRequestHandler):
             f = (D9_VIEW / urllib.parse.unquote(m[1])).resolve()
             if f.is_relative_to(D9_VIEW.resolve()) and f.is_file() and f.suffix in (".json", ".png"):
                 return self.send(200, f.read_bytes(), "image/png" if f.suffix == ".png" else "application/json; charset=utf-8")
+        if path == "/db":
+            return self.send(200, DB_PAGE.read_bytes(), "text/html; charset=utf-8")
+        if path.startswith("/api/db/"):
+            return self.db_api(path)
         if path == "/days":
             return self.send(200, DAYS_PAGE.read_bytes(), "text/html; charset=utf-8")
         if path == "/api/days":
@@ -682,6 +720,15 @@ class Handler(BaseHTTPRequestHandler):
         self.send(404, b"not found", "text/plain")
 
     def do_POST(self) -> None:
+        if self.path == "/api/db/decide":  # a person's decision on a flag or a rule candidate (store.db decide)
+            try:
+                from store.db import decide
+                from ui import db_view
+                body = json.loads(self.rfile.read(min(int(self.headers["Content-Length"]), 100_000)))
+                return self.json(decide(db_view.DB, body["target"], int(body["id"]), body["action"],
+                                        (body.get("note") or "").strip() or None))
+            except (SystemExit, Exception) as e:
+                return self.json({"error": str(e)}, 400)
         if self.path == "/api/days":
             try:
                 body = json.loads(self.rfile.read(min(int(self.headers["Content-Length"]), 2_000_000)))

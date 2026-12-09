@@ -1,0 +1,2531 @@
+{
+ "file": "B5_楽器店_商品マスタ.xlsx",
+ "generated_from": null,
+ "group": "B",
+ "level": 2,
+ "route": "DB",
+ "features": [
+  "many sheets with the same columns (one per category)",
+  "header not on row 1",
+  "hidden sheet",
+  "hidden rows",
+  "leading zeros (text codes)",
+  "13-digit JAN stored as text",
+  "percent",
+  "bool",
+  "dates mixed with text in one column",
+  "cross-sheet formulas"
+ ],
+ "difficulty_notes": "Same table split over 3 category sheets (header on row 3) that must be unioned with the sheet name as category. 入荷予定 mixes dates and text (未定). Discontinued rows are hidden. 旧価格 sheet is hidden. 販売価格 = ROUNDDOWN to 10 yen.",
+ "defined_names": {},
+ "excel_tables": [],
+ "sheets": [
+  {
+   "name": "一覧表紙",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "商品マスタ 一覧",
+     "display": "商品マスタ 一覧",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "カテゴリ",
+     "display": "カテゴリ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "登録件数",
+     "display": "登録件数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "廃番除く",
+     "display": "廃番除く",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "ギター",
+     "display": "ギター",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 8,
+     "display": "8",
+     "number_format": "0",
+     "formula": "=COUNTA(ギター!A4:A11)",
+     "refs": [
+      "ギター!A4:A11"
+     ]
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 7,
+     "display": "7",
+     "number_format": "0",
+     "formula": "=B4-COUNTIF(ギター!J4:J11,\"廃番\")",
+     "refs": [
+      "B4",
+      "ギター!J4:J11"
+     ]
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "管楽器",
+     "display": "管楽器",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "number",
+     "value": 6,
+     "display": "6",
+     "number_format": "0",
+     "formula": "=COUNTA(管楽器!A4:A9)",
+     "refs": [
+      "管楽器!A4:A9"
+     ]
+    },
+    {
+     "addr": "C5",
+     "type": "number",
+     "value": 6,
+     "display": "6",
+     "number_format": "0",
+     "formula": "=B5-COUNTIF(管楽器!J4:J9,\"廃番\")",
+     "refs": [
+      "B5",
+      "管楽器!J4:J9"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "周辺機器",
+     "display": "周辺機器",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 9,
+     "display": "9",
+     "number_format": "0",
+     "formula": "=COUNTA(周辺機器!A4:A12)",
+     "refs": [
+      "周辺機器!A4:A12"
+     ]
+    },
+    {
+     "addr": "C6",
+     "type": "number",
+     "value": 7,
+     "display": "7",
+     "number_format": "0",
+     "formula": "=B6-COUNTIF(周辺機器!J4:J12,\"廃番\")",
+     "refs": [
+      "B6",
+      "周辺機器!J4:J12"
+     ]
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "合計",
+     "display": "合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 23,
+     "display": "23",
+     "number_format": "0",
+     "formula": "=SUM(B4:B6)",
+     "refs": [
+      "B4:B6"
+     ]
+    },
+    {
+     "addr": "C7",
+     "type": "number",
+     "value": 20,
+     "display": "20",
+     "number_format": "0",
+     "formula": "=SUM(C4:C6)",
+     "refs": [
+      "C4:C6"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "※価格はすべて税込。販売価格は10円未満切捨て。",
+     "display": "※価格はすべて税込。販売価格は10円未満切捨て。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "ギター",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [
+    9
+   ],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "商品マスタ（ギター）",
+     "display": "商品マスタ（ギター）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F1",
+     "type": "text",
+     "value": "更新日",
+     "display": "更新日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G1",
+     "type": "date",
+     "value": "2025-11-01",
+     "display": "2025/11/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "商品コード",
+     "display": "商品コード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "JANコード",
+     "display": "JANコード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "メーカー",
+     "display": "メーカー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "商品名",
+     "display": "商品名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "定価",
+     "display": "定価",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "text",
+     "value": "値引率",
+     "display": "値引率",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G3",
+     "type": "text",
+     "value": "販売価格",
+     "display": "販売価格",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H3",
+     "type": "text",
+     "value": "在庫あり",
+     "display": "在庫あり",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I3",
+     "type": "text",
+     "value": "入荷予定",
+     "display": "入荷予定",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "J3",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "0100001",
+     "display": "0100001",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "4955809442116",
+     "display": "4955809442116",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "ヤマビコ",
+     "display": "ヤマビコ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D4",
+     "type": "text",
+     "value": "アコースティックギター AG-120",
+     "display": "アコースティックギター AG-120",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E4",
+     "type": "number",
+     "value": 39800,
+     "display": "39,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F4",
+     "type": "number",
+     "value": 0,
+     "display": "0%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G4",
+     "type": "number",
+     "value": 39800,
+     "display": "39,800",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E4*(1-F4),-1)",
+     "refs": [
+      "E4",
+      "F4"
+     ]
+    },
+    {
+     "addr": "H4",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "0100002",
+     "display": "0100002",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "4998521678609",
+     "display": "4998521678609",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "ヤマビコ",
+     "display": "ヤマビコ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D5",
+     "type": "text",
+     "value": "エレキギター ST-300",
+     "display": "エレキギター ST-300",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "number",
+     "value": 64800,
+     "display": "64,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "number",
+     "value": 0.05,
+     "display": "5%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G5",
+     "type": "number",
+     "value": 61560,
+     "display": "61,560",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E5*(1-F5),-1)",
+     "refs": [
+      "E5",
+      "F5"
+     ]
+    },
+    {
+     "addr": "H5",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I5",
+     "type": "text",
+     "value": "未定",
+     "display": "未定",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "0100003",
+     "display": "0100003",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "4969192402251",
+     "display": "4969192402251",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "カゼノネ",
+     "display": "カゼノネ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "text",
+     "value": "クラシックギター CG-50",
+     "display": "クラシックギター CG-50",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E6",
+     "type": "number",
+     "value": 29800,
+     "display": "29,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F6",
+     "type": "number",
+     "value": 0.2,
+     "display": "20%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G6",
+     "type": "number",
+     "value": 23840,
+     "display": "23,840",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E6*(1-F6),-1)",
+     "refs": [
+      "E6",
+      "F6"
+     ]
+    },
+    {
+     "addr": "H6",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "0100004",
+     "display": "0100004",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "4931003461962",
+     "display": "4931003461962",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C7",
+     "type": "text",
+     "value": "カゼノネ",
+     "display": "カゼノネ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D7",
+     "type": "text",
+     "value": "ウクレレ コンサート UK-23",
+     "display": "ウクレレ コンサート UK-23",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 15800,
+     "display": "15,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F7",
+     "type": "number",
+     "value": 0.15,
+     "display": "15%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G7",
+     "type": "number",
+     "value": 13430,
+     "display": "13,430",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E7*(1-F7),-1)",
+     "refs": [
+      "E7",
+      "F7"
+     ]
+    },
+    {
+     "addr": "H7",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "0100005",
+     "display": "0100005",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "4919611862678",
+     "display": "4919611862678",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "ホシゾラ",
+     "display": "ホシゾラ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D8",
+     "type": "text",
+     "value": "エレキベース PB-400",
+     "display": "エレキベース PB-400",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 72800,
+     "display": "72,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F8",
+     "type": "number",
+     "value": 0.2,
+     "display": "20%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G8",
+     "type": "number",
+     "value": 58240,
+     "display": "58,240",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E8*(1-F8),-1)",
+     "refs": [
+      "E8",
+      "F8"
+     ]
+    },
+    {
+     "addr": "H8",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I8",
+     "type": "date",
+     "value": "2025-11-24",
+     "display": "2025/11/24",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "0100006",
+     "display": "0100006",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "4945234423866",
+     "display": "4945234423866",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "ホシゾラ",
+     "display": "ホシゾラ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "ミニギター TR-10",
+     "display": "ミニギター TR-10",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 19800,
+     "display": "19,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "number",
+     "value": 0.05,
+     "display": "5%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G9",
+     "type": "number",
+     "value": 18810,
+     "display": "18,810",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E9*(1-F9),-1)",
+     "refs": [
+      "E9",
+      "F9"
+     ]
+    },
+    {
+     "addr": "H9",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "J9",
+     "type": "text",
+     "value": "廃番",
+     "display": "廃番",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "0100007",
+     "display": "0100007",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "4953541647509",
+     "display": "4953541647509",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "text",
+     "value": "ヤマビコ",
+     "display": "ヤマビコ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "text",
+     "value": "12弦ギター AG-212",
+     "display": "12弦ギター AG-212",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 88000,
+     "display": "88,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F10",
+     "type": "number",
+     "value": 0.05,
+     "display": "5%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G10",
+     "type": "number",
+     "value": 83600,
+     "display": "83,600",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E10*(1-F10),-1)",
+     "refs": [
+      "E10",
+      "F10"
+     ]
+    },
+    {
+     "addr": "H10",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I10",
+     "type": "date",
+     "value": "2025-11-10",
+     "display": "2025/11/10",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "0100008",
+     "display": "0100008",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "4981984718753",
+     "display": "4981984718753",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "text",
+     "value": "カゼノネ",
+     "display": "カゼノネ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "text",
+     "value": "エレアコ EA-70",
+     "display": "エレアコ EA-70",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 54800,
+     "display": "54,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F11",
+     "type": "number",
+     "value": 0.1,
+     "display": "10%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G11",
+     "type": "number",
+     "value": 49320,
+     "display": "49,320",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E11*(1-F11),-1)",
+     "refs": [
+      "E11",
+      "F11"
+     ]
+    },
+    {
+     "addr": "H11",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I11",
+     "type": "date",
+     "value": "2025-11-29",
+     "display": "2025/11/29",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "管楽器",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "商品マスタ（管楽器）",
+     "display": "商品マスタ（管楽器）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F1",
+     "type": "text",
+     "value": "更新日",
+     "display": "更新日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G1",
+     "type": "date",
+     "value": "2025-11-01",
+     "display": "2025/11/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "商品コード",
+     "display": "商品コード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "JANコード",
+     "display": "JANコード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "メーカー",
+     "display": "メーカー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "商品名",
+     "display": "商品名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "定価",
+     "display": "定価",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "text",
+     "value": "値引率",
+     "display": "値引率",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G3",
+     "type": "text",
+     "value": "販売価格",
+     "display": "販売価格",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H3",
+     "type": "text",
+     "value": "在庫あり",
+     "display": "在庫あり",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I3",
+     "type": "text",
+     "value": "入荷予定",
+     "display": "入荷予定",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "J3",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "0200001",
+     "display": "0200001",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "4993230541985",
+     "display": "4993230541985",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "シロガネ",
+     "display": "シロガネ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D4",
+     "type": "text",
+     "value": "アルトサックス AS-500",
+     "display": "アルトサックス AS-500",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E4",
+     "type": "number",
+     "value": 168000,
+     "display": "168,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F4",
+     "type": "number",
+     "value": 0.05,
+     "display": "5%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G4",
+     "type": "number",
+     "value": 159600,
+     "display": "159,600",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E4*(1-F4),-1)",
+     "refs": [
+      "E4",
+      "F4"
+     ]
+    },
+    {
+     "addr": "H4",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "0200002",
+     "display": "0200002",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "4927716705158",
+     "display": "4927716705158",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "シロガネ",
+     "display": "シロガネ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D5",
+     "type": "text",
+     "value": "トランペット TR-200",
+     "display": "トランペット TR-200",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "number",
+     "value": 98000,
+     "display": "98,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "number",
+     "value": 0.2,
+     "display": "20%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G5",
+     "type": "number",
+     "value": 78400,
+     "display": "78,400",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E5*(1-F5),-1)",
+     "refs": [
+      "E5",
+      "F5"
+     ]
+    },
+    {
+     "addr": "H5",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "0200003",
+     "display": "0200003",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "4969762971422",
+     "display": "4969762971422",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "アオイ",
+     "display": "アオイ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "text",
+     "value": "フルート FL-300",
+     "display": "フルート FL-300",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E6",
+     "type": "number",
+     "value": 118000,
+     "display": "118,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F6",
+     "type": "number",
+     "value": 0.15,
+     "display": "15%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G6",
+     "type": "number",
+     "value": 100300,
+     "display": "100,300",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E6*(1-F6),-1)",
+     "refs": [
+      "E6",
+      "F6"
+     ]
+    },
+    {
+     "addr": "H6",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I6",
+     "type": "text",
+     "value": "未定",
+     "display": "未定",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "0200004",
+     "display": "0200004",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "4957095776319",
+     "display": "4957095776319",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C7",
+     "type": "text",
+     "value": "アオイ",
+     "display": "アオイ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D7",
+     "type": "text",
+     "value": "クラリネット CL-150",
+     "display": "クラリネット CL-150",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 89800,
+     "display": "89,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F7",
+     "type": "number",
+     "value": 0.2,
+     "display": "20%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G7",
+     "type": "number",
+     "value": 71840,
+     "display": "71,840",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E7*(1-F7),-1)",
+     "refs": [
+      "E7",
+      "F7"
+     ]
+    },
+    {
+     "addr": "H7",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I7",
+     "type": "text",
+     "value": "未定",
+     "display": "未定",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "0200005",
+     "display": "0200005",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "4990725392169",
+     "display": "4990725392169",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "シロガネ",
+     "display": "シロガネ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D8",
+     "type": "text",
+     "value": "トロンボーン TB-260",
+     "display": "トロンボーン TB-260",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 112000,
+     "display": "112,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F8",
+     "type": "number",
+     "value": 0.15,
+     "display": "15%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G8",
+     "type": "number",
+     "value": 95200,
+     "display": "95,200",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E8*(1-F8),-1)",
+     "refs": [
+      "E8",
+      "F8"
+     ]
+    },
+    {
+     "addr": "H8",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "0200006",
+     "display": "0200006",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "4959715036476",
+     "display": "4959715036476",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "アオイ",
+     "display": "アオイ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "ピッコロ PC-100",
+     "display": "ピッコロ PC-100",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 76000,
+     "display": "76,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "number",
+     "value": 0.1,
+     "display": "10%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G9",
+     "type": "number",
+     "value": 68400,
+     "display": "68,400",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E9*(1-F9),-1)",
+     "refs": [
+      "E9",
+      "F9"
+     ]
+    },
+    {
+     "addr": "H9",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I9",
+     "type": "date",
+     "value": "2025-12-06",
+     "display": "2025/12/6",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "周辺機器",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [
+    6,
+    11
+   ],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "商品マスタ（周辺機器）",
+     "display": "商品マスタ（周辺機器）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F1",
+     "type": "text",
+     "value": "更新日",
+     "display": "更新日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G1",
+     "type": "date",
+     "value": "2025-11-01",
+     "display": "2025/11/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "商品コード",
+     "display": "商品コード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "JANコード",
+     "display": "JANコード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "メーカー",
+     "display": "メーカー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "商品名",
+     "display": "商品名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "定価",
+     "display": "定価",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "text",
+     "value": "値引率",
+     "display": "値引率",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G3",
+     "type": "text",
+     "value": "販売価格",
+     "display": "販売価格",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H3",
+     "type": "text",
+     "value": "在庫あり",
+     "display": "在庫あり",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I3",
+     "type": "text",
+     "value": "入荷予定",
+     "display": "入荷予定",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "J3",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "0300001",
+     "display": "0300001",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "4991933862406",
+     "display": "4991933862406",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "オトノハ",
+     "display": "オトノハ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D4",
+     "type": "text",
+     "value": "ギターアンプ 20W",
+     "display": "ギターアンプ 20W",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E4",
+     "type": "number",
+     "value": 18800,
+     "display": "18,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F4",
+     "type": "number",
+     "value": 0,
+     "display": "0%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G4",
+     "type": "number",
+     "value": 18800,
+     "display": "18,800",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E4*(1-F4),-1)",
+     "refs": [
+      "E4",
+      "F4"
+     ]
+    },
+    {
+     "addr": "H4",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "0300002",
+     "display": "0300002",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "4927425772670",
+     "display": "4927425772670",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "オトノハ",
+     "display": "オトノハ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D5",
+     "type": "text",
+     "value": "チューナー クリップ式",
+     "display": "チューナー クリップ式",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "number",
+     "value": 1980,
+     "display": "1,980",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "number",
+     "value": 0.1,
+     "display": "10%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G5",
+     "type": "number",
+     "value": 1780,
+     "display": "1,780",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E5*(1-F5),-1)",
+     "refs": [
+      "E5",
+      "F5"
+     ]
+    },
+    {
+     "addr": "H5",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "0300003",
+     "display": "0300003",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "4916430162941",
+     "display": "4916430162941",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "オトノハ",
+     "display": "オトノハ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "text",
+     "value": "シールド 3m",
+     "display": "シールド 3m",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E6",
+     "type": "number",
+     "value": 1480,
+     "display": "1,480",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F6",
+     "type": "number",
+     "value": 0.2,
+     "display": "20%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G6",
+     "type": "number",
+     "value": 1180,
+     "display": "1,180",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E6*(1-F6),-1)",
+     "refs": [
+      "E6",
+      "F6"
+     ]
+    },
+    {
+     "addr": "H6",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "J6",
+     "type": "text",
+     "value": "廃番",
+     "display": "廃番",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "0300004",
+     "display": "0300004",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "4943859375638",
+     "display": "4943859375638",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C7",
+     "type": "text",
+     "value": "ナミマ",
+     "display": "ナミマ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D7",
+     "type": "text",
+     "value": "譜面台 折りたたみ",
+     "display": "譜面台 折りたたみ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 2480,
+     "display": "2,480",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F7",
+     "type": "number",
+     "value": 0,
+     "display": "0%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G7",
+     "type": "number",
+     "value": 2480,
+     "display": "2,480",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E7*(1-F7),-1)",
+     "refs": [
+      "E7",
+      "F7"
+     ]
+    },
+    {
+     "addr": "H7",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "0300005",
+     "display": "0300005",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "4946017465967",
+     "display": "4946017465967",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "ナミマ",
+     "display": "ナミマ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D8",
+     "type": "text",
+     "value": "ギタースタンド",
+     "display": "ギタースタンド",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 2980,
+     "display": "2,980",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F8",
+     "type": "number",
+     "value": 0,
+     "display": "0%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G8",
+     "type": "number",
+     "value": 2980,
+     "display": "2,980",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E8*(1-F8),-1)",
+     "refs": [
+      "E8",
+      "F8"
+     ]
+    },
+    {
+     "addr": "H8",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I8",
+     "type": "date",
+     "value": "2025-11-13",
+     "display": "2025/11/13",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "0300006",
+     "display": "0300006",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "4929805787823",
+     "display": "4929805787823",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "ナミマ",
+     "display": "ナミマ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "メトロノーム 電子",
+     "display": "メトロノーム 電子",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 3480,
+     "display": "3,480",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "number",
+     "value": 0.15,
+     "display": "15%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G9",
+     "type": "number",
+     "value": 2950,
+     "display": "2,950",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E9*(1-F9),-1)",
+     "refs": [
+      "E9",
+      "F9"
+     ]
+    },
+    {
+     "addr": "H9",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "0300007",
+     "display": "0300007",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "4965159272455",
+     "display": "4965159272455",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "text",
+     "value": "オトノハ",
+     "display": "オトノハ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "text",
+     "value": "エフェクター ディストーション",
+     "display": "エフェクター ディストーション",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 9800,
+     "display": "9,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F10",
+     "type": "number",
+     "value": 0,
+     "display": "0%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G10",
+     "type": "number",
+     "value": 9800,
+     "display": "9,800",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E10*(1-F10),-1)",
+     "refs": [
+      "E10",
+      "F10"
+     ]
+    },
+    {
+     "addr": "H10",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I10",
+     "type": "date",
+     "value": "2025-12-06",
+     "display": "2025/12/6",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "0300008",
+     "display": "0300008",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "4905697353018",
+     "display": "4905697353018",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "text",
+     "value": "ナミマ",
+     "display": "ナミマ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "text",
+     "value": "弦 エレキ用 10-46",
+     "display": "弦 エレキ用 10-46",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 980,
+     "display": "980",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F11",
+     "type": "number",
+     "value": 0.05,
+     "display": "5%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G11",
+     "type": "number",
+     "value": 930,
+     "display": "930",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E11*(1-F11),-1)",
+     "refs": [
+      "E11",
+      "F11"
+     ]
+    },
+    {
+     "addr": "H11",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "J11",
+     "type": "text",
+     "value": "廃番",
+     "display": "廃番",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "0300009",
+     "display": "0300009",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "4994054082982",
+     "display": "4994054082982",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "text",
+     "value": "ナミマ",
+     "display": "ナミマ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "text",
+     "value": "リード アルトサックス 10枚",
+     "display": "リード アルトサックス 10枚",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 3280,
+     "display": "3,280",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F12",
+     "type": "number",
+     "value": 0.1,
+     "display": "10%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "G12",
+     "type": "number",
+     "value": 2950,
+     "display": "2,950",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E12*(1-F12),-1)",
+     "refs": [
+      "E12",
+      "F12"
+     ]
+    },
+    {
+     "addr": "H12",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I12",
+     "type": "text",
+     "value": "未定",
+     "display": "未定",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "旧価格",
+   "state": "hidden",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "商品コード",
+     "display": "商品コード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B1",
+     "type": "text",
+     "value": "旧定価",
+     "display": "旧定価",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C1",
+     "type": "text",
+     "value": "改定日",
+     "display": "改定日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "0100001",
+     "display": "0100001",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B2",
+     "type": "number",
+     "value": 36800,
+     "display": "36,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C2",
+     "type": "date",
+     "value": "2025-04-01",
+     "display": "2025/4/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "0200003",
+     "display": "0200003",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "number",
+     "value": 112000,
+     "display": "112,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "date",
+     "value": "2025-04-01",
+     "display": "2025/4/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "sheet": "ギター",
+   "range": "A3:J11",
+   "header_rows": [
+    3
+   ],
+   "columns": [
+    "商品コード",
+    "JANコード",
+    "メーカー",
+    "商品名",
+    "定価",
+    "値引率",
+    "販売価格",
+    "在庫あり",
+    "入荷予定",
+    "備考"
+   ],
+   "data_rows": 8,
+   "title": "商品マスタ（ギター）",
+   "route": "DB",
+   "keys": [
+    "商品コード"
+   ],
+   "note": "union with other category sheets; hidden rows = discontinued"
+  },
+  {
+   "sheet": "管楽器",
+   "range": "A3:J9",
+   "header_rows": [
+    3
+   ],
+   "columns": [
+    "商品コード",
+    "JANコード",
+    "メーカー",
+    "商品名",
+    "定価",
+    "値引率",
+    "販売価格",
+    "在庫あり",
+    "入荷予定",
+    "備考"
+   ],
+   "data_rows": 6,
+   "title": "商品マスタ（管楽器）",
+   "route": "DB",
+   "keys": [
+    "商品コード"
+   ],
+   "note": "union with other category sheets; hidden rows = discontinued"
+  },
+  {
+   "sheet": "周辺機器",
+   "range": "A3:J12",
+   "header_rows": [
+    3
+   ],
+   "columns": [
+    "商品コード",
+    "JANコード",
+    "メーカー",
+    "商品名",
+    "定価",
+    "値引率",
+    "販売価格",
+    "在庫あり",
+    "入荷予定",
+    "備考"
+   ],
+   "data_rows": 9,
+   "title": "商品マスタ（周辺機器）",
+   "route": "DB",
+   "keys": [
+    "商品コード"
+   ],
+   "note": "union with other category sheets; hidden rows = discontinued"
+  },
+  {
+   "sheet": "一覧表紙",
+   "range": "A3:C7",
+   "header_rows": [
+    3
+   ],
+   "columns": [
+    "カテゴリ",
+    "登録件数",
+    "廃番除く"
+   ],
+   "data_rows": 3,
+   "total_row": 7,
+   "title": "商品マスタ 一覧",
+   "route": "DB (derived)"
+  },
+  {
+   "sheet": "旧価格",
+   "range": "A1:C3",
+   "header_rows": [
+    1
+   ],
+   "columns": [
+    "商品コード",
+    "旧定価",
+    "改定日"
+   ],
+   "data_rows": 2,
+   "title": null,
+   "route": "ignore (hidden, historical)"
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "ギター",
+   "range": "A1:G1",
+   "kind": "title + update date",
+   "route": "JSON metadata"
+  },
+  {
+   "sheet": "管楽器",
+   "range": "A1:G1",
+   "kind": "title + update date",
+   "route": "JSON metadata"
+  },
+  {
+   "sheet": "周辺機器",
+   "range": "A1:G1",
+   "kind": "title + update date",
+   "route": "JSON metadata"
+  },
+  {
+   "sheet": "一覧表紙",
+   "range": "A9",
+   "kind": "note (prices incl. tax, rounding)",
+   "route": "Rules"
+  }
+ ],
+ "relations": [
+  {
+   "target": "ギター!G (each row)",
+   "sources": [
+    "ギター!E",
+    "ギター!F"
+   ],
+   "meaning": "sale price = list x (1-discount), floor to 10"
+  },
+  {
+   "target": "管楽器!G (each row)",
+   "sources": [
+    "管楽器!E",
+    "管楽器!F"
+   ],
+   "meaning": "sale price = list x (1-discount), floor to 10"
+  },
+  {
+   "target": "周辺機器!G (each row)",
+   "sources": [
+    "周辺機器!E",
+    "周辺機器!F"
+   ],
+   "meaning": "sale price = list x (1-discount), floor to 10"
+  },
+  {
+   "target": "一覧表紙!B4:C6",
+   "sources": [
+    "ギター!A/J",
+    "管楽器!A/J",
+    "周辺機器!A/J"
+   ],
+   "meaning": "row counts per category sheet"
+  }
+ ]
+}

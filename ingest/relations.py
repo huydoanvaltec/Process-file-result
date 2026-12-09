@@ -38,7 +38,7 @@ ks-xlsx-parser, as in D4. The graph is then put on the D4 cells (`annotate`):
     totals           every total of the tree, and every formula cell with a number that no formula reads (an end
                      result such as a margin rate), with the flagged cells upstream of it (none: nothing found to doubt)
 
-Usage: .venv/bin/python -m ingest.relations book.xlsx [out.json] [--resolve] [--blocks] [--all]
+Usage: .venv/bin/python -m ingest.relations book.xlsx [out.json] [--resolve] [--blocks] [--all] [--with other.xlsx ...]
 """
 
 from __future__ import annotations
@@ -382,7 +382,7 @@ def analyse(path: str | Path, resolve: bool = False, blocks: bool | list = False
 # A stale or error value makes the cells computed from it stale or an error too: in such a cell the flag can come from
 # the cell before. The other flags belong to the cell itself.
 SPREADS = ("stale", "error")
-OWN = ("override", "masked_error", "external", "recalc_failed")
+OWN = ("override", "masked_error", "external", "external_changed", "recalc_failed")
 
 
 def feeds_of(rel: dict):
@@ -443,13 +443,14 @@ def annotate(layers: dict, rel: dict) -> dict:
     return layers
 
 
-def workbook_all(path: str | Path) -> dict:
-    """D3 blocks, D4 layers and flags, D5 graph of one workbook; ks-xlsx-parser runs once for all three."""
+def workbook_all(path: str | Path, companions: list | None = None) -> dict:
+    """D3 blocks, D4 layers and flags, D5 graph of one workbook; ks-xlsx-parser runs once for all three. `companions`:
+    the other files handed in together, against which links to other workbooks are checked."""
     from ingest.formula_layers import _place, analyse as layers_of
     t0 = time.time()
     path = Path(path)
     blocks = ks_blocks(path)
-    layers = layers_of(path)
+    layers = layers_of(path, companions=companions)
     _place(layers, blocks)
     relations = analyse(path, resolve=True, blocks=blocks)
     annotate(layers, relations)
@@ -458,8 +459,10 @@ def workbook_all(path: str | Path) -> dict:
 
 
 def main(args: list[str]) -> None:
+    companions = args[args.index("--with") + 1:] if "--with" in args else None
+    args = args[:args.index("--with")] if "--with" in args else args
     files = [a for a in args if not a.startswith("--")]
-    out = workbook_all(files[0]) if "--all" in args else \
+    out = workbook_all(files[0], companions) if "--all" in args else \
         analyse(files[0], resolve="--resolve" in args, blocks="--blocks" in args)
     text = json.dumps(out, ensure_ascii=False, indent=1, default=_json)
     if len(files) > 1:

@@ -1,0 +1,850 @@
+{
+ "file": "A3_食品工場_衛生管理規程.xlsx",
+ "pdf": "A3_食品工場_衛生管理規程.pdf",
+ "renderer": "LibreOffice 26.2 headless, recalculate-always profile, ja-JP locale",
+ "pages": 8,
+ "scan_pages": 8,
+ "printed_sheets": [
+  "衛生管理規程",
+  "用語集"
+ ],
+ "not_printed_sheets": [],
+ "notes": [
+  "Every visible sheet is printed in order; sheets without a print area print their used range.",
+  "Text in merged cells may wrap over several lines; match ignoring whitespace.",
+  "Built-in date format 58 is rendered by LibreOffice with zero-padded month/day (Excel ja-JP does not pad).",
+  "Scan PDF is image-only (200 dpi, grey, ~1 degree skew, noise, JPEG q60)."
+ ],
+ "must_appear": [
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A1",
+   "text": "しらかば食品工業株式会社 第二工場 衛生管理規程"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A2",
+   "text": "制定 2023年4月1日 ／ 最終改訂 2025年9月1日 ／ 管理責任者：品質保証課長"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A3",
+   "text": "表1 規程条文"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A4",
+   "text": "章"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B4",
+   "text": "条"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C4",
+   "text": "見出し"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D4",
+   "text": "条文"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E4",
+   "text": "適用区域"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E5",
+   "text": "製造区域"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F5",
+   "text": "包装区域"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A6",
+   "text": "第1章 総則"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B6",
+   "text": "第1条"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C6",
+   "text": "目的"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D6",
+   "text": "この規程は、第二工場で製造する食品の安全を確保するため、従業員が守るべき衛生管理の基準を定める。"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E6",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F6",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B7",
+   "text": "第2条"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C7",
+   "text": "適用範囲"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D7",
+   "text": "この規程は、第二工場に立ち入るすべての者（従業員、派遣社員、委託業者、来訪者）に適用する。"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E7",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F7",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A8",
+   "text": "第2章 個人衛生"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B8",
+   "text": "第3条"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C8",
+   "text": "健康状態の申告"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D8",
+   "text": "従業員は始業前に健康チェック表へ記入する。下痢・嘔吐・発熱・手指の化膿創がある者は製造区域に入らない。"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E8",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F8",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B9",
+   "text": "第4条"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C9",
+   "text": "手洗い"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D9",
+   "text": "入室時、トイレ使用後、生肉・卵を扱った後は、所定の手順で30秒以上手洗いし、アルコールで消毒する。"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E9",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F9",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B10",
+   "text": "第5条"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C10",
+   "text": "服装"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D10",
+   "text": "所定の作業着・帽子・マスクを着用する。毛髪が帽子から出ないようにし、入室前に粘着ローラーをかける。"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E10",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F10",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B11",
+   "text": "第6条"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C11",
+   "text": "持込禁止物"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D11",
+   "text": "時計・指輪・ピアス等の装飾品、私物の携帯電話、ガラス製品は製造区域に持ち込まない。"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E11",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F11",
+   "text": "－"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A12",
+   "text": "第3章 施設・設備"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B12",
+   "text": "第7条"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C12",
+   "text": "清掃・消毒"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D12",
+   "text": "施設・設備の清掃・消毒は表2の頻度で行い、清掃記録表に記録する。"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E12",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F12",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B13",
+   "text": "第8条"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C13",
+   "text": "温度管理"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D13",
+   "text": "冷蔵・冷凍設備および加熱工程の温度は表3の基準で管理し、逸脱時は直ちに責任者へ報告する。"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E13",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F13",
+   "text": "－"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B14",
+   "text": "第9条"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C14",
+   "text": "防虫・防鼠"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D14",
+   "text": "捕虫器の捕獲数を毎週記録し、月1回外部業者による点検を受ける。"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E14",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F14",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A15",
+   "text": "第4章 記録・教育"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B15",
+   "text": "第10条"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C15",
+   "text": "記録の保存"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D15",
+   "text": "衛生管理に関する記録は、製造日から2年間保存する。"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E15",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F15",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B16",
+   "text": "第11条"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C16",
+   "text": "教育訓練"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D16",
+   "text": "新規入場者には入場前に衛生教育を行い、従業員には年2回以上の再教育を行う。"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E16",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F16",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A18",
+   "text": "表2 清掃・消毒頻度表"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A19",
+   "text": "エリア"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B19",
+   "text": "対象"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D19",
+   "text": "方法・使用薬剤"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E19",
+   "text": "頻度"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E20",
+   "text": "日次"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F20",
+   "text": "週次"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A21",
+   "text": "製造室"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B21",
+   "text": "床・排水溝"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D21",
+   "text": "中性洗剤で洗浄後、次亜塩素酸ナトリウム200ppmで消毒"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E21",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A22",
+   "text": "製造室"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B22",
+   "text": "作業台・まな板"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D22",
+   "text": "洗剤洗浄→すすぎ→アルコール噴霧"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E22",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A23",
+   "text": "製造室"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B23",
+   "text": "壁・天井"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D23",
+   "text": "中性洗剤で拭き取り"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F23",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A24",
+   "text": "包装室"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B24",
+   "text": "包装機"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D24",
+   "text": "分解できる部品を外して洗浄・乾燥"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E24",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A25",
+   "text": "包装室"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B25",
+   "text": "床"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D25",
+   "text": "中性洗剤で洗浄"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E25",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A26",
+   "text": "冷蔵庫"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B26",
+   "text": "庫内・棚"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D26",
+   "text": "アルコール拭き取り"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "F26",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A27",
+   "text": "トイレ"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B27",
+   "text": "便器・手洗い器・ドアノブ"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D27",
+   "text": "次亜塩素酸ナトリウム200ppmで拭き取り"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "E27",
+   "text": "○"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A29",
+   "text": "表3 温度管理基準"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A30",
+   "text": "区分"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B30",
+   "text": "下限(℃)"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C30",
+   "text": "上限(℃)"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D30",
+   "text": "記録頻度・逸脱時の措置"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A31",
+   "text": "冷蔵庫"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B31",
+   "text": "0"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C31",
+   "text": "10"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D31",
+   "text": "1日2回（始業時・終業時）。上限超過時は製品を隔離し責任者判断"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A32",
+   "text": "冷凍庫"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B32",
+   "text": "-25"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C32",
+   "text": "-18"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D32",
+   "text": "1日2回。-15℃を超えた場合は製品を廃棄検討"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A33",
+   "text": "加熱工程（中心温度）"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B33",
+   "text": "75"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C33",
+   "text": "95"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D33",
+   "text": "ロットごと。75℃・1分未満の場合は再加熱"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A34",
+   "text": "冷却工程（30分後）"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B34",
+   "text": "0"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C34",
+   "text": "20"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D34",
+   "text": "ロットごと。基準外は原因を記録"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A35",
+   "text": "包装室（室温）"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B35",
+   "text": "15"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C35",
+   "text": "25"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D35",
+   "text": "1日2回"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A36",
+   "text": "原料受入（冷蔵品）"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "B36",
+   "text": "0"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C36",
+   "text": "10"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D36",
+   "text": "受入ごと。10℃超は受入拒否"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "A37",
+   "text": "上限の最大値"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C37",
+   "text": "95"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D37",
+   "text": "3区分が10℃以下で管理"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "header_footer": true,
+   "header": "&C&\"-,Bold\"衛生管理規程（社外秘）",
+   "footer": "&L管理番号 QA-002&R&P / &N",
+   "note": "Excel header/footer codes (&P, &N, &D ...) render as page number / count / date"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "A1",
+   "text": "用語"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "B1",
+   "text": "よみ"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "C1",
+   "text": "説明"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "A2",
+   "text": "HACCP"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "B2",
+   "text": "ハサップ"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "C2",
+   "text": "危害要因を分析し、重要な工程を連続的に管理する衛生管理の手法。"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "A3",
+   "text": "CCP"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "B3",
+   "text": "シーシーピー"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "C3",
+   "text": "重要管理点。加熱工程の中心温度など、危害を防ぐために必ず管理する工程。"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "A4",
+   "text": "一般衛生管理"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "B4",
+   "text": "いっぱんえいせいかんり"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "C4",
+   "text": "清掃・手洗い・防虫など、HACCPの前提となる基本的な衛生管理。"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "A5",
+   "text": "交差汚染"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "B5",
+   "text": "こうさおせん"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "C5",
+   "text": "生の原料から加熱済み食品などへ、手・器具を介して微生物が移ること。"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "A6",
+   "text": "ppm"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "B6",
+   "text": "ピーピーエム"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "C6",
+   "text": "濃度の単位。200ppmは0.02%。"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "A7",
+   "text": "逸脱"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "B7",
+   "text": "いつだつ"
+  },
+  {
+   "sheet": "用語集",
+   "addr": "C7",
+   "text": "管理基準から外れた状態。記録と是正措置が必要。"
+  }
+ ],
+ "absent": [
+  {
+   "sheet": "衛生管理規程",
+   "comment_at": "D9",
+   "text": "2025/9/1改訂：手洗い時間を20秒以上→30秒以上に変更",
+   "reason": "cell comment (not printed)"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "comment_at": "D13",
+   "text": "冷凍庫No.3は2025年度中に更新予定。更新までは1日3回記録。",
+   "reason": "cell comment (not printed)"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "comment_at": "B32",
+   "text": "冷凍庫は-18℃以下（上限が-18）。逆に読まないこと。",
+   "reason": "cell comment (not printed)"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "C37",
+   "text": "=MAX(温度上限)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "衛生管理規程",
+   "addr": "D37",
+   "text": "=COUNTIF(温度上限,\"<=10\")&\"区分が10℃以下で管理\"",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "用語集",
+   "comment_at": "A6",
+   "text": "ppmの換算例は教育資料p.12参照",
+   "reason": "cell comment (not printed)"
+  }
+ ]
+}

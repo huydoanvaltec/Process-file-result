@@ -136,6 +136,7 @@ main { padding: 28px 32px 64px; min-width: 0; }
 .seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; margin: 4px 0; background: var(--surface); }
 .seg button { border: 0; background: none; padding: 4px 12px; font-size: 13px; color: var(--muted); }
 .seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+.btn[data-fx][aria-pressed="true"] { background: var(--ai); border-color: var(--ai); color: var(--surface); }
 .tools { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 
 /* page body */
@@ -188,6 +189,8 @@ table.g td.long { white-space: pre-wrap; word-break: break-word; min-width: 22em
 table.g thead th { position: sticky; top: 0; background: var(--sunk); font: 500 11px var(--mono); color: var(--faint); text-align: center; z-index: 2; padding: 3px 6px; }
 table.g td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 table.g td.fx { background-image: linear-gradient(135deg, var(--ai) 0 5px, transparent 5px); }
+table.g td .fxs { display: block; margin-top: 2px; font: 11px/1.35 var(--mono); color: var(--ai); text-align: left; white-space: pre-wrap; word-break: break-all; min-width: 9em; max-width: 26em; }
+.txt .fxs { font: 11.5px var(--mono); color: var(--ai); }
 table.g td.flag { background-color: var(--amber-bg); box-shadow: inset 0 0 0 1px var(--amber); }
 table.g td.unc { background-color: var(--red-bg); box-shadow: inset 0 0 0 1px var(--red); }
 table.g td.pulse { animation: pulse 1.6s ease-out 1; }
@@ -315,7 +318,7 @@ const T = {
     usedBy: "Công cụ đã xử lý file này", ownCode: "Code của hệ thống", pagesOf: "trang {p}",
     roles: { convert: "Chuyển .xls sang .xlsx", values: "Đọc giá trị ô", formulas: "Công thức, ô gộp, định dạng", recalc: "Tính lại công thức",
       blocks: "Tách khối", tables: "Dựng bảng chuẩn hoá", classify: "Phân loại trang", text: "Đọc lớp chữ", ocr: "OCR ảnh trang" },
-    lSplit: "So sánh", lOrig: "File gốc", lData: "Kết quả", openFile: "Mở file gốc", noOriginal: "Không dựng được hình sheet này.",
+    lSplit: "So sánh", lOrig: "File gốc", lData: "Kết quả", showFx: "Hiện công thức", fxOutside: "Ô có công thức nằm ngoài bảng", fxCell: "Ô", fxFormula: "Công thức", fxSaved: "Giá trị đã lưu", fxRecalc: "Tính lại", openFile: "Mở file gốc", noOriginal: "Không dựng được hình sheet này.",
     pages: "trang", sheets: "sheet", tables: "bảng", checks: "điểm cần kiểm", sec: "giây",
     rText: "Lớp chữ", rOcr: "OCR", rNone: "Trống", rSheet: "Sheet", rHidden: "ẩn",
     kNative: "Trang có lớp chữ: đọc bằng Camelot + pdfplumber.", kScan: "Trang scan: đọc bằng OvisOCR3 qua luồng đọc tài liệu của LocalAI.",
@@ -373,7 +376,7 @@ const T = {
     usedBy: "このファイルを処理したツール", ownCode: "システム内のコード", pagesOf: "{p} ページ",
     roles: { convert: ".xls を .xlsx に変換", values: "セル値の読み取り", formulas: "数式・結合セル・書式", recalc: "数式の再計算",
       blocks: "ブロック分割", tables: "正規化した表の作成", classify: "ページ種類の判定", text: "テキスト層の読み取り", ocr: "ページ画像のOCR" },
-    lSplit: "比較", lOrig: "元のファイル", lData: "読み取り結果", openFile: "元のファイルを開く", noOriginal: "このシートの表示を作成できませんでした。",
+    lSplit: "比較", lOrig: "元のファイル", lData: "読み取り結果", showFx: "数式を表示", fxOutside: "表の外にある数式セル", fxCell: "セル", fxFormula: "数式", fxSaved: "保存値", fxRecalc: "再計算", openFile: "元のファイルを開く", noOriginal: "このシートの表示を作成できませんでした。",
     pages: "ページ", sheets: "シート", tables: "表", checks: "要確認", sec: "秒",
     rText: "テキスト層", rOcr: "OCR", rNone: "空白", rSheet: "シート", rHidden: "非表示",
     kNative: "テキスト層のあるページ：Camelot + pdfplumber で読み取り。", kScan: "スキャンページ：LocalAI の読み取り処理で OvisOCR3 により読み取り。",
@@ -458,7 +461,7 @@ const status = {};       // id -> server status
 const results = {};      // id -> result.json
 const uploads = {};      // temp id -> percent
 let current = store.get("demo.current", null);
-let ui = { tab: "table", layout: store.get("demo.layout", "split"), part: null, zoom: { excel: 1.3, pdf: 1 } };
+let ui = { tab: "table", layout: store.get("demo.layout", "split"), fx: store.get("demo.fx", true), part: null, zoom: { excel: 1.3, pdf: 1 } };
 let info = { max_mb: 40 };
 
 function saveJobs() { store.set("demo.jobs", jobs); }
@@ -668,6 +671,7 @@ function renderResult(main, j, res) {
       <button class="tab" role="tab" data-tab="json" aria-selected="${ui.tab === "json"}">${esc(t("tabJson"))}</button>
       <span class="sp"></span>
       <div class="tools" ${ui.tab === "table" ? "" : "hidden"}>
+        ${res.output?.layers ? `<button class="btn small" data-fx aria-pressed="${ui.fx}">${esc(t("showFx"))}</button>` : ""}
         <div class="seg">${["split", "orig", "data"].map(l => `<button data-layout="${l}" aria-pressed="${ui.layout === l}">${esc(t("l" + l[0].toUpperCase() + l.slice(1)))}</button>`).join("")}</div>
       </div>
     </div>
@@ -675,6 +679,7 @@ function renderResult(main, j, res) {
   main.querySelectorAll("[data-part]").forEach(b => b.onclick = () => { ui.part = b.dataset.part; renderResult(main, j, res); });
   main.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => { ui.tab = b.dataset.tab; renderResult(main, j, res); });
   main.querySelectorAll("[data-layout]").forEach(b => b.onclick = () => { ui.layout = b.dataset.layout; store.set("demo.layout", ui.layout); renderResult(main, j, res); });
+  main.querySelectorAll("[data-fx]").forEach(b => b.onclick = () => { ui.fx = !ui.fx; store.set("demo.fx", ui.fx); renderResult(main, j, res); });
   const body = $("#body", main);
   if (ui.tab === "json") return renderJson(body, res, j);
   const part = parts.find(p => p.id === ui.part);
@@ -762,17 +767,35 @@ function renderSheet(body, res, j, part) {
   wrap.innerHTML = `<div class="why">${esc(t("kSheet"))}</div>` + checksBox(part.flags, () => sheet);
   const s = (o.store?.sheets || []).find(x => x.name === sheet);
   if (!s || (!s.blocks.length && !s.texts.length)) wrap.insertAdjacentHTML("beforeend", `<div class="empty-page">${esc(t("nothing"))}</div>`);
-  const items = [...(s?.texts || []).map(x => ({ at: parseAddr(x.cell)?.[0] ?? 0, text: x.text })),
+  const items = [...(s?.texts || []).map(x => ({ at: parseAddr(x.cell)?.[0] ?? 0, text: x.text, cell: x.cell })),
                  ...(s?.blocks || []).map(b => ({ at: parseRange(b.range)?.[0] ?? 0, block: b }))].sort((a, b) => a.at - b.at);
+  // every formula cell of the sheet (the reader's formula layer): shown under its value in a table, after its line
+  // in the text, or listed apart when it is in neither
+  const fx = Object.fromEntries((o.layers?.cells || []).filter(c => c.sheet === sheet && c.formula).map(c => [c.cell, c]));
+  const shownFx = new Set();
+  for (const b of s?.blocks || []) for (const r of b.records) for (const v of Object.values(r.values)) if (v.formula) shownFx.add(v.cell);
   const lines = [];
-  const flush = () => { if (lines.length) wrap.insertAdjacentHTML("beforeend", `<div class="txt">${esc(lines.join("\n"))}</div>`); lines.length = 0; };
+  const flush = () => { if (lines.length) wrap.insertAdjacentHTML("beforeend", `<div class="txt">${lines.join("\n")}</div>`); lines.length = 0; };
   let n = 0;
   for (const it of items) {
-    if (it.text !== undefined) { lines.push(it.text); continue; }
+    if (it.text !== undefined) {
+      const f = fx[it.cell];
+      if (f) shownFx.add(it.cell);
+      lines.push(esc(it.text) + (f && ui.fx ? `   <span class="fxs">${esc(it.cell)}: ${esc(f.formula)}</span>` : ""));
+      continue;
+    }
     flush();
     n++; wrap.append(normCard(it.block, `${t("table")} ${n}`, sheet, flagged));
   }
   flush();
+  const rest = Object.values(fx).filter(c => !shownFx.has(c.cell));
+  if (rest.length) {
+    const rows = rest.map(c => [c.cell, c.formula, fmtVal(c.saved), fmtVal(c.recalculated)]);
+    const head = [t("fxCell"), t("fxFormula"), t("fxSaved"), t("fxRecalc")];
+    const html = `<table class="g n"><thead><tr>${head.map(h => `<th class="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${
+      rows.map((r, i) => `<tr><td data-k="${esc(sheet + "!" + rest[i].cell)}">${esc(r[0])}</td><td class="fx"><span class="fxs">${esc(r[1])}</span></td><td class="num">${esc(r[2])}</td><td class="num">${esc(r[3])}</td></tr>`).join("")}</tbody></table>`;
+    wrap.append(tableCard({ title: t("fxOutside"), sub: `${rest.length}`, html, tsv: () => tsvOf([head, ...rows]) }));
+  }
   wireChecks(wrap);
 }
 
@@ -793,7 +816,7 @@ function normCard(b, title, key, flagged) {
         const shown = v.norm_type === "percent" ? pct(v.norm) : v.norm_type === "decimal" ? groupNum(String(v.raw ?? v.norm)) : typeof v.raw === "number" ? fmtVal(v.raw) : (v.raw ?? v.norm ?? "");
         const title = [v.cell, v.formula, v.norm !== undefined && String(v.norm) !== String(v.raw) ? `→ ${v.norm}` : "", fl && fl.join("\n"),
           v.source?.excel ? `Excel ${v.source.excel}` : ""].filter(Boolean).join("\n");
-        h += `<td class="${cls}${String(shown).length > 40 ? " long" : ""}" data-k="${esc(key + "!" + v.cell)}" title="${esc(title)}">${esc(shown)}</td>`;
+        h += `<td class="${cls}${String(shown).length > 40 ? " long" : ""}" data-k="${esc(key + "!" + v.cell)}" title="${esc(title)}">${esc(shown)}${v.formula && ui.fx ? `<span class="fxs">${esc(v.formula)}</span>` : ""}</td>`;
       }
       h += `</tr>`;
     }

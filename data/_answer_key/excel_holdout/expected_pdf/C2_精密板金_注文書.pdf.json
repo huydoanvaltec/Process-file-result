@@ -1,0 +1,1219 @@
+{
+ "file": "C2_精密板金_注文書.xlsx",
+ "pdf": "C2_精密板金_注文書.pdf",
+ "renderer": "LibreOffice 26.2 headless, recalculate-always profile, ja-JP locale",
+ "pages": 4,
+ "scan_pages": 4,
+ "printed_sheets": [
+  "注文書",
+  "注意事項"
+ ],
+ "not_printed_sheets": [
+  {
+   "name": "単価表",
+   "state": "hidden"
+  }
+ ],
+ "notes": [
+  "Every visible sheet is printed in order; sheets without a print area print their used range.",
+  "Text in merged cells may wrap over several lines; match ignoring whitespace.",
+  "Built-in date format 58 is rendered by LibreOffice with zero-padded month/day (Excel ja-JP does not pad).",
+  "Scan PDF is image-only (200 dpi, grey, ~1 degree skew, noise, JPEG q60)."
+ ],
+ "must_appear": [
+  {
+   "sheet": "注文書",
+   "addr": "A1",
+   "text": "注 文 書"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A3",
+   "text": "注文番号"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B3",
+   "text": "PO-2025-0418"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G3",
+   "text": "発注元"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H3",
+   "text": "株式会社 ハルニレ機工 購買課"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A4",
+   "text": "発注日"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B4",
+   "text": "2025年10月3日"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G4",
+   "text": "担当"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H4",
+   "text": "森下"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A5",
+   "text": "仕入先"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B5",
+   "text": "有限会社 桐ヶ丘精密板金 御中"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G5",
+   "text": "TEL"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H5",
+   "text": "000-123-4567"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A6",
+   "text": "希望納期"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B6",
+   "text": "2025/10/24"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A7",
+   "text": "納入場所"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B7",
+   "text": "当社 第1工場 資材受入口"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A9",
+   "text": "No"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B9",
+   "text": "図番"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "C9",
+   "text": "品名"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "D9",
+   "text": "材質"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "E9",
+   "text": "板厚(mm)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "F9",
+   "text": "数量"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G9",
+   "text": "単価"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H9",
+   "text": "金額"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "I9",
+   "text": "納期"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "J9",
+   "text": "備考"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A10",
+   "text": "1"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B10",
+   "text": "0012-A"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "C10",
+   "text": "ブラケット L型"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "D10",
+   "text": "SPCC"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "E10",
+   "text": "2.3"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "F10",
+   "text": "200"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G10",
+   "text": "380"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H10",
+   "text": "76,000"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "I10",
+   "text": "2025/10/24"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A11",
+   "text": "2"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B11",
+   "text": "0012-B"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "C11",
+   "text": "ブラケット L型 左"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "D11",
+   "text": "SPCC"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "E11",
+   "text": "2.3"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "F11",
+   "text": "200"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G11",
+   "text": "380"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H11",
+   "text": "76,000"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "I11",
+   "text": "2025/10/24"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A12",
+   "text": "3"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B12",
+   "text": "0045-C"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "C12",
+   "text": "カバー 天板"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "D12",
+   "text": "SECC"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "E12",
+   "text": "1.2"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "F12",
+   "text": "50"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G12",
+   "text": "1,450"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H12",
+   "text": "72,500"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "I12",
+   "text": "2025/10/24"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A13",
+   "text": "4"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B13",
+   "text": "0101-A"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "C13",
+   "text": "ベースプレート"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "D13",
+   "text": "SS400"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "E13",
+   "text": "6.0"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "F13",
+   "text": "20"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G13",
+   "text": "2,980"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H13",
+   "text": "59,600"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "I13",
+   "text": "2025/10/31"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "J13",
+   "text": "溶接ナット圧入"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A14",
+   "text": "5"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B14",
+   "text": "0102-A"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "C14",
+   "text": "サイドパネル"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "D14",
+   "text": "SUS304"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "E14",
+   "text": "1.5"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "F14",
+   "text": "40"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G14",
+   "text": "3,650"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H14",
+   "text": "146,000"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "I14",
+   "text": "別途協議"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "J14",
+   "text": "ヘアライン仕上げ"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A16",
+   "text": "7"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B16",
+   "text": "0231-A"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "C16",
+   "text": "放熱カバー"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "D16",
+   "text": "A5052"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "E16",
+   "text": "2.0"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "F16",
+   "text": "60"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G16",
+   "text": "1,880"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H16",
+   "text": "112,800"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "I16",
+   "text": "2025/10/31"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "J16",
+   "text": "アルマイト白"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A17",
+   "text": "8"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B17",
+   "text": "0300-B"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "C17",
+   "text": "制御盤扉"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "D17",
+   "text": "SPCC"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "E17",
+   "text": "1.6"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "F17",
+   "text": "12"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G17",
+   "text": "6,200"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H17",
+   "text": "74,400"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "I17",
+   "text": "2025/11/7"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "J17",
+   "text": "メラミン焼付 グレー"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A18",
+   "text": "9"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B18",
+   "text": "0301-A"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "C18",
+   "text": "ヒンジ座"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "D18",
+   "text": "SPCC"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "E18",
+   "text": "3.2"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "F18",
+   "text": "300"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G18",
+   "text": "290"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H18",
+   "text": "87,000"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "I18",
+   "text": "2025/10/24"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A19",
+   "text": "10"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B19",
+   "text": "0412-A"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "C19",
+   "text": "ダクトカバー"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "D19",
+   "text": "SECC"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "E19",
+   "text": "0.8"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "F19",
+   "text": "80"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G19",
+   "text": "760"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H19",
+   "text": "60,800"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "I19",
+   "text": "2025/10/31"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G21",
+   "text": "小計"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H21",
+   "text": "765,100"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G22",
+   "text": "消費税(10%)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H22",
+   "text": "76,510"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G23",
+   "text": "合計"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H23",
+   "text": "841,610"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "A25",
+   "text": "※注意事項シートの取引条件に従って納入してください。"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "A1",
+   "text": "取引条件・注意事項"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "A3",
+   "text": "No"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "B3",
+   "text": "内容"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "A4",
+   "text": "1"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "B4",
+   "text": "図面・仕様書の版数は注文書記載のものを正とする。"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "A5",
+   "text": "2"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "B5",
+   "text": "納入時は納品書2部（控・受領）を添付すること。"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "A6",
+   "text": "3"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "B6",
+   "text": "検査で不合格となった品は、仕入先の負担で引き取り・再製作とする。"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "A7",
+   "text": "4"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "B7",
+   "text": "支払条件：月末締め翌月末払い（銀行振込、振込手数料は当社負担）。"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "A8",
+   "text": "5"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "B8",
+   "text": "納期遅延が見込まれる場合は、判明した時点で購買課へ連絡すること。"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "A9",
+   "text": "6"
+  },
+  {
+   "sheet": "注意事項",
+   "addr": "B9",
+   "text": "梱包材はできるだけ通い箱を使用すること。"
+  }
+ ],
+ "absent": [
+  {
+   "sheet": "注文書",
+   "addr": "A15",
+   "text": "6",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "B15",
+   "text": "0230-D",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "C15",
+   "text": "取付金具",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "D15",
+   "text": "SUS304",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "E15",
+   "text": "2.0",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "F15",
+   "text": "0",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G15",
+   "text": "520",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H15",
+   "text": "0",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "J15",
+   "text": "取消（10/6連絡済）",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G10",
+   "text": "=VLOOKUP(B10,単価表!$A$2:$D$11,4,FALSE)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H10",
+   "text": "=F10*G10",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G11",
+   "text": "=VLOOKUP(B11,単価表!$A$2:$D$11,4,FALSE)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H11",
+   "text": "=F11*G11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G12",
+   "text": "=VLOOKUP(B12,単価表!$A$2:$D$11,4,FALSE)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H12",
+   "text": "=F12*G12",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G13",
+   "text": "=VLOOKUP(B13,単価表!$A$2:$D$11,4,FALSE)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H13",
+   "text": "=F13*G13",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G14",
+   "text": "=VLOOKUP(B14,単価表!$A$2:$D$11,4,FALSE)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H14",
+   "text": "=F14*G14",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G15",
+   "text": "=VLOOKUP(B15,単価表!$A$2:$D$11,4,FALSE)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H15",
+   "text": "=F15*G15",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G16",
+   "text": "=VLOOKUP(B16,単価表!$A$2:$D$11,4,FALSE)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H16",
+   "text": "=F16*G16",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G17",
+   "text": "=VLOOKUP(B17,単価表!$A$2:$D$11,4,FALSE)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H17",
+   "text": "=F17*G17",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G18",
+   "text": "=VLOOKUP(B18,単価表!$A$2:$D$11,4,FALSE)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H18",
+   "text": "=F18*G18",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "G19",
+   "text": "=VLOOKUP(B19,単価表!$A$2:$D$11,4,FALSE)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H19",
+   "text": "=F19*G19",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H21",
+   "text": "=SUM(H10:H19)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H22",
+   "text": "=ROUNDDOWN(H21*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "注文書",
+   "addr": "H23",
+   "text": "=H21+H22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "A1",
+   "text": "図番",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "B1",
+   "text": "品名",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "C1",
+   "text": "材質",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "D1",
+   "text": "単価",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "E1",
+   "text": "改定日",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "A2",
+   "text": "0012-A",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "B2",
+   "text": "ブラケット L型",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "C2",
+   "text": "SPCC",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "D2",
+   "text": "380",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "E2",
+   "text": "2024/10/01",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "A3",
+   "text": "0012-B",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "B3",
+   "text": "ブラケット L型 左",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "C3",
+   "text": "SPCC",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "D3",
+   "text": "380",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "E3",
+   "text": "2025/04/01",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "A4",
+   "text": "0045-C",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "B4",
+   "text": "カバー 天板",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "C4",
+   "text": "SECC",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "D4",
+   "text": "1,450",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "E4",
+   "text": "2025/04/01",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "A5",
+   "text": "0101-A",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "B5",
+   "text": "ベースプレート",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "C5",
+   "text": "SS400",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "D5",
+   "text": "2,980",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "E5",
+   "text": "2024/10/01",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "A6",
+   "text": "0102-A",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "B6",
+   "text": "サイドパネル",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "C6",
+   "text": "SUS304",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "D6",
+   "text": "3,650",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "E6",
+   "text": "2025/04/01",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "A7",
+   "text": "0230-D",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "B7",
+   "text": "取付金具",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "C7",
+   "text": "SUS304",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "D7",
+   "text": "520",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "E7",
+   "text": "2025/04/01",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "A8",
+   "text": "0231-A",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "B8",
+   "text": "放熱カバー",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "C8",
+   "text": "A5052",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "D8",
+   "text": "1,880",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "E8",
+   "text": "2024/10/01",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "A9",
+   "text": "0300-B",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "B9",
+   "text": "制御盤扉",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "C9",
+   "text": "SPCC",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "D9",
+   "text": "6,200",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "E9",
+   "text": "2025/04/01",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "A10",
+   "text": "0301-A",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "B10",
+   "text": "ヒンジ座",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "C10",
+   "text": "SPCC",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "D10",
+   "text": "290",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "E10",
+   "text": "2025/04/01",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "A11",
+   "text": "0412-A",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "B11",
+   "text": "ダクトカバー",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "C11",
+   "text": "SECC",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "D11",
+   "text": "760",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "単価表",
+   "addr": "E11",
+   "text": "2024/10/01",
+   "reason": "sheet is hidden"
+  }
+ ]
+}

@@ -1,0 +1,481 @@
+{
+ "recalc": {
+  "matched": 1037,
+  "mismatched": 0,
+  "accepted": 67,
+  "extra_unrecorded": 0,
+  "mismatches": [],
+  "accepted_list": [
+   {
+    "sheet": "取引先一覧",
+    "addr": "K5",
+    "got": "平成25年07月29日",
+    "want": "平成25年7月29日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K6",
+    "got": "平成21年04月11日",
+    "want": "平成21年4月11日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K7",
+    "got": "平成25年07月31日",
+    "want": "平成25年7月31日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K8",
+    "got": "平成28年01月05日",
+    "want": "平成28年1月5日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K9",
+    "got": "平成26年09月15日",
+    "want": "平成26年9月15日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K10",
+    "got": "平成20年08月06日",
+    "want": "平成20年8月6日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K12",
+    "got": "平成25年09月17日",
+    "want": "平成25年9月17日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K13",
+    "got": "平成21年08月06日",
+    "want": "平成21年8月6日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K14",
+    "got": "令和3年10月05日",
+    "want": "令和3年10月5日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K16",
+    "got": "平成25年05月09日",
+    "want": "平成25年5月9日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K18",
+    "got": "平成28年06月21日",
+    "want": "平成28年6月21日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K19",
+    "got": "平成24年10月07日",
+    "want": "平成24年10月7日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K20",
+    "got": "平成28年06月10日",
+    "want": "平成28年6月10日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K21",
+    "got": "平成25年03月21日",
+    "want": "平成25年3月21日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K22",
+    "got": "平成21年12月08日",
+    "want": "平成21年12月8日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K23",
+    "got": "平成30年01月15日",
+    "want": "平成30年1月15日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K24",
+    "got": "令和1年05月01日",
+    "want": "令和1年5月1日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K25",
+    "got": "令和3年07月01日",
+    "want": "令和3年7月1日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K26",
+    "got": "平成29年08月16日",
+    "want": "平成29年8月16日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K28",
+    "got": "令和3年07月27日",
+    "want": "令和3年7月27日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K29",
+    "got": "令和6年08月07日",
+    "want": "令和6年8月7日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K30",
+    "got": "平成30年03月26日",
+    "want": "平成30年3月26日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K31",
+    "got": "令和4年04月05日",
+    "want": "令和4年4月5日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K32",
+    "got": "平成24年02月07日",
+    "want": "平成24年2月7日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K33",
+    "got": "令和6年05月18日",
+    "want": "令和6年5月18日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K34",
+    "got": "平成29年05月02日",
+    "want": "平成29年5月2日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K35",
+    "got": "平成25年02月21日",
+    "want": "平成25年2月21日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K37",
+    "got": "令和5年10月07日",
+    "want": "令和5年10月7日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K38",
+    "got": "令和3年10月08日",
+    "want": "令和3年10月8日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K39",
+    "got": "平成28年05月27日",
+    "want": "平成28年5月27日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K40",
+    "got": "平成26年05月21日",
+    "want": "平成26年5月21日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K41",
+    "got": "平成21年06月19日",
+    "want": "平成21年6月19日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K42",
+    "got": "平成25年02月03日",
+    "want": "平成25年2月3日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K43",
+    "got": "平成26年04月22日",
+    "want": "平成26年4月22日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K46",
+    "got": "平成28年04月30日",
+    "want": "平成28年4月30日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K47",
+    "got": "平成29年11月03日",
+    "want": "平成29年11月3日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K48",
+    "got": "平成29年06月18日",
+    "want": "平成29年6月18日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K49",
+    "got": "平成23年08月09日",
+    "want": "平成23年8月9日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K50",
+    "got": "令和5年03月21日",
+    "want": "令和5年3月21日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K51",
+    "got": "令和5年06月03日",
+    "want": "令和5年6月3日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K53",
+    "got": "令和3年11月07日",
+    "want": "令和3年11月7日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K54",
+    "got": "平成25年08月08日",
+    "want": "平成25年8月8日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K55",
+    "got": "令和1年05月07日",
+    "want": "令和1年5月7日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K56",
+    "got": "平成22年03月24日",
+    "want": "平成22年3月24日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K57",
+    "got": "平成28年03月12日",
+    "want": "平成28年3月12日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K58",
+    "got": "平成31年02月16日",
+    "want": "平成31年2月16日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K59",
+    "got": "平成20年06月20日",
+    "want": "平成20年6月20日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K61",
+    "got": "令和5年11月08日",
+    "want": "令和5年11月8日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K62",
+    "got": "平成25年09月06日",
+    "want": "平成25年9月6日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K63",
+    "got": "令和5年07月04日",
+    "want": "令和5年7月4日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K65",
+    "got": "令和2年01月09日",
+    "want": "令和2年1月9日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K66",
+    "got": "令和3年01月13日",
+    "want": "令和3年1月13日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K67",
+    "got": "平成22年12月03日",
+    "want": "平成22年12月3日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K68",
+    "got": "平成30年05月15日",
+    "want": "平成30年5月15日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K70",
+    "got": "令和4年09月23日",
+    "want": "令和4年9月23日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K71",
+    "got": "平成21年08月11日",
+    "want": "平成21年8月11日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K72",
+    "got": "平成20年09月23日",
+    "want": "平成20年9月23日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K73",
+    "got": "平成30年07月19日",
+    "want": "平成30年7月19日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K74",
+    "got": "平成23年05月19日",
+    "want": "平成23年5月19日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K75",
+    "got": "平成30年02月27日",
+    "want": "平成30年2月27日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K76",
+    "got": "平成20年04月17日",
+    "want": "平成20年4月17日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K77",
+    "got": "平成27年08月27日",
+    "want": "平成27年8月27日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K78",
+    "got": "平成21年03月13日",
+    "want": "平成21年3月13日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K80",
+    "got": "平成30年07月21日",
+    "want": "平成30年7月21日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K81",
+    "got": "令和1年09月17日",
+    "want": "令和1年9月17日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K82",
+    "got": "平成27年12月09日",
+    "want": "平成27年12月9日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   },
+   {
+    "sheet": "取引先一覧",
+    "addr": "K84",
+    "got": "平成20年05月15日",
+    "want": "平成20年5月15日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   }
+  ],
+  "extra": []
+ }
+}

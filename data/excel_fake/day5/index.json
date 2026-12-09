@@ -1,0 +1,224 @@
+{
+ "levels": {
+  "1": "Dễ: 1 sheet, 1 bảng bắt đầu từ A1, header 1 dòng, không ô gộp, kiểu dữ liệu đơn giản",
+  "2": "Trung bình: nhiều sheet / sheet ẩn, header không ở dòng 1, kiểu dữ liệu dễ đọc sai (ngày 和暦, số 0 ở đầu, %, bool), dòng/cột ẩn, công thức đơn giản hoặc khác sheet",
+  "3": "Khó: ô gộp, header nhiều cấp, nhiều bảng trong một sheet, công thức khác sheet / named range, comment",
+  "4": "Rất khó: bố cục 方眼紙, bảng nằm cạnh nhau trên cùng dòng, nội dung chỉ có trong text box / ảnh, vùng ngoài vùng in, công thức mảng, structured reference, công thức không lưu kết quả, ô lỗi"
+ },
+ "routes": {
+  "DB": "Database (dữ liệu có cấu trúc)",
+  "RAG": "RAG (văn bản tra cứu)",
+  "Rules": "Rules (điều kiện / cách tính)",
+  "JSON": "Structured JSON (tài liệu: báo giá, hoá đơn)",
+  "ignore": "Không đưa vào (bản cũ, bảng phụ, dữ liệu nội bộ cần gắn cờ)"
+ },
+ "plan_days": {
+  "D4": "D4: đọc công thức, kiểm giá trị lưu so với tính lại (tất định)",
+  "D5": "D5: quan hệ giữa các ô / bảng (ô tổng ← nguồn, chuỗi phụ thuộc, bảng tra cứu)"
+ },
+ "files": [
+  {
+   "file": "S1_看板製作_御見積書.xlsx",
+   "group": "Semi-structured",
+   "level": 2,
+   "title": "看板製作 御見積書",
+   "route": "JSON",
+   "plan_days": [
+    "D5"
+   ],
+   "sheets": 1,
+   "cells": 47,
+   "formulas": 12,
+   "stale": 0,
+   "volatile": 0,
+   "relations": 12,
+   "max_dependency_depth": 7,
+   "external_links": 0,
+   "features": [
+    "cây Tổng → Tiểu kế → Dòng 3 tầng",
+    "phí và thuế tính từ tiểu kế",
+    "tên đặt cho ô (税率)",
+    "dòng tổng sát dưới bảng"
+   ]
+  },
+  {
+   "file": "S2_ビル清掃_作業見積.xlsx",
+   "group": "Semi-structured",
+   "level": 2,
+   "title": "ビル清掃 作業見積",
+   "route": "JSON",
+   "plan_days": [
+    "D5"
+   ],
+   "sheets": 1,
+   "cells": 41,
+   "formulas": 11,
+   "stale": 0,
+   "volatile": 0,
+   "relations": 11,
+   "max_dependency_depth": 3,
+   "external_links": 0,
+   "features": [
+    "tra bảng trong cùng sheet",
+    "hai bảng sát nhau không dòng trống",
+    "dòng tổng sát dưới bảng"
+   ]
+  },
+  {
+   "file": "S3_印刷_請求書.xlsx",
+   "group": "Semi-structured",
+   "level": 2,
+   "title": "印刷 請求書",
+   "route": "JSON",
+   "plan_days": [
+    "D5"
+   ],
+   "sheets": 2,
+   "cells": 60,
+   "formulas": 19,
+   "stale": 0,
+   "volatile": 0,
+   "relations": 19,
+   "max_dependency_depth": 6,
+   "external_links": 0,
+   "features": [
+    "tra bảng ở sheet khác",
+    "thuế 10%"
+   ]
+  },
+  {
+   "file": "S4s_共通単価表.xlsx",
+   "group": "Semi-structured",
+   "level": 1,
+   "title": "共通単価表",
+   "route": "JSON",
+   "plan_days": [
+    "D5"
+   ],
+   "sheets": 1,
+   "cells": 15,
+   "formulas": 0,
+   "stale": 0,
+   "volatile": 0,
+   "relations": 0,
+   "max_dependency_depth": 0,
+   "external_links": 0,
+   "features": [
+    "nguồn của liên kết ngoài",
+    "1 bảng từ A1"
+   ]
+  },
+  {
+   "file": "S4_事務用品_御見積書.xlsx",
+   "group": "Semi-structured",
+   "level": 2,
+   "title": "事務用品 御見積書",
+   "route": "JSON",
+   "plan_days": [
+    "D5"
+   ],
+   "sheets": 1,
+   "cells": 27,
+   "formulas": 11,
+   "stale": 0,
+   "volatile": 0,
+   "relations": 11,
+   "max_dependency_depth": 5,
+   "external_links": 1,
+   "features": [
+    "lấy số từ file khác (liên kết ngoài thật)",
+    "thuế 10%"
+   ]
+  },
+  {
+   "file": "S5_カフェ_第1四半期売上.xlsx",
+   "group": "Semi-structured",
+   "level": 3,
+   "title": "カフェ 第1四半期売上",
+   "route": "JSON",
+   "plan_days": [
+    "D5"
+   ],
+   "sheets": 4,
+   "cells": 48,
+   "formulas": 8,
+   "stale": 0,
+   "volatile": 0,
+   "relations": 8,
+   "max_dependency_depth": 2,
+   "external_links": 0,
+   "features": [
+    "một công thức cộng cùng ô của 3 sheet",
+    "chọn tháng trong ô (INDIRECT)"
+   ]
+  },
+  {
+   "file": "S6_文具卸_注文書.xlsx",
+   "group": "Semi-structured",
+   "level": 3,
+   "title": "文具卸 注文書",
+   "route": "JSON",
+   "plan_days": [
+    "D5"
+   ],
+   "sheets": 3,
+   "cells": 59,
+   "formulas": 16,
+   "stale": 0,
+   "volatile": 0,
+   "relations": 16,
+   "max_dependency_depth": 6,
+   "external_links": 0,
+   "features": [
+    "tên cấp sheet trùng tên cấp file",
+    "cùng công thức khác kết quả",
+    "tham chiếu sheet khác qua tên"
+   ]
+  },
+  {
+   "file": "S7_イベント運営_実施予算.xlsx",
+   "group": "Semi-structured",
+   "level": 3,
+   "title": "イベント運営 実施予算",
+   "route": "JSON",
+   "plan_days": [
+    "D5"
+   ],
+   "sheets": 1,
+   "cells": 44,
+   "formulas": 7,
+   "stale": 0,
+   "volatile": 0,
+   "relations": 7,
+   "max_dependency_depth": 4,
+   "external_links": 0,
+   "features": [
+    "bảng → bảng trên cùng sheet (SUMIF)",
+    "ô tự tham chiếu (vòng), tính lặp"
+   ]
+  },
+  {
+   "file": "S8_賃貸管理_オーナー報告_10月.xlsx",
+   "group": "Semi-structured",
+   "level": 3,
+   "title": "賃貸管理 オーナー報告（10月）",
+   "route": "JSON",
+   "plan_days": [
+    "D5"
+   ],
+   "sheets": 3,
+   "cells": 78,
+   "formulas": 23,
+   "stale": 0,
+   "volatile": 0,
+   "relations": 23,
+   "max_dependency_depth": 6,
+   "external_links": 0,
+   "features": [
+    "chuỗi 3 sheet",
+    "cộng theo điều kiện từ sheet khác",
+    "trang báo cáo chép số tổng"
+   ]
+  }
+ ]
+}

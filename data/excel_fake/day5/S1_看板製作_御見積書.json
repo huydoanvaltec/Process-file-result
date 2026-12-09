@@ -1,0 +1,589 @@
+{
+ "file": "S1_看板製作_御見積書.xlsx",
+ "group": "Semi-structured",
+ "level": 2,
+ "level_rule": "Trung bình: nhiều sheet / sheet ẩn, header không ở dòng 1, kiểu dữ liệu dễ đọc sai (ngày 和暦, số 0 ở đầu, %, bool), dòng/cột ẩn, công thức đơn giản hoặc khác sheet",
+ "title": "看板製作 御見積書",
+ "description": "Báo giá 1 sheet: 5 dòng hàng (số lượng × đơn giá), 2 tiểu kế, 諸経費 10% và 消費税 10% tính từ tiểu kế, tổng; ô thuế suất đặt tên 税率; các dòng tổng nằm ngay dưới bảng hàng.",
+ "route": "JSON",
+ "features": [
+  "cây Tổng → Tiểu kế → Dòng 3 tầng",
+  "phí và thuế tính từ tiểu kế",
+  "tên đặt cho ô (税率)",
+  "dòng tổng sát dưới bảng"
+ ],
+ "tool_notes": [],
+ "plan_days": [
+  "D5"
+ ],
+ "title_vi": "Báo giá làm biển hiệu",
+ "sheet_vi": {
+  "見積書": "Báo giá"
+ },
+ "calc": {
+  "mode": "auto",
+  "iterate": false
+ },
+ "named_ranges": [
+  {
+   "name": "税率",
+   "refers_to": "見積書!$D$16"
+  }
+ ],
+ "names": [
+  {
+   "name": "税率",
+   "scope": "workbook",
+   "refers_to": "見積書!$D$16",
+   "kind": "range",
+   "depends_on": [
+    "見積書!$D$16"
+   ],
+   "note": ""
+  }
+ ],
+ "external_links": [],
+ "shared_formulas": [],
+ "sheets": [
+  {
+   "name": "見積書",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "御見積書（看板製作）",
+     "display": "御見積書（看板製作）"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "御見積金額（税込）",
+     "display": "御見積金額（税込）"
+    },
+    {
+     "addr": "B3",
+     "type": "number",
+     "value": 381150,
+     "display": "381,150",
+     "number_format": "#,##0",
+     "formula": "=E17",
+     "refs": [
+      "見積書!E17"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "区分",
+     "display": "区分"
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "品名",
+     "display": "品名"
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "数量",
+     "display": "数量"
+    },
+    {
+     "addr": "D6",
+     "type": "text",
+     "value": "単価",
+     "display": "単価"
+    },
+    {
+     "addr": "E6",
+     "type": "text",
+     "value": "金額",
+     "display": "金額"
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "製作",
+     "display": "製作"
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "アクリル切文字",
+     "display": "アクリル切文字"
+    },
+    {
+     "addr": "C7",
+     "type": "number",
+     "value": 12,
+     "display": "12",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 8500,
+     "display": "8,500",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 102000,
+     "display": "102,000",
+     "number_format": "#,##0",
+     "formula": "=C7*D7",
+     "refs": [
+      "見積書!C7",
+      "見積書!D7"
+     ]
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "製作",
+     "display": "製作"
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "アルミ複合板",
+     "display": "アルミ複合板"
+    },
+    {
+     "addr": "C8",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": 24000,
+     "display": "24,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 48000,
+     "display": "48,000",
+     "number_format": "#,##0",
+     "formula": "=C8*D8",
+     "refs": [
+      "見積書!C8",
+      "見積書!D8"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "製作",
+     "display": "製作"
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "LED照明ユニット",
+     "display": "LED照明ユニット"
+    },
+    {
+     "addr": "C9",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 15500,
+     "display": "15,500",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 62000,
+     "display": "62,000",
+     "number_format": "#,##0",
+     "formula": "=C9*D9",
+     "refs": [
+      "見積書!C9",
+      "見積書!D9"
+     ]
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "製作費 小計",
+     "display": "製作費 小計"
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 212000,
+     "display": "212,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(E7:E9)",
+     "refs": [
+      "見積書!E7:E9"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "施工",
+     "display": "施工"
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "取付工事",
+     "display": "取付工事"
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 65000,
+     "display": "65,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 65000,
+     "display": "65,000",
+     "number_format": "#,##0",
+     "formula": "=C11*D11",
+     "refs": [
+      "見積書!C11",
+      "見積書!D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "施工",
+     "display": "施工"
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "高所作業車",
+     "display": "高所作業車"
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 38000,
+     "display": "38,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 38000,
+     "display": "38,000",
+     "number_format": "#,##0",
+     "formula": "=C12*D12",
+     "refs": [
+      "見積書!C12",
+      "見積書!D12"
+     ]
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "施工費 小計",
+     "display": "施工費 小計"
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 103000,
+     "display": "103,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(E11:E12)",
+     "refs": [
+      "見積書!E11:E12"
+     ]
+    },
+    {
+     "addr": "B14",
+     "type": "text",
+     "value": "諸経費",
+     "display": "諸経費"
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 0.1,
+     "display": "10%",
+     "number_format": "0%"
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 31500,
+     "display": "31,500",
+     "number_format": "#,##0",
+     "formula": "=ROUND((E10+E13)*D14,0)",
+     "refs": [
+      "見積書!E10",
+      "見積書!E13",
+      "見積書!D14"
+     ]
+    },
+    {
+     "addr": "B15",
+     "type": "text",
+     "value": "税抜合計",
+     "display": "税抜合計"
+    },
+    {
+     "addr": "E15",
+     "type": "number",
+     "value": 346500,
+     "display": "346,500",
+     "number_format": "#,##0",
+     "formula": "=E10+E13+E14",
+     "refs": [
+      "見積書!E10",
+      "見積書!E13",
+      "見積書!E14"
+     ]
+    },
+    {
+     "addr": "B16",
+     "type": "text",
+     "value": "消費税",
+     "display": "消費税"
+    },
+    {
+     "addr": "D16",
+     "type": "number",
+     "value": 0.1,
+     "display": "10%",
+     "number_format": "0%"
+    },
+    {
+     "addr": "E16",
+     "type": "number",
+     "value": 34650,
+     "display": "34,650",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(E15*税率,0)",
+     "refs": [
+      "税率",
+      "見積書!E15"
+     ]
+    },
+    {
+     "addr": "B17",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "E17",
+     "type": "number",
+     "value": 381150,
+     "display": "381,150",
+     "number_format": "#,##0",
+     "formula": "=E15+E16",
+     "refs": [
+      "見積書!E15",
+      "見積書!E16"
+     ]
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "T1",
+   "sheet": "見積書",
+   "range": "A6:E12",
+   "header_rows": 1,
+   "columns": [
+    "区分",
+    "品名",
+    "数量",
+    "単価",
+    "金額"
+   ],
+   "data_rows": 6,
+   "title": "見積明細",
+   "route": "JSON",
+   "note": "dòng 10 là 小計 giữa bảng"
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "見積書",
+   "range": "A13:E17",
+   "kind": "totals",
+   "route": "JSON",
+   "note": "小計 / 諸経費 / 税 / 合計 ngay dưới bảng, không có dòng trống"
+  },
+  {
+   "sheet": "見積書",
+   "range": "A3:B3",
+   "kind": "summary_box",
+   "route": "JSON",
+   "note": "B3 = 合計"
+  }
+ ],
+ "relations": [
+  {
+   "target": "見積書!B3",
+   "meaning": "Số tiền báo giá ghi ở đầu trang, chép từ ô tổng",
+   "formula": "=E17",
+   "sources": [
+    "見積書!E17"
+   ],
+   "dependency_depth": 7,
+   "kind": "reference_copy",
+   "same_as": "見積書!E17"
+  },
+  {
+   "target": "見積書!E7",
+   "meaning": "Thành tiền của アクリル切文字 = số lượng × đơn giá",
+   "formula": "=C7*D7",
+   "sources": [
+    "見積書!C7",
+    "見積書!D7"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積書!E8",
+   "meaning": "Thành tiền của アルミ複合板 = số lượng × đơn giá",
+   "formula": "=C8*D8",
+   "sources": [
+    "見積書!C8",
+    "見積書!D8"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積書!E9",
+   "meaning": "Thành tiền của LED照明ユニット = số lượng × đơn giá",
+   "formula": "=C9*D9",
+   "sources": [
+    "見積書!C9",
+    "見積書!D9"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積書!E10",
+   "meaning": "Tiểu kế phần làm biển: cộng 3 dòng hàng",
+   "formula": "=SUM(E7:E9)",
+   "sources": [
+    "見積書!E7:E9"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積書!E11",
+   "meaning": "Thành tiền của 取付工事 = số lượng × đơn giá",
+   "formula": "=C11*D11",
+   "sources": [
+    "見積書!C11",
+    "見積書!D11"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積書!E12",
+   "meaning": "Thành tiền của 高所作業車 = số lượng × đơn giá",
+   "formula": "=C12*D12",
+   "sources": [
+    "見積書!C12",
+    "見積書!D12"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積書!E13",
+   "meaning": "Tiểu kế phần lắp đặt: cộng 2 dòng hàng",
+   "formula": "=SUM(E11:E12)",
+   "sources": [
+    "見積書!E11:E12"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積書!E14",
+   "meaning": "Phí chung 10%, tính trên 2 tiểu kế",
+   "formula": "=ROUND((E10+E13)*D14,0)",
+   "sources": [
+    "見積書!E10",
+    "見積書!E13",
+    "見積書!D14"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "見積書!E15",
+   "meaning": "Tiền chưa thuế = 2 tiểu kế + phí chung",
+   "formula": "=E10+E13+E14",
+   "sources": [
+    "見積書!E10",
+    "見積書!E13",
+    "見積書!E14"
+   ],
+   "dependency_depth": 4
+  },
+  {
+   "target": "見積書!E16",
+   "meaning": "Thuế = tiền chưa thuế × thuế suất (ô đặt tên 税率)",
+   "formula": "=ROUNDDOWN(E15*税率,0)",
+   "sources": [
+    "税率",
+    "見積書!E15"
+   ],
+   "dependency_depth": 5
+  },
+  {
+   "target": "見積書!E17",
+   "meaning": "Tổng tiền báo giá có thuế",
+   "formula": "=E15+E16",
+   "sources": [
+    "見積書!E15",
+    "見積書!E16"
+   ],
+   "dependency_depth": 6
+  }
+ ],
+ "table_relations": []
+}

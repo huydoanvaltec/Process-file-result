@@ -1,0 +1,2477 @@
+{
+ "file": "D4_電気工事_積算書.xlsx",
+ "generated_from": null,
+ "group": "D",
+ "level": 4,
+ "route": "Rules/JSON (積算) + DB (材料単価, 労務単価)",
+ "features": [
+  "very hidden sheet",
+  "protected sheet",
+  "Excel Table + structured references",
+  "array formula (CSE)",
+  "tables side by side without a blank column",
+  "transposed table",
+  "cross-sheet dependency chain depth >= 3",
+  "named ranges on a very hidden sheet",
+  "stale cached value",
+  "error cells (#N/A, #REF!)",
+  "accounting negatives (1,000)",
+  "text box",
+  "chart",
+  "subtotal + tax + total",
+  "MOD rounding adjustment"
+ ],
+ "difficulty_notes": "Material and labour tables touch (E|F) with no blank column; the step table is transposed (fields in column A, records across columns). Unit prices come from an Excel Table via structured references and from a protected sheet; overhead rate etc. are names on a very hidden sheet. One material code is unknown, producing #N/A that the CSE array formula {=SUM(IFERROR(...))} skips. The overhead line and everything after it hold stale cached values (rate changed, not recalculated). An old link formula shows #REF!. Notes exist only in a text box.",
+ "defined_names": {
+  "諸経費率": {
+   "refers_to": "係数!$B$2",
+   "meaning": "overhead rate"
+  },
+  "夜間割増": {
+   "refers_to": "係数!$B$3",
+   "meaning": "night surcharge"
+  },
+  "端数単位": {
+   "refers_to": "係数!$B$4",
+   "meaning": "rounding unit"
+  }
+ },
+ "excel_tables": [
+  "T材料"
+ ],
+ "sheets": [
+  {
+   "name": "積算",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [
+    {
+     "anchor": "F17",
+     "text": "注記\n・既設配線の流用可否は現地調査後に確定します。\n・夜間作業となる場合は労務費に夜間割増（労務単価シート）を適用します。\n・材料コード EM-4007 は単価未登録（メーカー確認中）。"
+    }
+   ],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [
+    {
+     "anchor": "F24",
+     "type": "pie",
+     "title": "直接工事費の内訳",
+     "series": [
+      "積算!$B$25:$B$26"
+     ]
+    }
+   ],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "電気設備工事 積算書",
+     "display": "電気設備工事 積算書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "工事名：若葉台市北町 店舗改装電気工事　／　作成：工務課",
+     "display": "工事名：若葉台市北町 店舗改装電気工事　／　作成：工務課",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "■ 材料費",
+     "display": "■ 材料費",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F4",
+     "type": "text",
+     "value": "■ 労務費",
+     "display": "■ 労務費",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "材料コード",
+     "display": "材料コード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "品名",
+     "display": "品名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D5",
+     "type": "text",
+     "value": "単価",
+     "display": "単価",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "text",
+     "value": "職種",
+     "display": "職種",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G5",
+     "type": "text",
+     "value": "人工",
+     "display": "人工",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H5",
+     "type": "text",
+     "value": "単価",
+     "display": "単価",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I5",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "EM-1001",
+     "display": "EM-1001",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "VVFケーブル",
+     "display": "VVFケーブル",
+     "number_format": "General",
+     "formula": "=INDEX(T材料[品名],MATCH(A6,T材料[材料コード],0))",
+     "refs": [
+      "T材料[品名]",
+      "T材料[材料コード]",
+      "A6"
+     ]
+    },
+    {
+     "addr": "C6",
+     "type": "number",
+     "value": 240,
+     "display": "240",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 185,
+     "display": "185",
+     "number_format": "#,##0",
+     "formula": "=INDEX(T材料[単価],MATCH(A6,T材料[材料コード],0))",
+     "refs": [
+      "T材料[単価]",
+      "T材料[材料コード]",
+      "A6"
+     ]
+    },
+    {
+     "addr": "E6",
+     "type": "number",
+     "value": 44400,
+     "display": "44,400",
+     "number_format": "#,##0",
+     "formula": "=C6*D6",
+     "refs": [
+      "C6",
+      "D6"
+     ]
+    },
+    {
+     "addr": "F6",
+     "type": "text",
+     "value": "電工",
+     "display": "電工",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G6",
+     "type": "number",
+     "value": 15,
+     "display": "15.0",
+     "number_format": "0.0",
+     "formula": "=SUM(B21:E21)",
+     "refs": [
+      "B21:E21"
+     ]
+    },
+    {
+     "addr": "H6",
+     "type": "number",
+     "value": 24800,
+     "display": "24,800",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(F6,労務単価!$A$2:$C$4,2,FALSE)",
+     "refs": [
+      "F6",
+      "労務単価!$A$2:$C$4"
+     ]
+    },
+    {
+     "addr": "I6",
+     "type": "number",
+     "value": 372000,
+     "display": "372,000",
+     "number_format": "#,##0",
+     "formula": "=G6*H6",
+     "refs": [
+      "G6",
+      "H6"
+     ]
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "EM-1002",
+     "display": "EM-1002",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "VVFケーブル",
+     "display": "VVFケーブル",
+     "number_format": "General",
+     "formula": "=INDEX(T材料[品名],MATCH(A7,T材料[材料コード],0))",
+     "refs": [
+      "T材料[品名]",
+      "T材料[材料コード]",
+      "A7"
+     ]
+    },
+    {
+     "addr": "C7",
+     "type": "number",
+     "value": 180,
+     "display": "180",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 98,
+     "display": "98",
+     "number_format": "#,##0",
+     "formula": "=INDEX(T材料[単価],MATCH(A7,T材料[材料コード],0))",
+     "refs": [
+      "T材料[単価]",
+      "T材料[材料コード]",
+      "A7"
+     ]
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 17640,
+     "display": "17,640",
+     "number_format": "#,##0",
+     "formula": "=C7*D7",
+     "refs": [
+      "C7",
+      "D7"
+     ]
+    },
+    {
+     "addr": "F7",
+     "type": "text",
+     "value": "電工見習",
+     "display": "電工見習",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G7",
+     "type": "number",
+     "value": 4,
+     "display": "4.0",
+     "number_format": "0.0",
+     "formula": null
+    },
+    {
+     "addr": "H7",
+     "type": "number",
+     "value": 17600,
+     "display": "17,600",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(F7,労務単価!$A$2:$C$4,2,FALSE)",
+     "refs": [
+      "F7",
+      "労務単価!$A$2:$C$4"
+     ]
+    },
+    {
+     "addr": "I7",
+     "type": "number",
+     "value": 70400,
+     "display": "70,400",
+     "number_format": "#,##0",
+     "formula": "=G7*H7",
+     "refs": [
+      "G7",
+      "H7"
+     ]
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "EM-2010",
+     "display": "EM-2010",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "PF管",
+     "display": "PF管",
+     "number_format": "General",
+     "formula": "=INDEX(T材料[品名],MATCH(A8,T材料[材料コード],0))",
+     "refs": [
+      "T材料[品名]",
+      "T材料[材料コード]",
+      "A8"
+     ]
+    },
+    {
+     "addr": "C8",
+     "type": "number",
+     "value": 60,
+     "display": "60",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": 72,
+     "display": "72",
+     "number_format": "#,##0",
+     "formula": "=INDEX(T材料[単価],MATCH(A8,T材料[材料コード],0))",
+     "refs": [
+      "T材料[単価]",
+      "T材料[材料コード]",
+      "A8"
+     ]
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 4320,
+     "display": "4,320",
+     "number_format": "#,##0",
+     "formula": "=C8*D8",
+     "refs": [
+      "C8",
+      "D8"
+     ]
+    },
+    {
+     "addr": "F8",
+     "type": "text",
+     "value": "普通作業員",
+     "display": "普通作業員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G8",
+     "type": "number",
+     "value": 2,
+     "display": "2.0",
+     "number_format": "0.0",
+     "formula": null
+    },
+    {
+     "addr": "H8",
+     "type": "number",
+     "value": 19400,
+     "display": "19,400",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(F8,労務単価!$A$2:$C$4,2,FALSE)",
+     "refs": [
+      "F8",
+      "労務単価!$A$2:$C$4"
+     ]
+    },
+    {
+     "addr": "I8",
+     "type": "number",
+     "value": 38800,
+     "display": "38,800",
+     "number_format": "#,##0",
+     "formula": "=G8*H8",
+     "refs": [
+      "G8",
+      "H8"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "EM-3001",
+     "display": "EM-3001",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "埋込コンセント",
+     "display": "埋込コンセント",
+     "number_format": "General",
+     "formula": "=INDEX(T材料[品名],MATCH(A9,T材料[材料コード],0))",
+     "refs": [
+      "T材料[品名]",
+      "T材料[材料コード]",
+      "A9"
+     ]
+    },
+    {
+     "addr": "C9",
+     "type": "number",
+     "value": 18,
+     "display": "18",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 640,
+     "display": "640",
+     "number_format": "#,##0",
+     "formula": "=INDEX(T材料[単価],MATCH(A9,T材料[材料コード],0))",
+     "refs": [
+      "T材料[単価]",
+      "T材料[材料コード]",
+      "A9"
+     ]
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 11520,
+     "display": "11,520",
+     "number_format": "#,##0",
+     "formula": "=C9*D9",
+     "refs": [
+      "C9",
+      "D9"
+     ]
+    },
+    {
+     "addr": "H9",
+     "type": "text",
+     "value": "労務費計",
+     "display": "労務費計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I9",
+     "type": "number",
+     "value": 481200,
+     "display": "481,200",
+     "number_format": "#,##0",
+     "formula": "=SUM(I6:I8)",
+     "refs": [
+      "I6:I8"
+     ]
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "EM-3002",
+     "display": "EM-3002",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "埋込スイッチ",
+     "display": "埋込スイッチ",
+     "number_format": "General",
+     "formula": "=INDEX(T材料[品名],MATCH(A10,T材料[材料コード],0))",
+     "refs": [
+      "T材料[品名]",
+      "T材料[材料コード]",
+      "A10"
+     ]
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 12,
+     "display": "12",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 520,
+     "display": "520",
+     "number_format": "#,##0",
+     "formula": "=INDEX(T材料[単価],MATCH(A10,T材料[材料コード],0))",
+     "refs": [
+      "T材料[単価]",
+      "T材料[材料コード]",
+      "A10"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 6240,
+     "display": "6,240",
+     "number_format": "#,##0",
+     "formula": "=C10*D10",
+     "refs": [
+      "C10",
+      "D10"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "EM-3010",
+     "display": "EM-3010",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "スイッチボックス",
+     "display": "スイッチボックス",
+     "number_format": "General",
+     "formula": "=INDEX(T材料[品名],MATCH(A11,T材料[材料コード],0))",
+     "refs": [
+      "T材料[品名]",
+      "T材料[材料コード]",
+      "A11"
+     ]
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 30,
+     "display": "30",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 85,
+     "display": "85",
+     "number_format": "#,##0",
+     "formula": "=INDEX(T材料[単価],MATCH(A11,T材料[材料コード],0))",
+     "refs": [
+      "T材料[単価]",
+      "T材料[材料コード]",
+      "A11"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 2550,
+     "display": "2,550",
+     "number_format": "#,##0",
+     "formula": "=C11*D11",
+     "refs": [
+      "C11",
+      "D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "EM-4001",
+     "display": "EM-4001",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "LEDダウンライト",
+     "display": "LEDダウンライト",
+     "number_format": "General",
+     "formula": "=INDEX(T材料[品名],MATCH(A12,T材料[材料コード],0))",
+     "refs": [
+      "T材料[品名]",
+      "T材料[材料コード]",
+      "A12"
+     ]
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 24,
+     "display": "24",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 4800,
+     "display": "4,800",
+     "number_format": "#,##0",
+     "formula": "=INDEX(T材料[単価],MATCH(A12,T材料[材料コード],0))",
+     "refs": [
+      "T材料[単価]",
+      "T材料[材料コード]",
+      "A12"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 115200,
+     "display": "115,200",
+     "number_format": "#,##0",
+     "formula": "=C12*D12",
+     "refs": [
+      "C12",
+      "D12"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "EM-4007",
+     "display": "EM-4007",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "error",
+     "value": "#N/A",
+     "display": "#N/A",
+     "number_format": "General",
+     "formula": "=INDEX(T材料[品名],MATCH(A13,T材料[材料コード],0))",
+     "refs": [
+      "T材料[品名]",
+      "T材料[材料コード]",
+      "A13"
+     ]
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 6,
+     "display": "6",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "error",
+     "value": "#N/A",
+     "display": "#N/A",
+     "number_format": "#,##0",
+     "formula": "=INDEX(T材料[単価],MATCH(A13,T材料[材料コード],0))",
+     "refs": [
+      "T材料[単価]",
+      "T材料[材料コード]",
+      "A13"
+     ]
+    },
+    {
+     "addr": "E13",
+     "type": "error",
+     "value": "#N/A",
+     "display": "#N/A",
+     "number_format": "#,##0",
+     "formula": "=C13*D13",
+     "refs": [
+      "C13",
+      "D13"
+     ]
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "EM-5001",
+     "display": "EM-5001",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "text",
+     "value": "分電盤",
+     "display": "分電盤",
+     "number_format": "General",
+     "formula": "=INDEX(T材料[品名],MATCH(A14,T材料[材料コード],0))",
+     "refs": [
+      "T材料[品名]",
+      "T材料[材料コード]",
+      "A14"
+     ]
+    },
+    {
+     "addr": "C14",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 38500,
+     "display": "38,500",
+     "number_format": "#,##0",
+     "formula": "=INDEX(T材料[単価],MATCH(A14,T材料[材料コード],0))",
+     "refs": [
+      "T材料[単価]",
+      "T材料[材料コード]",
+      "A14"
+     ]
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 38500,
+     "display": "38,500",
+     "number_format": "#,##0",
+     "formula": "=C14*D14",
+     "refs": [
+      "C14",
+      "D14"
+     ]
+    },
+    {
+     "addr": "D15",
+     "type": "text",
+     "value": "材料費計",
+     "display": "材料費計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E15",
+     "type": "number",
+     "value": 240370,
+     "display": "240,370",
+     "number_format": "#,##0",
+     "formula": "{=SUM(IFERROR(E6:E14,0))}",
+     "refs": [
+      "E6:E14"
+     ],
+     "array": true
+    },
+    {
+     "addr": "A17",
+     "type": "text",
+     "value": "■ 工程別歩掛（電工）",
+     "display": "■ 工程別歩掛（電工）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A18",
+     "type": "text",
+     "value": "工程",
+     "display": "工程",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B18",
+     "type": "text",
+     "value": "配線",
+     "display": "配線",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C18",
+     "type": "text",
+     "value": "器具付け",
+     "display": "器具付け",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D18",
+     "type": "text",
+     "value": "盤工事",
+     "display": "盤工事",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E18",
+     "type": "text",
+     "value": "試験調整",
+     "display": "試験調整",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A19",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B19",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "C19",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "D19",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "A20",
+     "type": "text",
+     "value": "人員",
+     "display": "人員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B20",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "C20",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "D20",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "A21",
+     "type": "text",
+     "value": "人工",
+     "display": "人工",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B21",
+     "type": "number",
+     "value": 8,
+     "display": "8",
+     "number_format": "0",
+     "formula": "=B19*B20",
+     "refs": [
+      "B19",
+      "B20"
+     ]
+    },
+    {
+     "addr": "C21",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "0",
+     "formula": "=C19*C20",
+     "refs": [
+      "C19",
+      "C20"
+     ]
+    },
+    {
+     "addr": "D21",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=D19*D20",
+     "refs": [
+      "D19",
+      "D20"
+     ]
+    },
+    {
+     "addr": "E21",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=E19*E20",
+     "refs": [
+      "E19",
+      "E20"
+     ]
+    },
+    {
+     "addr": "A23",
+     "type": "text",
+     "value": "■ 積算集計",
+     "display": "■ 積算集計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A24",
+     "type": "text",
+     "value": "項目",
+     "display": "項目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B24",
+     "type": "text",
+     "value": "今回",
+     "display": "今回",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C24",
+     "type": "text",
+     "value": "前回見積",
+     "display": "前回見積",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D24",
+     "type": "text",
+     "value": "差額",
+     "display": "差額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "材料費",
+     "display": "材料費",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B25",
+     "type": "number",
+     "value": 240370,
+     "display": "240,370",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=E15",
+     "refs": [
+      "E15"
+     ]
+    },
+    {
+     "addr": "C25",
+     "type": "number",
+     "value": 612000,
+     "display": "612,000",
+     "number_format": "#,##0;(#,##0)",
+     "formula": null
+    },
+    {
+     "addr": "D25",
+     "type": "number",
+     "value": -371630,
+     "display": "(371,630)",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=B25-C25",
+     "refs": [
+      "B25",
+      "C25"
+     ]
+    },
+    {
+     "addr": "A26",
+     "type": "text",
+     "value": "労務費",
+     "display": "労務費",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B26",
+     "type": "number",
+     "value": 481200,
+     "display": "481,200",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=I9",
+     "refs": [
+      "I9"
+     ]
+    },
+    {
+     "addr": "C26",
+     "type": "number",
+     "value": 498000,
+     "display": "498,000",
+     "number_format": "#,##0;(#,##0)",
+     "formula": null
+    },
+    {
+     "addr": "D26",
+     "type": "number",
+     "value": -16800,
+     "display": "(16,800)",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=B26-C26",
+     "refs": [
+      "B26",
+      "C26"
+     ]
+    },
+    {
+     "addr": "A27",
+     "type": "text",
+     "value": "直接工事費",
+     "display": "直接工事費",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B27",
+     "type": "number",
+     "value": 721570,
+     "display": "721,570",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=B25+B26",
+     "refs": [
+      "B25",
+      "B26"
+     ]
+    },
+    {
+     "addr": "C27",
+     "type": "number",
+     "value": 1110000,
+     "display": "1,110,000",
+     "number_format": "#,##0;(#,##0)",
+     "formula": null
+    },
+    {
+     "addr": "D27",
+     "type": "number",
+     "value": -388430,
+     "display": "(388,430)",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=B27-C27",
+     "refs": [
+      "B27",
+      "C27"
+     ]
+    },
+    {
+     "addr": "A28",
+     "type": "text",
+     "value": "諸経費",
+     "display": "諸経費",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B28",
+     "type": "number",
+     "value": 86588,
+     "display": "86,588",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=ROUNDDOWN(B27*諸経費率,0)",
+     "refs": [
+      "B27",
+      "諸経費率"
+     ],
+     "value_if_recalculated": 108235,
+     "display_if_recalculated": "108,235",
+     "type_if_recalculated": "number",
+     "cached": "stale"
+    },
+    {
+     "addr": "C28",
+     "type": "number",
+     "value": 166500,
+     "display": "166,500",
+     "number_format": "#,##0;(#,##0)",
+     "formula": null
+    },
+    {
+     "addr": "D28",
+     "type": "number",
+     "value": -79912,
+     "display": "(79,912)",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=B28-C28",
+     "refs": [
+      "B28",
+      "C28"
+     ],
+     "value_if_recalculated": -58265,
+     "display_if_recalculated": "(58,265)",
+     "type_if_recalculated": "number",
+     "cached": "stale"
+    },
+    {
+     "addr": "A29",
+     "type": "text",
+     "value": "工事価格（調整前）",
+     "display": "工事価格（調整前）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B29",
+     "type": "number",
+     "value": 808158,
+     "display": "808,158",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=B27+B28",
+     "refs": [
+      "B27",
+      "B28"
+     ],
+     "value_if_recalculated": 829805,
+     "display_if_recalculated": "829,805",
+     "type_if_recalculated": "number",
+     "cached": "stale"
+    },
+    {
+     "addr": "C29",
+     "type": "number",
+     "value": 1276500,
+     "display": "1,276,500",
+     "number_format": "#,##0;(#,##0)",
+     "formula": null
+    },
+    {
+     "addr": "D29",
+     "type": "number",
+     "value": -468342,
+     "display": "(468,342)",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=B29-C29",
+     "refs": [
+      "B29",
+      "C29"
+     ],
+     "value_if_recalculated": -446695,
+     "display_if_recalculated": "(446,695)",
+     "type_if_recalculated": "number",
+     "cached": "stale"
+    },
+    {
+     "addr": "A30",
+     "type": "text",
+     "value": "端数調整",
+     "display": "端数調整",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B30",
+     "type": "number",
+     "value": -158,
+     "display": "(158)",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=-MOD(B29,端数単位)",
+     "refs": [
+      "B29",
+      "端数単位"
+     ],
+     "value_if_recalculated": -805,
+     "display_if_recalculated": "(805)",
+     "type_if_recalculated": "number",
+     "cached": "stale"
+    },
+    {
+     "addr": "C30",
+     "type": "number",
+     "value": -500,
+     "display": "(500)",
+     "number_format": "#,##0;(#,##0)",
+     "formula": null
+    },
+    {
+     "addr": "D30",
+     "type": "number",
+     "value": 342,
+     "display": "342",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=B30-C30",
+     "refs": [
+      "B30",
+      "C30"
+     ],
+     "value_if_recalculated": -305,
+     "display_if_recalculated": "(305)",
+     "type_if_recalculated": "number",
+     "cached": "stale"
+    },
+    {
+     "addr": "A31",
+     "type": "text",
+     "value": "工事価格",
+     "display": "工事価格",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B31",
+     "type": "number",
+     "value": 808000,
+     "display": "808,000",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=B29+B30",
+     "refs": [
+      "B29",
+      "B30"
+     ],
+     "value_if_recalculated": 829000,
+     "display_if_recalculated": "829,000",
+     "type_if_recalculated": "number",
+     "cached": "stale"
+    },
+    {
+     "addr": "C31",
+     "type": "number",
+     "value": 1276000,
+     "display": "1,276,000",
+     "number_format": "#,##0;(#,##0)",
+     "formula": null
+    },
+    {
+     "addr": "D31",
+     "type": "number",
+     "value": -468000,
+     "display": "(468,000)",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=B31-C31",
+     "refs": [
+      "B31",
+      "C31"
+     ],
+     "value_if_recalculated": -447000,
+     "display_if_recalculated": "(447,000)",
+     "type_if_recalculated": "number",
+     "cached": "stale"
+    },
+    {
+     "addr": "A32",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B32",
+     "type": "number",
+     "value": 80800,
+     "display": "80,800",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=ROUNDDOWN(B31*0.1,0)",
+     "refs": [
+      "B31"
+     ],
+     "value_if_recalculated": 82900,
+     "display_if_recalculated": "82,900",
+     "type_if_recalculated": "number",
+     "cached": "stale"
+    },
+    {
+     "addr": "C32",
+     "type": "number",
+     "value": 127600,
+     "display": "127,600",
+     "number_format": "#,##0;(#,##0)",
+     "formula": null
+    },
+    {
+     "addr": "D32",
+     "type": "number",
+     "value": -46800,
+     "display": "(46,800)",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=B32-C32",
+     "refs": [
+      "B32",
+      "C32"
+     ],
+     "value_if_recalculated": -44700,
+     "display_if_recalculated": "(44,700)",
+     "type_if_recalculated": "number",
+     "cached": "stale"
+    },
+    {
+     "addr": "A33",
+     "type": "text",
+     "value": "総額（税込）",
+     "display": "総額（税込）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B33",
+     "type": "number",
+     "value": 888800,
+     "display": "888,800",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=B31+B32",
+     "refs": [
+      "B31",
+      "B32"
+     ],
+     "value_if_recalculated": 911900,
+     "display_if_recalculated": "911,900",
+     "type_if_recalculated": "number",
+     "cached": "stale"
+    },
+    {
+     "addr": "C33",
+     "type": "number",
+     "value": 1403600,
+     "display": "1,403,600",
+     "number_format": "#,##0;(#,##0)",
+     "formula": null
+    },
+    {
+     "addr": "D33",
+     "type": "number",
+     "value": -514800,
+     "display": "(514,800)",
+     "number_format": "#,##0;(#,##0)",
+     "formula": "=B33-C33",
+     "refs": [
+      "B33",
+      "C33"
+     ],
+     "value_if_recalculated": -491700,
+     "display_if_recalculated": "(491,700)",
+     "type_if_recalculated": "number",
+     "cached": "stale"
+    },
+    {
+     "addr": "A35",
+     "type": "text",
+     "value": "旧単価表からの参照",
+     "display": "旧単価表からの参照",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B35",
+     "type": "error",
+     "value": "#REF!",
+     "display": "#REF!",
+     "number_format": "#,##0",
+     "formula": "=#REF!*1.05",
+     "refs": [],
+     "note": "Excel shows #REF! (reference to a deleted sheet); LibreOffice imports it as #NAME?"
+    }
+   ]
+  },
+  {
+   "name": "材料単価",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "材料コード",
+     "display": "材料コード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B1",
+     "type": "text",
+     "value": "品名",
+     "display": "品名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C1",
+     "type": "text",
+     "value": "規格",
+     "display": "規格",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D1",
+     "type": "text",
+     "value": "単位",
+     "display": "単位",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E1",
+     "type": "text",
+     "value": "単価",
+     "display": "単価",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "EM-1001",
+     "display": "EM-1001",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B2",
+     "type": "text",
+     "value": "VVFケーブル",
+     "display": "VVFケーブル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C2",
+     "type": "text",
+     "value": "2.0mm-3C",
+     "display": "2.0mm-3C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D2",
+     "type": "text",
+     "value": "m",
+     "display": "m",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E2",
+     "type": "number",
+     "value": 185,
+     "display": "185",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "EM-1002",
+     "display": "EM-1002",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "VVFケーブル",
+     "display": "VVFケーブル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "1.6mm-2C",
+     "display": "1.6mm-2C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "m",
+     "display": "m",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "number",
+     "value": 98,
+     "display": "98",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "EM-2010",
+     "display": "EM-2010",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "PF管",
+     "display": "PF管",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "16mm",
+     "display": "16mm",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D4",
+     "type": "text",
+     "value": "m",
+     "display": "m",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E4",
+     "type": "number",
+     "value": 72,
+     "display": "72",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "EM-3001",
+     "display": "EM-3001",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "埋込コンセント",
+     "display": "埋込コンセント",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "2口 接地付",
+     "display": "2口 接地付",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D5",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "number",
+     "value": 640,
+     "display": "640",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "EM-3002",
+     "display": "EM-3002",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "埋込スイッチ",
+     "display": "埋込スイッチ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "片切 ほたる",
+     "display": "片切 ほたる",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E6",
+     "type": "number",
+     "value": 520,
+     "display": "520",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "EM-3010",
+     "display": "EM-3010",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "スイッチボックス",
+     "display": "スイッチボックス",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C7",
+     "type": "text",
+     "value": "1個用",
+     "display": "1個用",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D7",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 85,
+     "display": "85",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "EM-4001",
+     "display": "EM-4001",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "LEDダウンライト",
+     "display": "LEDダウンライト",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "φ100 昼白色",
+     "display": "φ100 昼白色",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D8",
+     "type": "text",
+     "value": "台",
+     "display": "台",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 4800,
+     "display": "4,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "EM-4005",
+     "display": "EM-4005",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "LEDベースライト",
+     "display": "LEDベースライト",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "40形 逆富士",
+     "display": "40形 逆富士",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "台",
+     "display": "台",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 9600,
+     "display": "9,600",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "EM-5001",
+     "display": "EM-5001",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "分電盤",
+     "display": "分電盤",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "text",
+     "value": "主幹50A 12回路",
+     "display": "主幹50A 12回路",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "text",
+     "value": "面",
+     "display": "面",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 38500,
+     "display": "38,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "EM-5002",
+     "display": "EM-5002",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "漏電ブレーカー",
+     "display": "漏電ブレーカー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "text",
+     "value": "2P 20A",
+     "display": "2P 20A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 4200,
+     "display": "4,200",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "EM-6001",
+     "display": "EM-6001",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "接地棒",
+     "display": "接地棒",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "text",
+     "value": "10mm×1.5m",
+     "display": "10mm×1.5m",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "text",
+     "value": "本",
+     "display": "本",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 1800,
+     "display": "1,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "EM-9001",
+     "display": "EM-9001",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "雑材料",
+     "display": "雑材料",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "text",
+     "value": "結束・ビス等",
+     "display": "結束・ビス等",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "text",
+     "value": "式",
+     "display": "式",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 6000,
+     "display": "6,000",
+     "number_format": "#,##0",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "労務単価",
+   "state": "visible",
+   "protected": true,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "職種",
+     "display": "職種",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B1",
+     "type": "text",
+     "value": "基本単価(円/人工)",
+     "display": "基本単価(円/人工)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C1",
+     "type": "text",
+     "value": "夜間単価",
+     "display": "夜間単価",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "電工",
+     "display": "電工",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B2",
+     "type": "number",
+     "value": 24800,
+     "display": "24,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C2",
+     "type": "number",
+     "value": 31000,
+     "display": "31,000",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(B2*(1+夜間割増),0)",
+     "refs": [
+      "B2",
+      "夜間割増"
+     ]
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "電工見習",
+     "display": "電工見習",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "number",
+     "value": 17600,
+     "display": "17,600",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "number",
+     "value": 22000,
+     "display": "22,000",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(B3*(1+夜間割増),0)",
+     "refs": [
+      "B3",
+      "夜間割増"
+     ]
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "普通作業員",
+     "display": "普通作業員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 19400,
+     "display": "19,400",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 24250,
+     "display": "24,250",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(B4*(1+夜間割増),0)",
+     "refs": [
+      "B4",
+      "夜間割増"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "※2025年度 公共工事設計労務単価を参考に当社で設定（保護シート：変更は工務課のみ）",
+     "display": "※2025年度 公共工事設計労務単価を参考に当社で設定（保護シート：変更は工務課のみ）",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "係数",
+   "state": "veryHidden",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "項目",
+     "display": "項目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B1",
+     "type": "text",
+     "value": "値",
+     "display": "値",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "諸経費率",
+     "display": "諸経費率",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B2",
+     "type": "number",
+     "value": 0.15,
+     "display": "15%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "夜間割増",
+     "display": "夜間割増",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "number",
+     "value": 0.25,
+     "display": "25%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "端数単位",
+     "display": "端数単位",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 1000,
+     "display": "1,000",
+     "number_format": "#,##0",
+     "formula": null
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "sheet": "積算",
+   "range": "A5:E15",
+   "header_rows": [
+    5
+   ],
+   "columns": [
+    "材料コード",
+    "品名",
+    "数量",
+    "単価",
+    "金額"
+   ],
+   "data_rows": 9,
+   "total_row": 15,
+   "title": "■ 材料費",
+   "route": "JSON (line_items)",
+   "note": "one row has an unknown code → #N/A in 品名/単価/金額; subtotal is a CSE array formula ignoring errors"
+  },
+  {
+   "sheet": "積算",
+   "range": "F5:I9",
+   "header_rows": [
+    5
+   ],
+   "columns": [
+    "職種",
+    "人工",
+    "単価",
+    "金額"
+   ],
+   "data_rows": 3,
+   "total_row": 9,
+   "title": "■ 労務費",
+   "route": "JSON (line_items)",
+   "note": "directly adjacent to the material table (no blank column between E and F)"
+  },
+  {
+   "sheet": "積算",
+   "range": "A18:E21",
+   "orientation": "transposed",
+   "header_cols": [
+    "A"
+   ],
+   "columns": [
+    "工程",
+    "日数",
+    "人員",
+    "人工"
+   ],
+   "data_rows": 4,
+   "title": "■ 工程別歩掛（電工）",
+   "route": "JSON/Rules",
+   "note": "records are columns B..E"
+  },
+  {
+   "sheet": "積算",
+   "range": "A24:D33",
+   "header_rows": [
+    24
+   ],
+   "columns": [
+    "項目",
+    "今回",
+    "前回見積",
+    "差額"
+   ],
+   "data_rows": 9,
+   "title": "■ 積算集計",
+   "route": "JSON (totals)",
+   "note": "B/D from 諸経費 down hold stale cached values (old overhead rate)"
+  },
+  {
+   "sheet": "材料単価",
+   "range": "A1:E13",
+   "excel_table": "T材料",
+   "header_rows": [
+    1
+   ],
+   "columns": [
+    "材料コード",
+    "品名",
+    "規格",
+    "単位",
+    "単価"
+   ],
+   "data_rows": 12,
+   "title": null,
+   "route": "DB"
+  },
+  {
+   "sheet": "労務単価",
+   "range": "A1:C4",
+   "header_rows": [
+    1
+   ],
+   "columns": [
+    "職種",
+    "基本単価(円/人工)",
+    "夜間単価"
+   ],
+   "data_rows": 3,
+   "title": null,
+   "route": "DB (protected sheet)"
+  },
+  {
+   "sheet": "係数",
+   "range": "A1:B4",
+   "header_rows": [
+    1
+   ],
+   "columns": [
+    "項目",
+    "値"
+   ],
+   "data_rows": 3,
+   "title": null,
+   "route": "Rules (very hidden)"
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "積算",
+   "range": "A1:A2",
+   "kind": "title + project name",
+   "route": "JSON header"
+  },
+  {
+   "sheet": "積算",
+   "range": "text box at F17",
+   "kind": "notes only in text box",
+   "route": "RAG"
+  },
+  {
+   "sheet": "積算",
+   "range": "chart at F24",
+   "kind": "pie chart",
+   "route": "ignore"
+  },
+  {
+   "sheet": "積算",
+   "range": "A35:B35",
+   "kind": "broken legacy reference (#REF!)",
+   "route": "ignore (flag)"
+  },
+  {
+   "sheet": "労務単価",
+   "range": "A6",
+   "kind": "note",
+   "route": "RAG"
+  }
+ ],
+ "relations": [
+  {
+   "target": "積算!B6:B14, D6:D14",
+   "sources": [
+    "積算!A",
+    "T材料[材料コード]",
+    "T材料[品名]",
+    "T材料[単価]"
+   ],
+   "meaning": "material lookup"
+  },
+  {
+   "target": "積算!E15",
+   "sources": [
+    "E6:E14"
+   ],
+   "meaning": "material subtotal (array, errors as 0)"
+  },
+  {
+   "target": "積算!B21:E21",
+   "sources": [
+    "B19:E20"
+   ],
+   "meaning": "man-days = days x people"
+  },
+  {
+   "target": "積算!G6",
+   "sources": [
+    "B21:E21"
+   ],
+   "meaning": "electrician man-days from transposed table"
+  },
+  {
+   "target": "積算!H6:H8",
+   "sources": [
+    "F",
+    "労務単価!A2:C4"
+   ],
+   "meaning": "labour rate"
+  },
+  {
+   "target": "積算!I9",
+   "sources": [
+    "I6:I8"
+   ],
+   "meaning": "labour subtotal"
+  },
+  {
+   "target": "積算!B25:B33",
+   "sources": [
+    "E15",
+    "I9",
+    "諸経費率",
+    "端数単位"
+   ],
+   "meaning": "chain: subtotal → direct → overhead → pre-price → rounding → price → tax → total"
+  },
+  {
+   "target": "積算!D25:D33",
+   "sources": [
+    "B",
+    "C (same row)"
+   ],
+   "meaning": "difference vs previous estimate"
+  },
+  {
+   "target": "労務単価!C2:C4",
+   "sources": [
+    "B",
+    "夜間割増"
+   ],
+   "meaning": "night rate"
+  }
+ ],
+ "stale_note": "積算!B/D from 諸経費 down: cached values were computed with an old overhead rate (12%); 係数!B2 is now 15%."
+}

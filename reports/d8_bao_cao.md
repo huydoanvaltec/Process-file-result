@@ -94,7 +94,7 @@ Danh sách xuất hàng (143 trang, mỗi trang khoảng 37 dòng, không kẻ k
 - Nguyên nhân: các cột đặt sát nhau, không có đường kẻ để tách cột.
 - Hướng xử lý: so số ô của từng dòng với số tiêu đề cột; khác nhau thì gắn cờ cho người kiểm, không tự dời ô.
 
-Link file: [B4_農業資材_出荷実績_scan.pdf](https://drive.google.com/file/d/158EO2486BU6WZ7BbC9aud23xkwd21fCU/view), trang 9.
+Link file: B4_農業資材_出荷実績: [Excel](https://drive.google.com/file/d/1A1HlAa-7bEOt7VqjpQDYiWFKsvM71A4I/view) · [PDF chữ](https://drive.google.com/file/d/1jfq09FHrYL1mVu23TQzU_96t1JspQrvN/view) · [PDF scan](https://drive.google.com/file/d/158EO2486BU6WZ7BbC9aud23xkwd21fCU/view), trang 9.
 
 ![Trang scan danh sách xuất hàng, phần đầu bảng](d8_images/d8_b4_bang_dai_scan.png)
 
@@ -123,7 +123,7 @@ Bảng lịch đổ rác trong sổ tay cư dân: tiêu đề chỉ là 種別 �
 - Nguyên nhân: bảng không có số, nên tiêu đề chỉ dừng được khi định dạng đổi (chữ đậm, màu nền). PDF thấy định dạng đổi ở dòng dữ liệu đầu nên dừng đúng. Scan không có thông tin định dạng. Ở Excel, dòng tiêu đề là ô gộp nên bước so định dạng bị bỏ qua.
 - Hướng xử lý: Excel vẫn so định dạng khi tiêu đề là ô gộp; scan với bảng toàn chữ chỉ lấy 1 dòng tiêu đề và gắn cờ.
 
-Link file: [A4_賃貸マンション_入居のしおり_scan.pdf](https://drive.google.com/file/d/1qLwx9l2iuqlEqxTUpZwVmYePTZBvoW4l/view), trang 1.
+Link file: A4_賃貸マンション_入居のしおり: [Excel](https://drive.google.com/file/d/12US2cQ2C442hwH9qwFdLtWRus3B2b05P/view) · [PDF chữ](https://drive.google.com/file/d/1_5pss6IkVqcQkbY6if4KFaTjLELEO-gm/view) · [PDF scan](https://drive.google.com/file/d/1qLwx9l2iuqlEqxTUpZwVmYePTZBvoW4l/view), trang 1.
 
 ![Trang scan sổ tay cư dân, bảng ゴミ収集日](d8_images/d8_a4_tieu_de_scan.png)
 
@@ -149,7 +149,7 @@ PDF không ra 6/41 bảng, scan 4/41.
 - Nguyên nhân: Camelot không nhận phần bảng quá nhỏ (1 cột hoặc 1 dòng). Bảng không khung thì không có dấu hiệu nào để tách cột.
 - Hướng xử lý: khi một trang có chữ mà không có bảng nào, gắn cờ để người kiểm xem cấu trúc.
 
-Link file: [C2_精密板金_注文書_scan.pdf](https://drive.google.com/file/d/10Q3I-96tw_6tlW0hapZzEWJpRBxYU2gz/view), trang 4.
+Link file: C2_精密板金_注文書: [Excel](https://drive.google.com/file/d/1nf9uKtyteQaBEuV42-XaxsYSszTZY1Uc/view) · [PDF chữ](https://drive.google.com/file/d/1C3LaRE6S7V6ivFUXpOl50pF4-wLBJEKC/view) · [PDF scan](https://drive.google.com/file/d/10Q3I-96tw_6tlW0hapZzEWJpRBxYU2gz/view), trang 4.
 
 ![Trang scan cuối của đơn đặt hàng, bảng một cột 内容](d8_images/d8_c2_trang_noi_scan.png)
 
@@ -181,7 +181,7 @@ Báo giá cho thuê thiết bị rộng hơn khổ giấy nên in sang 2 trang. 
 - Nguyên nhân: nhãn và số tổng nằm ở hai trang khác nhau; trong lớp chữ PDF, ký tự ▲ đứng sau con số.
 - Hướng xử lý: ghép trang nối với trang trước theo dòng Excel trước khi xác định dòng tổng; khi ▲ đứng sau số thì gắn cờ cho người kiểm, không tự đổi dấu.
 
-Link file: [C5_イベント機材_レンタル見積_scan.pdf](https://drive.google.com/file/d/1X8nEfnq8IHI-mAxlvLKRlX7C3KRuhHeM/view), trang 6.
+Link file: C5_イベント機材_レンタル見積: [Excel](https://drive.google.com/file/d/19SJqo_Cw7Ux1RrujzSt9eAzJOJ7E2Srj/view) · [PDF chữ](https://drive.google.com/file/d/1pVrzyw8vI8XwxVtsOiA14iSdes3hD9hb/view) · [PDF scan](https://drive.google.com/file/d/1X8nEfnq8IHI-mAxlvLKRlX7C3KRuhHeM/view), trang 6.
 
 ![Trang nối của báo giá: cột 金額 và khối số tổng](d8_images/d8_c5_trang_noi_tong.png)
 

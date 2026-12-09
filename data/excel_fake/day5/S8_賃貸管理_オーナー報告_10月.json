@@ -1,0 +1,1006 @@
+{
+ "file": "S8_賃貸管理_オーナー報告_10月.xlsx",
+ "group": "Semi-structured",
+ "level": 3,
+ "level_rule": "Khó: ô gộp, header nhiều cấp, nhiều bảng trong một sheet, công thức khác sheet / named range, comment",
+ "title": "賃貸管理 オーナー報告（10月）",
+ "description": "3 sheet nối nhau: 入金明細 (tiền thuê từng phòng) → 物件別集計 (cộng theo toà nhà bằng SUMIF, trừ phí quản lý 5% và sửa chữa) → オーナー報告 (lấy 3 số tổng, ra số chuyển khoản).",
+ "route": "JSON",
+ "features": [
+  "chuỗi 3 sheet",
+  "cộng theo điều kiện từ sheet khác",
+  "trang báo cáo chép số tổng"
+ ],
+ "tool_notes": [],
+ "plan_days": [
+  "D5"
+ ],
+ "title_vi": "Báo cáo chủ nhà (quản lý cho thuê)",
+ "sheet_vi": {
+  "入金明細": "Tiền thuê nhận được",
+  "物件別集計": "Tổng theo toà nhà",
+  "オーナー報告": "Báo cáo chủ nhà"
+ },
+ "calc": {
+  "mode": "auto",
+  "iterate": false
+ },
+ "named_ranges": [],
+ "names": [],
+ "external_links": [],
+ "shared_formulas": [],
+ "sheets": [
+  {
+   "name": "オーナー報告",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "オーナー様 収支報告（10月）",
+     "display": "オーナー様 収支報告（10月）"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "入金額",
+     "display": "入金額"
+    },
+    {
+     "addr": "B3",
+     "type": "number",
+     "value": 594000,
+     "display": "594,000",
+     "number_format": "#,##0",
+     "formula": "=物件別集計!B4",
+     "refs": [
+      "物件別集計!B4"
+     ]
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "管理手数料",
+     "display": "管理手数料"
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 29700,
+     "display": "29,700",
+     "number_format": "#,##0",
+     "formula": "=物件別集計!C4",
+     "refs": [
+      "物件別集計!C4"
+     ]
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "修繕費",
+     "display": "修繕費"
+    },
+    {
+     "addr": "B5",
+     "type": "number",
+     "value": 43000,
+     "display": "43,000",
+     "number_format": "#,##0",
+     "formula": "=物件別集計!D4",
+     "refs": [
+      "物件別集計!D4"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "お振込金額",
+     "display": "お振込金額"
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 521300,
+     "display": "521,300",
+     "number_format": "#,##0",
+     "formula": "=B3-B4-B5",
+     "refs": [
+      "オーナー報告!B3",
+      "オーナー報告!B4",
+      "オーナー報告!B5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "物件別集計",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "物件",
+     "display": "物件"
+    },
+    {
+     "addr": "B1",
+     "type": "text",
+     "value": "入金額",
+     "display": "入金額"
+    },
+    {
+     "addr": "C1",
+     "type": "text",
+     "value": "管理手数料",
+     "display": "管理手数料"
+    },
+    {
+     "addr": "D1",
+     "type": "text",
+     "value": "修繕費",
+     "display": "修繕費"
+    },
+    {
+     "addr": "E1",
+     "type": "text",
+     "value": "差引",
+     "display": "差引"
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "さくら荘",
+     "display": "さくら荘"
+    },
+    {
+     "addr": "B2",
+     "type": "number",
+     "value": 261000,
+     "display": "261,000",
+     "number_format": "#,##0",
+     "formula": "=SUMIF(入金明細!$A$2:$A$9,A2,入金明細!$E$2:$E$9)",
+     "refs": [
+      "入金明細!A2:A9",
+      "入金明細!E2:E9",
+      "物件別集計!A2"
+     ]
+    },
+    {
+     "addr": "C2",
+     "type": "number",
+     "value": 13050,
+     "display": "13,050",
+     "number_format": "#,##0",
+     "formula": "=ROUND(B2*$B$6,0)",
+     "refs": [
+      "物件別集計!B2",
+      "物件別集計!B6"
+     ]
+    },
+    {
+     "addr": "D2",
+     "type": "number",
+     "value": 18000,
+     "display": "18,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E2",
+     "type": "number",
+     "value": 229950,
+     "display": "229,950",
+     "number_format": "#,##0",
+     "formula": "=B2-C2-D2",
+     "refs": [
+      "物件別集計!B2",
+      "物件別集計!C2",
+      "物件別集計!D2"
+     ]
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "けやきハイツ",
+     "display": "けやきハイツ"
+    },
+    {
+     "addr": "B3",
+     "type": "number",
+     "value": 333000,
+     "display": "333,000",
+     "number_format": "#,##0",
+     "formula": "=SUMIF(入金明細!$A$2:$A$9,A3,入金明細!$E$2:$E$9)",
+     "refs": [
+      "入金明細!A2:A9",
+      "入金明細!E2:E9",
+      "物件別集計!A3"
+     ]
+    },
+    {
+     "addr": "C3",
+     "type": "number",
+     "value": 16650,
+     "display": "16,650",
+     "number_format": "#,##0",
+     "formula": "=ROUND(B3*$B$6,0)",
+     "refs": [
+      "物件別集計!B3",
+      "物件別集計!B6"
+     ]
+    },
+    {
+     "addr": "D3",
+     "type": "number",
+     "value": 25000,
+     "display": "25,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E3",
+     "type": "number",
+     "value": 291350,
+     "display": "291,350",
+     "number_format": "#,##0",
+     "formula": "=B3-C3-D3",
+     "refs": [
+      "物件別集計!B3",
+      "物件別集計!C3",
+      "物件別集計!D3"
+     ]
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 594000,
+     "display": "594,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(B2:B3)",
+     "refs": [
+      "物件別集計!B2:B3"
+     ]
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 29700,
+     "display": "29,700",
+     "number_format": "#,##0",
+     "formula": "=SUM(C2:C3)",
+     "refs": [
+      "物件別集計!C2:C3"
+     ]
+    },
+    {
+     "addr": "D4",
+     "type": "number",
+     "value": 43000,
+     "display": "43,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(D2:D3)",
+     "refs": [
+      "物件別集計!D2:D3"
+     ]
+    },
+    {
+     "addr": "E4",
+     "type": "number",
+     "value": 521300,
+     "display": "521,300",
+     "number_format": "#,##0",
+     "formula": "=SUM(E2:E3)",
+     "refs": [
+      "物件別集計!E2:E3"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "管理手数料率",
+     "display": "管理手数料率"
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 0.05,
+     "display": "5%",
+     "number_format": "0%"
+    }
+   ]
+  },
+  {
+   "name": "入金明細",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "物件",
+     "display": "物件"
+    },
+    {
+     "addr": "B1",
+     "type": "text",
+     "value": "部屋",
+     "display": "部屋"
+    },
+    {
+     "addr": "C1",
+     "type": "text",
+     "value": "家賃",
+     "display": "家賃"
+    },
+    {
+     "addr": "D1",
+     "type": "text",
+     "value": "共益費",
+     "display": "共益費"
+    },
+    {
+     "addr": "E1",
+     "type": "text",
+     "value": "入金額",
+     "display": "入金額"
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "さくら荘",
+     "display": "さくら荘"
+    },
+    {
+     "addr": "B2",
+     "type": "text",
+     "value": "101",
+     "display": "101"
+    },
+    {
+     "addr": "C2",
+     "type": "number",
+     "value": 62000,
+     "display": "62,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D2",
+     "type": "number",
+     "value": 3000,
+     "display": "3,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E2",
+     "type": "number",
+     "value": 65000,
+     "display": "65,000",
+     "number_format": "#,##0",
+     "formula": "=C2+D2",
+     "refs": [
+      "入金明細!C2",
+      "入金明細!D2"
+     ]
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "さくら荘",
+     "display": "さくら荘"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "102",
+     "display": "102"
+    },
+    {
+     "addr": "C3",
+     "type": "number",
+     "value": 60000,
+     "display": "60,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D3",
+     "type": "number",
+     "value": 3000,
+     "display": "3,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E3",
+     "type": "number",
+     "value": 63000,
+     "display": "63,000",
+     "number_format": "#,##0",
+     "formula": "=C3+D3",
+     "refs": [
+      "入金明細!C3",
+      "入金明細!D3"
+     ]
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "さくら荘",
+     "display": "さくら荘"
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "201",
+     "display": "201"
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 64000,
+     "display": "64,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D4",
+     "type": "number",
+     "value": 3000,
+     "display": "3,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E4",
+     "type": "number",
+     "value": 67000,
+     "display": "67,000",
+     "number_format": "#,##0",
+     "formula": "=C4+D4",
+     "refs": [
+      "入金明細!C4",
+      "入金明細!D4"
+     ]
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "さくら荘",
+     "display": "さくら荘"
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "202",
+     "display": "202"
+    },
+    {
+     "addr": "C5",
+     "type": "number",
+     "value": 63000,
+     "display": "63,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D5",
+     "type": "number",
+     "value": 3000,
+     "display": "3,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E5",
+     "type": "number",
+     "value": 66000,
+     "display": "66,000",
+     "number_format": "#,##0",
+     "formula": "=C5+D5",
+     "refs": [
+      "入金明細!C5",
+      "入金明細!D5"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "けやきハイツ",
+     "display": "けやきハイツ"
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "101",
+     "display": "101"
+    },
+    {
+     "addr": "C6",
+     "type": "number",
+     "value": 78000,
+     "display": "78,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 5000,
+     "display": "5,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E6",
+     "type": "number",
+     "value": 83000,
+     "display": "83,000",
+     "number_format": "#,##0",
+     "formula": "=C6+D6",
+     "refs": [
+      "入金明細!C6",
+      "入金明細!D6"
+     ]
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "けやきハイツ",
+     "display": "けやきハイツ"
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "102",
+     "display": "102"
+    },
+    {
+     "addr": "C7",
+     "type": "number",
+     "value": 76000,
+     "display": "76,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 5000,
+     "display": "5,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 81000,
+     "display": "81,000",
+     "number_format": "#,##0",
+     "formula": "=C7+D7",
+     "refs": [
+      "入金明細!C7",
+      "入金明細!D7"
+     ]
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "けやきハイツ",
+     "display": "けやきハイツ"
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "201",
+     "display": "201"
+    },
+    {
+     "addr": "C8",
+     "type": "number",
+     "value": 80000,
+     "display": "80,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": 5000,
+     "display": "5,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 85000,
+     "display": "85,000",
+     "number_format": "#,##0",
+     "formula": "=C8+D8",
+     "refs": [
+      "入金明細!C8",
+      "入金明細!D8"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "けやきハイツ",
+     "display": "けやきハイツ"
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "202",
+     "display": "202"
+    },
+    {
+     "addr": "C9",
+     "type": "number",
+     "value": 79000,
+     "display": "79,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 5000,
+     "display": "5,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 84000,
+     "display": "84,000",
+     "number_format": "#,##0",
+     "formula": "=C9+D9",
+     "refs": [
+      "入金明細!C9",
+      "入金明細!D9"
+     ]
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 594000,
+     "display": "594,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(E2:E9)",
+     "refs": [
+      "入金明細!E2:E9"
+     ]
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "T1",
+   "sheet": "入金明細",
+   "range": "A1:E9",
+   "header_rows": 1,
+   "columns": [
+    "物件",
+    "部屋",
+    "家賃",
+    "共益費",
+    "入金額"
+   ],
+   "data_rows": 8,
+   "title": "入金明細",
+   "route": "JSON",
+   "note": ""
+  },
+  {
+   "id": "T1",
+   "sheet": "物件別集計",
+   "range": "A1:E3",
+   "header_rows": 1,
+   "columns": [
+    "物件",
+    "入金額",
+    "管理手数料",
+    "修繕費",
+    "差引"
+   ],
+   "data_rows": 2,
+   "title": "物件別集計",
+   "route": "JSON",
+   "note": ""
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "入金明細",
+   "range": "A10:E10",
+   "kind": "totals",
+   "route": "JSON",
+   "note": "合計"
+  },
+  {
+   "sheet": "物件別集計",
+   "range": "A4:E4",
+   "kind": "totals",
+   "route": "JSON",
+   "note": "合計"
+  },
+  {
+   "sheet": "物件別集計",
+   "range": "A6:B6",
+   "kind": "settings",
+   "route": "JSON",
+   "note": "tỉ lệ phí quản lý"
+  },
+  {
+   "sheet": "オーナー報告",
+   "range": "A3:B6",
+   "kind": "summary_box",
+   "route": "JSON",
+   "note": "3 số lấy từ 物件別集計 và số chuyển khoản"
+  }
+ ],
+ "relations": [
+  {
+   "target": "オーナー報告!B3",
+   "meaning": "Tiền nhận của 2 toà, chép từ dòng tổng của sheet tổng theo toà",
+   "formula": "=物件別集計!B4",
+   "sources": [
+    "物件別集計!B4"
+   ],
+   "dependency_depth": 4,
+   "kind": "reference_copy",
+   "same_as": "物件別集計!B4"
+  },
+  {
+   "target": "オーナー報告!B4",
+   "meaning": "Phí quản lý của 2 toà, chép từ dòng tổng của sheet tổng theo toà",
+   "formula": "=物件別集計!C4",
+   "sources": [
+    "物件別集計!C4"
+   ],
+   "dependency_depth": 5,
+   "kind": "reference_copy",
+   "same_as": "物件別集計!C4"
+  },
+  {
+   "target": "オーナー報告!B5",
+   "meaning": "Sửa chữa của 2 toà, chép từ dòng tổng của sheet tổng theo toà",
+   "formula": "=物件別集計!D4",
+   "sources": [
+    "物件別集計!D4"
+   ],
+   "dependency_depth": 2,
+   "kind": "reference_copy",
+   "same_as": "物件別集計!D4"
+  },
+  {
+   "target": "オーナー報告!B6",
+   "meaning": "Số tiền chuyển khoản cho chủ nhà = tiền nhận − phí quản lý − sửa chữa",
+   "formula": "=B3-B4-B5",
+   "sources": [
+    "オーナー報告!B3",
+    "オーナー報告!B4",
+    "オーナー報告!B5"
+   ],
+   "dependency_depth": 6
+  },
+  {
+   "target": "物件別集計!B2",
+   "meaning": "Tiền nhận của toà さくら荘 = cộng các phòng của toà này ở sheet tiền thuê",
+   "formula": "=SUMIF(入金明細!$A$2:$A$9,A2,入金明細!$E$2:$E$9)",
+   "sources": [
+    "入金明細!A2:A9",
+    "入金明細!E2:E9",
+    "物件別集計!A2"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "物件別集計!C2",
+   "meaning": "Phí quản lý = tiền nhận × 5%",
+   "formula": "=ROUND(B2*$B$6,0)",
+   "sources": [
+    "物件別集計!B2",
+    "物件別集計!B6"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "物件別集計!E2",
+   "meaning": "Còn lại = tiền nhận − phí quản lý − sửa chữa",
+   "formula": "=B2-C2-D2",
+   "sources": [
+    "物件別集計!B2",
+    "物件別集計!C2",
+    "物件別集計!D2"
+   ],
+   "dependency_depth": 4
+  },
+  {
+   "target": "物件別集計!B3",
+   "meaning": "Tiền nhận của toà けやきハイツ = cộng các phòng của toà này ở sheet tiền thuê",
+   "formula": "=SUMIF(入金明細!$A$2:$A$9,A3,入金明細!$E$2:$E$9)",
+   "sources": [
+    "入金明細!A2:A9",
+    "入金明細!E2:E9",
+    "物件別集計!A3"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "物件別集計!C3",
+   "meaning": "Phí quản lý = tiền nhận × 5%",
+   "formula": "=ROUND(B3*$B$6,0)",
+   "sources": [
+    "物件別集計!B3",
+    "物件別集計!B6"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "物件別集計!E3",
+   "meaning": "Còn lại = tiền nhận − phí quản lý − sửa chữa",
+   "formula": "=B3-C3-D3",
+   "sources": [
+    "物件別集計!B3",
+    "物件別集計!C3",
+    "物件別集計!D3"
+   ],
+   "dependency_depth": 4
+  },
+  {
+   "target": "物件別集計!B4",
+   "meaning": "Tổng của 2 toà",
+   "formula": "=SUM(B2:B3)",
+   "sources": [
+    "物件別集計!B2:B3"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "物件別集計!C4",
+   "meaning": "Tổng của 2 toà",
+   "formula": "=SUM(C2:C3)",
+   "sources": [
+    "物件別集計!C2:C3"
+   ],
+   "dependency_depth": 4
+  },
+  {
+   "target": "物件別集計!D4",
+   "meaning": "Tổng của 2 toà",
+   "formula": "=SUM(D2:D3)",
+   "sources": [
+    "物件別集計!D2:D3"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "物件別集計!E4",
+   "meaning": "Tổng của 2 toà",
+   "formula": "=SUM(E2:E3)",
+   "sources": [
+    "物件別集計!E2:E3"
+   ],
+   "dependency_depth": 5
+  },
+  {
+   "target": "入金明細!E2",
+   "meaning": "Tiền nhận của phòng = tiền thuê + phí chung",
+   "formula": "=C2+D2",
+   "sources": [
+    "入金明細!C2",
+    "入金明細!D2"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "入金明細!E3",
+   "meaning": "Tiền nhận của phòng = tiền thuê + phí chung",
+   "formula": "=C3+D3",
+   "sources": [
+    "入金明細!C3",
+    "入金明細!D3"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "入金明細!E4",
+   "meaning": "Tiền nhận của phòng = tiền thuê + phí chung",
+   "formula": "=C4+D4",
+   "sources": [
+    "入金明細!C4",
+    "入金明細!D4"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "入金明細!E5",
+   "meaning": "Tiền nhận của phòng = tiền thuê + phí chung",
+   "formula": "=C5+D5",
+   "sources": [
+    "入金明細!C5",
+    "入金明細!D5"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "入金明細!E6",
+   "meaning": "Tiền nhận của phòng = tiền thuê + phí chung",
+   "formula": "=C6+D6",
+   "sources": [
+    "入金明細!C6",
+    "入金明細!D6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "入金明細!E7",
+   "meaning": "Tiền nhận của phòng = tiền thuê + phí chung",
+   "formula": "=C7+D7",
+   "sources": [
+    "入金明細!C7",
+    "入金明細!D7"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "入金明細!E8",
+   "meaning": "Tiền nhận của phòng = tiền thuê + phí chung",
+   "formula": "=C8+D8",
+   "sources": [
+    "入金明細!C8",
+    "入金明細!D8"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "入金明細!E9",
+   "meaning": "Tiền nhận của phòng = tiền thuê + phí chung",
+   "formula": "=C9+D9",
+   "sources": [
+    "入金明細!C9",
+    "入金明細!D9"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "入金明細!E10",
+   "meaning": "Tổng tiền nhận của tất cả các phòng",
+   "formula": "=SUM(E2:E9)",
+   "sources": [
+    "入金明細!E2:E9"
+   ],
+   "dependency_depth": 2
+  }
+ ],
+ "table_relations": []
+}

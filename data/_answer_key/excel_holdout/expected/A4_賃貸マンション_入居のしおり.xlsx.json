@@ -1,0 +1,1213 @@
+{
+ "file": "A4_賃貸マンション_入居のしおり.xlsx",
+ "generated_from": null,
+ "group": "A",
+ "level": 4,
+ "route": "RAG (outside print area: ignore/internal)",
+ "features": [
+  "方眼紙 grid layout",
+  "everything merged",
+  "tables side by side on the same rows (with blank column)",
+  "content only in text box",
+  "image containing text",
+  "data outside the print area",
+  "hyperlink",
+  "formulas inside merged cells",
+  "print area"
+ ],
+ "difficulty_notes": "Grid-paper sheet: ~2.6-wide columns, every paragraph and table cell is a merged block. Two tables share rows 14-20 separated by one blank column. Parking rules exist only inside a PNG image; the leak/emergency note exists only in a text box. An internal key-number memo sits outside the print area (must not reach residents). 設備一覧 is also grid-merged and has date formulas in merged cells.",
+ "defined_names": {},
+ "excel_tables": [],
+ "sheets": [
+  {
+   "name": "入居のしおり",
+   "state": "visible",
+   "protected": false,
+   "print_area": "A1:AH52",
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [
+    "B2:AG3",
+    "B5:AG5",
+    "B7:AG7",
+    "B8:AG11",
+    "B13:P13",
+    "R13:AG13",
+    "B14:G14",
+    "H14:L14",
+    "M14:P14",
+    "R14:W14",
+    "X14:AC14",
+    "AD14:AG14",
+    "B15:G15",
+    "H15:L15",
+    "M15:P15",
+    "R15:W15",
+    "X15:AC15",
+    "AD15:AG15",
+    "B16:G16",
+    "H16:L16",
+    "M16:P16",
+    "R16:W16",
+    "X16:AC16",
+    "AD16:AG16",
+    "B17:G17",
+    "H17:L17",
+    "M17:P17",
+    "R17:W17",
+    "X17:AC17",
+    "AD17:AG17",
+    "B18:G18",
+    "H18:L18",
+    "M18:P18",
+    "R18:W18",
+    "X18:AC18",
+    "AD18:AG18",
+    "B19:G19",
+    "H19:L19",
+    "M19:P19",
+    "R19:W19",
+    "X19:AC19",
+    "AD19:AG19",
+    "B20:G20",
+    "H20:L20",
+    "M20:P20",
+    "R20:W20",
+    "X20:AC20",
+    "AD20:AG20",
+    "B22:AG22",
+    "B23:AG27",
+    "B29:AG29",
+    "B41:AG41",
+    "B42:AG45",
+    "B49:AG49",
+    "B50:AG50",
+    "AL2:AT2",
+    "AL3:AN3",
+    "AO3:AQ3",
+    "AR3:AT3",
+    "AL4:AN4",
+    "AO4:AQ4",
+    "AR4:AT4",
+    "AL5:AN5",
+    "AO5:AQ5",
+    "AR5:AT5",
+    "AL6:AN6",
+    "AO6:AQ6",
+    "AR6:AT6",
+    "AL7:AN7",
+    "AO7:AQ7",
+    "AR7:AT7"
+   ],
+   "images": [
+    {
+     "anchor": "B30",
+     "text": "駐輪場・駐車場のルール / ・駐輪シールのない自転車は撤去します / ・駐車場は契約区画のみ利用可 / ・来客用駐車場は最大3時間まで / ・洗車・オイル交換は禁止",
+     "file": "a4_parking.png"
+    }
+   ],
+   "textboxes": [
+    {
+     "anchor": "S30",
+     "text": "【重要】水漏れ・漏電に気づいたら\n1. 元栓・ブレーカーを切る\n2. 夜間・休日窓口（000-111-9999）へ連絡\n3. 下の階への被害は入居者の保険で対応する場合があります"
+    }
+   ],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [
+    {
+     "addr": "B47",
+     "target": "https://example.jp/wakabadai/residents",
+     "text": "入居者専用ページ（各種申請書のダウンロード）"
+    }
+   ],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "B2",
+     "type": "text",
+     "value": "グランシエル若葉台 入居のしおり",
+     "display": "グランシエル若葉台 入居のしおり",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AL2",
+     "type": "text",
+     "value": "管理メモ（社内用・印刷範囲外）",
+     "display": "管理メモ（社内用・印刷範囲外）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AL3",
+     "type": "text",
+     "value": "部屋",
+     "display": "部屋",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AO3",
+     "type": "text",
+     "value": "鍵番号",
+     "display": "鍵番号",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AR3",
+     "type": "text",
+     "value": "保管",
+     "display": "保管",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AL4",
+     "type": "text",
+     "value": "101",
+     "display": "101",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AO4",
+     "type": "text",
+     "value": "K-0457",
+     "display": "K-0457",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AR4",
+     "type": "text",
+     "value": "金庫A",
+     "display": "金庫A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "管理会社：若葉台住環境サービス株式会社　〒000-0000 若葉台市中央1-2-3　TEL 000-111-2222",
+     "display": "管理会社：若葉台住環境サービス株式会社　〒000-0000 若葉台市中央1-2-3　TEL 000-111-2222",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AL5",
+     "type": "text",
+     "value": "102",
+     "display": "102",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AO5",
+     "type": "text",
+     "value": "K-0458",
+     "display": "K-0458",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AR5",
+     "type": "text",
+     "value": "金庫A",
+     "display": "金庫A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AL6",
+     "type": "text",
+     "value": "201",
+     "display": "201",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AO6",
+     "type": "text",
+     "value": "K-0512",
+     "display": "K-0512",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AR6",
+     "type": "text",
+     "value": "金庫B",
+     "display": "金庫B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "1. ゴミの出し方",
+     "display": "1. ゴミの出し方",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AL7",
+     "type": "text",
+     "value": "202",
+     "display": "202",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AO7",
+     "type": "text",
+     "value": "K-0513",
+     "display": "K-0513",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AR7",
+     "type": "text",
+     "value": "金庫B",
+     "display": "金庫B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "ゴミは収集日の朝8時30分までに、1階東側のゴミ置場へ出してください。前日の夜に出すことはできません。分別は若葉台市のルールに従い、指定袋を使用してください。粗大ゴミは市の受付センターに申し込み、収集日当日の朝に出してください。",
+     "display": "ゴミは収集日の朝8時30分までに、1階東側のゴミ置場へ出してください。前日の夜に出すことはできません。分別は若葉台市のルールに従い、指定袋を使用してください。粗大ゴミは市の受付センターに申し込み、収集日当日の朝に出してください。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "ゴミ収集日",
+     "display": "ゴミ収集日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "R13",
+     "type": "text",
+     "value": "緊急連絡先",
+     "display": "緊急連絡先",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "text",
+     "value": "種別",
+     "display": "種別",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H14",
+     "type": "text",
+     "value": "曜日",
+     "display": "曜日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "M14",
+     "type": "text",
+     "value": "時間",
+     "display": "時間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "R14",
+     "type": "text",
+     "value": "区分",
+     "display": "区分",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "X14",
+     "type": "text",
+     "value": "連絡先",
+     "display": "連絡先",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AD14",
+     "type": "text",
+     "value": "受付時間",
+     "display": "受付時間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B15",
+     "type": "text",
+     "value": "燃やすゴミ",
+     "display": "燃やすゴミ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H15",
+     "type": "text",
+     "value": "月・木",
+     "display": "月・木",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "M15",
+     "type": "text",
+     "value": "8:30まで",
+     "display": "8:30まで",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "R15",
+     "type": "text",
+     "value": "管理会社",
+     "display": "管理会社",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "X15",
+     "type": "text",
+     "value": "000-111-2222",
+     "display": "000-111-2222",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AD15",
+     "type": "text",
+     "value": "9:00〜18:00",
+     "display": "9:00〜18:00",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B16",
+     "type": "text",
+     "value": "燃やさないゴミ",
+     "display": "燃やさないゴミ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H16",
+     "type": "text",
+     "value": "第2水曜",
+     "display": "第2水曜",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "M16",
+     "type": "text",
+     "value": "8:30まで",
+     "display": "8:30まで",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "R16",
+     "type": "text",
+     "value": "夜間・休日窓口",
+     "display": "夜間・休日窓口",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "X16",
+     "type": "text",
+     "value": "000-111-9999",
+     "display": "000-111-9999",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AD16",
+     "type": "text",
+     "value": "24時間",
+     "display": "24時間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B17",
+     "type": "text",
+     "value": "資源（缶・びん）",
+     "display": "資源（缶・びん）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H17",
+     "type": "text",
+     "value": "火",
+     "display": "火",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "M17",
+     "type": "text",
+     "value": "8:30まで",
+     "display": "8:30まで",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "R17",
+     "type": "text",
+     "value": "水道",
+     "display": "水道",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "X17",
+     "type": "text",
+     "value": "000-222-3333",
+     "display": "000-222-3333",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AD17",
+     "type": "text",
+     "value": "24時間",
+     "display": "24時間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B18",
+     "type": "text",
+     "value": "資源（紙）",
+     "display": "資源（紙）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H18",
+     "type": "text",
+     "value": "金",
+     "display": "金",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "M18",
+     "type": "text",
+     "value": "8:30まで",
+     "display": "8:30まで",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "R18",
+     "type": "text",
+     "value": "ガス",
+     "display": "ガス",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "X18",
+     "type": "text",
+     "value": "000-333-4444",
+     "display": "000-333-4444",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AD18",
+     "type": "text",
+     "value": "24時間",
+     "display": "24時間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B19",
+     "type": "text",
+     "value": "ペットボトル",
+     "display": "ペットボトル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H19",
+     "type": "text",
+     "value": "第1・3水曜",
+     "display": "第1・3水曜",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "M19",
+     "type": "text",
+     "value": "8:30まで",
+     "display": "8:30まで",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "R19",
+     "type": "text",
+     "value": "電気",
+     "display": "電気",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "X19",
+     "type": "text",
+     "value": "000-444-5555",
+     "display": "000-444-5555",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AD19",
+     "type": "text",
+     "value": "24時間",
+     "display": "24時間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B20",
+     "type": "text",
+     "value": "粗大ゴミ",
+     "display": "粗大ゴミ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H20",
+     "type": "text",
+     "value": "申込制",
+     "display": "申込制",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "M20",
+     "type": "text",
+     "value": "受付後に案内",
+     "display": "受付後に案内",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "R20",
+     "type": "text",
+     "value": "鍵の紛失",
+     "display": "鍵の紛失",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "X20",
+     "type": "text",
+     "value": "000-555-6666",
+     "display": "000-555-6666",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "AD20",
+     "type": "text",
+     "value": "24時間",
+     "display": "24時間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B22",
+     "type": "text",
+     "value": "2. 共用部の利用",
+     "display": "2. 共用部の利用",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B23",
+     "type": "text",
+     "value": "廊下・階段・バルコニーは避難経路です。私物（自転車・植木鉢・物置など）を置かないでください。エントランスのオートロックは、入居時にお渡しする非接触キーで解錠します。宅配ボックスは48時間以内に受け取ってください。共用部での喫煙は禁止です。",
+     "display": "廊下・階段・バルコニーは避難経路です。私物（自転車・植木鉢・物置など）を置かないでください。エントランスのオートロックは、入居時にお渡しする非接触キーで解錠します。宅配ボックスは48時間以内に受け取ってください。共用部での喫煙は禁止です。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B29",
+     "type": "text",
+     "value": "3. 駐輪場・駐車場",
+     "display": "3. 駐輪場・駐車場",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B41",
+     "type": "text",
+     "value": "4. 退去の手続き",
+     "display": "4. 退去の手続き",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B42",
+     "type": "text",
+     "value": "退去する場合は、退去日の1か月前までに管理会社へ書面で通知してください。退去立会いでは、鍵（非接触キー含む）をすべて返却していただきます。原状回復の費用負担は国のガイドラインと契約書の特約に基づいて算定します。",
+     "display": "退去する場合は、退去日の1か月前までに管理会社へ書面で通知してください。退去立会いでは、鍵（非接触キー含む）をすべて返却していただきます。原状回復の費用負担は国のガイドラインと契約書の特約に基づいて算定します。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B47",
+     "type": "text",
+     "value": "入居者専用ページ（各種申請書のダウンロード）",
+     "display": "入居者専用ページ（各種申請書のダウンロード）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B49",
+     "type": "text",
+     "value": "発行日",
+     "display": "発行日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B50",
+     "type": "text",
+     "value": "令和7年4月1日（第2版）",
+     "display": "令和7年4月1日（第2版）",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "設備一覧",
+   "state": "visible",
+   "protected": false,
+   "print_area": "A1:AG13",
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [
+    "B2:AF2",
+    "B4:H4",
+    "I4:P4",
+    "Q4:U4",
+    "V4:Y4",
+    "Z4:AF4",
+    "B5:H5",
+    "I5:P5",
+    "Q5:U5",
+    "V5:Y5",
+    "Z5:AF5",
+    "B6:H6",
+    "I6:P6",
+    "Q6:U6",
+    "V6:Y6",
+    "Z6:AF6",
+    "B7:H7",
+    "I7:P7",
+    "Q7:U7",
+    "V7:Y7",
+    "Z7:AF7",
+    "B8:H8",
+    "I8:P8",
+    "Q8:U8",
+    "V8:Y8",
+    "Z8:AF8",
+    "B9:H9",
+    "I9:P9",
+    "Q9:U9",
+    "V9:Y9",
+    "Z9:AF9",
+    "B11:AF12"
+   ],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "B2",
+     "type": "text",
+     "value": "共用設備一覧（点検予定）",
+     "display": "共用設備一覧（点検予定）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "設備",
+     "display": "設備",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I4",
+     "type": "text",
+     "value": "メーカー・型番",
+     "display": "メーカー・型番",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "Q4",
+     "type": "text",
+     "value": "設置日",
+     "display": "設置日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "V4",
+     "type": "text",
+     "value": "点検周期",
+     "display": "点検周期",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "Z4",
+     "type": "text",
+     "value": "次回点検日",
+     "display": "次回点検日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "エレベーター",
+     "display": "エレベーター",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I5",
+     "type": "text",
+     "value": "架空昇降機 EV-600",
+     "display": "架空昇降機 EV-600",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "Q5",
+     "type": "date",
+     "value": "2021-03-15",
+     "display": "2021/3/15",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "V5",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "General",
+     "formula": null,
+     "note": "years"
+    },
+    {
+     "addr": "Z5",
+     "type": "date",
+     "value": "2022-03-15",
+     "display": "2022/3/15",
+     "number_format": "yyyy/m/d",
+     "formula": "=DATE(YEAR(Q5)+V5,MONTH(Q5),DAY(Q5))",
+     "refs": [
+      "Q5",
+      "V5"
+     ]
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "自動火災報知設備",
+     "display": "自動火災報知設備",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I6",
+     "type": "text",
+     "value": "SF-2000R",
+     "display": "SF-2000R",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "Q6",
+     "type": "date",
+     "value": "2021-03-01",
+     "display": "2021/3/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "V6",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "General",
+     "formula": null,
+     "note": "years"
+    },
+    {
+     "addr": "Z6",
+     "type": "date",
+     "value": "2022-03-01",
+     "display": "2022/3/1",
+     "number_format": "yyyy/m/d",
+     "formula": "=DATE(YEAR(Q6)+V6,MONTH(Q6),DAY(Q6))",
+     "refs": [
+      "Q6",
+      "V6"
+     ]
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "給水ポンプ",
+     "display": "給水ポンプ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I7",
+     "type": "text",
+     "value": "WP-50A",
+     "display": "WP-50A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "Q7",
+     "type": "date",
+     "value": "2021-02-20",
+     "display": "2021/2/20",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "V7",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "General",
+     "formula": null,
+     "note": "years"
+    },
+    {
+     "addr": "Z7",
+     "type": "date",
+     "value": "2022-02-20",
+     "display": "2022/2/20",
+     "number_format": "yyyy/m/d",
+     "formula": "=DATE(YEAR(Q7)+V7,MONTH(Q7),DAY(Q7))",
+     "refs": [
+      "Q7",
+      "V7"
+     ]
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "機械式駐車場",
+     "display": "機械式駐車場",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I8",
+     "type": "text",
+     "value": "PK-12",
+     "display": "PK-12",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "Q8",
+     "type": "date",
+     "value": "2021-03-10",
+     "display": "2021/3/10",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "V8",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "General",
+     "formula": null,
+     "note": "years"
+    },
+    {
+     "addr": "Z8",
+     "type": "date",
+     "value": "2022-03-10",
+     "display": "2022/3/10",
+     "number_format": "yyyy/m/d",
+     "formula": "=DATE(YEAR(Q8)+V8,MONTH(Q8),DAY(Q8))",
+     "refs": [
+      "Q8",
+      "V8"
+     ]
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "防犯カメラ",
+     "display": "防犯カメラ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I9",
+     "type": "text",
+     "value": "CAM-4K x8",
+     "display": "CAM-4K x8",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "Q9",
+     "type": "date",
+     "value": "2023-09-01",
+     "display": "2023/9/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "V9",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "General",
+     "formula": null,
+     "note": "years"
+    },
+    {
+     "addr": "Z9",
+     "type": "date",
+     "value": "2025-09-01",
+     "display": "2025/9/1",
+     "number_format": "yyyy/m/d",
+     "formula": "=DATE(YEAR(Q9)+V9,MONTH(Q9),DAY(Q9))",
+     "refs": [
+      "Q9",
+      "V9"
+     ]
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "※点検周期の単位は「年」。点検日は管理会社から掲示でお知らせします。",
+     "display": "※点検周期の単位は「年」。点検日は管理会社から掲示でお知らせします。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "sheet": "入居のしおり",
+   "range": "B13:P20",
+   "header_rows": [
+    14
+   ],
+   "title": "ゴミ収集日 (B13)",
+   "columns": [
+    "種別",
+    "曜日",
+    "時間"
+   ],
+   "data_rows": 6,
+   "route": "RAG/DB",
+   "note": "each logical cell is a merged block (B:G, H:L, M:P)"
+  },
+  {
+   "sheet": "入居のしおり",
+   "range": "R13:AG20",
+   "header_rows": [
+    14
+   ],
+   "title": "緊急連絡先 (R13)",
+   "columns": [
+    "区分",
+    "連絡先",
+    "受付時間"
+   ],
+   "data_rows": 6,
+   "route": "RAG/DB",
+   "note": "side by side with ゴミ収集日 on the same rows; column Q blank"
+  },
+  {
+   "sheet": "入居のしおり",
+   "range": "AL3:AT7",
+   "header_rows": [
+    3
+   ],
+   "title": "管理メモ（社内用・印刷範囲外）(AL2)",
+   "columns": [
+    "部屋",
+    "鍵番号",
+    "保管"
+   ],
+   "data_rows": 4,
+   "route": "ignore (internal, outside print area)"
+  },
+  {
+   "sheet": "設備一覧",
+   "range": "B4:AF9",
+   "header_rows": [
+    4
+   ],
+   "title": "共用設備一覧（点検予定）",
+   "columns": [
+    "設備",
+    "メーカー・型番",
+    "設置日",
+    "点検周期",
+    "次回点検日"
+   ],
+   "data_rows": 5,
+   "route": "DB",
+   "note": "次回点検日 = DATE formula in merged cells"
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "入居のしおり",
+   "range": "B2:AG5",
+   "kind": "title + issuer",
+   "route": "RAG"
+  },
+  {
+   "sheet": "入居のしおり",
+   "range": "B7:AG11",
+   "kind": "section 1 heading + paragraph",
+   "route": "RAG"
+  },
+  {
+   "sheet": "入居のしおり",
+   "range": "B22:AG27",
+   "kind": "section 2 heading + paragraph",
+   "route": "RAG"
+  },
+  {
+   "sheet": "入居のしおり",
+   "range": "B29 + image at B30",
+   "kind": "section 3: content only in image",
+   "route": "RAG (needs OCR)"
+  },
+  {
+   "sheet": "入居のしおり",
+   "range": "text box at S30",
+   "kind": "emergency note only in text box",
+   "route": "RAG"
+  },
+  {
+   "sheet": "入居のしおり",
+   "range": "B41:AG45",
+   "kind": "section 4 heading + paragraph",
+   "route": "RAG"
+  },
+  {
+   "sheet": "入居のしおり",
+   "range": "B47",
+   "kind": "hyperlink",
+   "route": "RAG"
+  },
+  {
+   "sheet": "入居のしおり",
+   "range": "B49:AG50",
+   "kind": "issue date (text)",
+   "route": "RAG metadata"
+  },
+  {
+   "sheet": "設備一覧",
+   "range": "B11:AF12",
+   "kind": "note",
+   "route": "RAG"
+  }
+ ],
+ "relations": [
+  {
+   "target": "設備一覧!Z5",
+   "sources": [
+    "設備一覧!Q5",
+    "設備一覧!V5"
+   ],
+   "meaning": "next inspection = install date + cycle years"
+  },
+  {
+   "target": "設備一覧!Z6",
+   "sources": [
+    "設備一覧!Q6",
+    "設備一覧!V6"
+   ],
+   "meaning": "next inspection = install date + cycle years"
+  },
+  {
+   "target": "設備一覧!Z7",
+   "sources": [
+    "設備一覧!Q7",
+    "設備一覧!V7"
+   ],
+   "meaning": "next inspection = install date + cycle years"
+  },
+  {
+   "target": "設備一覧!Z8",
+   "sources": [
+    "設備一覧!Q8",
+    "設備一覧!V8"
+   ],
+   "meaning": "next inspection = install date + cycle years"
+  },
+  {
+   "target": "設備一覧!Z9",
+   "sources": [
+    "設備一覧!Q9",
+    "設備一覧!V9"
+   ],
+   "meaning": "next inspection = install date + cycle years"
+  }
+ ]
+}

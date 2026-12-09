@@ -1,0 +1,30 @@
+{"id": "q01", "type": "header_info", "file": "C3_食品卸_請求書.xlsx", "sheet": "請求書", "answer": "INV-2510-0087", "note": "請求書 I4 請求書番号"}
+{"id": "q02", "type": "list", "answers": [{"file": "D1_ペットホテル_料金表.pdf", "sheet": "1", "answer": "シャンプー"}, {"file": "D1_ペットホテル_料金表.pdf", "sheet": "1", "answer": "お迎え送迎"}, {"file": "D1_ペットホテル_料金表.pdf", "sheet": "1", "answer": "投薬"}], "note": "p1 区分=オプションの3行（シャンプー/お迎え送迎/投薬）"}
+{"id": "q03", "type": "deep_row", "file": "B1_自動車部品_品番マスタ.xlsx", "sheet": "品番マスタ", "answer": "19800", "note": "品番マスタ F51（データ50行目）"}
+{"id": "q04", "type": "header_info", "file": "C2_精密板金_注文書_scan.pdf", "sheet": "1", "answer": "PO-2025-0418", "note": "scan p1 冒頭 注文番号"}
+{"id": "q05", "type": "exact", "file": "A2_訪問介護_業務手順書.xlsx", "sheet": "手順一覧", "answer": "AED設置場所を事前確認", "note": "手順一覧 J21 手順017の備考"}
+{"id": "q06", "type": "list", "answers": [{"file": "D5_Bakery_Wholesale_Terms.xlsx", "sheet": "Price List", "answer": "Butter croissant"}, {"file": "D5_Bakery_Wholesale_Terms.xlsx", "sheet": "Price List", "answer": "Almond croissant"}, {"file": "D5_Bakery_Wholesale_Terms.xlsx", "sheet": "Price List", "answer": "Brioche bun"}], "note": "Price List: Order cutoff 16:00 の3品（非表示行は該当なし）"}
+{"id": "q07", "type": "note", "file": "A3_食品工場_衛生管理規程.xlsx", "sheet": "衛生管理規程", "answer": "製造日から2年間保存", "note": "衛生管理規程 D15 第10条 記録の保存"}
+{"id": "q08", "type": "deep_row", "file": "B4_農業資材_出荷実績.xlsx", "sheet": "出荷明細", "answer": "SH25-002604", "note": "出荷明細 A2605（データ2604行目）"}
+{"id": "q09", "type": "paraphrase", "file": "A4_賃貸マンション_入居のしおり.xlsx", "sheet": "入居のしおり", "answer": "000-555-6666", "note": "入居のしおり X20 緊急連絡先 鍵の紛失"}
+{"id": "q10", "type": "header_info", "file": "C5_イベント機材_レンタル見積.xlsx", "sheet": "No.007", "answer": "2025-07-26", "note": "No.007 F3 見積日"}
+{"id": "q11", "type": "list", "answers": [{"file": "B5_楽器店_商品マスタ.xlsx", "sheet": "ギター", "answer": "エレキギター ST-300"}, {"file": "B5_楽器店_商品マスタ.xlsx", "sheet": "管楽器", "answer": "フルート FL-300"}, {"file": "B5_楽器店_商品マスタ.xlsx", "sheet": "管楽器", "answer": "クラリネット CL-150"}, {"file": "B5_楽器店_商品マスタ.xlsx", "sheet": "周辺機器", "answer": "リード アルトサックス 10枚"}], "note": "ギター/管楽器/周辺機器シートの I列=未定 の4品（非表示行は該当なし）"}
+{"id": "q12", "type": "paraphrase", "file": "A1_歯科医院_受付FAQ.xlsx", "sheet": "FAQ", "answer": "医院裏に3台分", "note": "FAQ D14 No.13 駐車場の回答"}
+{"id": "q13", "type": "paraphrase", "file": "D2_クリーニング店_料金と規定_scan.pdf", "sheet": "1", "answer": "4460", "note": "scan p1 ダウンジャケット 特急料金 4,460"}
+{"id": "q14", "type": "list", "answers": [{"file": "C5_イベント機材_レンタル見積.xlsx", "sheet": "No.009", "answer": "トランシーバー"}, {"file": "C5_イベント機材_レンタル見積.xlsx", "sheet": "No.009", "answer": "スクリーン 120インチ"}, {"file": "C5_イベント機材_レンタル見積.xlsx", "sheet": "No.009", "answer": "テント 2間×3間"}, {"file": "C5_イベント機材_レンタル見積.xlsx", "sheet": "No.009", "answer": "PAスピーカー（ペア）"}, {"file": "C5_イベント機材_レンタル見積.xlsx", "sheet": "No.009", "answer": "発電機 2.8kVA"}], "note": "No.009 A10:A14 の5品目"}
+{"id": "q15", "type": "note", "file": "A4_賃貸マンション_入居のしおり_scan.pdf", "sheet": "1", "answer": "48時間以内", "note": "scan p1 2. 共用部の利用 の文中"}
+{"id": "q16", "type": "exact", "file": "C1_ビル清掃_請求明細.xlsx", "sheet": "請求明細", "answer": "25200", "note": "請求明細 F6"}
+{"id": "q17", "type": "header_info", "file": "C4_リフォーム_見積書.xlsx", "sheet": "見積_キッチン", "answer": "RF-25-1051", "note": "見積_キッチン AC5 見積番号"}
+{"id": "q18", "type": "exact", "file": "C3_食品卸_請求書.xlsx", "sheet": "請求書", "answer": "7480", "note": "請求書 G26"}
+{"id": "q19", "type": "deep_row", "file": "B2_酒類卸_取引先一覧_scan.pdf", "sheet": "2", "answer": "朔楓酒場", "note": "scan p2 9行目（データ47行目）"}
+{"id": "q20", "type": "paraphrase", "file": "A1_歯科医院_受付FAQ.xlsx", "sheet": "FAQ", "answer": "半径16km以内", "note": "FAQ D16 No.15 訪問歯科の回答"}
+{"id": "q21", "type": "exact", "file": "B3_建材卸_価格表.pdf", "sheet": "1", "answer": "9856", "note": "pdf p1 断熱材 IN-XPS50 一般 税込 9,856"}
+{"id": "q22", "type": "list", "answers": [{"file": "A2_訪問介護_業務手順書.pdf", "sheet": "3", "answer": "入浴介助（一般浴）"}, {"file": "A2_訪問介護_業務手順書.pdf", "sheet": "3", "answer": "移乗介助"}, {"file": "A2_訪問介護_業務手順書.pdf", "sheet": "3", "answer": "緊急時対応"}], "note": "pdf p3 2名対応=TRUE の3手順"}
+{"id": "q23", "type": "exact", "file": "D3_産廃処理_料金と見積計算.pdf", "sheet": "1", "answer": "9800", "note": "pdf p1 がれき類 収集運搬込 9,800"}
+{"id": "q24", "type": "note", "file": "D3_産廃処理_料金と見積計算.xlsx", "sheet": "注意事項", "answer": "土曜は追加料金", "note": "注意事項 B6 第4項"}
+{"id": "q25", "type": "header_info", "file": "A5_Inn_Housekeeping_SOP_scan.pdf", "sheet": "1", "answer": "2025-05-01", "note": "scan p1 Effective date"}
+{"id": "q26", "type": "exact", "file": "A5_Inn_Housekeeping_SOP.pdf", "sheet": "3", "answer": "24C", "note": "pdf p3 Final check の Standard 文中（タスク名はp2）"}
+{"id": "q27", "type": "paraphrase", "file": "C1_ビル清掃_請求明細.xlsx", "sheet": "請求明細", "answer": "21000", "note": "請求明細 F8 トイレ尿石除去"}
+{"id": "q28", "type": "paraphrase", "file": "D2_クリーニング店_料金と規定_scan.pdf", "sheet": "4", "answer": "90", "note": "scan p4 保管期限（日）の値 90"}
+{"id": "q29", "type": "paraphrase", "file": "D4_電気工事_積算書.xlsx", "sheet": "積算", "answer": "481200", "note": "積算 I9 労務費計（同シート B26 にも同値）"}
+{"id": "q30", "type": "note", "file": "D5_Bakery_Wholesale_Terms.pdf", "sheet": "4", "answer": "within 2 hours", "note": "pdf p4 Returns の文中"}

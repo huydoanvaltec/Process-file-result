@@ -1,0 +1,884 @@
+{
+ "file": "E2_美容室_月次歩合計算.xlsx",
+ "group": "Structured",
+ "level": 3,
+ "level_rule": "Khó: ô gộp, header nhiều cấp, nhiều bảng trong một sheet, công thức khác sheet / named range, comment",
+ "title": "美容室 6月 歩合計算",
+ "description": "Tính hoa hồng nhân viên salon: bảng nhân viên (tỷ lệ hoa hồng, lương cơ bản) ở trên; bảng doanh thu từng ngày ở dưới; bảng hoa hồng bên phải bảng ngày, cộng doanh thu bằng SUMIF và tra tỷ lệ bằng VLOOKUP từ bảng nhân viên.",
+ "route": "JSON",
+ "features": [
+  "3 bảng trên 1 sheet",
+  "SUMIF từ bảng ngày",
+  "VLOOKUP từ bảng nhân viên",
+  "dòng tổng của bảng hoa hồng"
+ ],
+ "tool_notes": [],
+ "plan_days": [
+  "D5"
+ ],
+ "calc": {
+  "mode": "auto",
+  "iterate": false
+ },
+ "named_ranges": [],
+ "names": [],
+ "external_links": [],
+ "shared_formulas": [],
+ "sheets": [
+  {
+   "name": "6月歩合",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "6月 歩合計算",
+     "display": "6月 歩合計算"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "スタッフ",
+     "display": "スタッフ"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "歩合率",
+     "display": "歩合率"
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "基本給",
+     "display": "基本給"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "佐藤",
+     "display": "佐藤"
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 0.12,
+     "display": "12%",
+     "number_format": "0%"
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 200000,
+     "display": "200,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "鈴木",
+     "display": "鈴木"
+    },
+    {
+     "addr": "B5",
+     "type": "number",
+     "value": 0.1,
+     "display": "10%",
+     "number_format": "0%"
+    },
+    {
+     "addr": "C5",
+     "type": "number",
+     "value": 210000,
+     "display": "210,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "高橋",
+     "display": "高橋"
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 0.15,
+     "display": "15%",
+     "number_format": "0%"
+    },
+    {
+     "addr": "C6",
+     "type": "number",
+     "value": 190000,
+     "display": "190,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "日付",
+     "display": "日付"
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "スタッフ",
+     "display": "スタッフ"
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "施術売上",
+     "display": "施術売上"
+    },
+    {
+     "addr": "D8",
+     "type": "text",
+     "value": "物販売上",
+     "display": "物販売上"
+    },
+    {
+     "addr": "F8",
+     "type": "text",
+     "value": "スタッフ",
+     "display": "スタッフ"
+    },
+    {
+     "addr": "G8",
+     "type": "text",
+     "value": "売上計",
+     "display": "売上計"
+    },
+    {
+     "addr": "H8",
+     "type": "text",
+     "value": "歩合",
+     "display": "歩合"
+    },
+    {
+     "addr": "I8",
+     "type": "text",
+     "value": "支給額",
+     "display": "支給額"
+    },
+    {
+     "addr": "A9",
+     "type": "date",
+     "value": "2026-06-01",
+     "display": "2026/06/01",
+     "serial": 46174,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "佐藤",
+     "display": "佐藤"
+    },
+    {
+     "addr": "C9",
+     "type": "number",
+     "value": 48000,
+     "display": "48,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 3200,
+     "display": "3,200",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "佐藤",
+     "display": "佐藤"
+    },
+    {
+     "addr": "G9",
+     "type": "number",
+     "value": 188200,
+     "display": "188,200",
+     "number_format": "#,##0",
+     "formula": "=SUMIF($B$9:$B$20,F9,$C$9:$C$20)+SUMIF($B$9:$B$20,F9,$D$9:$D$20)",
+     "refs": [
+      "6月歩合!B9:B20",
+      "6月歩合!F9",
+      "6月歩合!C9:C20",
+      "6月歩合!B9:B20",
+      "6月歩合!F9",
+      "6月歩合!D9:D20"
+     ]
+    },
+    {
+     "addr": "H9",
+     "type": "number",
+     "value": 22584,
+     "display": "22,584",
+     "number_format": "#,##0",
+     "formula": "=ROUND(G9*VLOOKUP(F9,$A$4:$C$6,2,FALSE),0)",
+     "refs": [
+      "6月歩合!G9",
+      "6月歩合!F9",
+      "6月歩合!A4:C6"
+     ]
+    },
+    {
+     "addr": "I9",
+     "type": "number",
+     "value": 222584,
+     "display": "222,584",
+     "number_format": "#,##0",
+     "formula": "=H9+VLOOKUP(F9,$A$4:$C$6,3,FALSE)",
+     "refs": [
+      "6月歩合!H9",
+      "6月歩合!F9",
+      "6月歩合!A4:C6"
+     ]
+    },
+    {
+     "addr": "A10",
+     "type": "date",
+     "value": "2026-06-02",
+     "display": "2026/06/02",
+     "serial": 46175,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "鈴木",
+     "display": "鈴木"
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 52000,
+     "display": "52,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 0,
+     "display": "0",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "F10",
+     "type": "text",
+     "value": "鈴木",
+     "display": "鈴木"
+    },
+    {
+     "addr": "G10",
+     "type": "number",
+     "value": 201800,
+     "display": "201,800",
+     "number_format": "#,##0",
+     "formula": "=SUMIF($B$9:$B$20,F10,$C$9:$C$20)+SUMIF($B$9:$B$20,F10,$D$9:$D$20)",
+     "refs": [
+      "6月歩合!B9:B20",
+      "6月歩合!F10",
+      "6月歩合!C9:C20",
+      "6月歩合!B9:B20",
+      "6月歩合!F10",
+      "6月歩合!D9:D20"
+     ]
+    },
+    {
+     "addr": "H10",
+     "type": "number",
+     "value": 20180,
+     "display": "20,180",
+     "number_format": "#,##0",
+     "formula": "=ROUND(G10*VLOOKUP(F10,$A$4:$C$6,2,FALSE),0)",
+     "refs": [
+      "6月歩合!G10",
+      "6月歩合!F10",
+      "6月歩合!A4:C6"
+     ]
+    },
+    {
+     "addr": "I10",
+     "type": "number",
+     "value": 230180,
+     "display": "230,180",
+     "number_format": "#,##0",
+     "formula": "=H10+VLOOKUP(F10,$A$4:$C$6,3,FALSE)",
+     "refs": [
+      "6月歩合!H10",
+      "6月歩合!F10",
+      "6月歩合!A4:C6"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "date",
+     "value": "2026-06-03",
+     "display": "2026/06/03",
+     "serial": 46176,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "高橋",
+     "display": "高橋"
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 61000,
+     "display": "61,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 5400,
+     "display": "5,400",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "F11",
+     "type": "text",
+     "value": "高橋",
+     "display": "高橋"
+    },
+    {
+     "addr": "G11",
+     "type": "number",
+     "value": 255800,
+     "display": "255,800",
+     "number_format": "#,##0",
+     "formula": "=SUMIF($B$9:$B$20,F11,$C$9:$C$20)+SUMIF($B$9:$B$20,F11,$D$9:$D$20)",
+     "refs": [
+      "6月歩合!B9:B20",
+      "6月歩合!F11",
+      "6月歩合!C9:C20",
+      "6月歩合!B9:B20",
+      "6月歩合!F11",
+      "6月歩合!D9:D20"
+     ]
+    },
+    {
+     "addr": "H11",
+     "type": "number",
+     "value": 38370,
+     "display": "38,370",
+     "number_format": "#,##0",
+     "formula": "=ROUND(G11*VLOOKUP(F11,$A$4:$C$6,2,FALSE),0)",
+     "refs": [
+      "6月歩合!G11",
+      "6月歩合!F11",
+      "6月歩合!A4:C6"
+     ]
+    },
+    {
+     "addr": "I11",
+     "type": "number",
+     "value": 228370,
+     "display": "228,370",
+     "number_format": "#,##0",
+     "formula": "=H11+VLOOKUP(F11,$A$4:$C$6,3,FALSE)",
+     "refs": [
+      "6月歩合!H11",
+      "6月歩合!F11",
+      "6月歩合!A4:C6"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "date",
+     "value": "2026-06-06",
+     "display": "2026/06/06",
+     "serial": 46179,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "佐藤",
+     "display": "佐藤"
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 39000,
+     "display": "39,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 2100,
+     "display": "2,100",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "F12",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "G12",
+     "type": "number",
+     "value": 645800,
+     "display": "645,800",
+     "number_format": "#,##0",
+     "formula": "=SUM(G9:G11)",
+     "refs": [
+      "6月歩合!G9:G11"
+     ]
+    },
+    {
+     "addr": "H12",
+     "type": "number",
+     "value": 81134,
+     "display": "81,134",
+     "number_format": "#,##0",
+     "formula": "=SUM(H9:H11)",
+     "refs": [
+      "6月歩合!H9:H11"
+     ]
+    },
+    {
+     "addr": "I12",
+     "type": "number",
+     "value": 681134,
+     "display": "681,134",
+     "number_format": "#,##0",
+     "formula": "=SUM(I9:I11)",
+     "refs": [
+      "6月歩合!I9:I11"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "date",
+     "value": "2026-06-07",
+     "display": "2026/06/07",
+     "serial": 46180,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "高橋",
+     "display": "高橋"
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 57000,
+     "display": "57,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 0,
+     "display": "0",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A14",
+     "type": "date",
+     "value": "2026-06-08",
+     "display": "2026/06/08",
+     "serial": 46181,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B14",
+     "type": "text",
+     "value": "鈴木",
+     "display": "鈴木"
+    },
+    {
+     "addr": "C14",
+     "type": "number",
+     "value": 44000,
+     "display": "44,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 6300,
+     "display": "6,300",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A15",
+     "type": "date",
+     "value": "2026-06-09",
+     "display": "2026/06/09",
+     "serial": 46182,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B15",
+     "type": "text",
+     "value": "佐藤",
+     "display": "佐藤"
+    },
+    {
+     "addr": "C15",
+     "type": "number",
+     "value": 51000,
+     "display": "51,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D15",
+     "type": "number",
+     "value": 0,
+     "display": "0",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A16",
+     "type": "date",
+     "value": "2026-06-13",
+     "display": "2026/06/13",
+     "serial": 46186,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B16",
+     "type": "text",
+     "value": "高橋",
+     "display": "高橋"
+    },
+    {
+     "addr": "C16",
+     "type": "number",
+     "value": 66000,
+     "display": "66,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D16",
+     "type": "number",
+     "value": 4800,
+     "display": "4,800",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A17",
+     "type": "date",
+     "value": "2026-06-14",
+     "display": "2026/06/14",
+     "serial": 46187,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B17",
+     "type": "text",
+     "value": "鈴木",
+     "display": "鈴木"
+    },
+    {
+     "addr": "C17",
+     "type": "number",
+     "value": 47000,
+     "display": "47,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D17",
+     "type": "number",
+     "value": 2500,
+     "display": "2,500",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A18",
+     "type": "date",
+     "value": "2026-06-15",
+     "display": "2026/06/15",
+     "serial": 46188,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B18",
+     "type": "text",
+     "value": "佐藤",
+     "display": "佐藤"
+    },
+    {
+     "addr": "C18",
+     "type": "number",
+     "value": 43000,
+     "display": "43,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D18",
+     "type": "number",
+     "value": 1900,
+     "display": "1,900",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A19",
+     "type": "date",
+     "value": "2026-06-20",
+     "display": "2026/06/20",
+     "serial": 46193,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B19",
+     "type": "text",
+     "value": "高橋",
+     "display": "高橋"
+    },
+    {
+     "addr": "C19",
+     "type": "number",
+     "value": 58000,
+     "display": "58,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D19",
+     "type": "number",
+     "value": 3600,
+     "display": "3,600",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A20",
+     "type": "date",
+     "value": "2026-06-21",
+     "display": "2026/06/21",
+     "serial": 46194,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B20",
+     "type": "text",
+     "value": "鈴木",
+     "display": "鈴木"
+    },
+    {
+     "addr": "C20",
+     "type": "number",
+     "value": 50000,
+     "display": "50,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D20",
+     "type": "number",
+     "value": 0,
+     "display": "0",
+     "number_format": "#,##0"
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "T1",
+   "sheet": "6月歩合",
+   "range": "A3:C6",
+   "header_rows": 1,
+   "columns": [
+    "スタッフ",
+    "歩合率",
+    "基本給"
+   ],
+   "data_rows": 3,
+   "title": "スタッフ表",
+   "route": "JSON",
+   "note": ""
+  },
+  {
+   "id": "T2",
+   "sheet": "6月歩合",
+   "range": "A8:D20",
+   "header_rows": 1,
+   "columns": [
+    "日付",
+    "スタッフ",
+    "施術売上",
+    "物販売上"
+   ],
+   "data_rows": 12,
+   "title": "日別売上",
+   "route": "JSON",
+   "note": ""
+  },
+  {
+   "id": "T3",
+   "sheet": "6月歩合",
+   "range": "F8:I12",
+   "header_rows": 1,
+   "columns": [
+    "スタッフ",
+    "売上計",
+    "歩合",
+    "支給額"
+   ],
+   "data_rows": 4,
+   "title": "歩合計算",
+   "route": "JSON",
+   "note": ""
+  }
+ ],
+ "regions": [],
+ "relations": [
+  {
+   "target": "6月歩合!G9",
+   "meaning": "売上計 = 施術 + 物販 (SUMIF theo nhân viên)",
+   "formula": "=SUMIF($B$9:$B$20,F9,$C$9:$C$20)+SUMIF($B$9:$B$20,F9,$D$9:$D$20)",
+   "sources": [
+    "6月歩合!B9:B20",
+    "6月歩合!F9",
+    "6月歩合!C9:C20",
+    "6月歩合!B9:B20",
+    "6月歩合!F9",
+    "6月歩合!D9:D20"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "6月歩合!H9",
+   "meaning": "歩合 = 売上計 × 歩合率",
+   "formula": "=ROUND(G9*VLOOKUP(F9,$A$4:$C$6,2,FALSE),0)",
+   "sources": [
+    "6月歩合!G9",
+    "6月歩合!F9",
+    "6月歩合!A4:C6"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "6月歩合!I9",
+   "meaning": "支給額 = 歩合 + 基本給",
+   "formula": "=H9+VLOOKUP(F9,$A$4:$C$6,3,FALSE)",
+   "sources": [
+    "6月歩合!H9",
+    "6月歩合!F9",
+    "6月歩合!A4:C6"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "6月歩合!G10",
+   "meaning": "売上計 = 施術 + 物販 (SUMIF theo nhân viên)",
+   "formula": "=SUMIF($B$9:$B$20,F10,$C$9:$C$20)+SUMIF($B$9:$B$20,F10,$D$9:$D$20)",
+   "sources": [
+    "6月歩合!B9:B20",
+    "6月歩合!F10",
+    "6月歩合!C9:C20",
+    "6月歩合!B9:B20",
+    "6月歩合!F10",
+    "6月歩合!D9:D20"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "6月歩合!H10",
+   "meaning": "歩合 = 売上計 × 歩合率",
+   "formula": "=ROUND(G10*VLOOKUP(F10,$A$4:$C$6,2,FALSE),0)",
+   "sources": [
+    "6月歩合!G10",
+    "6月歩合!F10",
+    "6月歩合!A4:C6"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "6月歩合!I10",
+   "meaning": "支給額 = 歩合 + 基本給",
+   "formula": "=H10+VLOOKUP(F10,$A$4:$C$6,3,FALSE)",
+   "sources": [
+    "6月歩合!H10",
+    "6月歩合!F10",
+    "6月歩合!A4:C6"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "6月歩合!G11",
+   "meaning": "売上計 = 施術 + 物販 (SUMIF theo nhân viên)",
+   "formula": "=SUMIF($B$9:$B$20,F11,$C$9:$C$20)+SUMIF($B$9:$B$20,F11,$D$9:$D$20)",
+   "sources": [
+    "6月歩合!B9:B20",
+    "6月歩合!F11",
+    "6月歩合!C9:C20",
+    "6月歩合!B9:B20",
+    "6月歩合!F11",
+    "6月歩合!D9:D20"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "6月歩合!H11",
+   "meaning": "歩合 = 売上計 × 歩合率",
+   "formula": "=ROUND(G11*VLOOKUP(F11,$A$4:$C$6,2,FALSE),0)",
+   "sources": [
+    "6月歩合!G11",
+    "6月歩合!F11",
+    "6月歩合!A4:C6"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "6月歩合!I11",
+   "meaning": "支給額 = 歩合 + 基本給",
+   "formula": "=H11+VLOOKUP(F11,$A$4:$C$6,3,FALSE)",
+   "sources": [
+    "6月歩合!H11",
+    "6月歩合!F11",
+    "6月歩合!A4:C6"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "6月歩合!G12",
+   "meaning": "合計 G",
+   "formula": "=SUM(G9:G11)",
+   "sources": [
+    "6月歩合!G9:G11"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "6月歩合!H12",
+   "meaning": "合計 H",
+   "formula": "=SUM(H9:H11)",
+   "sources": [
+    "6月歩合!H9:H11"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "6月歩合!I12",
+   "meaning": "合計 I",
+   "formula": "=SUM(I9:I11)",
+   "sources": [
+    "6月歩合!I9:I11"
+   ],
+   "dependency_depth": 4
+  }
+ ],
+ "table_relations": []
+}

@@ -1,0 +1,8088 @@
+{
+ "file": "C5_イベント機材_レンタル見積.xlsx",
+ "generated_from": null,
+ "group": "C",
+ "level": 3,
+ "route": "JSON (one quote per sheet) + DB (集計)",
+ "features": [
+  "many same-template sheets (12)",
+  "one quote per sheet",
+  "3-D reference across sheets",
+  "merged cells",
+  "cross-sheet formulas",
+  "discount line (conditional)",
+  "subtotal + tax + total",
+  "dates"
+ ],
+ "difficulty_notes": "12 quote sheets share one template; 集計 lists each quote via cross-sheet refs and totals them with a 3-D SUM('No.001:No.012'!E23). Days = end-start+1; a long-rental discount applies only when days >= 3 (IF).",
+ "defined_names": {},
+ "excel_tables": [],
+ "sheets": [
+  {
+   "name": "集計",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "レンタル見積 集計（2025年度）",
+     "display": "レンタル見積 集計（2025年度）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "シート",
+     "display": "シート",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "見積No",
+     "display": "見積No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "お客様",
+     "display": "お客様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "税抜合計",
+     "display": "税抜合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "総合計",
+     "display": "総合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "No.001",
+     "display": "No.001",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "EV-25-001",
+     "display": "EV-25-001",
+     "number_format": "General",
+     "formula": "='No.001'!B3",
+     "refs": [
+      "'No.001'!B3"
+     ]
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "若葉台商店会 様",
+     "display": "若葉台商店会 様",
+     "number_format": "General",
+     "formula": "='No.001'!B4",
+     "refs": [
+      "'No.001'!B4"
+     ]
+    },
+    {
+     "addr": "D4",
+     "type": "number",
+     "value": 53000,
+     "display": "53,000",
+     "number_format": "#,##0",
+     "formula": "='No.001'!E21",
+     "refs": [
+      "'No.001'!E21"
+     ]
+    },
+    {
+     "addr": "E4",
+     "type": "number",
+     "value": 58300,
+     "display": "58,300",
+     "number_format": "#,##0",
+     "formula": "='No.001'!E23",
+     "refs": [
+      "'No.001'!E23"
+     ]
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "No.002",
+     "display": "No.002",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "EV-25-002",
+     "display": "EV-25-002",
+     "number_format": "General",
+     "formula": "='No.002'!B3",
+     "refs": [
+      "'No.002'!B3"
+     ]
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "白鷺市観光協会 様",
+     "display": "白鷺市観光協会 様",
+     "number_format": "General",
+     "formula": "='No.002'!B4",
+     "refs": [
+      "'No.002'!B4"
+     ]
+    },
+    {
+     "addr": "D5",
+     "type": "number",
+     "value": 253080,
+     "display": "253,080",
+     "number_format": "#,##0",
+     "formula": "='No.002'!E21",
+     "refs": [
+      "'No.002'!E21"
+     ]
+    },
+    {
+     "addr": "E5",
+     "type": "number",
+     "value": 278388,
+     "display": "278,388",
+     "number_format": "#,##0",
+     "formula": "='No.002'!E23",
+     "refs": [
+      "'No.002'!E23"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "No.003",
+     "display": "No.003",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "EV-25-003",
+     "display": "EV-25-003",
+     "number_format": "General",
+     "formula": "='No.003'!B3",
+     "refs": [
+      "'No.003'!B3"
+     ]
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "月見野まつり実行委員会 様",
+     "display": "月見野まつり実行委員会 様",
+     "number_format": "General",
+     "formula": "='No.003'!B4",
+     "refs": [
+      "'No.003'!B4"
+     ]
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 82080,
+     "display": "82,080",
+     "number_format": "#,##0",
+     "formula": "='No.003'!E21",
+     "refs": [
+      "'No.003'!E21"
+     ]
+    },
+    {
+     "addr": "E6",
+     "type": "number",
+     "value": 90288,
+     "display": "90,288",
+     "number_format": "#,##0",
+     "formula": "='No.003'!E23",
+     "refs": [
+      "'No.003'!E23"
+     ]
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "No.004",
+     "display": "No.004",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "EV-25-004",
+     "display": "EV-25-004",
+     "number_format": "General",
+     "formula": "='No.004'!B3",
+     "refs": [
+      "'No.004'!B3"
+     ]
+    },
+    {
+     "addr": "C7",
+     "type": "text",
+     "value": "株式会社 こもれび企画 様",
+     "display": "株式会社 こもれび企画 様",
+     "number_format": "General",
+     "formula": "='No.004'!B4",
+     "refs": [
+      "'No.004'!B4"
+     ]
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 29900,
+     "display": "29,900",
+     "number_format": "#,##0",
+     "formula": "='No.004'!E21",
+     "refs": [
+      "'No.004'!E21"
+     ]
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 32890,
+     "display": "32,890",
+     "number_format": "#,##0",
+     "formula": "='No.004'!E23",
+     "refs": [
+      "'No.004'!E23"
+     ]
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "No.005",
+     "display": "No.005",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "EV-25-005",
+     "display": "EV-25-005",
+     "number_format": "General",
+     "formula": "='No.005'!B3",
+     "refs": [
+      "'No.005'!B3"
+     ]
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "桜川高校PTA 様",
+     "display": "桜川高校PTA 様",
+     "number_format": "General",
+     "formula": "='No.005'!B4",
+     "refs": [
+      "'No.005'!B4"
+     ]
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": 57800,
+     "display": "57,800",
+     "number_format": "#,##0",
+     "formula": "='No.005'!E21",
+     "refs": [
+      "'No.005'!E21"
+     ]
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 63580,
+     "display": "63,580",
+     "number_format": "#,##0",
+     "formula": "='No.005'!E23",
+     "refs": [
+      "'No.005'!E23"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "No.006",
+     "display": "No.006",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "EV-25-006",
+     "display": "EV-25-006",
+     "number_format": "General",
+     "formula": "='No.006'!B3",
+     "refs": [
+      "'No.006'!B3"
+     ]
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "白鷺港マルシェ事務局 様",
+     "display": "白鷺港マルシェ事務局 様",
+     "number_format": "General",
+     "formula": "='No.006'!B4",
+     "refs": [
+      "'No.006'!B4"
+     ]
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 18650,
+     "display": "18,650",
+     "number_format": "#,##0",
+     "formula": "='No.006'!E21",
+     "refs": [
+      "'No.006'!E21"
+     ]
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 20515,
+     "display": "20,515",
+     "number_format": "#,##0",
+     "formula": "='No.006'!E23",
+     "refs": [
+      "'No.006'!E23"
+     ]
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "No.007",
+     "display": "No.007",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "EV-25-007",
+     "display": "EV-25-007",
+     "number_format": "General",
+     "formula": "='No.007'!B3",
+     "refs": [
+      "'No.007'!B3"
+     ]
+    },
+    {
+     "addr": "C10",
+     "type": "text",
+     "value": "若葉台スポーツクラブ 様",
+     "display": "若葉台スポーツクラブ 様",
+     "number_format": "General",
+     "formula": "='No.007'!B4",
+     "refs": [
+      "'No.007'!B4"
+     ]
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 60800,
+     "display": "60,800",
+     "number_format": "#,##0",
+     "formula": "='No.007'!E21",
+     "refs": [
+      "'No.007'!E21"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 66880,
+     "display": "66,880",
+     "number_format": "#,##0",
+     "formula": "='No.007'!E23",
+     "refs": [
+      "'No.007'!E23"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "No.008",
+     "display": "No.008",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "EV-25-008",
+     "display": "EV-25-008",
+     "number_format": "General",
+     "formula": "='No.008'!B3",
+     "refs": [
+      "'No.008'!B3"
+     ]
+    },
+    {
+     "addr": "C11",
+     "type": "text",
+     "value": "合同会社 ほたる舎 様",
+     "display": "合同会社 ほたる舎 様",
+     "number_format": "General",
+     "formula": "='No.008'!B4",
+     "refs": [
+      "'No.008'!B4"
+     ]
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 86300,
+     "display": "86,300",
+     "number_format": "#,##0",
+     "formula": "='No.008'!E21",
+     "refs": [
+      "'No.008'!E21"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 94930,
+     "display": "94,930",
+     "number_format": "#,##0",
+     "formula": "='No.008'!E23",
+     "refs": [
+      "'No.008'!E23"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "No.009",
+     "display": "No.009",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "EV-25-009",
+     "display": "EV-25-009",
+     "number_format": "General",
+     "formula": "='No.009'!B3",
+     "refs": [
+      "'No.009'!B3"
+     ]
+    },
+    {
+     "addr": "C12",
+     "type": "text",
+     "value": "北町自治会 様",
+     "display": "北町自治会 様",
+     "number_format": "General",
+     "formula": "='No.009'!B4",
+     "refs": [
+      "'No.009'!B4"
+     ]
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 128000,
+     "display": "128,000",
+     "number_format": "#,##0",
+     "formula": "='No.009'!E21",
+     "refs": [
+      "'No.009'!E21"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 140800,
+     "display": "140,800",
+     "number_format": "#,##0",
+     "formula": "='No.009'!E23",
+     "refs": [
+      "'No.009'!E23"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "No.010",
+     "display": "No.010",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "EV-25-010",
+     "display": "EV-25-010",
+     "number_format": "General",
+     "formula": "='No.010'!B3",
+     "refs": [
+      "'No.010'!B3"
+     ]
+    },
+    {
+     "addr": "C13",
+     "type": "text",
+     "value": "そよかぜ保育園 様",
+     "display": "そよかぜ保育園 様",
+     "number_format": "General",
+     "formula": "='No.010'!B4",
+     "refs": [
+      "'No.010'!B4"
+     ]
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 133110,
+     "display": "133,110",
+     "number_format": "#,##0",
+     "formula": "='No.010'!E21",
+     "refs": [
+      "'No.010'!E21"
+     ]
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 146421,
+     "display": "146,421",
+     "number_format": "#,##0",
+     "formula": "='No.010'!E23",
+     "refs": [
+      "'No.010'!E23"
+     ]
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "No.011",
+     "display": "No.011",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "text",
+     "value": "EV-25-011",
+     "display": "EV-25-011",
+     "number_format": "General",
+     "formula": "='No.011'!B3",
+     "refs": [
+      "'No.011'!B3"
+     ]
+    },
+    {
+     "addr": "C14",
+     "type": "text",
+     "value": "株式会社 ひなた広告 様",
+     "display": "株式会社 ひなた広告 様",
+     "number_format": "General",
+     "formula": "='No.011'!B4",
+     "refs": [
+      "'No.011'!B4"
+     ]
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 199800,
+     "display": "199,800",
+     "number_format": "#,##0",
+     "formula": "='No.011'!E21",
+     "refs": [
+      "'No.011'!E21"
+     ]
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 219780,
+     "display": "219,780",
+     "number_format": "#,##0",
+     "formula": "='No.011'!E23",
+     "refs": [
+      "'No.011'!E23"
+     ]
+    },
+    {
+     "addr": "A15",
+     "type": "text",
+     "value": "No.012",
+     "display": "No.012",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B15",
+     "type": "text",
+     "value": "EV-25-012",
+     "display": "EV-25-012",
+     "number_format": "General",
+     "formula": "='No.012'!B3",
+     "refs": [
+      "'No.012'!B3"
+     ]
+    },
+    {
+     "addr": "C15",
+     "type": "text",
+     "value": "桜川市文化振興財団 様",
+     "display": "桜川市文化振興財団 様",
+     "number_format": "General",
+     "formula": "='No.012'!B4",
+     "refs": [
+      "'No.012'!B4"
+     ]
+    },
+    {
+     "addr": "D15",
+     "type": "number",
+     "value": 51100,
+     "display": "51,100",
+     "number_format": "#,##0",
+     "formula": "='No.012'!E21",
+     "refs": [
+      "'No.012'!E21"
+     ]
+    },
+    {
+     "addr": "E15",
+     "type": "number",
+     "value": 56210,
+     "display": "56,210",
+     "number_format": "#,##0",
+     "formula": "='No.012'!E23",
+     "refs": [
+      "'No.012'!E23"
+     ]
+    },
+    {
+     "addr": "C16",
+     "type": "text",
+     "value": "合計（3-D参照）",
+     "display": "合計（3-D参照）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D16",
+     "type": "number",
+     "value": 1153620,
+     "display": "1,153,620",
+     "number_format": "#,##0",
+     "formula": "=SUM('No.001:No.012'!E21)",
+     "refs": [
+      "'No.001:No.012'!E21"
+     ]
+    },
+    {
+     "addr": "E16",
+     "type": "number",
+     "value": 1268982,
+     "display": "1,268,982",
+     "number_format": "#,##0",
+     "formula": "=SUM('No.001:No.012'!E23)",
+     "refs": [
+      "'No.001:No.012'!E23"
+     ]
+    },
+    {
+     "addr": "C17",
+     "type": "text",
+     "value": "件数",
+     "display": "件数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D17",
+     "type": "number",
+     "value": 12,
+     "display": "12",
+     "number_format": "0",
+     "formula": "=COUNTA(B4:B15)",
+     "refs": [
+      "B4:B15"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "No.001",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [
+    "A1:F1",
+    "B4:D4",
+    "B5:D5",
+    "C19:D19",
+    "C20:D20",
+    "C21:D21",
+    "C22:D22",
+    "C23:D23",
+    "A25:F27"
+   ],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "機材レンタル御見積書",
+     "display": "機材レンタル御見積書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "見積No",
+     "display": "見積No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "EV-25-001",
+     "display": "EV-25-001",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "見積日",
+     "display": "見積日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "date",
+     "value": "2025-06-02",
+     "display": "2025/6/2",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "お客様",
+     "display": "お客様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "若葉台商店会 様",
+     "display": "若葉台商店会 様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "イベント名",
+     "display": "イベント名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "秋の商店街フェア",
+     "display": "秋の商店街フェア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "担当",
+     "display": "担当",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "text",
+     "value": "小松",
+     "display": "小松",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "使用期間",
+     "display": "使用期間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "date",
+     "value": "2025-06-24",
+     "display": "2025/6/24",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "～",
+     "display": "～",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "date",
+     "value": "2025-06-24",
+     "display": "2025/6/24",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=D6-B6+1",
+     "refs": [
+      "D6",
+      "B6"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "品目",
+     "display": "品目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "単価(日額)",
+     "display": "単価(日額)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "ワイヤレスマイク",
+     "display": "ワイヤレスマイク",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 3500,
+     "display": "3,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 7000,
+     "display": "7,000",
+     "number_format": "#,##0",
+     "formula": "=B10*C10*D10",
+     "refs": [
+      "B10",
+      "C10",
+      "D10"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "ミキサー 12ch",
+     "display": "ミキサー 12ch",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 8000,
+     "display": "8,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 16000,
+     "display": "16,000",
+     "number_format": "#,##0",
+     "formula": "=B11*C11*D11",
+     "refs": [
+      "B11",
+      "C11",
+      "D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "プロジェクター 5000lm",
+     "display": "プロジェクター 5000lm",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 15000,
+     "display": "15,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 15000,
+     "display": "15,000",
+     "number_format": "#,##0",
+     "formula": "=B12*C12*D12",
+     "refs": [
+      "B12",
+      "C12",
+      "D12"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "トランシーバー",
+     "display": "トランシーバー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "number",
+     "value": 6,
+     "display": "6",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 1500,
+     "display": "1,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 9000,
+     "display": "9,000",
+     "number_format": "#,##0",
+     "formula": "=B13*C13*D13",
+     "refs": [
+      "B13",
+      "C13",
+      "D13"
+     ]
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "スクリーン 120インチ",
+     "display": "スクリーン 120インチ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C14",
+     "type": "number",
+     "value": 6000,
+     "display": "6,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 6000,
+     "display": "6,000",
+     "number_format": "#,##0",
+     "formula": "=B14*C14*D14",
+     "refs": [
+      "B14",
+      "C14",
+      "D14"
+     ]
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "小計",
+     "display": "小計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 53000,
+     "display": "53,000",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=SUM(E10:E17)",
+     "refs": [
+      "E10:E17"
+     ]
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "長期割引(3日以上10%)",
+     "display": "長期割引(3日以上10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "number",
+     "value": 0,
+     "display": "0",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+     "refs": [
+      "B7",
+      "E19"
+     ]
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "税抜合計",
+     "display": "税抜合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "number",
+     "value": 53000,
+     "display": "53,000",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E19+E20",
+     "refs": [
+      "E19",
+      "E20"
+     ]
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "number",
+     "value": 5300,
+     "display": "5,300",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=ROUNDDOWN(E21*0.1,0)",
+     "refs": [
+      "E21"
+     ]
+    },
+    {
+     "addr": "C23",
+     "type": "text",
+     "value": "総合計",
+     "display": "総合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E23",
+     "type": "number",
+     "value": 58300,
+     "display": "58,300",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E21+E22",
+     "refs": [
+      "E21",
+      "E22"
+     ]
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "display": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "No.002",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [
+    "A1:F1",
+    "B4:D4",
+    "B5:D5",
+    "C19:D19",
+    "C20:D20",
+    "C21:D21",
+    "C22:D22",
+    "C23:D23",
+    "A25:F27"
+   ],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "機材レンタル御見積書",
+     "display": "機材レンタル御見積書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "見積No",
+     "display": "見積No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "EV-25-002",
+     "display": "EV-25-002",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "見積日",
+     "display": "見積日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "date",
+     "value": "2025-06-11",
+     "display": "2025/6/11",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "お客様",
+     "display": "お客様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "白鷺市観光協会 様",
+     "display": "白鷺市観光協会 様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "イベント名",
+     "display": "イベント名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "港まつり",
+     "display": "港まつり",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "担当",
+     "display": "担当",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "text",
+     "value": "有田",
+     "display": "有田",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "使用期間",
+     "display": "使用期間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "date",
+     "value": "2025-07-13",
+     "display": "2025/7/13",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "～",
+     "display": "～",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "date",
+     "value": "2025-07-16",
+     "display": "2025/7/16",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "0",
+     "formula": "=D6-B6+1",
+     "refs": [
+      "D6",
+      "B6"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "品目",
+     "display": "品目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "単価(日額)",
+     "display": "単価(日額)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "トランシーバー",
+     "display": "トランシーバー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 1500,
+     "display": "1,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 6000,
+     "display": "6,000",
+     "number_format": "#,##0",
+     "formula": "=B10*C10*D10",
+     "refs": [
+      "B10",
+      "C10",
+      "D10"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "折りたたみテーブル",
+     "display": "折りたたみテーブル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 900,
+     "display": "900",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 7200,
+     "display": "7,200",
+     "number_format": "#,##0",
+     "formula": "=B11*C11*D11",
+     "refs": [
+      "B11",
+      "C11",
+      "D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "テント 2間×3間",
+     "display": "テント 2間×3間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 14000,
+     "display": "14,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 112000,
+     "display": "112,000",
+     "number_format": "#,##0",
+     "formula": "=B12*C12*D12",
+     "refs": [
+      "B12",
+      "C12",
+      "D12"
+     ]
+    },
+    {
+     "addr": "F12",
+     "type": "text",
+     "value": "設営込み",
+     "display": "設営込み",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "PAスピーカー（ペア）",
+     "display": "PAスピーカー（ペア）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 12000,
+     "display": "12,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 96000,
+     "display": "96,000",
+     "number_format": "#,##0",
+     "formula": "=B13*C13*D13",
+     "refs": [
+      "B13",
+      "C13",
+      "D13"
+     ]
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "プロジェクター 5000lm",
+     "display": "プロジェクター 5000lm",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C14",
+     "type": "number",
+     "value": 15000,
+     "display": "15,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 60000,
+     "display": "60,000",
+     "number_format": "#,##0",
+     "formula": "=B14*C14*D14",
+     "refs": [
+      "B14",
+      "C14",
+      "D14"
+     ]
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "小計",
+     "display": "小計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 281200,
+     "display": "281,200",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=SUM(E10:E17)",
+     "refs": [
+      "E10:E17"
+     ]
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "長期割引(3日以上10%)",
+     "display": "長期割引(3日以上10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "number",
+     "value": -28120,
+     "display": "▲28,120",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+     "refs": [
+      "B7",
+      "E19"
+     ]
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "税抜合計",
+     "display": "税抜合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "number",
+     "value": 253080,
+     "display": "253,080",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E19+E20",
+     "refs": [
+      "E19",
+      "E20"
+     ]
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "number",
+     "value": 25308,
+     "display": "25,308",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=ROUNDDOWN(E21*0.1,0)",
+     "refs": [
+      "E21"
+     ]
+    },
+    {
+     "addr": "C23",
+     "type": "text",
+     "value": "総合計",
+     "display": "総合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E23",
+     "type": "number",
+     "value": 278388,
+     "display": "278,388",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E21+E22",
+     "refs": [
+      "E21",
+      "E22"
+     ]
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "display": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "No.003",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [
+    "A1:F1",
+    "B4:D4",
+    "B5:D5",
+    "C19:D19",
+    "C20:D20",
+    "C21:D21",
+    "C22:D22",
+    "C23:D23",
+    "A25:F27"
+   ],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "機材レンタル御見積書",
+     "display": "機材レンタル御見積書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "見積No",
+     "display": "見積No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "EV-25-003",
+     "display": "EV-25-003",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "見積日",
+     "display": "見積日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "date",
+     "value": "2025-06-20",
+     "display": "2025/6/20",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "お客様",
+     "display": "お客様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "月見野まつり実行委員会 様",
+     "display": "月見野まつり実行委員会 様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "イベント名",
+     "display": "イベント名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "夏まつり",
+     "display": "夏まつり",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "担当",
+     "display": "担当",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "text",
+     "value": "小松",
+     "display": "小松",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "使用期間",
+     "display": "使用期間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "date",
+     "value": "2025-07-28",
+     "display": "2025/7/28",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "～",
+     "display": "～",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "date",
+     "value": "2025-07-30",
+     "display": "2025/7/30",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=D6-B6+1",
+     "refs": [
+      "D6",
+      "B6"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "品目",
+     "display": "品目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "単価(日額)",
+     "display": "単価(日額)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "折りたたみテーブル",
+     "display": "折りたたみテーブル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 6,
+     "display": "6",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 900,
+     "display": "900",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 16200,
+     "display": "16,200",
+     "number_format": "#,##0",
+     "formula": "=B10*C10*D10",
+     "refs": [
+      "B10",
+      "C10",
+      "D10"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "LEDパーライト",
+     "display": "LEDパーライト",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "number",
+     "value": 10,
+     "display": "10",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 1800,
+     "display": "1,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 54000,
+     "display": "54,000",
+     "number_format": "#,##0",
+     "formula": "=B11*C11*D11",
+     "refs": [
+      "B11",
+      "C11",
+      "D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "ワイヤレスマイク",
+     "display": "ワイヤレスマイク",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 3500,
+     "display": "3,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 21000,
+     "display": "21,000",
+     "number_format": "#,##0",
+     "formula": "=B12*C12*D12",
+     "refs": [
+      "B12",
+      "C12",
+      "D12"
+     ]
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "小計",
+     "display": "小計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 91200,
+     "display": "91,200",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=SUM(E10:E17)",
+     "refs": [
+      "E10:E17"
+     ]
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "長期割引(3日以上10%)",
+     "display": "長期割引(3日以上10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "number",
+     "value": -9120,
+     "display": "▲9,120",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+     "refs": [
+      "B7",
+      "E19"
+     ]
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "税抜合計",
+     "display": "税抜合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "number",
+     "value": 82080,
+     "display": "82,080",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E19+E20",
+     "refs": [
+      "E19",
+      "E20"
+     ]
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "number",
+     "value": 8208,
+     "display": "8,208",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=ROUNDDOWN(E21*0.1,0)",
+     "refs": [
+      "E21"
+     ]
+    },
+    {
+     "addr": "C23",
+     "type": "text",
+     "value": "総合計",
+     "display": "総合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E23",
+     "type": "number",
+     "value": 90288,
+     "display": "90,288",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E21+E22",
+     "refs": [
+      "E21",
+      "E22"
+     ]
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "display": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "No.004",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [
+    "A1:F1",
+    "B4:D4",
+    "B5:D5",
+    "C19:D19",
+    "C20:D20",
+    "C21:D21",
+    "C22:D22",
+    "C23:D23",
+    "A25:F27"
+   ],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "機材レンタル御見積書",
+     "display": "機材レンタル御見積書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "見積No",
+     "display": "見積No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "EV-25-004",
+     "display": "EV-25-004",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "見積日",
+     "display": "見積日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "date",
+     "value": "2025-06-29",
+     "display": "2025/6/29",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "お客様",
+     "display": "お客様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "株式会社 こもれび企画 様",
+     "display": "株式会社 こもれび企画 様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "イベント名",
+     "display": "イベント名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "新商品発表会",
+     "display": "新商品発表会",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "担当",
+     "display": "担当",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "text",
+     "value": "小松",
+     "display": "小松",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "使用期間",
+     "display": "使用期間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "date",
+     "value": "2025-08-01",
+     "display": "2025/8/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "～",
+     "display": "～",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "date",
+     "value": "2025-08-01",
+     "display": "2025/8/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=D6-B6+1",
+     "refs": [
+      "D6",
+      "B6"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "品目",
+     "display": "品目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "単価(日額)",
+     "display": "単価(日額)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "折りたたみテーブル",
+     "display": "折りたたみテーブル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 900,
+     "display": "900",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 900,
+     "display": "900",
+     "number_format": "#,##0",
+     "formula": "=B10*C10*D10",
+     "refs": [
+      "B10",
+      "C10",
+      "D10"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "ミキサー 12ch",
+     "display": "ミキサー 12ch",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 8000,
+     "display": "8,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 8000,
+     "display": "8,000",
+     "number_format": "#,##0",
+     "formula": "=B11*C11*D11",
+     "refs": [
+      "B11",
+      "C11",
+      "D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "プロジェクター 5000lm",
+     "display": "プロジェクター 5000lm",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 15000,
+     "display": "15,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 15000,
+     "display": "15,000",
+     "number_format": "#,##0",
+     "formula": "=B12*C12*D12",
+     "refs": [
+      "B12",
+      "C12",
+      "D12"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "スクリーン 120インチ",
+     "display": "スクリーン 120インチ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 6000,
+     "display": "6,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 6000,
+     "display": "6,000",
+     "number_format": "#,##0",
+     "formula": "=B13*C13*D13",
+     "refs": [
+      "B13",
+      "C13",
+      "D13"
+     ]
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "小計",
+     "display": "小計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 29900,
+     "display": "29,900",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=SUM(E10:E17)",
+     "refs": [
+      "E10:E17"
+     ]
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "長期割引(3日以上10%)",
+     "display": "長期割引(3日以上10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "number",
+     "value": 0,
+     "display": "0",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+     "refs": [
+      "B7",
+      "E19"
+     ]
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "税抜合計",
+     "display": "税抜合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "number",
+     "value": 29900,
+     "display": "29,900",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E19+E20",
+     "refs": [
+      "E19",
+      "E20"
+     ]
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "number",
+     "value": 2990,
+     "display": "2,990",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=ROUNDDOWN(E21*0.1,0)",
+     "refs": [
+      "E21"
+     ]
+    },
+    {
+     "addr": "C23",
+     "type": "text",
+     "value": "総合計",
+     "display": "総合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E23",
+     "type": "number",
+     "value": 32890,
+     "display": "32,890",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E21+E22",
+     "refs": [
+      "E21",
+      "E22"
+     ]
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "display": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "No.005",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [
+    "A1:F1",
+    "B4:D4",
+    "B5:D5",
+    "C19:D19",
+    "C20:D20",
+    "C21:D21",
+    "C22:D22",
+    "C23:D23",
+    "A25:F27"
+   ],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "機材レンタル御見積書",
+     "display": "機材レンタル御見積書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "見積No",
+     "display": "見積No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "EV-25-005",
+     "display": "EV-25-005",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "見積日",
+     "display": "見積日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "date",
+     "value": "2025-07-08",
+     "display": "2025/7/8",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "お客様",
+     "display": "お客様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "桜川高校PTA 様",
+     "display": "桜川高校PTA 様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "イベント名",
+     "display": "イベント名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "文化祭",
+     "display": "文化祭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "担当",
+     "display": "担当",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "text",
+     "value": "千葉",
+     "display": "千葉",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "使用期間",
+     "display": "使用期間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "date",
+     "value": "2025-08-07",
+     "display": "2025/8/7",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "～",
+     "display": "～",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "date",
+     "value": "2025-08-08",
+     "display": "2025/8/8",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=D6-B6+1",
+     "refs": [
+      "D6",
+      "B6"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "品目",
+     "display": "品目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "単価(日額)",
+     "display": "単価(日額)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "LEDパーライト",
+     "display": "LEDパーライト",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 1800,
+     "display": "1,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 7200,
+     "display": "7,200",
+     "number_format": "#,##0",
+     "formula": "=B10*C10*D10",
+     "refs": [
+      "B10",
+      "C10",
+      "D10"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "パイプ椅子",
+     "display": "パイプ椅子",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 150,
+     "display": "150",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 600,
+     "display": "600",
+     "number_format": "#,##0",
+     "formula": "=B11*C11*D11",
+     "refs": [
+      "B11",
+      "C11",
+      "D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "ミキサー 12ch",
+     "display": "ミキサー 12ch",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 8000,
+     "display": "8,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 32000,
+     "display": "32,000",
+     "number_format": "#,##0",
+     "formula": "=B12*C12*D12",
+     "refs": [
+      "B12",
+      "C12",
+      "D12"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "発電機 2.8kVA",
+     "display": "発電機 2.8kVA",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 9000,
+     "display": "9,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 18000,
+     "display": "18,000",
+     "number_format": "#,##0",
+     "formula": "=B13*C13*D13",
+     "refs": [
+      "B13",
+      "C13",
+      "D13"
+     ]
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "小計",
+     "display": "小計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 57800,
+     "display": "57,800",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=SUM(E10:E17)",
+     "refs": [
+      "E10:E17"
+     ]
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "長期割引(3日以上10%)",
+     "display": "長期割引(3日以上10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "number",
+     "value": 0,
+     "display": "0",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+     "refs": [
+      "B7",
+      "E19"
+     ]
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "税抜合計",
+     "display": "税抜合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "number",
+     "value": 57800,
+     "display": "57,800",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E19+E20",
+     "refs": [
+      "E19",
+      "E20"
+     ]
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "number",
+     "value": 5780,
+     "display": "5,780",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=ROUNDDOWN(E21*0.1,0)",
+     "refs": [
+      "E21"
+     ]
+    },
+    {
+     "addr": "C23",
+     "type": "text",
+     "value": "総合計",
+     "display": "総合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E23",
+     "type": "number",
+     "value": 63580,
+     "display": "63,580",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E21+E22",
+     "refs": [
+      "E21",
+      "E22"
+     ]
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "display": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "No.006",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [
+    "A1:F1",
+    "B4:D4",
+    "B5:D5",
+    "C19:D19",
+    "C20:D20",
+    "C21:D21",
+    "C22:D22",
+    "C23:D23",
+    "A25:F27"
+   ],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "機材レンタル御見積書",
+     "display": "機材レンタル御見積書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "見積No",
+     "display": "見積No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "EV-25-006",
+     "display": "EV-25-006",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "見積日",
+     "display": "見積日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "date",
+     "value": "2025-07-17",
+     "display": "2025/7/17",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "お客様",
+     "display": "お客様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "白鷺港マルシェ事務局 様",
+     "display": "白鷺港マルシェ事務局 様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "イベント名",
+     "display": "イベント名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "マルシェ",
+     "display": "マルシェ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "担当",
+     "display": "担当",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "text",
+     "value": "有田",
+     "display": "有田",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "使用期間",
+     "display": "使用期間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "date",
+     "value": "2025-08-20",
+     "display": "2025/8/20",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "～",
+     "display": "～",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "date",
+     "value": "2025-08-20",
+     "display": "2025/8/20",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=D6-B6+1",
+     "refs": [
+      "D6",
+      "B6"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "品目",
+     "display": "品目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "単価(日額)",
+     "display": "単価(日額)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "トランシーバー",
+     "display": "トランシーバー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 1500,
+     "display": "1,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 6000,
+     "display": "6,000",
+     "number_format": "#,##0",
+     "formula": "=B10*C10*D10",
+     "refs": [
+      "B10",
+      "C10",
+      "D10"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "折りたたみテーブル",
+     "display": "折りたたみテーブル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "number",
+     "value": 10,
+     "display": "10",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 900,
+     "display": "900",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 9000,
+     "display": "9,000",
+     "number_format": "#,##0",
+     "formula": "=B11*C11*D11",
+     "refs": [
+      "B11",
+      "C11",
+      "D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "パイプ椅子",
+     "display": "パイプ椅子",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 150,
+     "display": "150",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 150,
+     "display": "150",
+     "number_format": "#,##0",
+     "formula": "=B12*C12*D12",
+     "refs": [
+      "B12",
+      "C12",
+      "D12"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "ワイヤレスマイク",
+     "display": "ワイヤレスマイク",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 3500,
+     "display": "3,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 3500,
+     "display": "3,500",
+     "number_format": "#,##0",
+     "formula": "=B13*C13*D13",
+     "refs": [
+      "B13",
+      "C13",
+      "D13"
+     ]
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "小計",
+     "display": "小計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 18650,
+     "display": "18,650",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=SUM(E10:E17)",
+     "refs": [
+      "E10:E17"
+     ]
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "長期割引(3日以上10%)",
+     "display": "長期割引(3日以上10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "number",
+     "value": 0,
+     "display": "0",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+     "refs": [
+      "B7",
+      "E19"
+     ]
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "税抜合計",
+     "display": "税抜合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "number",
+     "value": 18650,
+     "display": "18,650",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E19+E20",
+     "refs": [
+      "E19",
+      "E20"
+     ]
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "number",
+     "value": 1865,
+     "display": "1,865",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=ROUNDDOWN(E21*0.1,0)",
+     "refs": [
+      "E21"
+     ]
+    },
+    {
+     "addr": "C23",
+     "type": "text",
+     "value": "総合計",
+     "display": "総合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E23",
+     "type": "number",
+     "value": 20515,
+     "display": "20,515",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E21+E22",
+     "refs": [
+      "E21",
+      "E22"
+     ]
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "display": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "No.007",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [
+    "A1:F1",
+    "B4:D4",
+    "B5:D5",
+    "C19:D19",
+    "C20:D20",
+    "C21:D21",
+    "C22:D22",
+    "C23:D23",
+    "A25:F27"
+   ],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "機材レンタル御見積書",
+     "display": "機材レンタル御見積書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "見積No",
+     "display": "見積No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "EV-25-007",
+     "display": "EV-25-007",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "見積日",
+     "display": "見積日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "date",
+     "value": "2025-07-26",
+     "display": "2025/7/26",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "お客様",
+     "display": "お客様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "若葉台スポーツクラブ 様",
+     "display": "若葉台スポーツクラブ 様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "イベント名",
+     "display": "イベント名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "記念式典",
+     "display": "記念式典",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "担当",
+     "display": "担当",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "text",
+     "value": "有田",
+     "display": "有田",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "使用期間",
+     "display": "使用期間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "date",
+     "value": "2025-08-16",
+     "display": "2025/8/16",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "～",
+     "display": "～",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "date",
+     "value": "2025-08-17",
+     "display": "2025/8/17",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=D6-B6+1",
+     "refs": [
+      "D6",
+      "B6"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "品目",
+     "display": "品目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "単価(日額)",
+     "display": "単価(日額)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "プロジェクター 5000lm",
+     "display": "プロジェクター 5000lm",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 15000,
+     "display": "15,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 30000,
+     "display": "30,000",
+     "number_format": "#,##0",
+     "formula": "=B10*C10*D10",
+     "refs": [
+      "B10",
+      "C10",
+      "D10"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "ミキサー 12ch",
+     "display": "ミキサー 12ch",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 8000,
+     "display": "8,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 16000,
+     "display": "16,000",
+     "number_format": "#,##0",
+     "formula": "=B11*C11*D11",
+     "refs": [
+      "B11",
+      "C11",
+      "D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "ワイヤレスマイク",
+     "display": "ワイヤレスマイク",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 3500,
+     "display": "3,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 7000,
+     "display": "7,000",
+     "number_format": "#,##0",
+     "formula": "=B12*C12*D12",
+     "refs": [
+      "B12",
+      "C12",
+      "D12"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "折りたたみテーブル",
+     "display": "折りたたみテーブル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 900,
+     "display": "900",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 7200,
+     "display": "7,200",
+     "number_format": "#,##0",
+     "formula": "=B13*C13*D13",
+     "refs": [
+      "B13",
+      "C13",
+      "D13"
+     ]
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "パイプ椅子",
+     "display": "パイプ椅子",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C14",
+     "type": "number",
+     "value": 150,
+     "display": "150",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 600,
+     "display": "600",
+     "number_format": "#,##0",
+     "formula": "=B14*C14*D14",
+     "refs": [
+      "B14",
+      "C14",
+      "D14"
+     ]
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "小計",
+     "display": "小計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 60800,
+     "display": "60,800",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=SUM(E10:E17)",
+     "refs": [
+      "E10:E17"
+     ]
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "長期割引(3日以上10%)",
+     "display": "長期割引(3日以上10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "number",
+     "value": 0,
+     "display": "0",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+     "refs": [
+      "B7",
+      "E19"
+     ]
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "税抜合計",
+     "display": "税抜合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "number",
+     "value": 60800,
+     "display": "60,800",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E19+E20",
+     "refs": [
+      "E19",
+      "E20"
+     ]
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "number",
+     "value": 6080,
+     "display": "6,080",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=ROUNDDOWN(E21*0.1,0)",
+     "refs": [
+      "E21"
+     ]
+    },
+    {
+     "addr": "C23",
+     "type": "text",
+     "value": "総合計",
+     "display": "総合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E23",
+     "type": "number",
+     "value": 66880,
+     "display": "66,880",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E21+E22",
+     "refs": [
+      "E21",
+      "E22"
+     ]
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "display": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "No.008",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [
+    "A1:F1",
+    "B4:D4",
+    "B5:D5",
+    "C19:D19",
+    "C20:D20",
+    "C21:D21",
+    "C22:D22",
+    "C23:D23",
+    "A25:F27"
+   ],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "機材レンタル御見積書",
+     "display": "機材レンタル御見積書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "見積No",
+     "display": "見積No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "EV-25-008",
+     "display": "EV-25-008",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "見積日",
+     "display": "見積日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "date",
+     "value": "2025-08-04",
+     "display": "2025/8/4",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "お客様",
+     "display": "お客様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "合同会社 ほたる舎 様",
+     "display": "合同会社 ほたる舎 様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "イベント名",
+     "display": "イベント名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "ワークショップ",
+     "display": "ワークショップ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "担当",
+     "display": "担当",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "text",
+     "value": "小松",
+     "display": "小松",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "使用期間",
+     "display": "使用期間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "date",
+     "value": "2025-09-10",
+     "display": "2025/9/10",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "～",
+     "display": "～",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "date",
+     "value": "2025-09-11",
+     "display": "2025/9/11",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=D6-B6+1",
+     "refs": [
+      "D6",
+      "B6"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "品目",
+     "display": "品目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "単価(日額)",
+     "display": "単価(日額)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "LEDパーライト",
+     "display": "LEDパーライト",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 6,
+     "display": "6",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 1800,
+     "display": "1,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 21600,
+     "display": "21,600",
+     "number_format": "#,##0",
+     "formula": "=B10*C10*D10",
+     "refs": [
+      "B10",
+      "C10",
+      "D10"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "折りたたみテーブル",
+     "display": "折りたたみテーブル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 900,
+     "display": "900",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 3600,
+     "display": "3,600",
+     "number_format": "#,##0",
+     "formula": "=B11*C11*D11",
+     "refs": [
+      "B11",
+      "C11",
+      "D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "テント 2間×3間",
+     "display": "テント 2間×3間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 14000,
+     "display": "14,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 56000,
+     "display": "56,000",
+     "number_format": "#,##0",
+     "formula": "=B12*C12*D12",
+     "refs": [
+      "B12",
+      "C12",
+      "D12"
+     ]
+    },
+    {
+     "addr": "F12",
+     "type": "text",
+     "value": "設営込み",
+     "display": "設営込み",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "照明スタンド",
+     "display": "照明スタンド",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 1200,
+     "display": "1,200",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 4800,
+     "display": "4,800",
+     "number_format": "#,##0",
+     "formula": "=B13*C13*D13",
+     "refs": [
+      "B13",
+      "C13",
+      "D13"
+     ]
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "パイプ椅子",
+     "display": "パイプ椅子",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C14",
+     "type": "number",
+     "value": 150,
+     "display": "150",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 300,
+     "display": "300",
+     "number_format": "#,##0",
+     "formula": "=B14*C14*D14",
+     "refs": [
+      "B14",
+      "C14",
+      "D14"
+     ]
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "小計",
+     "display": "小計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 86300,
+     "display": "86,300",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=SUM(E10:E17)",
+     "refs": [
+      "E10:E17"
+     ]
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "長期割引(3日以上10%)",
+     "display": "長期割引(3日以上10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "number",
+     "value": 0,
+     "display": "0",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+     "refs": [
+      "B7",
+      "E19"
+     ]
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "税抜合計",
+     "display": "税抜合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "number",
+     "value": 86300,
+     "display": "86,300",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E19+E20",
+     "refs": [
+      "E19",
+      "E20"
+     ]
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "number",
+     "value": 8630,
+     "display": "8,630",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=ROUNDDOWN(E21*0.1,0)",
+     "refs": [
+      "E21"
+     ]
+    },
+    {
+     "addr": "C23",
+     "type": "text",
+     "value": "総合計",
+     "display": "総合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E23",
+     "type": "number",
+     "value": 94930,
+     "display": "94,930",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E21+E22",
+     "refs": [
+      "E21",
+      "E22"
+     ]
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "display": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "No.009",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [
+    "A1:F1",
+    "B4:D4",
+    "B5:D5",
+    "C19:D19",
+    "C20:D20",
+    "C21:D21",
+    "C22:D22",
+    "C23:D23",
+    "A25:F27"
+   ],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "機材レンタル御見積書",
+     "display": "機材レンタル御見積書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "見積No",
+     "display": "見積No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "EV-25-009",
+     "display": "EV-25-009",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "見積日",
+     "display": "見積日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "date",
+     "value": "2025-08-13",
+     "display": "2025/8/13",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "お客様",
+     "display": "お客様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "北町自治会 様",
+     "display": "北町自治会 様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "イベント名",
+     "display": "イベント名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "防災訓練",
+     "display": "防災訓練",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "担当",
+     "display": "担当",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "text",
+     "value": "有田",
+     "display": "有田",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "使用期間",
+     "display": "使用期間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "date",
+     "value": "2025-09-09",
+     "display": "2025/9/9",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "～",
+     "display": "～",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "date",
+     "value": "2025-09-10",
+     "display": "2025/9/10",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=D6-B6+1",
+     "refs": [
+      "D6",
+      "B6"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "品目",
+     "display": "品目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "単価(日額)",
+     "display": "単価(日額)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "トランシーバー",
+     "display": "トランシーバー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 1500,
+     "display": "1,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 6000,
+     "display": "6,000",
+     "number_format": "#,##0",
+     "formula": "=B10*C10*D10",
+     "refs": [
+      "B10",
+      "C10",
+      "D10"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "スクリーン 120インチ",
+     "display": "スクリーン 120インチ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 6000,
+     "display": "6,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 24000,
+     "display": "24,000",
+     "number_format": "#,##0",
+     "formula": "=B11*C11*D11",
+     "refs": [
+      "B11",
+      "C11",
+      "D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "テント 2間×3間",
+     "display": "テント 2間×3間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 14000,
+     "display": "14,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 56000,
+     "display": "56,000",
+     "number_format": "#,##0",
+     "formula": "=B12*C12*D12",
+     "refs": [
+      "B12",
+      "C12",
+      "D12"
+     ]
+    },
+    {
+     "addr": "F12",
+     "type": "text",
+     "value": "設営込み",
+     "display": "設営込み",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "PAスピーカー（ペア）",
+     "display": "PAスピーカー（ペア）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 12000,
+     "display": "12,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 24000,
+     "display": "24,000",
+     "number_format": "#,##0",
+     "formula": "=B13*C13*D13",
+     "refs": [
+      "B13",
+      "C13",
+      "D13"
+     ]
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "発電機 2.8kVA",
+     "display": "発電機 2.8kVA",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C14",
+     "type": "number",
+     "value": 9000,
+     "display": "9,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 18000,
+     "display": "18,000",
+     "number_format": "#,##0",
+     "formula": "=B14*C14*D14",
+     "refs": [
+      "B14",
+      "C14",
+      "D14"
+     ]
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "小計",
+     "display": "小計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 128000,
+     "display": "128,000",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=SUM(E10:E17)",
+     "refs": [
+      "E10:E17"
+     ]
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "長期割引(3日以上10%)",
+     "display": "長期割引(3日以上10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "number",
+     "value": 0,
+     "display": "0",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+     "refs": [
+      "B7",
+      "E19"
+     ]
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "税抜合計",
+     "display": "税抜合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "number",
+     "value": 128000,
+     "display": "128,000",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E19+E20",
+     "refs": [
+      "E19",
+      "E20"
+     ]
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "number",
+     "value": 12800,
+     "display": "12,800",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=ROUNDDOWN(E21*0.1,0)",
+     "refs": [
+      "E21"
+     ]
+    },
+    {
+     "addr": "C23",
+     "type": "text",
+     "value": "総合計",
+     "display": "総合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E23",
+     "type": "number",
+     "value": 140800,
+     "display": "140,800",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E21+E22",
+     "refs": [
+      "E21",
+      "E22"
+     ]
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "display": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "No.010",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [
+    "A1:F1",
+    "B4:D4",
+    "B5:D5",
+    "C19:D19",
+    "C20:D20",
+    "C21:D21",
+    "C22:D22",
+    "C23:D23",
+    "A25:F27"
+   ],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "機材レンタル御見積書",
+     "display": "機材レンタル御見積書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "見積No",
+     "display": "見積No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "EV-25-010",
+     "display": "EV-25-010",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "見積日",
+     "display": "見積日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "date",
+     "value": "2025-08-22",
+     "display": "2025/8/22",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "お客様",
+     "display": "お客様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "そよかぜ保育園 様",
+     "display": "そよかぜ保育園 様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "イベント名",
+     "display": "イベント名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "運動会",
+     "display": "運動会",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "担当",
+     "display": "担当",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "text",
+     "value": "千葉",
+     "display": "千葉",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "使用期間",
+     "display": "使用期間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "date",
+     "value": "2025-09-21",
+     "display": "2025/9/21",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "～",
+     "display": "～",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "date",
+     "value": "2025-09-23",
+     "display": "2025/9/23",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=D6-B6+1",
+     "refs": [
+      "D6",
+      "B6"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "品目",
+     "display": "品目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "単価(日額)",
+     "display": "単価(日額)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "テント 2間×3間",
+     "display": "テント 2間×3間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 14000,
+     "display": "14,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 84000,
+     "display": "84,000",
+     "number_format": "#,##0",
+     "formula": "=B10*C10*D10",
+     "refs": [
+      "B10",
+      "C10",
+      "D10"
+     ]
+    },
+    {
+     "addr": "F10",
+     "type": "text",
+     "value": "設営込み",
+     "display": "設営込み",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "折りたたみテーブル",
+     "display": "折りたたみテーブル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 900,
+     "display": "900",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 5400,
+     "display": "5,400",
+     "number_format": "#,##0",
+     "formula": "=B11*C11*D11",
+     "refs": [
+      "B11",
+      "C11",
+      "D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "プロジェクター 5000lm",
+     "display": "プロジェクター 5000lm",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 15000,
+     "display": "15,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 45000,
+     "display": "45,000",
+     "number_format": "#,##0",
+     "formula": "=B12*C12*D12",
+     "refs": [
+      "B12",
+      "C12",
+      "D12"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "パイプ椅子",
+     "display": "パイプ椅子",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "number",
+     "value": 6,
+     "display": "6",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 150,
+     "display": "150",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 2700,
+     "display": "2,700",
+     "number_format": "#,##0",
+     "formula": "=B13*C13*D13",
+     "refs": [
+      "B13",
+      "C13",
+      "D13"
+     ]
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "LEDパーライト",
+     "display": "LEDパーライト",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C14",
+     "type": "number",
+     "value": 1800,
+     "display": "1,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 10800,
+     "display": "10,800",
+     "number_format": "#,##0",
+     "formula": "=B14*C14*D14",
+     "refs": [
+      "B14",
+      "C14",
+      "D14"
+     ]
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "小計",
+     "display": "小計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 147900,
+     "display": "147,900",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=SUM(E10:E17)",
+     "refs": [
+      "E10:E17"
+     ]
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "長期割引(3日以上10%)",
+     "display": "長期割引(3日以上10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "number",
+     "value": -14790,
+     "display": "▲14,790",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+     "refs": [
+      "B7",
+      "E19"
+     ]
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "税抜合計",
+     "display": "税抜合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "number",
+     "value": 133110,
+     "display": "133,110",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E19+E20",
+     "refs": [
+      "E19",
+      "E20"
+     ]
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "number",
+     "value": 13311,
+     "display": "13,311",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=ROUNDDOWN(E21*0.1,0)",
+     "refs": [
+      "E21"
+     ]
+    },
+    {
+     "addr": "C23",
+     "type": "text",
+     "value": "総合計",
+     "display": "総合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E23",
+     "type": "number",
+     "value": 146421,
+     "display": "146,421",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E21+E22",
+     "refs": [
+      "E21",
+      "E22"
+     ]
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "display": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "No.011",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [
+    "A1:F1",
+    "B4:D4",
+    "B5:D5",
+    "C19:D19",
+    "C20:D20",
+    "C21:D21",
+    "C22:D22",
+    "C23:D23",
+    "A25:F27"
+   ],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "機材レンタル御見積書",
+     "display": "機材レンタル御見積書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "見積No",
+     "display": "見積No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "EV-25-011",
+     "display": "EV-25-011",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "見積日",
+     "display": "見積日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "date",
+     "value": "2025-08-31",
+     "display": "2025/8/31",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "お客様",
+     "display": "お客様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "株式会社 ひなた広告 様",
+     "display": "株式会社 ひなた広告 様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "イベント名",
+     "display": "イベント名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "展示会",
+     "display": "展示会",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "担当",
+     "display": "担当",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "text",
+     "value": "千葉",
+     "display": "千葉",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "使用期間",
+     "display": "使用期間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "date",
+     "value": "2025-10-01",
+     "display": "2025/10/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "～",
+     "display": "～",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "date",
+     "value": "2025-10-03",
+     "display": "2025/10/3",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=D6-B6+1",
+     "refs": [
+      "D6",
+      "B6"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "品目",
+     "display": "品目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "単価(日額)",
+     "display": "単価(日額)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "PAスピーカー（ペア）",
+     "display": "PAスピーカー（ペア）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 12000,
+     "display": "12,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 36000,
+     "display": "36,000",
+     "number_format": "#,##0",
+     "formula": "=B10*C10*D10",
+     "refs": [
+      "B10",
+      "C10",
+      "D10"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "トランシーバー",
+     "display": "トランシーバー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 1500,
+     "display": "1,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 9000,
+     "display": "9,000",
+     "number_format": "#,##0",
+     "formula": "=B11*C11*D11",
+     "refs": [
+      "B11",
+      "C11",
+      "D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "テント 2間×3間",
+     "display": "テント 2間×3間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 14000,
+     "display": "14,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 84000,
+     "display": "84,000",
+     "number_format": "#,##0",
+     "formula": "=B12*C12*D12",
+     "refs": [
+      "B12",
+      "C12",
+      "D12"
+     ]
+    },
+    {
+     "addr": "F12",
+     "type": "text",
+     "value": "設営込み",
+     "display": "設営込み",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "ワイヤレスマイク",
+     "display": "ワイヤレスマイク",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 3500,
+     "display": "3,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 21000,
+     "display": "21,000",
+     "number_format": "#,##0",
+     "formula": "=B13*C13*D13",
+     "refs": [
+      "B13",
+      "C13",
+      "D13"
+     ]
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "プロジェクター 5000lm",
+     "display": "プロジェクター 5000lm",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C14",
+     "type": "number",
+     "value": 15000,
+     "display": "15,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 45000,
+     "display": "45,000",
+     "number_format": "#,##0",
+     "formula": "=B14*C14*D14",
+     "refs": [
+      "B14",
+      "C14",
+      "D14"
+     ]
+    },
+    {
+     "addr": "A15",
+     "type": "text",
+     "value": "発電機 2.8kVA",
+     "display": "発電機 2.8kVA",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B15",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C15",
+     "type": "number",
+     "value": 9000,
+     "display": "9,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D15",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E15",
+     "type": "number",
+     "value": 27000,
+     "display": "27,000",
+     "number_format": "#,##0",
+     "formula": "=B15*C15*D15",
+     "refs": [
+      "B15",
+      "C15",
+      "D15"
+     ]
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "小計",
+     "display": "小計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 222000,
+     "display": "222,000",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=SUM(E10:E17)",
+     "refs": [
+      "E10:E17"
+     ]
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "長期割引(3日以上10%)",
+     "display": "長期割引(3日以上10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "number",
+     "value": -22200,
+     "display": "▲22,200",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+     "refs": [
+      "B7",
+      "E19"
+     ]
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "税抜合計",
+     "display": "税抜合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "number",
+     "value": 199800,
+     "display": "199,800",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E19+E20",
+     "refs": [
+      "E19",
+      "E20"
+     ]
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "number",
+     "value": 19980,
+     "display": "19,980",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=ROUNDDOWN(E21*0.1,0)",
+     "refs": [
+      "E21"
+     ]
+    },
+    {
+     "addr": "C23",
+     "type": "text",
+     "value": "総合計",
+     "display": "総合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E23",
+     "type": "number",
+     "value": 219780,
+     "display": "219,780",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E21+E22",
+     "refs": [
+      "E21",
+      "E22"
+     ]
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "display": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "No.012",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [
+    "A1:F1",
+    "B4:D4",
+    "B5:D5",
+    "C19:D19",
+    "C20:D20",
+    "C21:D21",
+    "C22:D22",
+    "C23:D23",
+    "A25:F27"
+   ],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "機材レンタル御見積書",
+     "display": "機材レンタル御見積書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "見積No",
+     "display": "見積No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "EV-25-012",
+     "display": "EV-25-012",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "見積日",
+     "display": "見積日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "date",
+     "value": "2025-09-09",
+     "display": "2025/9/9",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "お客様",
+     "display": "お客様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "桜川市文化振興財団 様",
+     "display": "桜川市文化振興財団 様",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "イベント名",
+     "display": "イベント名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "市民コンサート",
+     "display": "市民コンサート",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "担当",
+     "display": "担当",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "text",
+     "value": "有田",
+     "display": "有田",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "使用期間",
+     "display": "使用期間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "date",
+     "value": "2025-10-12",
+     "display": "2025/10/12",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "～",
+     "display": "～",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "date",
+     "value": "2025-10-12",
+     "display": "2025/10/12",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=D6-B6+1",
+     "refs": [
+      "D6",
+      "B6"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "品目",
+     "display": "品目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "単価(日額)",
+     "display": "単価(日額)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "日数",
+     "display": "日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "テント 2間×3間",
+     "display": "テント 2間×3間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 14000,
+     "display": "14,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 28000,
+     "display": "28,000",
+     "number_format": "#,##0",
+     "formula": "=B10*C10*D10",
+     "refs": [
+      "B10",
+      "C10",
+      "D10"
+     ]
+    },
+    {
+     "addr": "F10",
+     "type": "text",
+     "value": "設営込み",
+     "display": "設営込み",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "PAスピーカー（ペア）",
+     "display": "PAスピーカー（ペア）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 12000,
+     "display": "12,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 12000,
+     "display": "12,000",
+     "number_format": "#,##0",
+     "formula": "=B11*C11*D11",
+     "refs": [
+      "B11",
+      "C11",
+      "D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "LEDパーライト",
+     "display": "LEDパーライト",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "number",
+     "value": 6,
+     "display": "6",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 1800,
+     "display": "1,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 10800,
+     "display": "10,800",
+     "number_format": "#,##0",
+     "formula": "=B12*C12*D12",
+     "refs": [
+      "B12",
+      "C12",
+      "D12"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "パイプ椅子",
+     "display": "パイプ椅子",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 150,
+     "display": "150",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "0",
+     "formula": "=$B$7",
+     "refs": [
+      "$B$7"
+     ]
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 300,
+     "display": "300",
+     "number_format": "#,##0",
+     "formula": "=B13*C13*D13",
+     "refs": [
+      "B13",
+      "C13",
+      "D13"
+     ]
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "小計",
+     "display": "小計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 51100,
+     "display": "51,100",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=SUM(E10:E17)",
+     "refs": [
+      "E10:E17"
+     ]
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "長期割引(3日以上10%)",
+     "display": "長期割引(3日以上10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "number",
+     "value": 0,
+     "display": "0",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=IF(B7>=3,-ROUNDDOWN(E19*0.1,0),0)",
+     "refs": [
+      "B7",
+      "E19"
+     ]
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "税抜合計",
+     "display": "税抜合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "number",
+     "value": 51100,
+     "display": "51,100",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E19+E20",
+     "refs": [
+      "E19",
+      "E20"
+     ]
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "number",
+     "value": 5110,
+     "display": "5,110",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=ROUNDDOWN(E21*0.1,0)",
+     "refs": [
+      "E21"
+     ]
+    },
+    {
+     "addr": "C23",
+     "type": "text",
+     "value": "総合計",
+     "display": "総合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E23",
+     "type": "number",
+     "value": 56210,
+     "display": "56,210",
+     "number_format": "#,##0;\"▲\"#,##0",
+     "formula": "=E21+E22",
+     "refs": [
+      "E21",
+      "E22"
+     ]
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "display": "※機材の搬入・搬出費は別途。雨天中止の場合、前日17時までのご連絡でキャンセル料は無料です。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "sheet": "No.001",
+   "range": "A9:F14",
+   "header_rows": [
+    9
+   ],
+   "columns": [
+    "品目",
+    "数量",
+    "単価(日額)",
+    "日数",
+    "金額",
+    "備考"
+   ],
+   "data_rows": 5,
+   "title": null,
+   "route": "JSON (line_items)",
+   "note": "template rows to 17; 日数 = $B$7"
+  },
+  {
+   "sheet": "No.002",
+   "range": "A9:F14",
+   "header_rows": [
+    9
+   ],
+   "columns": [
+    "品目",
+    "数量",
+    "単価(日額)",
+    "日数",
+    "金額",
+    "備考"
+   ],
+   "data_rows": 5,
+   "title": null,
+   "route": "JSON (line_items)",
+   "note": "template rows to 17; 日数 = $B$7"
+  },
+  {
+   "sheet": "No.003",
+   "range": "A9:F12",
+   "header_rows": [
+    9
+   ],
+   "columns": [
+    "品目",
+    "数量",
+    "単価(日額)",
+    "日数",
+    "金額",
+    "備考"
+   ],
+   "data_rows": 3,
+   "title": null,
+   "route": "JSON (line_items)",
+   "note": "template rows to 17; 日数 = $B$7"
+  },
+  {
+   "sheet": "No.004",
+   "range": "A9:F13",
+   "header_rows": [
+    9
+   ],
+   "columns": [
+    "品目",
+    "数量",
+    "単価(日額)",
+    "日数",
+    "金額",
+    "備考"
+   ],
+   "data_rows": 4,
+   "title": null,
+   "route": "JSON (line_items)",
+   "note": "template rows to 17; 日数 = $B$7"
+  },
+  {
+   "sheet": "No.005",
+   "range": "A9:F13",
+   "header_rows": [
+    9
+   ],
+   "columns": [
+    "品目",
+    "数量",
+    "単価(日額)",
+    "日数",
+    "金額",
+    "備考"
+   ],
+   "data_rows": 4,
+   "title": null,
+   "route": "JSON (line_items)",
+   "note": "template rows to 17; 日数 = $B$7"
+  },
+  {
+   "sheet": "No.006",
+   "range": "A9:F13",
+   "header_rows": [
+    9
+   ],
+   "columns": [
+    "品目",
+    "数量",
+    "単価(日額)",
+    "日数",
+    "金額",
+    "備考"
+   ],
+   "data_rows": 4,
+   "title": null,
+   "route": "JSON (line_items)",
+   "note": "template rows to 17; 日数 = $B$7"
+  },
+  {
+   "sheet": "No.007",
+   "range": "A9:F14",
+   "header_rows": [
+    9
+   ],
+   "columns": [
+    "品目",
+    "数量",
+    "単価(日額)",
+    "日数",
+    "金額",
+    "備考"
+   ],
+   "data_rows": 5,
+   "title": null,
+   "route": "JSON (line_items)",
+   "note": "template rows to 17; 日数 = $B$7"
+  },
+  {
+   "sheet": "No.008",
+   "range": "A9:F14",
+   "header_rows": [
+    9
+   ],
+   "columns": [
+    "品目",
+    "数量",
+    "単価(日額)",
+    "日数",
+    "金額",
+    "備考"
+   ],
+   "data_rows": 5,
+   "title": null,
+   "route": "JSON (line_items)",
+   "note": "template rows to 17; 日数 = $B$7"
+  },
+  {
+   "sheet": "No.009",
+   "range": "A9:F14",
+   "header_rows": [
+    9
+   ],
+   "columns": [
+    "品目",
+    "数量",
+    "単価(日額)",
+    "日数",
+    "金額",
+    "備考"
+   ],
+   "data_rows": 5,
+   "title": null,
+   "route": "JSON (line_items)",
+   "note": "template rows to 17; 日数 = $B$7"
+  },
+  {
+   "sheet": "No.010",
+   "range": "A9:F14",
+   "header_rows": [
+    9
+   ],
+   "columns": [
+    "品目",
+    "数量",
+    "単価(日額)",
+    "日数",
+    "金額",
+    "備考"
+   ],
+   "data_rows": 5,
+   "title": null,
+   "route": "JSON (line_items)",
+   "note": "template rows to 17; 日数 = $B$7"
+  },
+  {
+   "sheet": "No.011",
+   "range": "A9:F15",
+   "header_rows": [
+    9
+   ],
+   "columns": [
+    "品目",
+    "数量",
+    "単価(日額)",
+    "日数",
+    "金額",
+    "備考"
+   ],
+   "data_rows": 6,
+   "title": null,
+   "route": "JSON (line_items)",
+   "note": "template rows to 17; 日数 = $B$7"
+  },
+  {
+   "sheet": "No.012",
+   "range": "A9:F13",
+   "header_rows": [
+    9
+   ],
+   "columns": [
+    "品目",
+    "数量",
+    "単価(日額)",
+    "日数",
+    "金額",
+    "備考"
+   ],
+   "data_rows": 4,
+   "title": null,
+   "route": "JSON (line_items)",
+   "note": "template rows to 17; 日数 = $B$7"
+  },
+  {
+   "sheet": "集計",
+   "range": "A3:E16",
+   "header_rows": [
+    3
+   ],
+   "columns": [
+    "シート",
+    "見積No",
+    "お客様",
+    "税抜合計",
+    "総合計"
+   ],
+   "data_rows": 12,
+   "total_row": 16,
+   "title": "レンタル見積 集計（2025年度）",
+   "route": "DB (derived)"
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "No.001",
+   "range": "A1:F7",
+   "kind": "quote header",
+   "route": "JSON (header)"
+  },
+  {
+   "sheet": "No.001",
+   "range": "C19:E23",
+   "kind": "totals incl. conditional discount",
+   "route": "JSON (totals)"
+  },
+  {
+   "sheet": "No.001",
+   "range": "A25:F27",
+   "kind": "terms note",
+   "route": "RAG"
+  },
+  {
+   "sheet": "No.002",
+   "range": "A1:F7",
+   "kind": "quote header",
+   "route": "JSON (header)"
+  },
+  {
+   "sheet": "No.002",
+   "range": "C19:E23",
+   "kind": "totals incl. conditional discount",
+   "route": "JSON (totals)"
+  },
+  {
+   "sheet": "No.002",
+   "range": "A25:F27",
+   "kind": "terms note",
+   "route": "RAG"
+  },
+  {
+   "sheet": "No.003",
+   "range": "A1:F7",
+   "kind": "quote header",
+   "route": "JSON (header)"
+  },
+  {
+   "sheet": "No.003",
+   "range": "C19:E23",
+   "kind": "totals incl. conditional discount",
+   "route": "JSON (totals)"
+  },
+  {
+   "sheet": "No.003",
+   "range": "A25:F27",
+   "kind": "terms note",
+   "route": "RAG"
+  },
+  {
+   "sheet": "No.004",
+   "range": "A1:F7",
+   "kind": "quote header",
+   "route": "JSON (header)"
+  },
+  {
+   "sheet": "No.004",
+   "range": "C19:E23",
+   "kind": "totals incl. conditional discount",
+   "route": "JSON (totals)"
+  },
+  {
+   "sheet": "No.004",
+   "range": "A25:F27",
+   "kind": "terms note",
+   "route": "RAG"
+  },
+  {
+   "sheet": "No.005",
+   "range": "A1:F7",
+   "kind": "quote header",
+   "route": "JSON (header)"
+  },
+  {
+   "sheet": "No.005",
+   "range": "C19:E23",
+   "kind": "totals incl. conditional discount",
+   "route": "JSON (totals)"
+  },
+  {
+   "sheet": "No.005",
+   "range": "A25:F27",
+   "kind": "terms note",
+   "route": "RAG"
+  },
+  {
+   "sheet": "No.006",
+   "range": "A1:F7",
+   "kind": "quote header",
+   "route": "JSON (header)"
+  },
+  {
+   "sheet": "No.006",
+   "range": "C19:E23",
+   "kind": "totals incl. conditional discount",
+   "route": "JSON (totals)"
+  },
+  {
+   "sheet": "No.006",
+   "range": "A25:F27",
+   "kind": "terms note",
+   "route": "RAG"
+  },
+  {
+   "sheet": "No.007",
+   "range": "A1:F7",
+   "kind": "quote header",
+   "route": "JSON (header)"
+  },
+  {
+   "sheet": "No.007",
+   "range": "C19:E23",
+   "kind": "totals incl. conditional discount",
+   "route": "JSON (totals)"
+  },
+  {
+   "sheet": "No.007",
+   "range": "A25:F27",
+   "kind": "terms note",
+   "route": "RAG"
+  },
+  {
+   "sheet": "No.008",
+   "range": "A1:F7",
+   "kind": "quote header",
+   "route": "JSON (header)"
+  },
+  {
+   "sheet": "No.008",
+   "range": "C19:E23",
+   "kind": "totals incl. conditional discount",
+   "route": "JSON (totals)"
+  },
+  {
+   "sheet": "No.008",
+   "range": "A25:F27",
+   "kind": "terms note",
+   "route": "RAG"
+  },
+  {
+   "sheet": "No.009",
+   "range": "A1:F7",
+   "kind": "quote header",
+   "route": "JSON (header)"
+  },
+  {
+   "sheet": "No.009",
+   "range": "C19:E23",
+   "kind": "totals incl. conditional discount",
+   "route": "JSON (totals)"
+  },
+  {
+   "sheet": "No.009",
+   "range": "A25:F27",
+   "kind": "terms note",
+   "route": "RAG"
+  },
+  {
+   "sheet": "No.010",
+   "range": "A1:F7",
+   "kind": "quote header",
+   "route": "JSON (header)"
+  },
+  {
+   "sheet": "No.010",
+   "range": "C19:E23",
+   "kind": "totals incl. conditional discount",
+   "route": "JSON (totals)"
+  },
+  {
+   "sheet": "No.010",
+   "range": "A25:F27",
+   "kind": "terms note",
+   "route": "RAG"
+  },
+  {
+   "sheet": "No.011",
+   "range": "A1:F7",
+   "kind": "quote header",
+   "route": "JSON (header)"
+  },
+  {
+   "sheet": "No.011",
+   "range": "C19:E23",
+   "kind": "totals incl. conditional discount",
+   "route": "JSON (totals)"
+  },
+  {
+   "sheet": "No.011",
+   "range": "A25:F27",
+   "kind": "terms note",
+   "route": "RAG"
+  },
+  {
+   "sheet": "No.012",
+   "range": "A1:F7",
+   "kind": "quote header",
+   "route": "JSON (header)"
+  },
+  {
+   "sheet": "No.012",
+   "range": "C19:E23",
+   "kind": "totals incl. conditional discount",
+   "route": "JSON (totals)"
+  },
+  {
+   "sheet": "No.012",
+   "range": "A25:F27",
+   "kind": "terms note",
+   "route": "RAG"
+  }
+ ],
+ "relations": [
+  {
+   "target": "集計!B4:E15",
+   "sources": [
+    "'No.001'!B3/B4/E21/E23",
+    "'No.002'!B3/B4/E21/E23",
+    "'No.003'!B3/B4/E21/E23",
+    "'No.004'!B3/B4/E21/E23",
+    "'No.005'!B3/B4/E21/E23",
+    "'No.006'!B3/B4/E21/E23",
+    "'No.007'!B3/B4/E21/E23",
+    "'No.008'!B3/B4/E21/E23",
+    "'No.009'!B3/B4/E21/E23",
+    "'No.010'!B3/B4/E21/E23",
+    "'No.011'!B3/B4/E21/E23",
+    "'No.012'!B3/B4/E21/E23"
+   ],
+   "meaning": "one row per quote sheet"
+  },
+  {
+   "target": "集計!D16:E16",
+   "sources": [
+    "'No.001:No.012'!E21",
+    "'No.001:No.012'!E23"
+   ],
+   "meaning": "3-D sums"
+  },
+  {
+   "target": "No.001!E10:E17",
+   "sources": [
+    "B",
+    "C",
+    "D (same row)",
+    "B7"
+   ],
+   "meaning": "qty x daily price x days"
+  },
+  {
+   "target": "No.001!E19:E23",
+   "sources": [
+    "E10:E17",
+    "B7"
+   ],
+   "meaning": "subtotal → discount(IF days>=3) → net → tax → total"
+  },
+  {
+   "target": "No.002!E10:E17",
+   "sources": [
+    "B",
+    "C",
+    "D (same row)",
+    "B7"
+   ],
+   "meaning": "qty x daily price x days"
+  },
+  {
+   "target": "No.002!E19:E23",
+   "sources": [
+    "E10:E17",
+    "B7"
+   ],
+   "meaning": "subtotal → discount(IF days>=3) → net → tax → total"
+  },
+  {
+   "target": "No.003!E10:E17",
+   "sources": [
+    "B",
+    "C",
+    "D (same row)",
+    "B7"
+   ],
+   "meaning": "qty x daily price x days"
+  },
+  {
+   "target": "No.003!E19:E23",
+   "sources": [
+    "E10:E17",
+    "B7"
+   ],
+   "meaning": "subtotal → discount(IF days>=3) → net → tax → total"
+  },
+  {
+   "target": "No.004!E10:E17",
+   "sources": [
+    "B",
+    "C",
+    "D (same row)",
+    "B7"
+   ],
+   "meaning": "qty x daily price x days"
+  },
+  {
+   "target": "No.004!E19:E23",
+   "sources": [
+    "E10:E17",
+    "B7"
+   ],
+   "meaning": "subtotal → discount(IF days>=3) → net → tax → total"
+  },
+  {
+   "target": "No.005!E10:E17",
+   "sources": [
+    "B",
+    "C",
+    "D (same row)",
+    "B7"
+   ],
+   "meaning": "qty x daily price x days"
+  },
+  {
+   "target": "No.005!E19:E23",
+   "sources": [
+    "E10:E17",
+    "B7"
+   ],
+   "meaning": "subtotal → discount(IF days>=3) → net → tax → total"
+  },
+  {
+   "target": "No.006!E10:E17",
+   "sources": [
+    "B",
+    "C",
+    "D (same row)",
+    "B7"
+   ],
+   "meaning": "qty x daily price x days"
+  },
+  {
+   "target": "No.006!E19:E23",
+   "sources": [
+    "E10:E17",
+    "B7"
+   ],
+   "meaning": "subtotal → discount(IF days>=3) → net → tax → total"
+  },
+  {
+   "target": "No.007!E10:E17",
+   "sources": [
+    "B",
+    "C",
+    "D (same row)",
+    "B7"
+   ],
+   "meaning": "qty x daily price x days"
+  },
+  {
+   "target": "No.007!E19:E23",
+   "sources": [
+    "E10:E17",
+    "B7"
+   ],
+   "meaning": "subtotal → discount(IF days>=3) → net → tax → total"
+  },
+  {
+   "target": "No.008!E10:E17",
+   "sources": [
+    "B",
+    "C",
+    "D (same row)",
+    "B7"
+   ],
+   "meaning": "qty x daily price x days"
+  },
+  {
+   "target": "No.008!E19:E23",
+   "sources": [
+    "E10:E17",
+    "B7"
+   ],
+   "meaning": "subtotal → discount(IF days>=3) → net → tax → total"
+  },
+  {
+   "target": "No.009!E10:E17",
+   "sources": [
+    "B",
+    "C",
+    "D (same row)",
+    "B7"
+   ],
+   "meaning": "qty x daily price x days"
+  },
+  {
+   "target": "No.009!E19:E23",
+   "sources": [
+    "E10:E17",
+    "B7"
+   ],
+   "meaning": "subtotal → discount(IF days>=3) → net → tax → total"
+  },
+  {
+   "target": "No.010!E10:E17",
+   "sources": [
+    "B",
+    "C",
+    "D (same row)",
+    "B7"
+   ],
+   "meaning": "qty x daily price x days"
+  },
+  {
+   "target": "No.010!E19:E23",
+   "sources": [
+    "E10:E17",
+    "B7"
+   ],
+   "meaning": "subtotal → discount(IF days>=3) → net → tax → total"
+  },
+  {
+   "target": "No.011!E10:E17",
+   "sources": [
+    "B",
+    "C",
+    "D (same row)",
+    "B7"
+   ],
+   "meaning": "qty x daily price x days"
+  },
+  {
+   "target": "No.011!E19:E23",
+   "sources": [
+    "E10:E17",
+    "B7"
+   ],
+   "meaning": "subtotal → discount(IF days>=3) → net → tax → total"
+  },
+  {
+   "target": "No.012!E10:E17",
+   "sources": [
+    "B",
+    "C",
+    "D (same row)",
+    "B7"
+   ],
+   "meaning": "qty x daily price x days"
+  },
+  {
+   "target": "No.012!E19:E23",
+   "sources": [
+    "E10:E17",
+    "B7"
+   ],
+   "meaning": "subtotal → discount(IF days>=3) → net → tax → total"
+  }
+ ]
+}

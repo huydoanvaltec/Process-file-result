@@ -1,0 +1,766 @@
+{
+ "file": "E5_洋菓子工房_製造原価.xlsx",
+ "group": "Structured",
+ "level": 4,
+ "level_rule": "Rất khó: bố cục 方眼紙, bảng nằm cạnh nhau trên cùng dòng, nội dung chỉ có trong text box / ảnh, vùng ngoài vùng in, công thức mảng, structured reference, công thức không lưu kết quả, ô lỗi",
+ "title": "洋菓子 製造原価（ショートケーキ・ロール）",
+ "description": "Giá thành sản xuất bánh: bảng chi phí có cây tổng 3 tầng (生地 小計, クリーム 小計 → 材料費計; 加工費計; 総原価 = 材料費計 + 加工費計); bảng phân bổ theo sản phẩm bên dưới lấy 総原価 × tỷ lệ.",
+ "route": "JSON",
+ "features": [
+  "cây tổng 3 tầng",
+  "tiểu kế của tiểu kế",
+  "bảng dưới lấy tổng của bảng trên",
+  "giá 1 sản phẩm có 1 chữ số thập phân"
+ ],
+ "tool_notes": [],
+ "plan_days": [
+  "D5"
+ ],
+ "calc": {
+  "mode": "auto",
+  "iterate": false
+ },
+ "named_ranges": [],
+ "names": [],
+ "external_links": [],
+ "shared_formulas": [],
+ "sheets": [
+  {
+   "name": "原価計算",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "製造原価計算（6月）",
+     "display": "製造原価計算（6月）"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "区分",
+     "display": "区分"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "項目",
+     "display": "項目"
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "数量",
+     "display": "数量"
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "単価",
+     "display": "単価"
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "金額",
+     "display": "金額"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "材料費",
+     "display": "材料費"
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "小麦粉",
+     "display": "小麦粉"
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 120,
+     "display": "120"
+    },
+    {
+     "addr": "D4",
+     "type": "number",
+     "value": 260,
+     "display": "260",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E4",
+     "type": "number",
+     "value": 31200,
+     "display": "31,200",
+     "number_format": "#,##0",
+     "formula": "=C4*D4",
+     "refs": [
+      "原価計算!C4",
+      "原価計算!D4"
+     ]
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "材料費",
+     "display": "材料費"
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "バター",
+     "display": "バター"
+    },
+    {
+     "addr": "C5",
+     "type": "number",
+     "value": 45,
+     "display": "45"
+    },
+    {
+     "addr": "D5",
+     "type": "number",
+     "value": 1450,
+     "display": "1,450",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E5",
+     "type": "number",
+     "value": 65250,
+     "display": "65,250",
+     "number_format": "#,##0",
+     "formula": "=C5*D5",
+     "refs": [
+      "原価計算!C5",
+      "原価計算!D5"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "材料費",
+     "display": "材料費"
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "砂糖",
+     "display": "砂糖"
+    },
+    {
+     "addr": "C6",
+     "type": "number",
+     "value": 60,
+     "display": "60"
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 230,
+     "display": "230",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E6",
+     "type": "number",
+     "value": 13800,
+     "display": "13,800",
+     "number_format": "#,##0",
+     "formula": "=C6*D6",
+     "refs": [
+      "原価計算!C6",
+      "原価計算!D6"
+     ]
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "生地 小計",
+     "display": "生地 小計"
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 110250,
+     "display": "110,250",
+     "number_format": "#,##0",
+     "formula": "=SUM(E4:E6)",
+     "refs": [
+      "原価計算!E4:E6"
+     ]
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "材料費",
+     "display": "材料費"
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "生クリーム",
+     "display": "生クリーム"
+    },
+    {
+     "addr": "C8",
+     "type": "number",
+     "value": 80,
+     "display": "80"
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": 980,
+     "display": "980",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 78400,
+     "display": "78,400",
+     "number_format": "#,##0",
+     "formula": "=C8*D8",
+     "refs": [
+      "原価計算!C8",
+      "原価計算!D8"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "材料費",
+     "display": "材料費"
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "いちご",
+     "display": "いちご"
+    },
+    {
+     "addr": "C9",
+     "type": "number",
+     "value": 30,
+     "display": "30"
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 1800,
+     "display": "1,800",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 54000,
+     "display": "54,000",
+     "number_format": "#,##0",
+     "formula": "=C9*D9",
+     "refs": [
+      "原価計算!C9",
+      "原価計算!D9"
+     ]
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "クリーム 小計",
+     "display": "クリーム 小計"
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 132400,
+     "display": "132,400",
+     "number_format": "#,##0",
+     "formula": "=SUM(E8:E9)",
+     "refs": [
+      "原価計算!E8:E9"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "材料費計",
+     "display": "材料費計"
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 242650,
+     "display": "242,650",
+     "number_format": "#,##0",
+     "formula": "=E7+E10",
+     "refs": [
+      "原価計算!E7",
+      "原価計算!E10"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "加工費",
+     "display": "加工費"
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "人件費",
+     "display": "人件費"
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 160,
+     "display": "160"
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 1250,
+     "display": "1,250",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 200000,
+     "display": "200,000",
+     "number_format": "#,##0",
+     "formula": "=C12*D12",
+     "refs": [
+      "原価計算!C12",
+      "原価計算!D12"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "加工費",
+     "display": "加工費"
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "光熱費",
+     "display": "光熱費"
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 1,
+     "display": "1"
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 48000,
+     "display": "48,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 48000,
+     "display": "48,000",
+     "number_format": "#,##0",
+     "formula": "=C13*D13",
+     "refs": [
+      "原価計算!C13",
+      "原価計算!D13"
+     ]
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "加工費計",
+     "display": "加工費計"
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 248000,
+     "display": "248,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(E12:E13)",
+     "refs": [
+      "原価計算!E12:E13"
+     ]
+    },
+    {
+     "addr": "A15",
+     "type": "text",
+     "value": "総原価",
+     "display": "総原価"
+    },
+    {
+     "addr": "E15",
+     "type": "number",
+     "value": 490650,
+     "display": "490,650",
+     "number_format": "#,##0",
+     "formula": "=E11+E14",
+     "refs": [
+      "原価計算!E11",
+      "原価計算!E14"
+     ]
+    },
+    {
+     "addr": "A17",
+     "type": "text",
+     "value": "製品",
+     "display": "製品"
+    },
+    {
+     "addr": "B17",
+     "type": "text",
+     "value": "生産数",
+     "display": "生産数"
+    },
+    {
+     "addr": "C17",
+     "type": "text",
+     "value": "配分比",
+     "display": "配分比"
+    },
+    {
+     "addr": "D17",
+     "type": "text",
+     "value": "原価配分",
+     "display": "原価配分"
+    },
+    {
+     "addr": "E17",
+     "type": "text",
+     "value": "1個原価",
+     "display": "1個原価"
+    },
+    {
+     "addr": "A18",
+     "type": "text",
+     "value": "ショートケーキ",
+     "display": "ショートケーキ"
+    },
+    {
+     "addr": "B18",
+     "type": "number",
+     "value": 420,
+     "display": "420"
+    },
+    {
+     "addr": "C18",
+     "type": "number",
+     "value": 0.6,
+     "display": "60%",
+     "number_format": "0%"
+    },
+    {
+     "addr": "D18",
+     "type": "number",
+     "value": 294390,
+     "display": "294,390",
+     "number_format": "#,##0",
+     "formula": "=ROUND($E$15*C18,0)",
+     "refs": [
+      "原価計算!E15",
+      "原価計算!C18"
+     ]
+    },
+    {
+     "addr": "E18",
+     "type": "number",
+     "value": 700.9,
+     "display": "700.9",
+     "number_format": "0.0",
+     "formula": "=ROUND(D18/B18,1)",
+     "refs": [
+      "原価計算!D18",
+      "原価計算!B18"
+     ]
+    },
+    {
+     "addr": "A19",
+     "type": "text",
+     "value": "ロールケーキ",
+     "display": "ロールケーキ"
+    },
+    {
+     "addr": "B19",
+     "type": "number",
+     "value": 260,
+     "display": "260"
+    },
+    {
+     "addr": "C19",
+     "type": "number",
+     "value": 0.4,
+     "display": "40%",
+     "number_format": "0%"
+    },
+    {
+     "addr": "D19",
+     "type": "number",
+     "value": 196260,
+     "display": "196,260",
+     "number_format": "#,##0",
+     "formula": "=ROUND($E$15*C19,0)",
+     "refs": [
+      "原価計算!E15",
+      "原価計算!C19"
+     ]
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 754.8,
+     "display": "754.8",
+     "number_format": "0.0",
+     "formula": "=ROUND(D19/B19,1)",
+     "refs": [
+      "原価計算!D19",
+      "原価計算!B19"
+     ]
+    },
+    {
+     "addr": "A20",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "D20",
+     "type": "number",
+     "value": 490650,
+     "display": "490,650",
+     "number_format": "#,##0",
+     "formula": "=SUM(D18:D19)",
+     "refs": [
+      "原価計算!D18:D19"
+     ]
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "T1",
+   "sheet": "原価計算",
+   "range": "A3:E15",
+   "header_rows": 1,
+   "columns": [
+    "区分",
+    "項目",
+    "数量",
+    "単価",
+    "金額"
+   ],
+   "data_rows": 12,
+   "title": "原価明細",
+   "route": "JSON",
+   "note": ""
+  },
+  {
+   "id": "T2",
+   "sheet": "原価計算",
+   "range": "A17:E20",
+   "header_rows": 1,
+   "columns": [
+    "製品",
+    "生産数",
+    "配分比",
+    "原価配分",
+    "1個原価"
+   ],
+   "data_rows": 2,
+   "title": "製品別原価",
+   "route": "JSON",
+   "note": ""
+  }
+ ],
+ "regions": [],
+ "relations": [
+  {
+   "target": "原価計算!E4",
+   "meaning": "金額 = 数量 × 単価",
+   "formula": "=C4*D4",
+   "sources": [
+    "原価計算!C4",
+    "原価計算!D4"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "原価計算!E5",
+   "meaning": "金額 = 数量 × 単価",
+   "formula": "=C5*D5",
+   "sources": [
+    "原価計算!C5",
+    "原価計算!D5"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "原価計算!E6",
+   "meaning": "金額 = 数量 × 単価",
+   "formula": "=C6*D6",
+   "sources": [
+    "原価計算!C6",
+    "原価計算!D6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "原価計算!E7",
+   "meaning": "生地 小計",
+   "formula": "=SUM(E4:E6)",
+   "sources": [
+    "原価計算!E4:E6"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "原価計算!E8",
+   "meaning": "金額 = 数量 × 単価",
+   "formula": "=C8*D8",
+   "sources": [
+    "原価計算!C8",
+    "原価計算!D8"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "原価計算!E9",
+   "meaning": "金額 = 数量 × 単価",
+   "formula": "=C9*D9",
+   "sources": [
+    "原価計算!C9",
+    "原価計算!D9"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "原価計算!E10",
+   "meaning": "クリーム 小計",
+   "formula": "=SUM(E8:E9)",
+   "sources": [
+    "原価計算!E8:E9"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "原価計算!E11",
+   "meaning": "材料費計 = 生地小計 + クリーム小計",
+   "formula": "=E7+E10",
+   "sources": [
+    "原価計算!E7",
+    "原価計算!E10"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "原価計算!E12",
+   "meaning": "金額 = 数量 × 単価",
+   "formula": "=C12*D12",
+   "sources": [
+    "原価計算!C12",
+    "原価計算!D12"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "原価計算!E13",
+   "meaning": "金額 = 数量 × 単価",
+   "formula": "=C13*D13",
+   "sources": [
+    "原価計算!C13",
+    "原価計算!D13"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "原価計算!E14",
+   "meaning": "加工費計",
+   "formula": "=SUM(E12:E13)",
+   "sources": [
+    "原価計算!E12:E13"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "原価計算!E15",
+   "meaning": "総原価 = 材料費計 + 加工費計",
+   "formula": "=E11+E14",
+   "sources": [
+    "原価計算!E11",
+    "原価計算!E14"
+   ],
+   "dependency_depth": 4
+  },
+  {
+   "target": "原価計算!D18",
+   "meaning": "原価配分 = 総原価 × 配分比",
+   "formula": "=ROUND($E$15*C18,0)",
+   "sources": [
+    "原価計算!E15",
+    "原価計算!C18"
+   ],
+   "dependency_depth": 5
+  },
+  {
+   "target": "原価計算!E18",
+   "meaning": "1個原価 = 原価配分 ÷ 生産数",
+   "formula": "=ROUND(D18/B18,1)",
+   "sources": [
+    "原価計算!D18",
+    "原価計算!B18"
+   ],
+   "dependency_depth": 6
+  },
+  {
+   "target": "原価計算!D19",
+   "meaning": "原価配分 = 総原価 × 配分比",
+   "formula": "=ROUND($E$15*C19,0)",
+   "sources": [
+    "原価計算!E15",
+    "原価計算!C19"
+   ],
+   "dependency_depth": 5
+  },
+  {
+   "target": "原価計算!E19",
+   "meaning": "1個原価 = 原価配分 ÷ 生産数",
+   "formula": "=ROUND(D19/B19,1)",
+   "sources": [
+    "原価計算!D19",
+    "原価計算!B19"
+   ],
+   "dependency_depth": 6
+  },
+  {
+   "target": "原価計算!D20",
+   "meaning": "原価配分 合計",
+   "formula": "=SUM(D18:D19)",
+   "sources": [
+    "原価計算!D18:D19"
+   ],
+   "dependency_depth": 6
+  }
+ ],
+ "table_relations": []
+}

@@ -1,0 +1,445 @@
+{
+ "file": "A1_歯科医院_受付FAQ.xlsx",
+ "pdf": "A1_歯科医院_受付FAQ.pdf",
+ "renderer": "LibreOffice 26.2 headless, recalculate-always profile, ja-JP locale",
+ "pages": 3,
+ "scan_pages": 3,
+ "printed_sheets": [
+  "FAQ"
+ ],
+ "not_printed_sheets": [],
+ "notes": [
+  "Every visible sheet is printed in order; sheets without a print area print their used range.",
+  "Text in merged cells may wrap over several lines; match ignoring whitespace.",
+  "Built-in date format 58 is rendered by LibreOffice with zero-padded month/day (Excel ja-JP does not pad).",
+  "Scan PDF is image-only (200 dpi, grey, ~1 degree skew, noise, JPEG q60)."
+ ],
+ "must_appear": [
+  {
+   "sheet": "FAQ",
+   "addr": "A1",
+   "text": "No"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B1",
+   "text": "分類"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C1",
+   "text": "質問"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D1",
+   "text": "回答"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E1",
+   "text": "最終更新日"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A2",
+   "text": "1"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B2",
+   "text": "予約"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C2",
+   "text": "初めての受診ですが予約は必要ですか。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D2",
+   "text": "初診の方も原則として予約制です。お電話またはWeb予約からお申し込みください。急な痛みや腫れがある場合は、当日でも受付時間内にお電話いただければ可能な範囲で対応します。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E2",
+   "text": "2025/4/1"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A3",
+   "text": "2"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B3",
+   "text": "予約"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C3",
+   "text": "予約の変更・キャンセルはいつまでにすればよいですか。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D3",
+   "text": "前日の診療終了時刻までにご連絡ください。当日のキャンセルが続く場合、次回以降のご予約をお受けできないことがあります。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E3",
+   "text": "2025/4/1"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A4",
+   "text": "3"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B4",
+   "text": "予約"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C4",
+   "text": "Web予約で希望の時間が空いていません。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D4",
+   "text": "Web予約の枠は全体の約半分です。表示がない時間でもお電話でお取りできる場合があります。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E4",
+   "text": "2025/6/12"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A5",
+   "text": "4"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B5",
+   "text": "受付"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C5",
+   "text": "保険証を忘れた場合はどうなりますか。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D5",
+   "text": "当日は一旦自費でお支払いいただき、同じ月内に保険証（またはマイナ保険証）をお持ちいただければ差額を返金します。月をまたぐと返金できませんのでご注意ください。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E5",
+   "text": "2025/2/3"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A6",
+   "text": "5"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B6",
+   "text": "受付"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C6",
+   "text": "マイナ保険証は使えますか。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D6",
+   "text": "使えます。受付の顔認証付きカードリーダーをご利用ください。読み取りができない場合は資格確認書をご提示ください。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E6",
+   "text": "2025/9/1"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A7",
+   "text": "6"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B7",
+   "text": "受付"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C7",
+   "text": "子どもだけで受診できますか。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D7",
+   "text": "中学生以上で保護者の同意書がある場合は可能です。小学生以下は保護者の付き添いをお願いします。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E7",
+   "text": "2024/11/20"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A8",
+   "text": "7"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B8",
+   "text": "診療"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C8",
+   "text": "治療中に痛みが出たらどうすればよいですか。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D8",
+   "text": "我慢せず左手を挙げて合図してください。麻酔の追加や休憩をとります。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E8",
+   "text": "2024/11/20"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A9",
+   "text": "8"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B9",
+   "text": "診療"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C9",
+   "text": "妊娠中でも治療を受けられますか。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D9",
+   "text": "安定期（おおむね妊娠5〜7か月）であれば多くの治療が可能です。問診票に妊娠週数を必ずご記入ください。レントゲンは防護エプロンを使用します。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E9",
+   "text": "2025/1/15"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A10",
+   "text": "9"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B10",
+   "text": "診療"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C10",
+   "text": "ホワイトニングは保険が使えますか。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D10",
+   "text": "ホワイトニングは自費診療です。料金は院内掲示の自費料金表をご確認ください。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E10",
+   "text": "2025/3/10"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A11",
+   "text": "10"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B11",
+   "text": "会計"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C11",
+   "text": "支払いにクレジットカードは使えますか。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D11",
+   "text": "自費診療のみクレジットカードと電子マネーがご利用いただけます。保険診療の窓口負担は現金またはコード決済でお願いします。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E11",
+   "text": "2025/7/1"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A12",
+   "text": "11"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B12",
+   "text": "会計"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C12",
+   "text": "領収書を再発行してもらえますか。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D12",
+   "text": "領収書の再発行はできません。代わりに「支払証明書」を発行します（1通につき手数料がかかります）。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E12",
+   "text": "2025/7/1"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A13",
+   "text": "12"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B13",
+   "text": "会計"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C13",
+   "text": "医療費控除の明細書は出してもらえますか。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D13",
+   "text": "受付で1年分の診療明細書をまとめて印刷できます。お渡しまで3営業日ほどいただきます。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E13",
+   "text": "2025/1/15"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A14",
+   "text": "13"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B14",
+   "text": "その他"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C14",
+   "text": "駐車場はありますか。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D14",
+   "text": "医院裏に3台分あります。満車の場合は近隣のコインパーキングをご利用ください。駐車券の補助はありません。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E14",
+   "text": "2024/8/5"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A15",
+   "text": "14"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B15",
+   "text": "その他"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C15",
+   "text": "車いすで受診できますか。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D15",
+   "text": "入口はスロープ対応で、診療台へは介助して移乗します。来院前にお電話でお知らせください。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E15",
+   "text": "2024/8/5"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A16",
+   "text": "15"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B16",
+   "text": "その他"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C16",
+   "text": "訪問歯科診療はしていますか。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D16",
+   "text": "医院から半径16km以内のご自宅・施設に伺います。事前に担当歯科衛生士がお電話で状況を確認します。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E16",
+   "text": "2025/5/20"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A17",
+   "text": "16"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B17",
+   "text": "その他"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C17",
+   "text": "歯科検診の結果用紙を学校に出したいのですが。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D17",
+   "text": "学校から配布された用紙をお持ちください。治療完了後に記入してお返しします。"
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E17",
+   "text": "2025/5/20"
+  }
+ ],
+ "absent": []
+}

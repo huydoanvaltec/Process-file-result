@@ -1,0 +1,143 @@
+{
+ "levels": {
+  "1": "Dễ: 1 sheet, 1 bảng bắt đầu từ A1, header 1 dòng, không ô gộp, kiểu dữ liệu đơn giản",
+  "2": "Trung bình: nhiều sheet / sheet ẩn, header không ở dòng 1, kiểu dữ liệu dễ đọc sai (ngày 和暦, số 0 ở đầu, %, bool), dòng/cột ẩn, công thức đơn giản hoặc khác sheet",
+  "3": "Khó: ô gộp, header nhiều cấp, nhiều bảng trong một sheet, công thức khác sheet / named range, comment",
+  "4": "Rất khó: bố cục 方眼紙, bảng nằm cạnh nhau trên cùng dòng, nội dung chỉ có trong text box / ảnh, vùng ngoài vùng in, công thức mảng, structured reference, công thức không lưu kết quả, ô lỗi"
+ },
+ "routes": {
+  "DB": "Database (dữ liệu có cấu trúc)",
+  "RAG": "RAG (văn bản tra cứu)",
+  "Rules": "Rules (điều kiện / cách tính)",
+  "JSON": "Structured JSON (tài liệu: báo giá, hoá đơn)",
+  "ignore": "Không đưa vào (bản cũ, bảng phụ, dữ liệu nội bộ cần gắn cờ)"
+ },
+ "plan_days": {
+  "D4": "D4: đọc công thức, kiểm giá trị lưu so với tính lại (tất định)",
+  "D5": "D5: quan hệ giữa các ô / bảng (ô tổng ← nguồn, chuỗi phụ thuộc, bảng tra cứu)"
+ },
+ "files": [
+  {
+   "file": "E1_受託開発_見積書.xlsx",
+   "group": "Semi-structured",
+   "level": 3,
+   "title": "システム受託開発 御見積書",
+   "route": "JSON",
+   "plan_days": [
+    "D5"
+   ],
+   "sheets": 1,
+   "cells": 65,
+   "formulas": 21,
+   "stale": 0,
+   "volatile": 0,
+   "relations": 21,
+   "max_dependency_depth": 7,
+   "external_links": 0,
+   "features": [
+    "2 bảng cạnh nhau trên 1 sheet",
+    "VLOOKUP sang bảng bên cạnh",
+    "tiểu kế theo nhóm",
+    "tổng = cộng tiểu kế",
+    "ô tóm tắt tham chiếu tổng"
+   ]
+  },
+  {
+   "file": "E2_美容室_月次歩合計算.xlsx",
+   "group": "Structured",
+   "level": 3,
+   "title": "美容室 6月 歩合計算",
+   "route": "JSON",
+   "plan_days": [
+    "D5"
+   ],
+   "sheets": 1,
+   "cells": 85,
+   "formulas": 12,
+   "stale": 0,
+   "volatile": 0,
+   "relations": 12,
+   "max_dependency_depth": 4,
+   "external_links": 0,
+   "features": [
+    "3 bảng trên 1 sheet",
+    "SUMIF từ bảng ngày",
+    "VLOOKUP từ bảng nhân viên",
+    "dòng tổng của bảng hoa hồng"
+   ]
+  },
+  {
+   "file": "E3_運送_運賃計算.xlsx",
+   "group": "Structured",
+   "level": 3,
+   "title": "運送 6月 運賃計算",
+   "route": "JSON",
+   "plan_days": [
+    "D5"
+   ],
+   "sheets": 2,
+   "cells": 99,
+   "formulas": 19,
+   "stale": 0,
+   "volatile": 0,
+   "relations": 19,
+   "max_dependency_depth": 3,
+   "external_links": 0,
+   "features": [
+    "bảng 2 chiều (ma trận)",
+    "INDEX sang sheet khác",
+    "COUNTIF / SUMIF sang bảng bên cạnh",
+    "2 bảng trên 1 sheet"
+   ]
+  },
+  {
+   "file": "E4_研修会社_予算実績.xlsx",
+   "group": "Structured",
+   "level": 4,
+   "title": "研修 予算・実績（上期）",
+   "route": "JSON",
+   "plan_days": [
+    "D5"
+   ],
+   "sheets": 1,
+   "cells": 51,
+   "formulas": 11,
+   "stale": 0,
+   "volatile": 0,
+   "relations": 11,
+   "max_dependency_depth": 3,
+   "external_links": 0,
+   "features": [
+    "2 bảng sát nhau không dòng trống",
+    "số cột khác nhau",
+    "VLOOKUP sang bảng phía trên",
+    "dòng tổng của mỗi bảng",
+    "chênh lệch tổng = tổng thực tế − tổng ngân sách"
+   ]
+  },
+  {
+   "file": "E5_洋菓子工房_製造原価.xlsx",
+   "group": "Structured",
+   "level": 4,
+   "title": "洋菓子 製造原価（ショートケーキ・ロール）",
+   "route": "JSON",
+   "plan_days": [
+    "D5"
+   ],
+   "sheets": 1,
+   "cells": 68,
+   "formulas": 17,
+   "stale": 0,
+   "volatile": 0,
+   "relations": 17,
+   "max_dependency_depth": 6,
+   "external_links": 0,
+   "features": [
+    "cây tổng 3 tầng",
+    "tiểu kế của tiểu kế",
+    "bảng dưới lấy tổng của bảng trên",
+    "giá 1 sản phẩm có 1 chữ số thập phân"
+   ]
+  }
+ ]
+}

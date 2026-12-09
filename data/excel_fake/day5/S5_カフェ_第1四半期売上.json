@@ -1,0 +1,612 @@
+{
+ "file": "S5_カフェ_第1四半期売上.xlsx",
+ "group": "Semi-structured",
+ "level": 3,
+ "level_rule": "Khó: ô gộp, header nhiều cấp, nhiều bảng trong một sheet, công thức khác sheet / named range, comment",
+ "title": "カフェ 第1四半期売上",
+ "description": "4 sheet: 四半期集計 và 3 sheet tháng giống nhau (doanh thu 3 cửa hàng + tổng). Tổng quý theo cửa hàng = SUM('4月:6月'!B4) (một công thức cộng cùng ô của 3 sheet); ô B9 chọn tháng, B10 lấy tổng tháng đó bằng INDIRECT.",
+ "route": "JSON",
+ "features": [
+  "một công thức cộng cùng ô của 3 sheet",
+  "chọn tháng trong ô (INDIRECT)"
+ ],
+ "tool_notes": [],
+ "plan_days": [
+  "D5"
+ ],
+ "title_vi": "Doanh thu quý 1 chuỗi cà phê",
+ "sheet_vi": {
+  "四半期集計": "Tổng hợp quý",
+  "4月": "Tháng 4",
+  "5月": "Tháng 5",
+  "6月": "Tháng 6"
+ },
+ "calc": {
+  "mode": "auto",
+  "iterate": false
+ },
+ "named_ranges": [],
+ "names": [],
+ "external_links": [],
+ "shared_formulas": [],
+ "sheets": [
+  {
+   "name": "四半期集計",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "第1四半期 売上集計",
+     "display": "第1四半期 売上集計"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "店舗",
+     "display": "店舗"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "四半期計",
+     "display": "四半期計"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "本店",
+     "display": "本店"
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 5530000,
+     "display": "5,530,000",
+     "number_format": "#,##0",
+     "formula": "=SUM('4月:6月'!B4)",
+     "refs": [
+      "4月:6月!B4"
+     ]
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "駅前店",
+     "display": "駅前店"
+    },
+    {
+     "addr": "B5",
+     "type": "number",
+     "value": 7050000,
+     "display": "7,050,000",
+     "number_format": "#,##0",
+     "formula": "=SUM('4月:6月'!B5)",
+     "refs": [
+      "4月:6月!B5"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "公園店",
+     "display": "公園店"
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 3190000,
+     "display": "3,190,000",
+     "number_format": "#,##0",
+     "formula": "=SUM('4月:6月'!B6)",
+     "refs": [
+      "4月:6月!B6"
+     ]
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 15770000,
+     "display": "15,770,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(B4:B6)",
+     "refs": [
+      "四半期集計!B4:B6"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "月を選択",
+     "display": "月を選択"
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "5月",
+     "display": "5月"
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "選択月の売上",
+     "display": "選択月の売上"
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 5540000,
+     "display": "5,540,000",
+     "number_format": "#,##0",
+     "formula": "=INDIRECT(\"'\"&B9&\"'!B7\")",
+     "refs": [
+      "四半期集計!B9"
+     ],
+     "resolved_refs": [
+      "5月!B7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "4月",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "4月 売上",
+     "display": "4月 売上"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "店舗",
+     "display": "店舗"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "売上",
+     "display": "売上"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "本店",
+     "display": "本店"
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 1820000,
+     "display": "1,820,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "駅前店",
+     "display": "駅前店"
+    },
+    {
+     "addr": "B5",
+     "type": "number",
+     "value": 2350000,
+     "display": "2,350,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "公園店",
+     "display": "公園店"
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 960000,
+     "display": "960,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 5130000,
+     "display": "5,130,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(B4:B6)",
+     "refs": [
+      "4月!B4:B6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "5月",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "5月 売上",
+     "display": "5月 売上"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "店舗",
+     "display": "店舗"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "売上",
+     "display": "売上"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "本店",
+     "display": "本店"
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 1950000,
+     "display": "1,950,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "駅前店",
+     "display": "駅前店"
+    },
+    {
+     "addr": "B5",
+     "type": "number",
+     "value": 2410000,
+     "display": "2,410,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "公園店",
+     "display": "公園店"
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 1180000,
+     "display": "1,180,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 5540000,
+     "display": "5,540,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(B4:B6)",
+     "refs": [
+      "5月!B4:B6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "6月",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "6月 売上",
+     "display": "6月 売上"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "店舗",
+     "display": "店舗"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "売上",
+     "display": "売上"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "本店",
+     "display": "本店"
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 1760000,
+     "display": "1,760,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "駅前店",
+     "display": "駅前店"
+    },
+    {
+     "addr": "B5",
+     "type": "number",
+     "value": 2290000,
+     "display": "2,290,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "公園店",
+     "display": "公園店"
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 1050000,
+     "display": "1,050,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 5100000,
+     "display": "5,100,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(B4:B6)",
+     "refs": [
+      "6月!B4:B6"
+     ]
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "T1",
+   "sheet": "4月",
+   "range": "A3:B6",
+   "header_rows": 1,
+   "columns": [
+    "店舗",
+    "売上"
+   ],
+   "data_rows": 3,
+   "title": "4月売上",
+   "route": "JSON",
+   "note": ""
+  },
+  {
+   "id": "T1",
+   "sheet": "5月",
+   "range": "A3:B6",
+   "header_rows": 1,
+   "columns": [
+    "店舗",
+    "売上"
+   ],
+   "data_rows": 3,
+   "title": "5月売上",
+   "route": "JSON",
+   "note": ""
+  },
+  {
+   "id": "T1",
+   "sheet": "6月",
+   "range": "A3:B6",
+   "header_rows": 1,
+   "columns": [
+    "店舗",
+    "売上"
+   ],
+   "data_rows": 3,
+   "title": "6月売上",
+   "route": "JSON",
+   "note": ""
+  },
+  {
+   "id": "T1",
+   "sheet": "四半期集計",
+   "range": "A3:B6",
+   "header_rows": 1,
+   "columns": [
+    "店舗",
+    "四半期計"
+   ],
+   "data_rows": 3,
+   "title": "四半期集計",
+   "route": "JSON",
+   "note": ""
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "4月",
+   "range": "A7:B7",
+   "kind": "totals",
+   "route": "JSON",
+   "note": "合計"
+  },
+  {
+   "sheet": "5月",
+   "range": "A7:B7",
+   "kind": "totals",
+   "route": "JSON",
+   "note": "合計"
+  },
+  {
+   "sheet": "6月",
+   "range": "A7:B7",
+   "kind": "totals",
+   "route": "JSON",
+   "note": "合計"
+  },
+  {
+   "sheet": "四半期集計",
+   "range": "A7:B7",
+   "kind": "totals",
+   "route": "JSON",
+   "note": "合計"
+  },
+  {
+   "sheet": "四半期集計",
+   "range": "A9:B10",
+   "kind": "selector",
+   "route": "JSON",
+   "note": "ô chọn tháng và kết quả"
+  }
+ ],
+ "relations": [
+  {
+   "target": "四半期集計!B4",
+   "meaning": "Doanh thu quý của 本店 (cửa hàng chính) = cộng 3 tháng",
+   "formula": "=SUM('4月:6月'!B4)",
+   "sources": [
+    "4月:6月!B4"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "四半期集計!B5",
+   "meaning": "Doanh thu quý của 駅前店 (cửa hàng gần ga) = cộng 3 tháng",
+   "formula": "=SUM('4月:6月'!B5)",
+   "sources": [
+    "4月:6月!B5"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "四半期集計!B6",
+   "meaning": "Doanh thu quý của 公園店 (cửa hàng công viên) = cộng 3 tháng",
+   "formula": "=SUM('4月:6月'!B6)",
+   "sources": [
+    "4月:6月!B6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "四半期集計!B7",
+   "meaning": "Tổng doanh thu quý của 3 cửa hàng",
+   "formula": "=SUM(B4:B6)",
+   "sources": [
+    "四半期集計!B4:B6"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "四半期集計!B10",
+   "meaning": "Doanh thu của tháng ghi ở ô B9 (đổi tháng thì đổi số)",
+   "formula": "=INDIRECT(\"'\"&B9&\"'!B7\")",
+   "sources": [
+    "四半期集計!B9",
+    "5月!B7"
+   ],
+   "dependency_depth": 2,
+   "resolved_at_run_time": [
+    "5月!B7"
+   ]
+  },
+  {
+   "target": "4月!B7",
+   "meaning": "Tổng doanh thu tháng 4 của 3 cửa hàng",
+   "formula": "=SUM(B4:B6)",
+   "sources": [
+    "4月!B4:B6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "5月!B7",
+   "meaning": "Tổng doanh thu tháng 5 của 3 cửa hàng",
+   "formula": "=SUM(B4:B6)",
+   "sources": [
+    "5月!B4:B6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "6月!B7",
+   "meaning": "Tổng doanh thu tháng 6 của 3 cửa hàng",
+   "formula": "=SUM(B4:B6)",
+   "sources": [
+    "6月!B4:B6"
+   ],
+   "dependency_depth": 1
+  }
+ ],
+ "table_relations": []
+}

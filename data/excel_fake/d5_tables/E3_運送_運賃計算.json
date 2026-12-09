@@ -1,0 +1,1066 @@
+{
+ "file": "E3_運送_運賃計算.xlsx",
+ "group": "Structured",
+ "level": 3,
+ "level_rule": "Khó: ô gộp, header nhiều cấp, nhiều bảng trong một sheet, công thức khác sheet / named range, comment",
+ "title": "運送 6月 運賃計算",
+ "description": "Tính cước vận chuyển: sheet 運賃表 là bảng cước theo dải khoảng cách × dải trọng lượng; sheet 出荷明細 có bảng lô hàng (cước tra bằng INDEX vào bảng cước) và bên phải là bảng tổng theo chủ hàng (COUNTIF, SUMIF từ bảng lô hàng).",
+ "route": "JSON",
+ "features": [
+  "bảng 2 chiều (ma trận)",
+  "INDEX sang sheet khác",
+  "COUNTIF / SUMIF sang bảng bên cạnh",
+  "2 bảng trên 1 sheet"
+ ],
+ "tool_notes": [],
+ "plan_days": [
+  "D5"
+ ],
+ "calc": {
+  "mode": "auto",
+  "iterate": false
+ },
+ "named_ranges": [],
+ "names": [],
+ "external_links": [],
+ "shared_formulas": [],
+ "sheets": [
+  {
+   "name": "運賃表",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "運賃表（税抜・円）",
+     "display": "運賃表（税抜・円）"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "距離帯＼重量帯",
+     "display": "距離帯＼重量帯"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "〜100kg",
+     "display": "〜100kg"
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "〜300kg",
+     "display": "〜300kg"
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "〜500kg",
+     "display": "〜500kg"
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "〜1000kg",
+     "display": "〜1000kg"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "〜50km",
+     "display": "〜50km"
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 3200,
+     "display": "3,200",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 4800,
+     "display": "4,800",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D4",
+     "type": "number",
+     "value": 6900,
+     "display": "6,900",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E4",
+     "type": "number",
+     "value": 11500,
+     "display": "11,500",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "〜100km",
+     "display": "〜100km"
+    },
+    {
+     "addr": "B5",
+     "type": "number",
+     "value": 4100,
+     "display": "4,100",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "C5",
+     "type": "number",
+     "value": 6200,
+     "display": "6,200",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D5",
+     "type": "number",
+     "value": 8800,
+     "display": "8,800",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E5",
+     "type": "number",
+     "value": 14600,
+     "display": "14,600",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "〜200km",
+     "display": "〜200km"
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 5600,
+     "display": "5,600",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "C6",
+     "type": "number",
+     "value": 8300,
+     "display": "8,300",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 11900,
+     "display": "11,900",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E6",
+     "type": "number",
+     "value": 19800,
+     "display": "19,800",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "〜400km",
+     "display": "〜400km"
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 7900,
+     "display": "7,900",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "C7",
+     "type": "number",
+     "value": 11600,
+     "display": "11,600",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 16400,
+     "display": "16,400",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 27300,
+     "display": "27,300",
+     "number_format": "#,##0"
+    }
+   ]
+  },
+  {
+   "name": "出荷明細",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "6月 出荷明細",
+     "display": "6月 出荷明細"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "出荷日",
+     "display": "出荷日"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "荷主",
+     "display": "荷主"
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "距離帯No",
+     "display": "距離帯No"
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "重量帯No",
+     "display": "重量帯No"
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "運賃",
+     "display": "運賃"
+    },
+    {
+     "addr": "H3",
+     "type": "text",
+     "value": "荷主",
+     "display": "荷主"
+    },
+    {
+     "addr": "I3",
+     "type": "text",
+     "value": "件数",
+     "display": "件数"
+    },
+    {
+     "addr": "J3",
+     "type": "text",
+     "value": "運賃計",
+     "display": "運賃計"
+    },
+    {
+     "addr": "A4",
+     "type": "date",
+     "value": "2026-06-02",
+     "display": "2026/06/02",
+     "serial": 46175,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "青葉食品",
+     "display": "青葉食品"
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 1,
+     "display": "1"
+    },
+    {
+     "addr": "D4",
+     "type": "number",
+     "value": 2,
+     "display": "2"
+    },
+    {
+     "addr": "E4",
+     "type": "number",
+     "value": 4800,
+     "display": "4,800",
+     "number_format": "#,##0",
+     "formula": "=INDEX(運賃表!$B$4:$E$7,C4,D4)",
+     "refs": [
+      "運賃表!B4:E7",
+      "出荷明細!C4",
+      "出荷明細!D4"
+     ]
+    },
+    {
+     "addr": "H4",
+     "type": "text",
+     "value": "青葉食品",
+     "display": "青葉食品"
+    },
+    {
+     "addr": "I4",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "formula": "=COUNTIF($B$4:$B$13,H4)",
+     "refs": [
+      "出荷明細!B4:B13",
+      "出荷明細!H4"
+     ]
+    },
+    {
+     "addr": "J4",
+     "type": "number",
+     "value": 20400,
+     "display": "20,400",
+     "number_format": "#,##0",
+     "formula": "=SUMIF($B$4:$B$13,H4,$E$4:$E$13)",
+     "refs": [
+      "出荷明細!B4:B13",
+      "出荷明細!H4",
+      "出荷明細!E4:E13"
+     ]
+    },
+    {
+     "addr": "A5",
+     "type": "date",
+     "value": "2026-06-03",
+     "display": "2026/06/03",
+     "serial": 46176,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "白石工業",
+     "display": "白石工業"
+    },
+    {
+     "addr": "C5",
+     "type": "number",
+     "value": 3,
+     "display": "3"
+    },
+    {
+     "addr": "D5",
+     "type": "number",
+     "value": 4,
+     "display": "4"
+    },
+    {
+     "addr": "E5",
+     "type": "number",
+     "value": 19800,
+     "display": "19,800",
+     "number_format": "#,##0",
+     "formula": "=INDEX(運賃表!$B$4:$E$7,C5,D5)",
+     "refs": [
+      "運賃表!B4:E7",
+      "出荷明細!C5",
+      "出荷明細!D5"
+     ]
+    },
+    {
+     "addr": "H5",
+     "type": "text",
+     "value": "白石工業",
+     "display": "白石工業"
+    },
+    {
+     "addr": "I5",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "formula": "=COUNTIF($B$4:$B$13,H5)",
+     "refs": [
+      "出荷明細!B4:B13",
+      "出荷明細!H5"
+     ]
+    },
+    {
+     "addr": "J5",
+     "type": "number",
+     "value": 39200,
+     "display": "39,200",
+     "number_format": "#,##0",
+     "formula": "=SUMIF($B$4:$B$13,H5,$E$4:$E$13)",
+     "refs": [
+      "出荷明細!B4:B13",
+      "出荷明細!H5",
+      "出荷明細!E4:E13"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "date",
+     "value": "2026-06-05",
+     "display": "2026/06/05",
+     "serial": 46178,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "青葉食品",
+     "display": "青葉食品"
+    },
+    {
+     "addr": "C6",
+     "type": "number",
+     "value": 2,
+     "display": "2"
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 1,
+     "display": "1"
+    },
+    {
+     "addr": "E6",
+     "type": "number",
+     "value": 4100,
+     "display": "4,100",
+     "number_format": "#,##0",
+     "formula": "=INDEX(運賃表!$B$4:$E$7,C6,D6)",
+     "refs": [
+      "運賃表!B4:E7",
+      "出荷明細!C6",
+      "出荷明細!D6"
+     ]
+    },
+    {
+     "addr": "H6",
+     "type": "text",
+     "value": "緑川商事",
+     "display": "緑川商事"
+    },
+    {
+     "addr": "I6",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "formula": "=COUNTIF($B$4:$B$13,H6)",
+     "refs": [
+      "出荷明細!B4:B13",
+      "出荷明細!H6"
+     ]
+    },
+    {
+     "addr": "J6",
+     "type": "number",
+     "value": 34500,
+     "display": "34,500",
+     "number_format": "#,##0",
+     "formula": "=SUMIF($B$4:$B$13,H6,$E$4:$E$13)",
+     "refs": [
+      "出荷明細!B4:B13",
+      "出荷明細!H6",
+      "出荷明細!E4:E13"
+     ]
+    },
+    {
+     "addr": "A7",
+     "type": "date",
+     "value": "2026-06-08",
+     "display": "2026/06/08",
+     "serial": 46181,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "緑川商事",
+     "display": "緑川商事"
+    },
+    {
+     "addr": "C7",
+     "type": "number",
+     "value": 4,
+     "display": "4"
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 3,
+     "display": "3"
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 16400,
+     "display": "16,400",
+     "number_format": "#,##0",
+     "formula": "=INDEX(運賃表!$B$4:$E$7,C7,D7)",
+     "refs": [
+      "運賃表!B4:E7",
+      "出荷明細!C7",
+      "出荷明細!D7"
+     ]
+    },
+    {
+     "addr": "H7",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "I7",
+     "type": "number",
+     "value": 10,
+     "display": "10",
+     "formula": "=SUM(I4:I6)",
+     "refs": [
+      "出荷明細!I4:I6"
+     ]
+    },
+    {
+     "addr": "J7",
+     "type": "number",
+     "value": 94100,
+     "display": "94,100",
+     "number_format": "#,##0",
+     "formula": "=SUM(J4:J6)",
+     "refs": [
+      "出荷明細!J4:J6"
+     ]
+    },
+    {
+     "addr": "A8",
+     "type": "date",
+     "value": "2026-06-10",
+     "display": "2026/06/10",
+     "serial": 46183,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "白石工業",
+     "display": "白石工業"
+    },
+    {
+     "addr": "C8",
+     "type": "number",
+     "value": 1,
+     "display": "1"
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": 4,
+     "display": "4"
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 11500,
+     "display": "11,500",
+     "number_format": "#,##0",
+     "formula": "=INDEX(運賃表!$B$4:$E$7,C8,D8)",
+     "refs": [
+      "運賃表!B4:E7",
+      "出荷明細!C8",
+      "出荷明細!D8"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "date",
+     "value": "2026-06-12",
+     "display": "2026/06/12",
+     "serial": 46185,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "青葉食品",
+     "display": "青葉食品"
+    },
+    {
+     "addr": "C9",
+     "type": "number",
+     "value": 3,
+     "display": "3"
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 2,
+     "display": "2"
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 8300,
+     "display": "8,300",
+     "number_format": "#,##0",
+     "formula": "=INDEX(運賃表!$B$4:$E$7,C9,D9)",
+     "refs": [
+      "運賃表!B4:E7",
+      "出荷明細!C9",
+      "出荷明細!D9"
+     ]
+    },
+    {
+     "addr": "A10",
+     "type": "date",
+     "value": "2026-06-15",
+     "display": "2026/06/15",
+     "serial": 46188,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "緑川商事",
+     "display": "緑川商事"
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 2,
+     "display": "2"
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 2,
+     "display": "2"
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 6200,
+     "display": "6,200",
+     "number_format": "#,##0",
+     "formula": "=INDEX(運賃表!$B$4:$E$7,C10,D10)",
+     "refs": [
+      "運賃表!B4:E7",
+      "出荷明細!C10",
+      "出荷明細!D10"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "date",
+     "value": "2026-06-18",
+     "display": "2026/06/18",
+     "serial": 46191,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "白石工業",
+     "display": "白石工業"
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 4,
+     "display": "4"
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 1,
+     "display": "1"
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 7900,
+     "display": "7,900",
+     "number_format": "#,##0",
+     "formula": "=INDEX(運賃表!$B$4:$E$7,C11,D11)",
+     "refs": [
+      "運賃表!B4:E7",
+      "出荷明細!C11",
+      "出荷明細!D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "date",
+     "value": "2026-06-22",
+     "display": "2026/06/22",
+     "serial": 46195,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "青葉食品",
+     "display": "青葉食品"
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 1,
+     "display": "1"
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 1,
+     "display": "1"
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 3200,
+     "display": "3,200",
+     "number_format": "#,##0",
+     "formula": "=INDEX(運賃表!$B$4:$E$7,C12,D12)",
+     "refs": [
+      "運賃表!B4:E7",
+      "出荷明細!C12",
+      "出荷明細!D12"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "date",
+     "value": "2026-06-25",
+     "display": "2026/06/25",
+     "serial": 46198,
+     "number_format": "yyyy/mm/dd"
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "緑川商事",
+     "display": "緑川商事"
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 3,
+     "display": "3"
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 3,
+     "display": "3"
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 11900,
+     "display": "11,900",
+     "number_format": "#,##0",
+     "formula": "=INDEX(運賃表!$B$4:$E$7,C13,D13)",
+     "refs": [
+      "運賃表!B4:E7",
+      "出荷明細!C13",
+      "出荷明細!D13"
+     ]
+    },
+    {
+     "addr": "D14",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 94100,
+     "display": "94,100",
+     "number_format": "#,##0",
+     "formula": "=SUM(E4:E13)",
+     "refs": [
+      "出荷明細!E4:E13"
+     ]
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "T1",
+   "sheet": "運賃表",
+   "range": "A3:E7",
+   "header_rows": 1,
+   "columns": [
+    "距離帯＼重量帯",
+    "〜100kg",
+    "〜300kg",
+    "〜500kg",
+    "〜1000kg"
+   ],
+   "data_rows": 4,
+   "title": "運賃表",
+   "route": "JSON",
+   "note": ""
+  },
+  {
+   "id": "T2",
+   "sheet": "出荷明細",
+   "range": "A3:E14",
+   "header_rows": 1,
+   "columns": [
+    "出荷日",
+    "荷主",
+    "距離帯No",
+    "重量帯No",
+    "運賃"
+   ],
+   "data_rows": 10,
+   "title": "出荷明細",
+   "route": "JSON",
+   "note": ""
+  },
+  {
+   "id": "T3",
+   "sheet": "出荷明細",
+   "range": "H3:J7",
+   "header_rows": 1,
+   "columns": [
+    "荷主",
+    "件数",
+    "運賃計"
+   ],
+   "data_rows": 3,
+   "title": "荷主別請求",
+   "route": "JSON",
+   "note": ""
+  }
+ ],
+ "regions": [],
+ "relations": [
+  {
+   "target": "出荷明細!E4",
+   "meaning": "運賃 = 運賃表[距離帯No, 重量帯No]",
+   "formula": "=INDEX(運賃表!$B$4:$E$7,C4,D4)",
+   "sources": [
+    "運賃表!B4:E7",
+    "出荷明細!C4",
+    "出荷明細!D4"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "出荷明細!I4",
+   "meaning": "件数",
+   "formula": "=COUNTIF($B$4:$B$13,H4)",
+   "sources": [
+    "出荷明細!B4:B13",
+    "出荷明細!H4"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "出荷明細!J4",
+   "meaning": "荷主別 運賃計",
+   "formula": "=SUMIF($B$4:$B$13,H4,$E$4:$E$13)",
+   "sources": [
+    "出荷明細!B4:B13",
+    "出荷明細!H4",
+    "出荷明細!E4:E13"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "出荷明細!E5",
+   "meaning": "運賃 = 運賃表[距離帯No, 重量帯No]",
+   "formula": "=INDEX(運賃表!$B$4:$E$7,C5,D5)",
+   "sources": [
+    "運賃表!B4:E7",
+    "出荷明細!C5",
+    "出荷明細!D5"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "出荷明細!I5",
+   "meaning": "件数",
+   "formula": "=COUNTIF($B$4:$B$13,H5)",
+   "sources": [
+    "出荷明細!B4:B13",
+    "出荷明細!H5"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "出荷明細!J5",
+   "meaning": "荷主別 運賃計",
+   "formula": "=SUMIF($B$4:$B$13,H5,$E$4:$E$13)",
+   "sources": [
+    "出荷明細!B4:B13",
+    "出荷明細!H5",
+    "出荷明細!E4:E13"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "出荷明細!E6",
+   "meaning": "運賃 = 運賃表[距離帯No, 重量帯No]",
+   "formula": "=INDEX(運賃表!$B$4:$E$7,C6,D6)",
+   "sources": [
+    "運賃表!B4:E7",
+    "出荷明細!C6",
+    "出荷明細!D6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "出荷明細!I6",
+   "meaning": "件数",
+   "formula": "=COUNTIF($B$4:$B$13,H6)",
+   "sources": [
+    "出荷明細!B4:B13",
+    "出荷明細!H6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "出荷明細!J6",
+   "meaning": "荷主別 運賃計",
+   "formula": "=SUMIF($B$4:$B$13,H6,$E$4:$E$13)",
+   "sources": [
+    "出荷明細!B4:B13",
+    "出荷明細!H6",
+    "出荷明細!E4:E13"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "出荷明細!E7",
+   "meaning": "運賃 = 運賃表[距離帯No, 重量帯No]",
+   "formula": "=INDEX(運賃表!$B$4:$E$7,C7,D7)",
+   "sources": [
+    "運賃表!B4:E7",
+    "出荷明細!C7",
+    "出荷明細!D7"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "出荷明細!I7",
+   "meaning": "件数 合計",
+   "formula": "=SUM(I4:I6)",
+   "sources": [
+    "出荷明細!I4:I6"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "出荷明細!J7",
+   "meaning": "運賃計 合計",
+   "formula": "=SUM(J4:J6)",
+   "sources": [
+    "出荷明細!J4:J6"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "出荷明細!E8",
+   "meaning": "運賃 = 運賃表[距離帯No, 重量帯No]",
+   "formula": "=INDEX(運賃表!$B$4:$E$7,C8,D8)",
+   "sources": [
+    "運賃表!B4:E7",
+    "出荷明細!C8",
+    "出荷明細!D8"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "出荷明細!E9",
+   "meaning": "運賃 = 運賃表[距離帯No, 重量帯No]",
+   "formula": "=INDEX(運賃表!$B$4:$E$7,C9,D9)",
+   "sources": [
+    "運賃表!B4:E7",
+    "出荷明細!C9",
+    "出荷明細!D9"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "出荷明細!E10",
+   "meaning": "運賃 = 運賃表[距離帯No, 重量帯No]",
+   "formula": "=INDEX(運賃表!$B$4:$E$7,C10,D10)",
+   "sources": [
+    "運賃表!B4:E7",
+    "出荷明細!C10",
+    "出荷明細!D10"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "出荷明細!E11",
+   "meaning": "運賃 = 運賃表[距離帯No, 重量帯No]",
+   "formula": "=INDEX(運賃表!$B$4:$E$7,C11,D11)",
+   "sources": [
+    "運賃表!B4:E7",
+    "出荷明細!C11",
+    "出荷明細!D11"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "出荷明細!E12",
+   "meaning": "運賃 = 運賃表[距離帯No, 重量帯No]",
+   "formula": "=INDEX(運賃表!$B$4:$E$7,C12,D12)",
+   "sources": [
+    "運賃表!B4:E7",
+    "出荷明細!C12",
+    "出荷明細!D12"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "出荷明細!E13",
+   "meaning": "運賃 = 運賃表[距離帯No, 重量帯No]",
+   "formula": "=INDEX(運賃表!$B$4:$E$7,C13,D13)",
+   "sources": [
+    "運賃表!B4:E7",
+    "出荷明細!C13",
+    "出荷明細!D13"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "出荷明細!E14",
+   "meaning": "運賃合計",
+   "formula": "=SUM(E4:E13)",
+   "sources": [
+    "出荷明細!E4:E13"
+   ],
+   "dependency_depth": 2
+  }
+ ],
+ "table_relations": []
+}

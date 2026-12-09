@@ -1,0 +1,1202 @@
+{
+ "file": "C3_食品卸_請求書.xlsx",
+ "pdf": "C3_食品卸_請求書.pdf",
+ "renderer": "LibreOffice 26.2 headless, recalculate-always profile, ja-JP locale",
+ "pages": 1,
+ "scan_pages": 1,
+ "printed_sheets": [
+  "請求書"
+ ],
+ "not_printed_sheets": [
+  {
+   "name": "設定",
+   "state": "hidden"
+  }
+ ],
+ "notes": [
+  "Every visible sheet is printed in order; sheets without a print area print their used range.",
+  "Text in merged cells may wrap over several lines; match ignoring whitespace.",
+  "Built-in date format 58 is rendered by LibreOffice with zero-padded month/day (Excel ja-JP does not pad).",
+  "Scan PDF is image-only (200 dpi, grey, ~1 degree skew, noise, JPEG q60)."
+ ],
+ "must_appear": [
+  {
+   "sheet": "請求書",
+   "addr": "A1",
+   "text": "請　求　書"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A3",
+   "text": "株式会社 ことぶき亭 御中"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H3",
+   "text": "請求日"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I3",
+   "text": "2025年10月31日"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A4",
+   "text": "下記のとおりご請求申し上げます。"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H4",
+   "text": "請求書番号"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I4",
+   "text": "INV-2510-0087"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G5",
+   "text": "あさひ食品卸株式会社\n〒000-0000 白鷺市港南2-8-1\nTEL 000-765-4321\n登録番号 T7010001098765"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A6",
+   "text": "今回御請求額"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "D6",
+   "text": "¥200,868"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A8",
+   "text": "お支払期限：2025年11月30日　振込先：白鷺信用金庫 港南支店 普通 0001234"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A10",
+   "text": "前回御請求額"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C10",
+   "text": "御入金額"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "D10",
+   "text": "繰越金額"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E10",
+   "text": "今回御買上額"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G10",
+   "text": "消費税額"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H10",
+   "text": "今回御請求額"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A11",
+   "text": "286,450"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C11",
+   "text": "286,450"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "D11",
+   "text": "0"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E11",
+   "text": "185,140"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G11",
+   "text": "15,728"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H11",
+   "text": "200,868"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A13",
+   "text": "日付"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B13",
+   "text": "伝票No"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C13",
+   "text": "品名"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E13",
+   "text": "数量"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F13",
+   "text": "単位"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G13",
+   "text": "単価"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H13",
+   "text": "金額"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I13",
+   "text": "税率"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "J13",
+   "text": "備考"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A14",
+   "text": "10/2"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B14",
+   "text": "D-4411"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C14",
+   "text": "鶏もも肉 2kg※"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E14",
+   "text": "6"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F14",
+   "text": "袋"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G14",
+   "text": "2,380"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H14",
+   "text": "14,280"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I14",
+   "text": "8%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A15",
+   "text": "10/2"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B15",
+   "text": "D-4411"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C15",
+   "text": "豚ロース スライス 1kg※"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E15",
+   "text": "4"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F15",
+   "text": "kg"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G15",
+   "text": "1,980"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H15",
+   "text": "7,920"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I15",
+   "text": "8%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A16",
+   "text": "10/2"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B16",
+   "text": "D-4411"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C16",
+   "text": "配送料"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E16",
+   "text": "1"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F16",
+   "text": "回"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G16",
+   "text": "800"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H16",
+   "text": "800"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I16",
+   "text": "10%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A17",
+   "text": "10/6"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B17",
+   "text": "D-4432"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C17",
+   "text": "長ねぎ 1箱※"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E17",
+   "text": "2"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F17",
+   "text": "箱"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G17",
+   "text": "3,200"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H17",
+   "text": "6,400"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I17",
+   "text": "8%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A18",
+   "text": "10/6"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B18",
+   "text": "D-4432"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C18",
+   "text": "白米 10kg※"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E18",
+   "text": "5"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F18",
+   "text": "袋"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G18",
+   "text": "5,480"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H18",
+   "text": "27,400"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I18",
+   "text": "8%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A19",
+   "text": "10/6"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B19",
+   "text": "D-4432"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C19",
+   "text": "使い捨て容器 丼用 50個"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E19",
+   "text": "6"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F19",
+   "text": "袋"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G19",
+   "text": "1,150"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H19",
+   "text": "6,900"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I19",
+   "text": "10%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A20",
+   "text": "10/9"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B20",
+   "text": "D-4460"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C20",
+   "text": "生食用サーモン 1kg※"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E20",
+   "text": "3"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F20",
+   "text": "kg"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G20",
+   "text": "4,600"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H20",
+   "text": "13,800"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I20",
+   "text": "8%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A21",
+   "text": "10/9"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B21",
+   "text": "D-4460"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C21",
+   "text": "割り箸 100膳"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E21",
+   "text": "10"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F21",
+   "text": "袋"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G21",
+   "text": "380"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H21",
+   "text": "3,800"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I21",
+   "text": "10%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A22",
+   "text": "10/14"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B22",
+   "text": "D-4498"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C22",
+   "text": "鶏もも肉 2kg※"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E22",
+   "text": "8"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F22",
+   "text": "袋"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G22",
+   "text": "2,380"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H22",
+   "text": "19,040"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I22",
+   "text": "8%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A23",
+   "text": "10/14"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B23",
+   "text": "D-4498"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C23",
+   "text": "醤油 18L※"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E23",
+   "text": "1"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F23",
+   "text": "缶"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G23",
+   "text": "6,800"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H23",
+   "text": "6,800"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I23",
+   "text": "8%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A24",
+   "text": "10/14"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B24",
+   "text": "D-4498"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C24",
+   "text": "配送料"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E24",
+   "text": "1"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F24",
+   "text": "回"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G24",
+   "text": "800"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H24",
+   "text": "800"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I24",
+   "text": "10%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A25",
+   "text": "10/20"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B25",
+   "text": "D-4523"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C25",
+   "text": "冷凍えび 1.8kg※"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E25",
+   "text": "4"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F25",
+   "text": "袋"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G25",
+   "text": "4,950"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H25",
+   "text": "19,800"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I25",
+   "text": "8%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A26",
+   "text": "10/20"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B26",
+   "text": "D-4523"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C26",
+   "text": "揚げ油 16.5kg※"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E26",
+   "text": "2"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F26",
+   "text": "缶"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G26",
+   "text": "7,480"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H26",
+   "text": "14,960"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I26",
+   "text": "8%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A27",
+   "text": "10/20"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B27",
+   "text": "D-4523"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C27",
+   "text": "業務用洗剤 4L"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E27",
+   "text": "2"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F27",
+   "text": "本"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G27",
+   "text": "1,680"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H27",
+   "text": "3,360"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I27",
+   "text": "10%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A28",
+   "text": "10/27"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B28",
+   "text": "D-4561"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C28",
+   "text": "豚ロース スライス 1kg※"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E28",
+   "text": "6"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F28",
+   "text": "kg"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G28",
+   "text": "1,980"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H28",
+   "text": "11,880"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I28",
+   "text": "8%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A29",
+   "text": "10/27"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B29",
+   "text": "D-4561"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C29",
+   "text": "生ビール樽 10L"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E29",
+   "text": "3"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F29",
+   "text": "樽"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G29",
+   "text": "9,800"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H29",
+   "text": "29,400"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I29",
+   "text": "10%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "J29",
+   "text": "酒類は標準税率"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A30",
+   "text": "10/27"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B30",
+   "text": "D-4561"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C30",
+   "text": "配送料"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E30",
+   "text": "1"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F30",
+   "text": "回"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G30",
+   "text": "800"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H30",
+   "text": "800"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I30",
+   "text": "10%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A31",
+   "text": "10/31"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "B31",
+   "text": "—"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "C31",
+   "text": "値引き（10月 精肉キャンペーン）※"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E31",
+   "text": "1"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F31",
+   "text": "式"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G31",
+   "text": "▲3,000"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H31",
+   "text": "▲3,000"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "I31",
+   "text": "8%"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "A32",
+   "text": "※印は軽減税率（8%）対象品目です。"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F34",
+   "text": "8%対象 小計"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H34",
+   "text": "139,280"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F35",
+   "text": "8% 消費税"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H35",
+   "text": "11,142"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F36",
+   "text": "10%対象 小計"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H36",
+   "text": "45,860"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F37",
+   "text": "10% 消費税"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H37",
+   "text": "4,586"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F38",
+   "text": "小計（税抜）"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H38",
+   "text": "185,140"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F39",
+   "text": "消費税合計"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H39",
+   "text": "15,728"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "F40",
+   "text": "合計（税込）"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H40",
+   "text": "200,868"
+  }
+ ],
+ "absent": [
+  {
+   "sheet": "請求書",
+   "comment_at": "G5",
+   "text": "適格請求書発行事業者 登録番号は T＋13桁",
+   "reason": "cell comment (not printed)"
+  },
+  {
+   "sheet": "請求書",
+   "comment_at": "G31",
+   "text": "精肉（鶏・豚）の10月合計が5万円以上のため3,000円値引き。軽減税率対象から差し引く。",
+   "reason": "cell comment (not printed)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "D6",
+   "text": "=H11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "D11",
+   "text": "=A11-C11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "E11",
+   "text": "=H38",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "G11",
+   "text": "=H39",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H11",
+   "text": "=D11+E11+G11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H14",
+   "text": "=E14*G14",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H15",
+   "text": "=E15*G15",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H16",
+   "text": "=E16*G16",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H17",
+   "text": "=E17*G17",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H18",
+   "text": "=E18*G18",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H19",
+   "text": "=E19*G19",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H20",
+   "text": "=E20*G20",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H21",
+   "text": "=E21*G21",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H22",
+   "text": "=E22*G22",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H23",
+   "text": "=E23*G23",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H24",
+   "text": "=E24*G24",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H25",
+   "text": "=E25*G25",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H26",
+   "text": "=E26*G26",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H27",
+   "text": "=E27*G27",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H28",
+   "text": "=E28*G28",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H29",
+   "text": "=E29*G29",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H30",
+   "text": "=E30*G30",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H31",
+   "text": "=E31*G31",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H34",
+   "text": "=SUMIF(I14:I31,軽減税率,H14:H31)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H35",
+   "text": "=ROUNDDOWN(H34*軽減税率,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H36",
+   "text": "=SUMIF(I14:I31,標準税率,H14:H31)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H37",
+   "text": "=ROUNDDOWN(H36*標準税率,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H38",
+   "text": "=H34+H36",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H39",
+   "text": "=H35+H37",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求書",
+   "addr": "H40",
+   "text": "=H38+H39",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "設定",
+   "addr": "A1",
+   "text": "軽減税率",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "設定",
+   "addr": "B1",
+   "text": "8%",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "設定",
+   "addr": "A2",
+   "text": "標準税率",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "設定",
+   "addr": "B2",
+   "text": "10%",
+   "reason": "sheet is hidden"
+  }
+ ]
+}

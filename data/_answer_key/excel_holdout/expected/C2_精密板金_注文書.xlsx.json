@@ -1,0 +1,1885 @@
+{
+ "file": "C2_精密板金_注文書.xlsx",
+ "generated_from": null,
+ "group": "C",
+ "level": 2,
+ "route": "JSON (注意事項: RAG)",
+ "features": [
+  "several sheets",
+  "hidden sheet",
+  "header not on row 1",
+  "header block (label/value)",
+  "dates stored as text",
+  "leading zeros (text drawing numbers)",
+  "data validation (list)",
+  "hidden row",
+  "cross-sheet formulas (VLOOKUP)",
+  "subtotal + tax + total"
+ ],
+ "difficulty_notes": "Order header block (rows 3-7, two label/value columns) above a line table whose header is on row 9. Unit prices are VLOOKUPs into a hidden price sheet. 発注日 is a text date. One cancelled line (qty 0) is on a hidden row. 材質 cells have a list validation.",
+ "defined_names": {},
+ "excel_tables": [],
+ "sheets": [
+  {
+   "name": "注文書",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [
+    15
+   ],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [
+    {
+     "range": "D10:D19",
+     "meaning": "material",
+     "validate": "list",
+     "source": [
+      "SPCC",
+      "SECC",
+      "SS400",
+      "SUS304",
+      "A5052"
+     ]
+    }
+   ],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "注 文 書",
+     "display": "注 文 書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "注文番号",
+     "display": "注文番号",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "PO-2025-0418",
+     "display": "PO-2025-0418",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G3",
+     "type": "text",
+     "value": "発注元",
+     "display": "発注元",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H3",
+     "type": "text",
+     "value": "株式会社 ハルニレ機工 購買課",
+     "display": "株式会社 ハルニレ機工 購買課",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "発注日",
+     "display": "発注日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "2025年10月3日",
+     "display": "2025年10月3日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G4",
+     "type": "text",
+     "value": "担当",
+     "display": "担当",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H4",
+     "type": "text",
+     "value": "森下",
+     "display": "森下",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "仕入先",
+     "display": "仕入先",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "有限会社 桐ヶ丘精密板金 御中",
+     "display": "有限会社 桐ヶ丘精密板金 御中",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G5",
+     "type": "text",
+     "value": "TEL",
+     "display": "TEL",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H5",
+     "type": "text",
+     "value": "000-123-4567",
+     "display": "000-123-4567",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "希望納期",
+     "display": "希望納期",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "date",
+     "value": "2025-10-24",
+     "display": "2025/10/24",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "納入場所",
+     "display": "納入場所",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "当社 第1工場 資材受入口",
+     "display": "当社 第1工場 資材受入口",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "No",
+     "display": "No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "図番",
+     "display": "図番",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "品名",
+     "display": "品名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "材質",
+     "display": "材質",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "板厚(mm)",
+     "display": "板厚(mm)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "数量",
+     "display": "数量",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G9",
+     "type": "text",
+     "value": "単価",
+     "display": "単価",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H9",
+     "type": "text",
+     "value": "金額",
+     "display": "金額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I9",
+     "type": "text",
+     "value": "納期",
+     "display": "納期",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "J9",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "0012-A",
+     "display": "0012-A",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "text",
+     "value": "ブラケット L型",
+     "display": "ブラケット L型",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "text",
+     "value": "SPCC",
+     "display": "SPCC",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 2.3,
+     "display": "2.3",
+     "number_format": "0.0",
+     "formula": null
+    },
+    {
+     "addr": "F10",
+     "type": "number",
+     "value": 200,
+     "display": "200",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G10",
+     "type": "number",
+     "value": 380,
+     "display": "380",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B10,単価表!$A$2:$D$11,4,FALSE)",
+     "refs": [
+      "B10",
+      "単価表!$A$2:$D$11"
+     ]
+    },
+    {
+     "addr": "H10",
+     "type": "number",
+     "value": 76000,
+     "display": "76,000",
+     "number_format": "#,##0",
+     "formula": "=F10*G10",
+     "refs": [
+      "F10",
+      "G10"
+     ]
+    },
+    {
+     "addr": "I10",
+     "type": "date",
+     "value": "2025-10-24",
+     "display": "2025/10/24",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A11",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "0012-B",
+     "display": "0012-B",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "text",
+     "value": "ブラケット L型 左",
+     "display": "ブラケット L型 左",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "text",
+     "value": "SPCC",
+     "display": "SPCC",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 2.3,
+     "display": "2.3",
+     "number_format": "0.0",
+     "formula": null
+    },
+    {
+     "addr": "F11",
+     "type": "number",
+     "value": 200,
+     "display": "200",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G11",
+     "type": "number",
+     "value": 380,
+     "display": "380",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B11,単価表!$A$2:$D$11,4,FALSE)",
+     "refs": [
+      "B11",
+      "単価表!$A$2:$D$11"
+     ]
+    },
+    {
+     "addr": "H11",
+     "type": "number",
+     "value": 76000,
+     "display": "76,000",
+     "number_format": "#,##0",
+     "formula": "=F11*G11",
+     "refs": [
+      "F11",
+      "G11"
+     ]
+    },
+    {
+     "addr": "I11",
+     "type": "date",
+     "value": "2025-10-24",
+     "display": "2025/10/24",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A12",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "0045-C",
+     "display": "0045-C",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "text",
+     "value": "カバー 天板",
+     "display": "カバー 天板",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "text",
+     "value": "SECC",
+     "display": "SECC",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 1.2,
+     "display": "1.2",
+     "number_format": "0.0",
+     "formula": null
+    },
+    {
+     "addr": "F12",
+     "type": "number",
+     "value": 50,
+     "display": "50",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G12",
+     "type": "number",
+     "value": 1450,
+     "display": "1,450",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B12,単価表!$A$2:$D$11,4,FALSE)",
+     "refs": [
+      "B12",
+      "単価表!$A$2:$D$11"
+     ]
+    },
+    {
+     "addr": "H12",
+     "type": "number",
+     "value": 72500,
+     "display": "72,500",
+     "number_format": "#,##0",
+     "formula": "=F12*G12",
+     "refs": [
+      "F12",
+      "G12"
+     ]
+    },
+    {
+     "addr": "I12",
+     "type": "date",
+     "value": "2025-10-24",
+     "display": "2025/10/24",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A13",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "0101-A",
+     "display": "0101-A",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "text",
+     "value": "ベースプレート",
+     "display": "ベースプレート",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "text",
+     "value": "SS400",
+     "display": "SS400",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 6.0,
+     "display": "6.0",
+     "number_format": "0.0",
+     "formula": null
+    },
+    {
+     "addr": "F13",
+     "type": "number",
+     "value": 20,
+     "display": "20",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G13",
+     "type": "number",
+     "value": 2980,
+     "display": "2,980",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B13,単価表!$A$2:$D$11,4,FALSE)",
+     "refs": [
+      "B13",
+      "単価表!$A$2:$D$11"
+     ]
+    },
+    {
+     "addr": "H13",
+     "type": "number",
+     "value": 59600,
+     "display": "59,600",
+     "number_format": "#,##0",
+     "formula": "=F13*G13",
+     "refs": [
+      "F13",
+      "G13"
+     ]
+    },
+    {
+     "addr": "I13",
+     "type": "date",
+     "value": "2025-10-31",
+     "display": "2025/10/31",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "J13",
+     "type": "text",
+     "value": "溶接ナット圧入",
+     "display": "溶接ナット圧入",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A14",
+     "type": "number",
+     "value": 5,
+     "display": "5",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "text",
+     "value": "0102-A",
+     "display": "0102-A",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C14",
+     "type": "text",
+     "value": "サイドパネル",
+     "display": "サイドパネル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D14",
+     "type": "text",
+     "value": "SUS304",
+     "display": "SUS304",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 1.5,
+     "display": "1.5",
+     "number_format": "0.0",
+     "formula": null
+    },
+    {
+     "addr": "F14",
+     "type": "number",
+     "value": 40,
+     "display": "40",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G14",
+     "type": "number",
+     "value": 3650,
+     "display": "3,650",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B14,単価表!$A$2:$D$11,4,FALSE)",
+     "refs": [
+      "B14",
+      "単価表!$A$2:$D$11"
+     ]
+    },
+    {
+     "addr": "H14",
+     "type": "number",
+     "value": 146000,
+     "display": "146,000",
+     "number_format": "#,##0",
+     "formula": "=F14*G14",
+     "refs": [
+      "F14",
+      "G14"
+     ]
+    },
+    {
+     "addr": "I14",
+     "type": "text",
+     "value": "別途協議",
+     "display": "別途協議",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "J14",
+     "type": "text",
+     "value": "ヘアライン仕上げ",
+     "display": "ヘアライン仕上げ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A15",
+     "type": "number",
+     "value": 6,
+     "display": "6",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B15",
+     "type": "text",
+     "value": "0230-D",
+     "display": "0230-D",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C15",
+     "type": "text",
+     "value": "取付金具",
+     "display": "取付金具",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D15",
+     "type": "text",
+     "value": "SUS304",
+     "display": "SUS304",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E15",
+     "type": "number",
+     "value": 2.0,
+     "display": "2.0",
+     "number_format": "0.0",
+     "formula": null
+    },
+    {
+     "addr": "F15",
+     "type": "number",
+     "value": 0,
+     "display": "0",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G15",
+     "type": "number",
+     "value": 520,
+     "display": "520",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B15,単価表!$A$2:$D$11,4,FALSE)",
+     "refs": [
+      "B15",
+      "単価表!$A$2:$D$11"
+     ]
+    },
+    {
+     "addr": "H15",
+     "type": "number",
+     "value": 0,
+     "display": "0",
+     "number_format": "#,##0",
+     "formula": "=F15*G15",
+     "refs": [
+      "F15",
+      "G15"
+     ]
+    },
+    {
+     "addr": "J15",
+     "type": "text",
+     "value": "取消（10/6連絡済）",
+     "display": "取消（10/6連絡済）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A16",
+     "type": "number",
+     "value": 7,
+     "display": "7",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B16",
+     "type": "text",
+     "value": "0231-A",
+     "display": "0231-A",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C16",
+     "type": "text",
+     "value": "放熱カバー",
+     "display": "放熱カバー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D16",
+     "type": "text",
+     "value": "A5052",
+     "display": "A5052",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E16",
+     "type": "number",
+     "value": 2.0,
+     "display": "2.0",
+     "number_format": "0.0",
+     "formula": null
+    },
+    {
+     "addr": "F16",
+     "type": "number",
+     "value": 60,
+     "display": "60",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G16",
+     "type": "number",
+     "value": 1880,
+     "display": "1,880",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B16,単価表!$A$2:$D$11,4,FALSE)",
+     "refs": [
+      "B16",
+      "単価表!$A$2:$D$11"
+     ]
+    },
+    {
+     "addr": "H16",
+     "type": "number",
+     "value": 112800,
+     "display": "112,800",
+     "number_format": "#,##0",
+     "formula": "=F16*G16",
+     "refs": [
+      "F16",
+      "G16"
+     ]
+    },
+    {
+     "addr": "I16",
+     "type": "date",
+     "value": "2025-10-31",
+     "display": "2025/10/31",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "J16",
+     "type": "text",
+     "value": "アルマイト白",
+     "display": "アルマイト白",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A17",
+     "type": "number",
+     "value": 8,
+     "display": "8",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B17",
+     "type": "text",
+     "value": "0300-B",
+     "display": "0300-B",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C17",
+     "type": "text",
+     "value": "制御盤扉",
+     "display": "制御盤扉",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D17",
+     "type": "text",
+     "value": "SPCC",
+     "display": "SPCC",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E17",
+     "type": "number",
+     "value": 1.6,
+     "display": "1.6",
+     "number_format": "0.0",
+     "formula": null
+    },
+    {
+     "addr": "F17",
+     "type": "number",
+     "value": 12,
+     "display": "12",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G17",
+     "type": "number",
+     "value": 6200,
+     "display": "6,200",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B17,単価表!$A$2:$D$11,4,FALSE)",
+     "refs": [
+      "B17",
+      "単価表!$A$2:$D$11"
+     ]
+    },
+    {
+     "addr": "H17",
+     "type": "number",
+     "value": 74400,
+     "display": "74,400",
+     "number_format": "#,##0",
+     "formula": "=F17*G17",
+     "refs": [
+      "F17",
+      "G17"
+     ]
+    },
+    {
+     "addr": "I17",
+     "type": "date",
+     "value": "2025-11-07",
+     "display": "2025/11/7",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "J17",
+     "type": "text",
+     "value": "メラミン焼付 グレー",
+     "display": "メラミン焼付 グレー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A18",
+     "type": "number",
+     "value": 9,
+     "display": "9",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B18",
+     "type": "text",
+     "value": "0301-A",
+     "display": "0301-A",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C18",
+     "type": "text",
+     "value": "ヒンジ座",
+     "display": "ヒンジ座",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D18",
+     "type": "text",
+     "value": "SPCC",
+     "display": "SPCC",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E18",
+     "type": "number",
+     "value": 3.2,
+     "display": "3.2",
+     "number_format": "0.0",
+     "formula": null
+    },
+    {
+     "addr": "F18",
+     "type": "number",
+     "value": 300,
+     "display": "300",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G18",
+     "type": "number",
+     "value": 290,
+     "display": "290",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B18,単価表!$A$2:$D$11,4,FALSE)",
+     "refs": [
+      "B18",
+      "単価表!$A$2:$D$11"
+     ]
+    },
+    {
+     "addr": "H18",
+     "type": "number",
+     "value": 87000,
+     "display": "87,000",
+     "number_format": "#,##0",
+     "formula": "=F18*G18",
+     "refs": [
+      "F18",
+      "G18"
+     ]
+    },
+    {
+     "addr": "I18",
+     "type": "date",
+     "value": "2025-10-24",
+     "display": "2025/10/24",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A19",
+     "type": "number",
+     "value": 10,
+     "display": "10",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B19",
+     "type": "text",
+     "value": "0412-A",
+     "display": "0412-A",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "ダクトカバー",
+     "display": "ダクトカバー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D19",
+     "type": "text",
+     "value": "SECC",
+     "display": "SECC",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 0.8,
+     "display": "0.8",
+     "number_format": "0.0",
+     "formula": null
+    },
+    {
+     "addr": "F19",
+     "type": "number",
+     "value": 80,
+     "display": "80",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G19",
+     "type": "number",
+     "value": 760,
+     "display": "760",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B19,単価表!$A$2:$D$11,4,FALSE)",
+     "refs": [
+      "B19",
+      "単価表!$A$2:$D$11"
+     ]
+    },
+    {
+     "addr": "H19",
+     "type": "number",
+     "value": 60800,
+     "display": "60,800",
+     "number_format": "#,##0",
+     "formula": "=F19*G19",
+     "refs": [
+      "F19",
+      "G19"
+     ]
+    },
+    {
+     "addr": "I19",
+     "type": "date",
+     "value": "2025-10-31",
+     "display": "2025/10/31",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "G21",
+     "type": "text",
+     "value": "小計",
+     "display": "小計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H21",
+     "type": "number",
+     "value": 765100,
+     "display": "765,100",
+     "number_format": "#,##0",
+     "formula": "=SUM(H10:H19)",
+     "refs": [
+      "H10:H19"
+     ]
+    },
+    {
+     "addr": "G22",
+     "type": "text",
+     "value": "消費税(10%)",
+     "display": "消費税(10%)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H22",
+     "type": "number",
+     "value": 76510,
+     "display": "76,510",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(H21*0.1,0)",
+     "refs": [
+      "H21"
+     ]
+    },
+    {
+     "addr": "G23",
+     "type": "text",
+     "value": "合計",
+     "display": "合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H23",
+     "type": "number",
+     "value": 841610,
+     "display": "841,610",
+     "number_format": "#,##0",
+     "formula": "=H21+H22",
+     "refs": [
+      "H21",
+      "H22"
+     ]
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "※注意事項シートの取引条件に従って納入してください。",
+     "display": "※注意事項シートの取引条件に従って納入してください。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "注意事項",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "取引条件・注意事項",
+     "display": "取引条件・注意事項",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "No",
+     "display": "No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "内容",
+     "display": "内容",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "図面・仕様書の版数は注文書記載のものを正とする。",
+     "display": "図面・仕様書の版数は注文書記載のものを正とする。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "納入時は納品書2部（控・受領）を添付すること。",
+     "display": "納入時は納品書2部（控・受領）を添付すること。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "検査で不合格となった品は、仕入先の負担で引き取り・再製作とする。",
+     "display": "検査で不合格となった品は、仕入先の負担で引き取り・再製作とする。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "支払条件：月末締め翌月末払い（銀行振込、振込手数料は当社負担）。",
+     "display": "支払条件：月末締め翌月末払い（銀行振込、振込手数料は当社負担）。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A8",
+     "type": "number",
+     "value": 5,
+     "display": "5",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "納期遅延が見込まれる場合は、判明した時点で購買課へ連絡すること。",
+     "display": "納期遅延が見込まれる場合は、判明した時点で購買課へ連絡すること。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A9",
+     "type": "number",
+     "value": 6,
+     "display": "6",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "梱包材はできるだけ通い箱を使用すること。",
+     "display": "梱包材はできるだけ通い箱を使用すること。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "単価表",
+   "state": "hidden",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "図番",
+     "display": "図番",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B1",
+     "type": "text",
+     "value": "品名",
+     "display": "品名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C1",
+     "type": "text",
+     "value": "材質",
+     "display": "材質",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D1",
+     "type": "text",
+     "value": "単価",
+     "display": "単価",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E1",
+     "type": "text",
+     "value": "改定日",
+     "display": "改定日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "0012-A",
+     "display": "0012-A",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B2",
+     "type": "text",
+     "value": "ブラケット L型",
+     "display": "ブラケット L型",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C2",
+     "type": "text",
+     "value": "SPCC",
+     "display": "SPCC",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D2",
+     "type": "number",
+     "value": 380,
+     "display": "380",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E2",
+     "type": "text",
+     "value": "2024/10/01",
+     "display": "2024/10/01",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "0012-B",
+     "display": "0012-B",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "ブラケット L型 左",
+     "display": "ブラケット L型 左",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "SPCC",
+     "display": "SPCC",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D3",
+     "type": "number",
+     "value": 380,
+     "display": "380",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "2025/04/01",
+     "display": "2025/04/01",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "0045-C",
+     "display": "0045-C",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "カバー 天板",
+     "display": "カバー 天板",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "SECC",
+     "display": "SECC",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D4",
+     "type": "number",
+     "value": 1450,
+     "display": "1,450",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E4",
+     "type": "text",
+     "value": "2025/04/01",
+     "display": "2025/04/01",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "0101-A",
+     "display": "0101-A",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "ベースプレート",
+     "display": "ベースプレート",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "SS400",
+     "display": "SS400",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D5",
+     "type": "number",
+     "value": 2980,
+     "display": "2,980",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "2024/10/01",
+     "display": "2024/10/01",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "0102-A",
+     "display": "0102-A",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "サイドパネル",
+     "display": "サイドパネル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "SUS304",
+     "display": "SUS304",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 3650,
+     "display": "3,650",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E6",
+     "type": "text",
+     "value": "2025/04/01",
+     "display": "2025/04/01",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "0230-D",
+     "display": "0230-D",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "取付金具",
+     "display": "取付金具",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C7",
+     "type": "text",
+     "value": "SUS304",
+     "display": "SUS304",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 520,
+     "display": "520",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E7",
+     "type": "text",
+     "value": "2025/04/01",
+     "display": "2025/04/01",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "0231-A",
+     "display": "0231-A",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "放熱カバー",
+     "display": "放熱カバー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "A5052",
+     "display": "A5052",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": 1880,
+     "display": "1,880",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E8",
+     "type": "text",
+     "value": "2024/10/01",
+     "display": "2024/10/01",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "0300-B",
+     "display": "0300-B",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "制御盤扉",
+     "display": "制御盤扉",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "SPCC",
+     "display": "SPCC",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 6200,
+     "display": "6,200",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "2025/04/01",
+     "display": "2025/04/01",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "0301-A",
+     "display": "0301-A",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "ヒンジ座",
+     "display": "ヒンジ座",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "text",
+     "value": "SPCC",
+     "display": "SPCC",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 290,
+     "display": "290",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E10",
+     "type": "text",
+     "value": "2025/04/01",
+     "display": "2025/04/01",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "0412-A",
+     "display": "0412-A",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "ダクトカバー",
+     "display": "ダクトカバー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "text",
+     "value": "SECC",
+     "display": "SECC",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 760,
+     "display": "760",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E11",
+     "type": "text",
+     "value": "2024/10/01",
+     "display": "2024/10/01",
+     "number_format": "@",
+     "formula": null
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "sheet": "注文書",
+   "range": "A9:J19",
+   "header_rows": [
+    9
+   ],
+   "columns": [
+    "No",
+    "図番",
+    "品名",
+    "材質",
+    "板厚(mm)",
+    "数量",
+    "単価",
+    "金額",
+    "納期",
+    "備考"
+   ],
+   "data_rows": 10,
+   "data_rows_visible": 9,
+   "title": null,
+   "route": "JSON (line_items)",
+   "note": "row with 数量 0 / 備考 取消 is hidden; 納期 mixes dates and text"
+  },
+  {
+   "sheet": "注意事項",
+   "range": "A3:B9",
+   "header_rows": [
+    3
+   ],
+   "columns": [
+    "No",
+    "内容"
+   ],
+   "data_rows": 6,
+   "title": "取引条件・注意事項",
+   "route": "RAG"
+  },
+  {
+   "sheet": "単価表",
+   "range": "A1:E11",
+   "header_rows": [
+    1
+   ],
+   "columns": [
+    "図番",
+    "品名",
+    "材質",
+    "単価",
+    "改定日"
+   ],
+   "data_rows": 10,
+   "title": null,
+   "route": "DB (hidden lookup)",
+   "note": "改定日 is text"
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "注文書",
+   "range": "A1:H7",
+   "kind": "document header (order no, text date, supplier, due date, buyer)",
+   "route": "JSON (header)"
+  },
+  {
+   "sheet": "注文書",
+   "range": "G21:H23",
+   "kind": "totals",
+   "route": "JSON (totals)"
+  },
+  {
+   "sheet": "注文書",
+   "range": "A25",
+   "kind": "note",
+   "route": "RAG"
+  }
+ ],
+ "relations": [
+  {
+   "target": "注文書!G10:G19",
+   "sources": [
+    "注文書!B (same row)",
+    "単価表!A2:D11"
+   ],
+   "meaning": "unit price lookup"
+  },
+  {
+   "target": "注文書!H10:H19",
+   "sources": [
+    "F",
+    "G (same row)"
+   ],
+   "meaning": "amount"
+  },
+  {
+   "target": "注文書!H21:H23",
+   "sources": [
+    "注文書!H10:H19"
+   ],
+   "meaning": "subtotal → tax → total"
+  }
+ ]
+}

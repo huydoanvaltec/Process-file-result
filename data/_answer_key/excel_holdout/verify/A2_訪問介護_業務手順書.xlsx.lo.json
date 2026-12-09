@@ -1,0 +1,36 @@
+{
+ "recalc": {
+  "matched": 214,
+  "mismatched": 0,
+  "accepted": 1,
+  "extra_unrecorded": 0,
+  "mismatches": [],
+  "accepted_list": [
+   {
+    "sheet": "表紙",
+    "addr": "B5",
+    "got": "令和7年04月01日",
+    "want": "令和7年4月1日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   }
+  ],
+  "extra": []
+ },
+ "cached": {
+  "matched": 214,
+  "mismatched": 0,
+  "accepted": 1,
+  "extra_unrecorded": 0,
+  "mismatches": [],
+  "accepted_list": [
+   {
+    "sheet": "表紙",
+    "addr": "B5",
+    "got": "令和7年04月01日",
+    "want": "令和7年4月1日",
+    "reason": "LibreOffice zero-pads month/day for built-in format 58"
+   }
+  ],
+  "extra": []
+ }
+}

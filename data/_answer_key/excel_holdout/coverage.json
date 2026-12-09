@@ -1,0 +1,247 @@
+{
+ "time and datetime values": [
+  "A2",
+  "A5",
+  "B4",
+  "D2",
+  "D5"
+ ],
+ "dates stored as text": [
+  "A2",
+  "A5",
+  "C2",
+  "C4"
+ ],
+ "full-width digits": [
+  "A2",
+  "C4"
+ ],
+ "accounting negatives (1,000)": [
+  "D4"
+ ],
+ "▲ negatives": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "13+ digit codes": [
+  "B1",
+  "B4",
+  "B5",
+  "C3"
+ ],
+ "very hidden sheet": [
+  "D4"
+ ],
+ "protected sheet": [
+  "C4",
+  "D4"
+ ],
+ "many same-template sheets": [
+  "C5",
+  "C4",
+  "B5"
+ ],
+ "one quote per sheet": [
+  "C4",
+  "C5"
+ ],
+ "large table (>=5,000 rows)": [
+  "B4"
+ ],
+ "3-level header": [
+  "B3"
+ ],
+ "transposed table": [
+  "D4"
+ ],
+ "tables side by side with blank column": [
+  "A4",
+  "B4"
+ ],
+ "tables side by side without blank column": [
+  "D4"
+ ],
+ "value hidden in merged range (not top-left)": [
+  "C4"
+ ],
+ "chart": [
+  "B4",
+  "D4"
+ ],
+ "outline grouping": [
+  "B4",
+  "D3"
+ ],
+ "print titles / header-footer": [
+  "A2",
+  "A3",
+  "B3",
+  "B4"
+ ],
+ "fill colour / strikethrough with legend": [
+  "B3"
+ ],
+ "text box": [
+  "A4",
+  "D4"
+ ],
+ "image containing text": [
+  "A4",
+  "C4"
+ ],
+ "comment": [
+  "A3",
+  "B3",
+  "C3",
+  "D3"
+ ],
+ "data validation": [
+  "B4",
+  "C2",
+  "D3"
+ ],
+ "hyperlink": [
+  "A4",
+  "D3"
+ ],
+ "INDIRECT / OFFSET": [
+  "D3"
+ ],
+ "3-D reference": [
+  "C5"
+ ],
+ "cross-sheet dependency chain depth >= 3": [
+  "C3",
+  "D4"
+ ],
+ "named range": [
+  "A3",
+  "B3",
+  "C3",
+  "D3",
+  "D4"
+ ],
+ "array formula": [
+  "D4"
+ ],
+ "structured reference to Excel Table": [
+  "B4",
+  "D4"
+ ],
+ "formula with no cached value": [
+  "C4"
+ ],
+ "stale cached value": [
+  "C4",
+  "D4"
+ ],
+ "error cells": [
+  "C4",
+  "D4"
+ ],
+ "tax with two rates (8%/10%)": [
+  "C3"
+ ],
+ "discount line": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "subtotal + tax + total": [
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "D3",
+  "D4"
+ ],
+ ".xls": [
+  "B2"
+ ],
+ "era date format 58": [
+  "A2",
+  "B2"
+ ],
+ "leading zeros": [
+  "A2",
+  "B2",
+  "B5",
+  "C2",
+  "D2",
+  "D5"
+ ],
+ "percent": [
+  "B2",
+  "B3",
+  "B5",
+  "D2",
+  "D5"
+ ],
+ "bool": [
+  "A2",
+  "A5",
+  "B5",
+  "D2",
+  "D5"
+ ],
+ "hidden sheet": [
+  "A2",
+  "A5",
+  "B2",
+  "B5",
+  "C2",
+  "C3",
+  "D2",
+  "D5"
+ ],
+ "hidden rows": [
+  "A2",
+  "B5",
+  "C2",
+  "D2",
+  "D5"
+ ],
+ "hidden columns": [
+  "A5",
+  "B2"
+ ],
+ "header not on row 1": [
+  "A2",
+  "A5",
+  "B2",
+  "B5",
+  "C2",
+  "D2",
+  "D5"
+ ],
+ "merged cells": [
+  "A3",
+  "A4",
+  "B3",
+  "C3",
+  "C4",
+  "C5",
+  "D3"
+ ],
+ "several tables in one sheet": [
+  "A3",
+  "B3",
+  "C3",
+  "B4",
+  "D4"
+ ],
+ "方眼紙 grid layout": [
+  "A4",
+  "C4"
+ ],
+ "data outside the print area": [
+  "A4",
+  "C4"
+ ],
+ "English files": [
+  "A5",
+  "D5"
+ ]
+}

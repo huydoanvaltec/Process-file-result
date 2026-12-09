@@ -1,0 +1,721 @@
+{
+ "file": "D1_ペットホテル_料金表.xlsx",
+ "generated_from": null,
+ "group": "D",
+ "level": 1,
+ "route": "DB (備考 column: Rules)",
+ "features": [
+  "1 sheet",
+  "1 table from A1",
+  "1 header row",
+  "prices + rule text in the same table"
+ ],
+ "difficulty_notes": "Single table, but the 備考 column carries business rules (surcharges, discounts, conditions) that a DB-only import would lose.",
+ "defined_names": {},
+ "excel_tables": [],
+ "sheets": [
+  {
+   "name": "料金表",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "区分",
+     "display": "区分",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B1",
+     "type": "text",
+     "value": "サイズ",
+     "display": "サイズ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C1",
+     "type": "text",
+     "value": "体重目安",
+     "display": "体重目安",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D1",
+     "type": "text",
+     "value": "1泊料金",
+     "display": "1泊料金",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E1",
+     "type": "text",
+     "value": "日帰り(1日)",
+     "display": "日帰り(1日)",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F1",
+     "type": "text",
+     "value": "延長1時間",
+     "display": "延長1時間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G1",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "犬",
+     "display": "犬",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B2",
+     "type": "text",
+     "value": "超小型",
+     "display": "超小型",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C2",
+     "type": "text",
+     "value": "〜3kg",
+     "display": "〜3kg",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D2",
+     "type": "number",
+     "value": 3800,
+     "display": "3,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E2",
+     "type": "number",
+     "value": 2400,
+     "display": "2,400",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F2",
+     "type": "number",
+     "value": 500,
+     "display": "500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G2",
+     "type": "text",
+     "value": "2頭目以降は1泊料金の20%引き（同室の場合）",
+     "display": "2頭目以降は1泊料金の20%引き（同室の場合）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "犬",
+     "display": "犬",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "小型",
+     "display": "小型",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "3〜8kg",
+     "display": "3〜8kg",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D3",
+     "type": "number",
+     "value": 4400,
+     "display": "4,400",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "number",
+     "value": 2800,
+     "display": "2,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "number",
+     "value": 500,
+     "display": "500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G3",
+     "type": "text",
+     "value": "2頭目以降は1泊料金の20%引き（同室の場合）",
+     "display": "2頭目以降は1泊料金の20%引き（同室の場合）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "犬",
+     "display": "犬",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "中型",
+     "display": "中型",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "8〜18kg",
+     "display": "8〜18kg",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D4",
+     "type": "number",
+     "value": 5500,
+     "display": "5,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E4",
+     "type": "number",
+     "value": 3500,
+     "display": "3,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F4",
+     "type": "number",
+     "value": 600,
+     "display": "600",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "犬",
+     "display": "犬",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "大型",
+     "display": "大型",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "18〜30kg",
+     "display": "18〜30kg",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D5",
+     "type": "number",
+     "value": 7200,
+     "display": "7,200",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "number",
+     "value": 4600,
+     "display": "4,600",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "number",
+     "value": 800,
+     "display": "800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G5",
+     "type": "text",
+     "value": "散歩1日2回込み",
+     "display": "散歩1日2回込み",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "犬",
+     "display": "犬",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "超大型",
+     "display": "超大型",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "30kg〜",
+     "display": "30kg〜",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 9000,
+     "display": "9,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E6",
+     "type": "number",
+     "value": 5800,
+     "display": "5,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F6",
+     "type": "number",
+     "value": 1000,
+     "display": "1,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G6",
+     "type": "text",
+     "value": "事前面談が必要",
+     "display": "事前面談が必要",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "猫",
+     "display": "猫",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "全サイズ",
+     "display": "全サイズ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C7",
+     "type": "text",
+     "value": "—",
+     "display": "—",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 3800,
+     "display": "3,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 2400,
+     "display": "2,400",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F7",
+     "type": "number",
+     "value": 500,
+     "display": "500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G7",
+     "type": "text",
+     "value": "個室（ケージ2段）。2頭目以降20%引き",
+     "display": "個室（ケージ2段）。2頭目以降20%引き",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "うさぎ",
+     "display": "うさぎ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "全サイズ",
+     "display": "全サイズ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "—",
+     "display": "—",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": 2800,
+     "display": "2,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 1800,
+     "display": "1,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F8",
+     "type": "number",
+     "value": 300,
+     "display": "300",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G8",
+     "type": "text",
+     "value": "牧草は持参をお願いします",
+     "display": "牧草は持参をお願いします",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "小動物",
+     "display": "小動物",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "ハムスター等",
+     "display": "ハムスター等",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "—",
+     "display": "—",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 1500,
+     "display": "1,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 1000,
+     "display": "1,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "number",
+     "value": 200,
+     "display": "200",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G9",
+     "type": "text",
+     "value": "ケージ持参の場合は1泊500円引き",
+     "display": "ケージ持参の場合は1泊500円引き",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "オプション",
+     "display": "オプション",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "シャンプー",
+     "display": "シャンプー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "text",
+     "value": "小型",
+     "display": "小型",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 3300,
+     "display": "3,300",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G10",
+     "type": "text",
+     "value": "中型 +1,100円、大型 +2,200円",
+     "display": "中型 +1,100円、大型 +2,200円",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "オプション",
+     "display": "オプション",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "お迎え送迎",
+     "display": "お迎え送迎",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "text",
+     "value": "片道",
+     "display": "片道",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 1500,
+     "display": "1,500",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G11",
+     "type": "text",
+     "value": "10kmを超える場合 1kmあたり100円加算",
+     "display": "10kmを超える場合 1kmあたり100円加算",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "オプション",
+     "display": "オプション",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "投薬",
+     "display": "投薬",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "text",
+     "value": "1回",
+     "display": "1回",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 300,
+     "display": "300",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G12",
+     "type": "text",
+     "value": "獣医師の処方がある薬のみ",
+     "display": "獣医師の処方がある薬のみ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "繁忙期",
+     "display": "繁忙期",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "加算",
+     "display": "加算",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "text",
+     "value": "1泊",
+     "display": "1泊",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 1000,
+     "display": "1,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G13",
+     "type": "text",
+     "value": "GW・お盆・年末年始は1泊ごとに加算",
+     "display": "GW・お盆・年末年始は1泊ごとに加算",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "sheet": "料金表",
+   "range": "A1:G13",
+   "header_rows": [
+    1
+   ],
+   "columns": [
+    "区分",
+    "サイズ",
+    "体重目安",
+    "1泊料金",
+    "日帰り(1日)",
+    "延長1時間",
+    "備考"
+   ],
+   "data_rows": 12,
+   "title": null,
+   "route": "DB + Rules (備考)",
+   "note": "rows with 区分 オプション/繁忙期 are surcharges, not room types"
+  }
+ ],
+ "regions": [],
+ "relations": []
+}

@@ -1,0 +1,1064 @@
+{
+ "file": "D2_クリーニング店_料金と規定.xlsx",
+ "pdf": "D2_クリーニング店_料金と規定.pdf",
+ "renderer": "LibreOffice 26.2 headless, recalculate-always profile, ja-JP locale",
+ "pages": 4,
+ "scan_pages": 4,
+ "printed_sheets": [
+  "料金表",
+  "規定"
+ ],
+ "not_printed_sheets": [
+  {
+   "name": "設定",
+   "state": "hidden"
+  }
+ ],
+ "notes": [
+  "Every visible sheet is printed in order; sheets without a print area print their used range.",
+  "Text in merged cells may wrap over several lines; match ignoring whitespace.",
+  "Built-in date format 58 is rendered by LibreOffice with zero-padded month/day (Excel ja-JP does not pad).",
+  "Scan PDF is image-only (200 dpi, grey, ~1 degree skew, noise, JPEG q60)."
+ ],
+ "must_appear": [
+  {
+   "sheet": "料金表",
+   "addr": "A1",
+   "text": "クリーニング料金表"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A2",
+   "text": "（税込・円）2025年4月改定"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A3",
+   "text": "品目コード"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B3",
+   "text": "区分"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C3",
+   "text": "品目"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D3",
+   "text": "通常料金"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E3",
+   "text": "特急料金"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F3",
+   "text": "会員価格"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G3",
+   "text": "撥水加工可"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H3",
+   "text": "仕上がり日数"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "I3",
+   "text": "備考"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A4",
+   "text": "0101"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B4",
+   "text": "衣類"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C4",
+   "text": "ワイシャツ（たたみ）"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D4",
+   "text": "330"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E4",
+   "text": "500"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F4",
+   "text": "297"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G4",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H4",
+   "text": "2"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A5",
+   "text": "0102"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B5",
+   "text": "衣類"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C5",
+   "text": "ワイシャツ（ハンガー）"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D5",
+   "text": "280"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E5",
+   "text": "420"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F5",
+   "text": "252"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G5",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H5",
+   "text": "2"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A6",
+   "text": "0110"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B6",
+   "text": "衣類"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C6",
+   "text": "スーツ上下"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D6",
+   "text": "1,650"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E6",
+   "text": "2,480"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F6",
+   "text": "1,485"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G6",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H6",
+   "text": "3"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A7",
+   "text": "0111"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B7",
+   "text": "衣類"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C7",
+   "text": "ジャケット"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D7",
+   "text": "990"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E7",
+   "text": "1,490"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F7",
+   "text": "891"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G7",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H7",
+   "text": "3"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A8",
+   "text": "0112"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B8",
+   "text": "衣類"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C8",
+   "text": "スラックス"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D8",
+   "text": "660"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E8",
+   "text": "990"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F8",
+   "text": "594"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G8",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H8",
+   "text": "3"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A9",
+   "text": "0120"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B9",
+   "text": "衣類"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C9",
+   "text": "ダウンジャケット"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D9",
+   "text": "2,970"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E9",
+   "text": "4,460"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F9",
+   "text": "2,673"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G9",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H9",
+   "text": "7"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "I9",
+   "text": "撥水加工は＋1,100円"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A10",
+   "text": "0121"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B10",
+   "text": "衣類"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C10",
+   "text": "コート（ウール）"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D10",
+   "text": "1,980"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E10",
+   "text": "2,970"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F10",
+   "text": "1,782"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G10",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H10",
+   "text": "5"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A11",
+   "text": "0130"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B11",
+   "text": "衣類"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C11",
+   "text": "着物（正絹）"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D11",
+   "text": "8,800"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E11",
+   "text": "—"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F11",
+   "text": "7,920"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G11",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H11",
+   "text": "21"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "I11",
+   "text": "特急不可"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A12",
+   "text": "0201"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B12",
+   "text": "寝具"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C12",
+   "text": "毛布"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D12",
+   "text": "2,200"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E12",
+   "text": "3,300"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F12",
+   "text": "1,980"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G12",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H12",
+   "text": "7"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A13",
+   "text": "0202"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B13",
+   "text": "寝具"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C13",
+   "text": "羽毛布団（シングル）"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D13",
+   "text": "6,600"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E13",
+   "text": "—"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F13",
+   "text": "5,940"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G13",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H13",
+   "text": "14"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "I13",
+   "text": "特急不可"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A14",
+   "text": "0301"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B14",
+   "text": "その他"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C14",
+   "text": "カーテン（1㎡あたり）"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D14",
+   "text": "770"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E14",
+   "text": "1,160"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F14",
+   "text": "693"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G14",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H14",
+   "text": "7"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A15",
+   "text": "0302"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B15",
+   "text": "その他"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C15",
+   "text": "ぬいぐるみ（30cm以下）"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D15",
+   "text": "2,200"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E15",
+   "text": "3,300"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F15",
+   "text": "1,980"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G15",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H15",
+   "text": "10"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "I15",
+   "text": "受付可否は店頭で確認"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A19",
+   "text": "※特急料金は通常料金の1.5倍（10円単位で四捨五入）。会員価格は会員証提示で適用（特急との併用不可）。"
+  },
+  {
+   "sheet": "規定",
+   "addr": "A1",
+   "text": "受付・お渡しの規定"
+  },
+  {
+   "sheet": "規定",
+   "addr": "A2",
+   "text": "項目"
+  },
+  {
+   "sheet": "規定",
+   "addr": "B2",
+   "text": "内容"
+  },
+  {
+   "sheet": "規定",
+   "addr": "C2",
+   "text": "値"
+  },
+  {
+   "sheet": "規定",
+   "addr": "A3",
+   "text": "受付締切（通常）"
+  },
+  {
+   "sheet": "規定",
+   "addr": "B3",
+   "text": "当日受付分として扱う締切時刻"
+  },
+  {
+   "sheet": "規定",
+   "addr": "C3",
+   "text": "18:30"
+  },
+  {
+   "sheet": "規定",
+   "addr": "A4",
+   "text": "受付締切（特急）"
+  },
+  {
+   "sheet": "規定",
+   "addr": "B4",
+   "text": "翌日仕上げの特急は午前中の受付分のみ"
+  },
+  {
+   "sheet": "規定",
+   "addr": "C4",
+   "text": "10:00"
+  },
+  {
+   "sheet": "規定",
+   "addr": "A5",
+   "text": "営業時間（開店）"
+  },
+  {
+   "sheet": "規定",
+   "addr": "B5",
+   "text": "平日・土曜"
+  },
+  {
+   "sheet": "規定",
+   "addr": "C5",
+   "text": "9:00"
+  },
+  {
+   "sheet": "規定",
+   "addr": "A6",
+   "text": "営業時間（閉店）"
+  },
+  {
+   "sheet": "規定",
+   "addr": "B6",
+   "text": "平日・土曜（日曜・祝日は17:00）"
+  },
+  {
+   "sheet": "規定",
+   "addr": "C6",
+   "text": "19:00"
+  },
+  {
+   "sheet": "規定",
+   "addr": "A7",
+   "text": "保管期限（日）"
+  },
+  {
+   "sheet": "規定",
+   "addr": "B7",
+   "text": "仕上がり予定日から起算。過ぎた品物は処分する場合があります"
+  },
+  {
+   "sheet": "規定",
+   "addr": "C7",
+   "text": "90"
+  },
+  {
+   "sheet": "規定",
+   "addr": "A8",
+   "text": "再仕上げ無料期間（日）"
+  },
+  {
+   "sheet": "規定",
+   "addr": "B8",
+   "text": "お渡し日から起算。仕上がりにご不満の場合"
+  },
+  {
+   "sheet": "規定",
+   "addr": "C8",
+   "text": "7"
+  },
+  {
+   "sheet": "規定",
+   "addr": "A9",
+   "text": "特急割増率"
+  },
+  {
+   "sheet": "規定",
+   "addr": "B9",
+   "text": "通常料金に対する割増"
+  },
+  {
+   "sheet": "規定",
+   "addr": "C9",
+   "text": "50%"
+  },
+  {
+   "sheet": "規定",
+   "addr": "A10",
+   "text": "会員割引率"
+  },
+  {
+   "sheet": "規定",
+   "addr": "B10",
+   "text": "会員価格の割引率（1円未満切捨て）"
+  },
+  {
+   "sheet": "規定",
+   "addr": "C10",
+   "text": "10%"
+  },
+  {
+   "sheet": "規定",
+   "addr": "A11",
+   "text": "最終改定"
+  },
+  {
+   "sheet": "規定",
+   "addr": "B11",
+   "text": "料金・規定の改定日時"
+  },
+  {
+   "sheet": "規定",
+   "addr": "C11",
+   "text": "2025/4/1 9:00"
+  },
+  {
+   "sheet": "規定",
+   "addr": "A13",
+   "text": "事故賠償"
+  },
+  {
+   "sheet": "規定",
+   "addr": "B13",
+   "text": "クリーニング事故賠償基準に基づき補償します。ボタン・付属品の破損は対象外です。"
+  }
+ ],
+ "absent": [
+  {
+   "sheet": "料金表",
+   "addr": "A16",
+   "text": "0401",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B16",
+   "text": "その他",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C16",
+   "text": "革ジャケット",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D16",
+   "text": "9,900",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E16",
+   "text": "—",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F16",
+   "text": "8,910",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G16",
+   "text": "FALSE",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H16",
+   "text": "21",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "I16",
+   "text": "取扱停止",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A17",
+   "text": "0402",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B17",
+   "text": "その他",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C17",
+   "text": "ムートンコート",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D17",
+   "text": "13,200",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E17",
+   "text": "—",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F17",
+   "text": "11,880",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G17",
+   "text": "FALSE",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "H17",
+   "text": "28",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "I17",
+   "text": "取扱停止",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E4",
+   "text": "=ROUND(D4*(1+設定!$B$3),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F4",
+   "text": "=ROUNDDOWN(D4*(1-設定!$B$4),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E5",
+   "text": "=ROUND(D5*(1+設定!$B$3),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F5",
+   "text": "=ROUNDDOWN(D5*(1-設定!$B$4),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E6",
+   "text": "=ROUND(D6*(1+設定!$B$3),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F6",
+   "text": "=ROUNDDOWN(D6*(1-設定!$B$4),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E7",
+   "text": "=ROUND(D7*(1+設定!$B$3),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F7",
+   "text": "=ROUNDDOWN(D7*(1-設定!$B$4),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E8",
+   "text": "=ROUND(D8*(1+設定!$B$3),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F8",
+   "text": "=ROUNDDOWN(D8*(1-設定!$B$4),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E9",
+   "text": "=ROUND(D9*(1+設定!$B$3),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F9",
+   "text": "=ROUNDDOWN(D9*(1-設定!$B$4),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E10",
+   "text": "=ROUND(D10*(1+設定!$B$3),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F10",
+   "text": "=ROUNDDOWN(D10*(1-設定!$B$4),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F11",
+   "text": "=ROUNDDOWN(D11*(1-設定!$B$4),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E12",
+   "text": "=ROUND(D12*(1+設定!$B$3),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F12",
+   "text": "=ROUNDDOWN(D12*(1-設定!$B$4),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F13",
+   "text": "=ROUNDDOWN(D13*(1-設定!$B$4),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E14",
+   "text": "=ROUND(D14*(1+設定!$B$3),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F14",
+   "text": "=ROUNDDOWN(D14*(1-設定!$B$4),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E15",
+   "text": "=ROUND(D15*(1+設定!$B$3),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F15",
+   "text": "=ROUNDDOWN(D15*(1-設定!$B$4),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F16",
+   "text": "=ROUNDDOWN(D16*(1-設定!$B$4),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F17",
+   "text": "=ROUNDDOWN(D17*(1-設定!$B$4),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "規定",
+   "addr": "C9",
+   "text": "=設定!B3",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "規定",
+   "addr": "C10",
+   "text": "=設定!B4",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "規定",
+   "addr": "C11",
+   "text": "=設定!B5",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "設定",
+   "addr": "A1",
+   "text": "パラメータ",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "設定",
+   "addr": "A3",
+   "text": "特急割増率",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "設定",
+   "addr": "B3",
+   "text": "50%",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "設定",
+   "addr": "A4",
+   "text": "会員割引率",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "設定",
+   "addr": "B4",
+   "text": "10%",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "設定",
+   "addr": "A5",
+   "text": "改定日時",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "設定",
+   "addr": "B5",
+   "text": "2025/4/1 9:00",
+   "reason": "sheet is hidden"
+  }
+ ]
+}

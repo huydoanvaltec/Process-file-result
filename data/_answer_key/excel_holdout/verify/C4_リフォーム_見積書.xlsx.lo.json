@@ -1,0 +1,34 @@
+{
+ "recalc": {
+  "matched": 275,
+  "mismatched": 0,
+  "accepted": 1,
+  "extra_unrecorded": 0,
+  "mismatches": [],
+  "accepted_list": [
+   {
+    "sheet": "見積_浴室",
+    "addr": "AD38",
+    "got": "社内メモ：値引き上限は5%まで（部長承認済）",
+    "reason": "covered cell in merged range"
+   }
+  ],
+  "extra": []
+ },
+ "cached": {
+  "matched": 275,
+  "mismatched": 0,
+  "accepted": 1,
+  "extra_unrecorded": 0,
+  "mismatches": [],
+  "accepted_list": [
+   {
+    "sheet": "見積_浴室",
+    "addr": "AD38",
+    "got": "社内メモ：値引き上限は5%まで（部長承認済）",
+    "reason": "covered cell in merged range"
+   }
+  ],
+  "extra": []
+ }
+}

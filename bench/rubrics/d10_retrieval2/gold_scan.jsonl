@@ -1,0 +1,29 @@
+{"id": "q01", "type": "exact", "file": "D1_ペットホテル_料金表_scan.pdf", "sheet": "1", "answer": "9,000", "note": "exact: size name; scan"}
+{"id": "q02", "type": "exact", "file": "C4_リフォーム_見積書_scan.pdf", "sheet": "2", "answer": "白鷺市本町1-14-2", "note": "exact: quote number; scan"}
+{"id": "q03", "type": "header_info", "file": "A4_賃貸マンション_入居のしおり_scan.pdf", "sheet": "1", "answer": "令和7年4月1日", "note": "header info: issue date; scan"}
+{"id": "q04", "type": "paraphrase", "file": "A1_歯科医院_受付FAQ_scan.pdf", "sheet": "2", "answer": "前日の診療終了時刻", "note": "paraphrase of FAQ no.2 answer; scan"}
+{"id": "q05", "type": "exact", "file": "B5_楽器店_商品マスタ_scan.pdf", "sheet": "3", "answer": "83,600", "note": "exact: product code; scan"}
+{"id": "q06", "type": "header_info", "file": "C2_精密板金_注文書_scan.pdf", "sheet": "2", "answer": "森下", "note": "header info: person in charge (発注元); scan"}
+{"id": "q07", "type": "paraphrase", "file": "A5_Inn_Housekeeping_SOP_scan.pdf", "sheet": "3", "answer": "24C", "note": "paraphrase of step 10 standard; scan"}
+{"id": "q08", "type": "paraphrase", "file": "C1_ビル清掃_請求明細_scan.pdf", "sheet": "1", "answer": "8,500", "note": "paraphrase of 粗大ゴミ搬出 unit price; scan"}
+{"id": "q09", "type": "deep_row", "file": "B1_自動車部品_品番マスタ_scan.pdf", "sheet": "2", "answer": "LMP-4144", "note": "deep row (47th data row); scan"}
+{"id": "q10", "type": "list", "answers": [{"file": "C1_ビル清掃_請求明細_scan.pdf", "sheet": "1", "answer": "床洗浄ワックス 1F"}, {"file": "C1_ビル清掃_請求明細_scan.pdf", "sheet": "1", "answer": "床洗浄ワックス 2F"}, {"file": "C1_ビル清掃_請求明細_scan.pdf", "sheet": "1", "answer": "排水管高圧洗浄"}], "note": "list: unit price > 30000 (38000/34000/42000); scan"}
+{"id": "q11", "type": "paraphrase", "file": "A4_賃貸マンション_入居のしおり_scan.pdf", "sheet": "1", "answer": "1か月前", "note": "paraphrase of 退去 notice period; scan"}
+{"id": "q12", "type": "deep_row", "file": "B1_自動車部品_品番マスタ_scan.pdf", "sheet": "2", "answer": "BLT-4806", "note": "deep row (46th data row); scan"}
+{"id": "q13", "type": "list", "answers": [{"file": "D3_産廃処理_料金と見積計算_scan.pdf", "sheet": "1", "answer": "廃酸"}, {"file": "D3_産廃処理_料金と見積計算_scan.pdf", "sheet": "1", "answer": "廃アルカリ"}, {"file": "D3_産廃処理_料金と見積計算_scan.pdf", "sheet": "1", "answer": "引火性廃油"}, {"file": "D3_産廃処理_料金と見積計算_scan.pdf", "sheet": "1", "answer": "感染性廃棄物"}], "note": "list: minimum fee >= 8000 (8000/8000/15000/12000); scan"}
+{"id": "q14", "type": "exact", "file": "D3_産廃処理_料金と見積計算_scan.pdf", "sheet": "1", "answer": "15,000", "note": "exact: waste type; scan"}
+{"id": "q15", "type": "list", "answers": [{"file": "B3_建材卸_価格表_scan.pdf", "sheet": "1", "answer": "IN-XPS30"}, {"file": "B3_建材卸_価格表_scan.pdf", "sheet": "1", "answer": "IN-XPS50"}, {"file": "B3_建材卸_価格表_scan.pdf", "sheet": "1", "answer": "IN-PF45"}], "note": "list: insulation, general tax-incl price > 8000 (8162/9856/16280); scan"}
+{"id": "q16", "type": "deep_row", "file": "B2_酒類卸_取引先一覧_scan.pdf", "sheet": "2", "answer": "181-7893", "note": "deep row (~55th); scan"}
+{"id": "q17", "type": "paraphrase", "file": "A2_訪問介護_業務手順書_scan.pdf", "sheet": "3", "answer": "看護師の指示がある場合のみ", "note": "paraphrase of 服薬確認 remark (点眼補助); scan"}
+{"id": "q18", "type": "exact", "file": "A3_食品工場_衛生管理規程_scan.pdf", "sheet": "1", "answer": "-25", "note": "exact: table 3 freezer lower limit; scan"}
+{"id": "q19", "type": "note", "file": "C2_精密板金_注文書_scan.pdf", "sheet": "4", "answer": "月末締め翌月末払い", "note": "note: payment terms (rule no.4); scan"}
+{"id": "q20", "type": "header_info", "file": "C3_食品卸_請求書_scan.pdf", "sheet": "1", "answer": "INV-2510-0087", "note": "header info: invoice number; scan"}
+{"id": "q21", "type": "list", "answers": [{"file": "A2_訪問介護_業務手順書_scan.pdf", "sheet": "3", "answer": "入浴介助"}, {"file": "A2_訪問介護_業務手順書_scan.pdf", "sheet": "3", "answer": "移乗介助"}, {"file": "A2_訪問介護_業務手順書_scan.pdf", "sheet": "3", "answer": "緊急時対応"}], "note": "list: 2名対応 TRUE rows (004/006/017); scan"}
+{"id": "q22", "type": "header_info", "file": "C5_イベント機材_レンタル見積_scan.pdf", "sheet": "12", "answer": "千葉", "note": "header info: person in charge; scan (担当 on p12; quote number on p11)"}
+{"id": "q23", "type": "note", "file": "D4_電気工事_積算書_scan.pdf", "sheet": "2", "answer": "夜間割増", "note": "note: night work remark; scan"}
+{"id": "q25", "type": "note", "file": "B3_建材卸_価格表_scan.pdf", "sheet": "1", "answer": "市内配送無料", "note": "note: footnote on free delivery; scan"}
+{"id": "q26", "type": "exact", "file": "B5_楽器店_商品マスタ_scan.pdf", "sheet": "5", "answer": "168,000", "note": "exact: product name; scan"}
+{"id": "q27", "type": "paraphrase", "file": "D2_クリーニング店_料金と規定_scan.pdf", "sheet": "4", "answer": "90", "note": "paraphrase of 保管期限 rule; scan"}
+{"id": "q28", "type": "note", "file": "D5_Bakery_Wholesale_Terms_scan.pdf", "sheet": "4", "answer": "JPY 1,500 fee", "note": "note: Saturday delivery fee (term no.1); scan"}
+{"id": "q29", "type": "header_info", "file": "C4_リフォーム_見積書_scan.pdf", "sheet": "3", "answer": "大森", "note": "header info: person in charge on 見積_外壁; scan"}
+{"id": "q30", "type": "list", "answers": [{"file": "D2_クリーニング店_料金と規定_scan.pdf", "sheet": "1", "answer": "着物（正絹）"}, {"file": "D2_クリーニング店_料金と規定_scan.pdf", "sheet": "1", "answer": "羽毛布団（シングル）"}, {"file": "D2_クリーニング店_料金と規定_scan.pdf", "sheet": "1", "answer": "ぬいぐるみ"}], "note": "list: 仕上がり日数 >= 10 (21/14/10); scan"}

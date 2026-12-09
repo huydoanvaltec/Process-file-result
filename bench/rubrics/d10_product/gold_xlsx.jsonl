@@ -1,0 +1,23 @@
+{"id": "p01", "type": "exact", "file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "920", "alt": [{"sheet": "価格表", "answer": "1012"}]}
+{"id": "p02", "type": "link", "answers": [{"file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "640"}, {"file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "598"}]}
+{"id": "p03", "type": "list", "answers": [{"file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "GB-1250"}, {"file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "GB-1251"}]}
+{"id": "p04", "type": "rank", "file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "IN-CF00"}
+{"id": "p05", "type": "status", "answers": [{"file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "ラワン合板"}, {"file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "取り消し線は廃番"}]}
+{"id": "p06", "type": "link", "answers": [{"file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "後継品MD-0302"}, {"file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "1020"}]}
+{"id": "p07", "type": "note", "file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "市内配送無料"}
+{"id": "p08", "type": "exact", "file": "B1_自動車部品_品番マスタ.xlsx", "sheet": "品番マスタ", "answer": "880"}
+{"id": "p09", "type": "rank", "file": "B1_自動車部品_品番マスタ.xlsx", "sheet": "品番マスタ", "answer": "BAT-6611"}
+{"id": "p10", "type": "variant", "file": "B5_楽器店_商品マスタ.xlsx", "sheet": "ギター", "answer": "58240"}
+{"id": "p11", "type": "link", "file": "B5_楽器店_商品マスタ.xlsx", "sheet": "旧価格", "answer": "112000"}
+{"id": "p12", "type": "variant", "file": "B5_楽器店_商品マスタ.xlsx", "sheet": "周辺機器", "answer": "シールド3m"}
+{"id": "p13", "type": "status", "file": "C2_精密板金_注文書.xlsx", "sheet": "注文書", "answer": "取消"}
+{"id": "p14", "type": "exact", "file": "C3_食品卸_請求書.xlsx", "sheet": "請求書", "answer": "2380"}
+{"id": "p15", "type": "note", "answers": [{"file": "D3_産廃処理_料金と見積計算.xlsx", "sheet": "料金表", "answer": "2400"}, {"file": "D3_産廃処理_料金と見積計算.xlsx", "sheet": "料金表", "answer": "600"}]}
+{"id": "p16", "type": "exact", "file": "D4_電気工事_積算書.xlsx", "sheet": "材料単価", "answer": "9600"}
+{"id": "p17", "type": "link", "answers": [{"file": "C4_リフォーム_見積書.xlsx", "sheet": "見積_浴室", "answer": "698000"}, {"file": "C4_リフォーム_見積書.xlsx", "sheet": "見積_浴室", "answer": "489000"}]}
+{"id": "p18", "type": "exact", "file": "C5_イベント機材_レンタル見積.xlsx", "sheet": "No.001", "answer": "15000", "alt": [{"sheet": "No.002", "answer": "15000"}, {"sheet": "No.004", "answer": "15000"}, {"sheet": "No.007", "answer": "15000"}, {"sheet": "No.010", "answer": "15000"}, {"sheet": "No.011", "answer": "15000"}]}
+{"id": "p19", "type": "paraphrase", "file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "520"}
+{"id": "p20", "type": "variant", "file": "B3_建材卸_価格表.xlsx", "sheet": "価格表", "answer": "1180", "alt": [{"sheet": "価格表", "answer": "920"}, {"sheet": "価格表", "answer": "1012"}]}
+{"id": "p21", "type": "list", "answers": [{"file": "B1_自動車部品_品番マスタ.xlsx", "sheet": "品番マスタ", "answer": "5760"}, {"file": "B1_自動車部品_品番マスタ.xlsx", "sheet": "品番マスタ", "answer": "6480"}]}
+{"id": "p22", "type": "exact", "answers": [{"file": "C2_精密板金_注文書.xlsx", "sheet": "注文書", "answer": "別途協議"}, {"file": "C2_精密板金_注文書.xlsx", "sheet": "注文書", "answer": "3650"}]}
+{"id": "p23", "type": "paraphrase", "file": "D1_ペットホテル_料金表.xlsx", "sheet": "料金表", "answer": "7200"}

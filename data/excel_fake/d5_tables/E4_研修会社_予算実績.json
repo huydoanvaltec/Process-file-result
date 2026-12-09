@@ -1,0 +1,579 @@
+{
+ "file": "E4_研修会社_予算実績.xlsx",
+ "group": "Structured",
+ "level": 4,
+ "level_rule": "Rất khó: bố cục 方眼紙, bảng nằm cạnh nhau trên cùng dòng, nội dung chỉ có trong text box / ảnh, vùng ngoài vùng in, công thức mảng, structured reference, công thức không lưu kết quả, ô lỗi",
+ "title": "研修 予算・実績（上期）",
+ "description": "Ngân sách và thực tế các khoá đào tạo: bảng ngân sách (4 cột) và bảng thực tế (5 cột) nằm sát nhau, không có dòng trống ở giữa, lưới cột khác nhau; cột 予算差異 của bảng thực tế tra ngân sách bằng VLOOKUP từ bảng phía trên.",
+ "route": "JSON",
+ "features": [
+  "2 bảng sát nhau không dòng trống",
+  "số cột khác nhau",
+  "VLOOKUP sang bảng phía trên",
+  "dòng tổng của mỗi bảng",
+  "chênh lệch tổng = tổng thực tế − tổng ngân sách"
+ ],
+ "tool_notes": [],
+ "plan_days": [
+  "D5"
+ ],
+ "calc": {
+  "mode": "auto",
+  "iterate": false
+ },
+ "named_ranges": [],
+ "names": [],
+ "external_links": [],
+ "shared_formulas": [],
+ "sheets": [
+  {
+   "name": "研修予算実績",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "研修 予算・実績（2026年度 上期）",
+     "display": "研修 予算・実績（2026年度 上期）"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "研修名",
+     "display": "研修名"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "回数",
+     "display": "回数"
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "単価",
+     "display": "単価"
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "予算額",
+     "display": "予算額"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "新人研修",
+     "display": "新人研修"
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 2,
+     "display": "2"
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 450000,
+     "display": "450,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D4",
+     "type": "number",
+     "value": 900000,
+     "display": "900,000",
+     "number_format": "#,##0",
+     "formula": "=B4*C4",
+     "refs": [
+      "研修予算実績!B4",
+      "研修予算実績!C4"
+     ]
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "管理職研修",
+     "display": "管理職研修"
+    },
+    {
+     "addr": "B5",
+     "type": "number",
+     "value": 3,
+     "display": "3"
+    },
+    {
+     "addr": "C5",
+     "type": "number",
+     "value": 380000,
+     "display": "380,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D5",
+     "type": "number",
+     "value": 1140000,
+     "display": "1,140,000",
+     "number_format": "#,##0",
+     "formula": "=B5*C5",
+     "refs": [
+      "研修予算実績!B5",
+      "研修予算実績!C5"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "営業研修",
+     "display": "営業研修"
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 4,
+     "display": "4"
+    },
+    {
+     "addr": "C6",
+     "type": "number",
+     "value": 220000,
+     "display": "220,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 880000,
+     "display": "880,000",
+     "number_format": "#,##0",
+     "formula": "=B6*C6",
+     "refs": [
+      "研修予算実績!B6",
+      "研修予算実績!C6"
+     ]
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "安全衛生研修",
+     "display": "安全衛生研修"
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 2,
+     "display": "2"
+    },
+    {
+     "addr": "C7",
+     "type": "number",
+     "value": 150000,
+     "display": "150,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": "=B7*C7",
+     "refs": [
+      "研修予算実績!B7",
+      "研修予算実績!C7"
+     ]
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "予算計",
+     "display": "予算計"
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": 3220000,
+     "display": "3,220,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(D4:D7)",
+     "refs": [
+      "研修予算実績!D4:D7"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "研修名",
+     "display": "研修名"
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "実施回数",
+     "display": "実施回数"
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "参加者数",
+     "display": "参加者数"
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "実績額",
+     "display": "実績額"
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "予算差異",
+     "display": "予算差異"
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "新人研修",
+     "display": "新人研修"
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 2,
+     "display": "2"
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 38,
+     "display": "38"
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 912000,
+     "display": "912,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 12000,
+     "display": "12,000",
+     "number_format": "#,##0",
+     "formula": "=D10-VLOOKUP(A10,$A$4:$D$7,4,FALSE)",
+     "refs": [
+      "研修予算実績!D10",
+      "研修予算実績!A10",
+      "研修予算実績!A4:D7"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "管理職研修",
+     "display": "管理職研修"
+    },
+    {
+     "addr": "B11",
+     "type": "number",
+     "value": 2,
+     "display": "2"
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 21,
+     "display": "21"
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 744000,
+     "display": "744,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": -396000,
+     "display": "-396,000",
+     "number_format": "#,##0",
+     "formula": "=D11-VLOOKUP(A11,$A$4:$D$7,4,FALSE)",
+     "refs": [
+      "研修予算実績!D11",
+      "研修予算実績!A11",
+      "研修予算実績!A4:D7"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "営業研修",
+     "display": "営業研修"
+    },
+    {
+     "addr": "B12",
+     "type": "number",
+     "value": 4,
+     "display": "4"
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 55,
+     "display": "55"
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 861000,
+     "display": "861,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": -19000,
+     "display": "-19,000",
+     "number_format": "#,##0",
+     "formula": "=D12-VLOOKUP(A12,$A$4:$D$7,4,FALSE)",
+     "refs": [
+      "研修予算実績!D12",
+      "研修予算実績!A12",
+      "研修予算実績!A4:D7"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "安全衛生研修",
+     "display": "安全衛生研修"
+    },
+    {
+     "addr": "B13",
+     "type": "number",
+     "value": 3,
+     "display": "3"
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 64,
+     "display": "64"
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 228000,
+     "display": "228,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": -72000,
+     "display": "-72,000",
+     "number_format": "#,##0",
+     "formula": "=D13-VLOOKUP(A13,$A$4:$D$7,4,FALSE)",
+     "refs": [
+      "研修予算実績!D13",
+      "研修予算実績!A13",
+      "研修予算実績!A4:D7"
+     ]
+    },
+    {
+     "addr": "C14",
+     "type": "text",
+     "value": "実績計",
+     "display": "実績計"
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 2745000,
+     "display": "2,745,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(D10:D13)",
+     "refs": [
+      "研修予算実績!D10:D13"
+     ]
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": -475000,
+     "display": "-475,000",
+     "number_format": "#,##0",
+     "formula": "=D14-D8",
+     "refs": [
+      "研修予算実績!D14",
+      "研修予算実績!D8"
+     ]
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "T1",
+   "sheet": "研修予算実績",
+   "range": "A3:D8",
+   "header_rows": 1,
+   "columns": [
+    "研修名",
+    "回数",
+    "単価",
+    "予算額"
+   ],
+   "data_rows": 4,
+   "title": "予算",
+   "route": "JSON",
+   "note": "dòng 8 là tổng"
+  },
+  {
+   "id": "T2",
+   "sheet": "研修予算実績",
+   "range": "A9:E14",
+   "header_rows": 1,
+   "columns": [
+    "研修名",
+    "実施回数",
+    "参加者数",
+    "実績額",
+    "予算差異"
+   ],
+   "data_rows": 4,
+   "title": "実績",
+   "route": "JSON",
+   "note": "tiêu đề ở dòng 9, ngay dưới dòng tổng của bảng 予算"
+  }
+ ],
+ "regions": [],
+ "relations": [
+  {
+   "target": "研修予算実績!D4",
+   "meaning": "予算額 = 回数 × 単価",
+   "formula": "=B4*C4",
+   "sources": [
+    "研修予算実績!B4",
+    "研修予算実績!C4"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "研修予算実績!D5",
+   "meaning": "予算額 = 回数 × 単価",
+   "formula": "=B5*C5",
+   "sources": [
+    "研修予算実績!B5",
+    "研修予算実績!C5"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "研修予算実績!D6",
+   "meaning": "予算額 = 回数 × 単価",
+   "formula": "=B6*C6",
+   "sources": [
+    "研修予算実績!B6",
+    "研修予算実績!C6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "研修予算実績!D7",
+   "meaning": "予算額 = 回数 × 単価",
+   "formula": "=B7*C7",
+   "sources": [
+    "研修予算実績!B7",
+    "研修予算実績!C7"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "研修予算実績!D8",
+   "meaning": "予算計",
+   "formula": "=SUM(D4:D7)",
+   "sources": [
+    "研修予算実績!D4:D7"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "研修予算実績!E10",
+   "meaning": "予算差異 = 実績額 − 予算額",
+   "formula": "=D10-VLOOKUP(A10,$A$4:$D$7,4,FALSE)",
+   "sources": [
+    "研修予算実績!D10",
+    "研修予算実績!A10",
+    "研修予算実績!A4:D7"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "研修予算実績!E11",
+   "meaning": "予算差異 = 実績額 − 予算額",
+   "formula": "=D11-VLOOKUP(A11,$A$4:$D$7,4,FALSE)",
+   "sources": [
+    "研修予算実績!D11",
+    "研修予算実績!A11",
+    "研修予算実績!A4:D7"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "研修予算実績!E12",
+   "meaning": "予算差異 = 実績額 − 予算額",
+   "formula": "=D12-VLOOKUP(A12,$A$4:$D$7,4,FALSE)",
+   "sources": [
+    "研修予算実績!D12",
+    "研修予算実績!A12",
+    "研修予算実績!A4:D7"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "研修予算実績!E13",
+   "meaning": "予算差異 = 実績額 − 予算額",
+   "formula": "=D13-VLOOKUP(A13,$A$4:$D$7,4,FALSE)",
+   "sources": [
+    "研修予算実績!D13",
+    "研修予算実績!A13",
+    "研修予算実績!A4:D7"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "研修予算実績!D14",
+   "meaning": "実績計",
+   "formula": "=SUM(D10:D13)",
+   "sources": [
+    "研修予算実績!D10:D13"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "研修予算実績!E14",
+   "meaning": "差異計 = 実績計 − 予算計",
+   "formula": "=D14-D8",
+   "sources": [
+    "研修予算実績!D14",
+    "研修予算実績!D8"
+   ],
+   "dependency_depth": 3
+  }
+ ],
+ "table_relations": []
+}

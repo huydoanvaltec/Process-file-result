@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-03",
   "days": [
     {
       "id": "D1",
@@ -7,7 +7,7 @@
       "goal": "Tạo dữ liệu có đáp án để các ngày sau chấm tự động.",
       "status": "xong",
       "date": "2026-11-19",
-      "summary": "Đã tạo xong bộ dữ liệu: 77 file Excel (.xlsx), 56 PDF xuất từ Excel, 168 bản scan giả lập, 15 PDF phân loại. Đây là dữ liệu giả do agent tạo, holdout để riêng.",
+      "summary": "Đã tạo xong bộ dữ liệu có đáp án: 77 file Excel (69 .xlsx, 7 .xls, 1 .xlsm), 56 PDF xuất từ Excel, 168 bản scan, 15 PDF phân loại; thêm 14 file Excel cho Ngày 5 và 20 workbook kèm bản PDF và scan để đo kết quả cuối.",
       "view": "d1",
       "items": [
         {
@@ -227,7 +227,7 @@
           "score": 100,
           "level": "Tốt",
           "best": true,
-          "does": "Đúng mọi ô (2.928/2.928); thêm công thức (1.377/1.377), dòng/cột ẩn (21/21), sheet ẩn (6/6); tự gắn cờ 12/12 ngày openpyxl sai, 0 cờ thừa.",
+          "does": "Đúng mọi ô (2.928/2.928); thêm công thức, ô gộp, định dạng và cờ ẩn từ openpyxl (sheet ẩn 3/3, dòng ẩn 1/1, cột ẩn 1/1).",
           "not": "Không có tên định dạng ngày kiểu Nhật (14 ô); chạy hai thư viện.",
           "what": "Hai thư viện đọc .xlsx ghép theo địa chỉ ô. python-calamine (Rust, gọi từ Python) trả giá trị từng ô, rất nhanh; openpyxl (Python) thêm ô gộp, comment, công thức, định dạng, vùng in."
         },
@@ -277,7 +277,7 @@
           "score": 99.6,
           "level": "Khá",
           "best": false,
-          "does": "Giá trị 2.916/2.928 ô; công thức 1.377/1.377; chia bảng sạch 21/23.",
+          "does": "Giá trị 2.916/2.928 ô; chia bảng sạch 21/23.",
           "not": "12 ngày kiểu Nhật (令和) ra số seri; openpyxl chậm hơn calamine khoảng 15 lần; ks không thay được việc đọc giá trị ô.",
           "what": "openpyxl đọc giá trị, công thức, ô gộp; ks-xlsx-parser (Python) cắt sheet thành các khối bảng và đánh dấu ô công thức."
         },
@@ -320,7 +320,7 @@
       "goal": "Đánh giá khả năng tách các bảng nằm chung một sheet của 8 công cụ đọc Excel, so với cách đọc của Day 2.",
       "status": "xong",
       "date": "2026-11-23",
-      "summary": "Tách bảng trong sheet Excel chứa nhiều bảng (13 file, 29 bảng, 935 vùng ô gộp, 8 công cụ). Cách đọc của Day 2 (calamine + openpyxl) đọc đủ nội dung nhưng không tách được bảng; ks-xlsx-parser tách được bảng nhưng không giữ công thức và vùng ô gộp. Phương án đề xuất: ks-xlsx-parser xác định ranh giới khối, calamine và openpyxl cung cấp nội dung và công thức, ghép theo địa chỉ ô. Hạn chế: bảng có đường nối bị gộp thành một khối, cần người rà soát.",
+      "summary": "Tách bảng trong sheet Excel chứa nhiều bảng (13 file, 29 bảng, 935 vùng ô gộp, 8 công cụ). Cách đọc của Day 2 (calamine + openpyxl) đọc đủ nội dung nhưng không tách được bảng; ks-xlsx-parser tách được bảng nhưng không giữ công thức và vùng ô gộp. Phương án đề xuất: ks-xlsx-parser xác định ranh giới khối, calamine và openpyxl cung cấp nội dung và công thức, ghép theo địa chỉ ô. Hạn chế: bảng có đường nối bị gộp thành một khối, cần người rà soát; nhãn nhóm dùng chung cho hai bảng cạnh nhau chỉ nằm ở bảng bên trái.",
       "view": "d3",
       "items": [],
       "takeaways": {
@@ -330,6 +330,7 @@
         ],
         "care": [
           "Bảng có đường nối (ô gộp trải qua cả hai bảng hoặc nằm sát bảng) bị gộp thành một khối: C5, C6, C7. Cần người rà soát.",
+          "Nhãn nhóm dùng chung cho hai bảng cạnh nhau (ví dụ tên chi nhánh) chỉ nằm ở ô đầu dòng, nên luôn thuộc khối bên trái; bảng bên phải mất thông tin nhóm (Estimate_03).",
           "ks-xlsx-parser chỉ đánh dấu ô công thức bằng [=], không kèm biểu thức; docling không có công thức lẫn địa chỉ ô."
         ],
         "next": []
@@ -343,6 +344,15 @@
           "got": "ks trả một khối A18:AP63 (C5) và A28:AP64 (C6). Khi hai bảng cách nhau một cột trống và không có ô gộp trải qua (C6, hai bảng giá vốn), ks tách đúng.",
           "why": "Excel chỉ lưu từng ô, không lưu khái niệm bảng. Công cụ xác định khối theo vùng ô liền kề, nên ô gộp rộng khiến vùng này liền mạch.",
           "fix": "Rà soát thủ công các khối rộng bất thường; không xây dựng quy tắc tách bảng riêng cho từng bố cục."
+        },
+        {
+          "title": "Nhãn nhóm dùng chung bị kẹt ở bảng bên trái",
+          "tools": "ks-xlsx-parser",
+          "excel": "Estimate_03: hai bảng A30:W65 và Y30:AP65 cách nhau cột X trống. Dòng nhóm 「A：弊社DC（ハウジング）」 (hàng 32) và 「B：本社」 (hàng 39) có màu nền, viền trải từ A đến AP nhưng không phải ô gộp: chữ chỉ ở A32, A39.",
+          "expected": "Hai bảng tách riêng, mỗi bảng đều biết dòng nào thuộc nhóm nào",
+          "got": "ks tách đúng hai khối vì cột X không có giá trị; nhãn nhóm chỉ nằm ở khối bên trái, khối Y30:AP65 có hàng 32 và 39 trống. Cùng bố cục mà dòng nhóm là ô gộp A:AP thì hai bảng bị gộp (C5, C6).",
+          "why": "Mỗi ô chỉ thuộc một khối, còn nhãn nhóm là ngữ cảnh theo hàng dùng chung cho mọi bảng trên các hàng đó.",
+          "fix": "Người rà soát gán lại nhãn nhóm cho bảng bên phải."
         }
       ],
       "best": "Kết hợp ks-xlsx-parser (ranh giới khối) + calamine (giá trị) + openpyxl (công thức, định dạng, vùng ô gộp), ghép theo địa chỉ ô",
@@ -425,7 +435,7 @@
       "label": "D4+5",
       "title": "Công thức: số đã đúng chưa, lấy từ đâu",
       "goal": "Kiểm từng công thức trong file Excel: tính lại có ra đúng số đang lưu không; số nào cũ, gõ đè, lỗi nào bị che; và số sai kéo theo những ô nào.",
-      "status": "đang",
+      "status": "xong",
       "date": "2026-11-26",
       "summary": "Kiểm công thức trong 14 file Excel (368 ô công thức): tính lại từng công thức, so với số đang lưu, rồi lần theo công thức để biết số sai kéo theo những tổng nào.\nKết quả: chọn LibreOffice tính lại + phép kiểm + lần theo công thức. Công thức hay gặp tính lại đúng 333/333 ô; bắt đủ số cũ 16/16, số gõ đè 1/1, lỗi bị IFERROR che 12/12; chỉ ra 6 ô tổng tính đúng nhưng lấy số từ ô có cờ.\nCòn yếu: số gõ tay ở ô đầu một cột công thức bị gắn nhầm cờ gõ đè; liên kết ngoài chỉ được báo, không biết file nguồn đã đổi giá.",
       "view": "d4",
@@ -435,11 +445,11 @@
         {
           "name": "Đề xuất: tính lại + phép kiểm + lần theo công thức",
           "sub": "LibreOffice tính lại; so với số đang lưu",
-          "score": 99.7,
+          "score": 100,
           "level": "Tốt",
           "best": true,
           "what": "Đọc số đang lưu và công thức của từng ô, cho LibreOffice tính lại cả file, rồi so hai bên. Chỗ lệch hoặc đáng ngờ được gắn cờ cho người kiểm; không tự sửa số.",
-          "does": "Công thức hay gặp tính lại đúng 333/333 ô. Bắt đủ số cũ 16/16, số gõ đè 1/1, ô lỗi 8/8, lỗi bị IFERROR che 12/12; số đổi theo ngày 5/5 tách riêng. Lần theo công thức: 6 ô tổng tính đúng nhưng lấy số từ ô có cờ được ghi rõ cần xem vì đâu; danh sách cần xem chỉ gồm ô gốc (24 ô thay vì 35 ô có cờ). Kiểm bằng cách đổi thử từng ô gốc rồi tính lại: 50/52 ô bị kéo theo khớp, không ô nào bị sót. Vai trò Tổng / Tiểu kế đúng 101/101 trên 9 file báo giá, hoá đơn.",
+          "does": "Công thức hay gặp tính lại đúng 333/333 ô. Bắt đủ số cũ 16/16, số gõ đè 1/1, ô lỗi 8/8, lỗi bị IFERROR che 12/12; số đổi theo ngày 5/5 tách riêng. Lần theo công thức: 6 ô tổng tính đúng nhưng lấy số từ ô có cờ được ghi rõ cần xem vì đâu; danh sách cần xem chỉ gồm ô gốc (24 ô thay vì 35 ô có cờ). Kiểm bằng cách đổi thử từng ô gốc rồi tính lại: 50/52 ô bị kéo theo khớp, không ô nào bị sót. Trên 9 file báo giá, hoá đơn: vai trò Tổng / Tiểu kế / Dòng đúng 108/108 ô, quan hệ cộng 101/101.",
           "not": "Số gõ tay ở ô đầu cột công thức bị gắn nhầm cờ gõ đè (1 ô). Liên kết ngoài tính theo bản sao lưu trong file, không biết file nguồn đã đổi giá. Cả bộ có 6 cờ thừa trên 37 file; 5 cờ còn lại ở trường hợp hiếm (hàm LAMBDA, bảng pivot, mã lỗi Excel khác LibreOffice)."
         },
         {
@@ -741,25 +751,25 @@
       "goal": "Đo công cụ đọc PDF có lớp chữ.",
       "status": "xong",
       "date": "2026-11-30",
-      "summary": "D6 làm gì: đọc PDF có lớp chữ ra chữ, số, bảng và toạ độ trên trang, rồi đối chiếu từng ô với vị trí ô trong file Excel gốc.\nKết quả: trên 37 PDF (báo giá, hoá đơn, bảng dữ liệu, văn bản), phương án kết hợp Camelot + pdfplumber đọc đủ 2260/2260 chữ và 1499/1499 số; ô bảng khớp 1642/1768; hai ô cùng dòng Excel luôn cùng dòng trên trang (1949/1949). Mọi ô Camelot đọc sai đều có cờ cho người kiểm (192/192). Đầu ra có cùng dạng với Excel (bảng có tên cột, loại dòng, số đã chuẩn hoá, nguồn và mức chắc chắn của từng giá trị): 2391/2794 giá trị đúng cột, 1648/1648 số đúng. Khi có file Excel, 3495/4078 ô bảng được gán địa chỉ ô Excel, đúng cả 3495.\nChỗ yếu: hai bảng nối với nhau bằng đường kẻ chung bị trả về thành một bảng, và không có cờ.",
+      "summary": "D6 làm gì: đọc PDF có lớp chữ ra chữ, số, bảng và toạ độ trên trang, rồi đối chiếu từng ô với vị trí ô trong file Excel gốc.\nKết quả: trên 37 PDF (báo giá, hoá đơn, bảng dữ liệu, văn bản), trong bảng dùng Camelot, ngoài bảng dùng pdfplumber: đọc đủ 1499/1499 số, 2258/2260 chữ, đúng 1717/1768 ô bảng. Đầu ra có cùng dạng với Excel (bảng có tên cột, loại dòng, số đã chuẩn hoá, nguồn và mức chắc chắn của từng giá trị): 2942/3062 giá trị đúng cột, 1791/1791 số đúng. Khi có file Excel, 3816/4283 ô bảng được gán địa chỉ ô Excel, đúng cả 3816, và phát hiện 20/20 ô Camelot đọc sai.\nChỗ yếu: hai bảng nối với nhau bằng đường kẻ chung bị trả về thành một bảng; bảng không kẻ khung đôi khi dính chữ hai cột.",
       "view": "d6",
       "items": [],
-      "best": "Camelot (auto) + pdfplumber, giữ toạ độ, có cờ hai nguồn và đối soát Excel",
-      "note": "Đo trên 37 PDF (103 trang, 4723 ô in ra, 109 bảng). 19 PDF có sheet rộng hơn khổ giấy (một dòng Excel bị in sang hai trang) được chấm riêng: chữ và số vẫn gần đủ, ô bảng khớp 647/811.",
+      "best": "Camelot (auto) + pdfplumber, giữ toạ độ, đối soát Excel",
+      "note": "Đo trên 37 PDF (103 trang, 4723 ô in ra, 109 bảng). 19 PDF có sheet rộng hơn khổ giấy (một dòng Excel bị in sang hai trang) được chấm riêng: chữ và số vẫn gần đủ, ô bảng khớp 695/811.",
       "ranking": [
         {
           "name": "Kết hợp Camelot (auto) + pdfplumber (đề xuất)",
-          "sub": "chữ 2260/2260 · số 1499/1499 · ô bảng 1642/1768 · cùng dòng 1949/1949 · 1,2 giây/file",
+          "sub": "chữ 2258/2260 · số 1499/1499 · ô bảng 1717/1768 · 1,49 giây/file",
           "score": null,
           "level": "Đáp ứng",
           "best": true,
           "what": "Camelot tách bảng và cho toạ độ từng ô; pdfplumber đọc chữ ngoài bảng kèm toạ độ dòng, và đọc lại bảng kẻ khung làm nguồn thứ hai; có file Excel thì mỗi ô bảng được ghi địa chỉ ô Excel.",
-          "does": "Đủ chữ và số; bảng tốt nhất; dựng lại được trang từ JSON; cờ hai nguồn đúng 381/385; mọi ô Camelot đọc sai đều có cờ (192/192); gán đúng 3495/3495 ô Excel. Đầu ra dạng bảng có tên cột như Excel: 2391/2794 giá trị đúng cột, loại dòng đúng 2996/3002.",
+          "does": "Đủ chữ và số; bảng tốt nhất; dựng lại được trang từ JSON; đối soát Excel phát hiện 20/20 ô Camelot đọc sai; gán đúng 3816/3816 ô Excel. Đầu ra dạng bảng có tên cột như Excel: 2942/3062 giá trị đúng cột, loại dòng đúng 3264/3270.",
           "not": "Hai bảng nối bằng ô gộp trải ngang (file C5) bị gộp thành một, không có cờ; 337 ô chữ trùng nhiều ô Excel không gán được địa chỉ. Tiêu đề bị đọc dính làm lệch tên cột (có dấu không chắc)."
         },
         {
           "name": "Camelot (auto)",
-          "sub": "chữ 1931/2260 · số 1466/1499 · ô bảng 1642/1768 · 1,05 giây/file",
+          "sub": "chữ 1927/2260 · số 1466/1499 · ô bảng 1717/1768 · 1,43 giây/file",
           "score": null,
           "level": "Đáp ứng một phần",
           "best": false,
@@ -803,7 +813,7 @@
       "id": "D7",
       "title": "PDF scan",
       "goal": "Đọc bản scan bằng OCR trong luồng của LocalAI: chữ, số, bảng có đủ và đúng không.",
-      "status": "đang",
+      "status": "xong",
       "date": "2026-11-30",
       "summary": "Đọc 26 trang scan của 12 file bằng OCR, đặt model vào đúng chỗ đọc ảnh trong luồng của LocalAI.\nKết quả: chọn OvisOCR3. Trên 6 trang bảng chính, OvisOCR3 đúng 228/229 số và 217/228 ô bảng; HunyuanOCR (model LocalAI đang dùng) đúng 155/229 số và 113/228 ô bảng.\nCòn yếu: HunyuanOCR bỏ cả phần trang (bảng thứ hai, cột số tiền, khối tổng) mà không báo lỗi; OvisOCR3 còn nhầm vài chữ và ghi ㎡ thành công thức.",
       "view": "d7",
@@ -1068,40 +1078,171 @@
       "goal": "Phân loại từng trang PDF thành Native, Scan, Mixed (lớp chữ dưới ảnh scan) hoặc trống bằng chỉ số đo được trong file, rồi đưa mỗi loại tới bộ đọc phù hợp.",
       "status": "xong",
       "date": "2026-12-02",
-      "summary": "Phân loại 48 trang của 10 file PDF chỉ bằng code, không model: mỗi trang có lớp chữ hay không, và lớp chữ có hiện ra trên trang không.\nKết quả: loại trang đúng 48/48, file đúng 10/10, 43 ms/trang không cần GPU. Native đọc lớp chữ (Camelot + pdfplumber); Scan và Mixed đọc bằng OvisOCR3; trang trống bỏ qua.\nCòn yếu: Table-heavy (≥ 2/3 chữ trong bảng) chỉ đúng 12/20 trang native; bảng không kẻ khung đo ra 0% chữ trong bảng.",
+      "summary": "Phân loại 48 trang của 10 file PDF chỉ bằng code, không model: mỗi trang có lớp chữ hay không, và lớp chữ có hiện ra trên trang không.\nKết quả: loại trang đúng 48/48, file đúng 10/10, 43 ms/trang không cần GPU. Native đọc lớp chữ (Camelot + pdfplumber); Scan và Mixed đọc bằng OvisOCR3; trang trống bỏ qua.\nCòn yếu: sau phân loại, OvisOCR3 đọc bảng không kẻ khung trên trang Mixed đúng số nhưng dồn giá trị sang trái một cột (37/37 dòng ở một trang danh sách xuất hàng).",
       "view": "d9",
       "items": [],
       "best": "Phân loại bằng lớp chữ và độ hiện của chữ (pdfplumber + pypdfium2) → Native: Camelot + pdfplumber; Scan / Mixed: OvisOCR3; trang trống: bỏ qua",
       "stories": [
         {
-          "title": "Bảng không kẻ khung: Table-heavy đo ra 0%",
-          "tools": "Bộ phân loại",
-          "excel": "Danh sách xuất hàng 143 trang, khoảng 37 dòng mỗi trang, không đường kẻ",
-          "expected": "Table-heavy",
-          "got": "0% chữ trong bảng → không Table-heavy (3 trang như vậy)",
-          "why": "Mật độ bảng chỉ tính bảng có đường kẻ.",
-          "fix": "Không đổi đường đi của trang; giữ làm thông tin phụ."
-        },
-        {
-          "title": "Ảnh có chữ: Table-heavy báo nhầm",
-          "tools": "Bộ phân loại",
-          "excel": "Danh sách thiết bị 5 dòng + sơ đồ mặt bằng dạng ảnh",
-          "expected": "không Table-heavy (chữ trong ảnh nhiều)",
-          "got": "74% chữ của lớp chữ trong bảng → Table-heavy",
-          "why": "Chữ trong ảnh không có trong lớp chữ nên không được đếm.",
-          "fix": "Không đổi đường đi của trang."
+          "title": "Trang Mixed, bảng không kẻ khung: giá trị lệch một cột",
+          "tools": "OvisOCR3 (sau phân loại)",
+          "excel": "Danh sách xuất hàng không kẻ khung, lớp chữ ẩn đặt trên ảnh quét; bảng 37 dòng",
+          "expected": "mỗi giá trị dưới đúng cột; 金額 dưới 金額",
+          "got": "số đúng (số lượng × đơn giá = thành tiền khớp 37/37 dòng) nhưng ngày giờ gộp với mã khách, mã hàng gộp với tên hàng, nên 金額 nằm dưới 単価",
+          "why": "Cột đặt sát nhau, không có đường kẻ; lỗi bảng không kẻ khung đã gặp ở D8.",
+          "fix": "Trang vẫn đi đúng đường (Mixed → OCR); giá trị lệch cột cần người kiểm."
         }
       ]
     },
     {
       "id": "D10",
-      "title": "Tổng hợp",
-      "goal": "Tổng hợp kết quả D2–D9 cho báo cáo.",
-      "status": "chưa",
-      "date": "",
-      "summary": "",
+      "title": "Báo cáo tổng kết: kiến trúc và kết quả D1–D9",
+      "goal": "Tổng kết các bước D1–D9, ghép thành kiến trúc đọc tài liệu và đo lại toàn bộ dữ liệu bằng luồng cuối.",
+      "status": "xong",
+      "date": "2026-12-03",
+      "summary": "Làm gì: tổng kết D1–D9 thành kiến trúc đọc tài liệu, đo lại một lần trên toàn bộ 20 workbook, 241 trang PDF, 96 trang scan.\nKết quả: đọc riêng theo loại file, OCR theo từng trang, số vào DB, văn bản vào RAG. Chữ đúng 100% (Excel), 99,9% (PDF), 98,9% (scan); Excel 51894/51894 ô; 99423 giá trị nạp vào DB không mất giá trị nào.\nCòn yếu: cấu trúc bảng ở PDF và scan: 47% (PDF) và 57% (scan) ô đúng dưới tiêu đề cột, Excel 96%, chủ yếu ở bảng không kẻ khung có cột sát nhau.",
       "view": "",
-      "items": []
+      "items": [],
+      "doc": "https://claude.ai/artifact/8ptkEtE1C1mxKr51u3jWtg",
+      "takeaways": {
+        "use": [
+          "Đọc riêng theo loại file (Excel: calamine, openpyxl, ks-xlsx-parser, LibreOffice; PDF: Camelot + pdfplumber; scan: OvisOCR3), sau đó cùng một dạng bảng, chung phép kiểm và chỗ lưu.",
+          "Phân loại từng trang bằng code (41 ms/trang): có chữ thì đọc lớp chữ, scan hoặc mixed thì OCR, trang trống bỏ qua.",
+          "Số và bảng vào DB có cấu trúc, đoạn văn vào RAG (trỏ về DB), câu điều kiện thành rule có người duyệt.",
+          "Mỗi giá trị mang nguồn: file, sheet hoặc trang, ô hoặc toạ độ; công cụ đọc và lần chạy ghi theo file. 1043/1043 đoạn RAG trỏ được về ô hoặc trang gốc."
+        ],
+        "care": [
+          "Bảng không kẻ khung, cột sát nhau: PDF và scan gộp cột, giá trị lệch cột nhưng số vẫn đúng nên phép kiểm không bắt được.",
+          "Sheet rộng in sang hai trang: nhãn tổng ở trang trái, số ở trang phải, PDF và scan không nhận ra dòng tổng.",
+          "Scan chỉ có nguồn tới cấp trang; OCR đổi vài ký tự (㎡, 〜, số toàn góc) và không giữ ô gộp dọc.",
+          "Điều kiện viết trong ô bảng hoặc dòng đầu trang (giảm 20% con thứ hai, làm tròn giá có thuế) không thành ứng viên rule; chỉ công thức, ghi chú ※ và comment được gom."
+        ]
+      },
+      "matrix_cols": [
+        "Excel",
+        "PDF",
+        "Scan"
+      ],
+      "matrix": [
+        {
+          "label": "Chữ",
+          "hint": "96 trang có đủ 3 dạng",
+          "cells": [
+            [
+              "ok",
+              "4481/4481"
+            ],
+            [
+              "ok",
+              "4477/4481"
+            ],
+            [
+              "ok",
+              "4433/4481"
+            ]
+          ]
+        },
+        {
+          "label": "Số tiền",
+          "hint": "thành phần và kết quả phép tính",
+          "cells": [
+            [
+              "ok",
+              "396/396"
+            ],
+            [
+              "ok",
+              "381/387"
+            ],
+            [
+              "ok",
+              "381/385"
+            ]
+          ]
+        },
+        {
+          "label": "Bảng tìm thấy",
+          "cells": [
+            [
+              "ok",
+              "97/97"
+            ],
+            [
+              "ok",
+              "89/97"
+            ],
+            [
+              "ok",
+              "92/97"
+            ]
+          ]
+        },
+        {
+          "label": "Ô dưới đúng tiêu đề cột",
+          "cells": [
+            [
+              "ok",
+              "3060/3193",
+              "96%"
+            ],
+            [
+              "bad",
+              "1501/3193",
+              "47%"
+            ],
+            [
+              "bad",
+              "1814/3193",
+              "57%"
+            ]
+          ]
+        },
+        {
+          "label": "Ô gộp",
+          "cells": [
+            [
+              "ok",
+              "36/36"
+            ],
+            [
+              "bad",
+              "14/19"
+            ],
+            [
+              "bad",
+              "3/19"
+            ]
+          ]
+        },
+        {
+          "label": "Dòng tổng",
+          "cells": [
+            [
+              "bad",
+              "24/41"
+            ],
+            [
+              "bad",
+              "15/41"
+            ],
+            [
+              "bad",
+              "15/41"
+            ]
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "title": "Bảng không kẻ khung: giá trị lệch một cột",
+          "tools": "OvisOCR3, Camelot",
+          "excel": "Danh sách xuất hàng 143 trang, khoảng 37 dòng mỗi trang, không đường kẻ; dòng đầu trang 1: SH25-000001 · 2025/4/1 8:30 · C0012 · みどり野ファーム · … · 50 · 165 · 8,250",
+          "expected": "8,250 dưới 金額",
+          "got": "Scan: ngày giờ gộp với mã khách, 165 dưới 数量, 8,250 dưới 単価. PDF: 3 cột gộp làm một ô, dòng đầu trang lọt vào bảng, tiêu đề đúng 56/13761 ô",
+          "why": "Cột đặt sát nhau, không có đường kẻ; số vẫn đúng (50 × 165 = 8,250) nên phép kiểm không thấy lỗi.",
+          "fix": "So số ô mỗi dòng với số cột tiêu đề, lệch thì gắn cờ; dòng lặp ở đầu mọi trang coi là đầu trang."
+        }
+      ]
     }
   ]
 }

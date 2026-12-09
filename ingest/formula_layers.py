@@ -14,6 +14,8 @@ Flags of a formula cell
     volatile       the result depends on when it is computed: TODAY, NOW, RAND, RANDBETWEEN, or a cell that does
     external       the formula reads another workbook ([n]); LibreOffice uses the copy of that workbook's values
                    kept inside this file, so a change in the other workbook is not seen
+    external_changed  with `companions` (files handed in together): the other workbook is among them and holds
+                   another value now than the copy this formula reads (ingest.external_check; the cell keeps the copy)
     circular       the cell is on a reference cycle
     indirect       INDIRECT / OFFSET: the cells it reads are known only when computed (not followed here)
     recalc_failed  LibreOffice returns an error or nothing where the file saved a value (e.g. LAMBDA)
@@ -36,7 +38,7 @@ cell, spilled cell and override then names the block that holds it (`block`), an
 outside that block (`reads_outside_block`). ks runs in a child process from its own package directory; it is the
 slowest step on large sheets (about 20 s for 50,000 rows).
 
-Usage: .venv/bin/python -m ingest.formula_layers book.xlsx [out.json] [--blocks]
+Usage: .venv/bin/python -m ingest.formula_layers book.xlsx [out.json] [--blocks] [--with other.xlsx ...]
 """
 
 from __future__ import annotations
@@ -281,9 +283,10 @@ def _place(out: dict, blocks: list[dict]) -> None:
     out["blocks"] = blocks
 
 
-def analyse(path: str | Path, recalc: dict | None = None, blocks: bool = False) -> dict:
+def analyse(path: str | Path, recalc: dict | None = None, blocks: bool = False, companions: list | None = None) -> dict:
     """Three layers and flags for every formula cell of `path`. `recalc` may be given (values after recalculation)
-    to avoid running LibreOffice again. With `blocks`, the cells are placed in the blocks of ks-xlsx-parser."""
+    to avoid running LibreOffice again. With `blocks`, the cells are placed in the blocks of ks-xlsx-parser. With
+    `companions` (the other files handed in together), links to other workbooks are checked against them."""
     path = Path(path)
     wf = openpyxl.load_workbook(path)
     sheets = wf.sheetnames
@@ -370,12 +373,23 @@ def analyse(path: str | Path, recalc: dict | None = None, blocks: bool = False) 
         if pattern:
             formula = re.sub(r"R\[(-?\d+)\]", lambda m: str(r + int(m.group(1))), pattern)
             overrides.append({"sheet": k[0], "cell": k[1], "value": v, "column_formula": formula, "flags": ["override"]})
+    xcheck = None
+    if companions is not None and wf._external_links:
+        from ingest.external_check import check
+        xcheck = check(path, companions)
+        moved = {(c["sheet"], c["cell"]): c["changed"] for c in xcheck["cells"] if c["changed"]}
+        for c in cells:
+            if (c["sheet"], c["cell"]) in moved:
+                c["flags"].append("external_changed")
+                c["external_changed"] = moved[(c["sheet"], c["cell"])]
     calc = wf.calculation
     out = {"file": path.name, "recalc_error": error,
            "workbook": {"calc_manual": calc.calcMode == "manual", "iterate": bool(calc.iterate),
                         "external_links": [link.file_link.Target for link in wf._external_links],
                         "defined_names": names, "hidden_sheets": [ws.title for ws in wf.worksheets if ws.sheet_state != "visible"]},
            "cells": cells, "spilled": spilled, "overrides": overrides}
+    if xcheck is not None:
+        out["workbook"]["external_check"] = xcheck["links"]
     if blocks:
         _place(out, ks_blocks(path))
     return out
@@ -386,8 +400,11 @@ def _json(o):
 
 
 if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if a != "--blocks"]
-    res = analyse(args[0], blocks="--blocks" in sys.argv)
+    argv = sys.argv[1:]
+    companions = argv[argv.index("--with") + 1:] if "--with" in argv else None
+    argv = argv[:argv.index("--with")] if "--with" in argv else argv
+    args = [a for a in argv if a != "--blocks"]
+    res = analyse(args[0], blocks="--blocks" in argv, companions=companions)
     text = json.dumps(res, ensure_ascii=False, indent=1, default=_json)
     if len(args) > 1:
         Path(args[1]).write_text(text, encoding="utf-8")

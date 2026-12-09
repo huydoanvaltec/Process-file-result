@@ -1,0 +1,1912 @@
+{
+ "file": "A2_訪問介護_業務手順書.xlsx",
+ "generated_from": null,
+ "group": "A",
+ "level": 2,
+ "route": "RAG (表紙 header facts: JSON)",
+ "features": [
+  "several sheets",
+  "hidden sheet",
+  "header not on row 1",
+  "era date (built-in format 58)",
+  "dates stored as text",
+  "full-width digits",
+  "time values",
+  "datetime values",
+  "leading zeros (text codes)",
+  "bool",
+  "hidden rows",
+  "cross-sheet formulas"
+ ],
+ "difficulty_notes": "表紙 sheet has label/value pairs and cross-sheet COUNTA/COUNTIF/SUM. 手順一覧 header is on row 4. 改訂日 column mixes real dates and text dates in several notations (full-width, R7.x.x). Two retired procedures are on hidden rows but still counted by the formulas on 表紙. 改訂履歴 sheet is hidden.",
+ "defined_names": {},
+ "excel_tables": [],
+ "sheets": [
+  {
+   "name": "表紙",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "訪問介護 業務手順書",
+     "display": "訪問介護 業務手順書",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "事業所名",
+     "display": "事業所名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "ひだまり訪問介護ステーション北杜",
+     "display": "ひだまり訪問介護ステーション北杜",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "版数",
+     "display": "版数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "第３版",
+     "display": "第３版",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "作成日",
+     "display": "作成日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "date",
+     "value": "2025-04-01",
+     "display": "令和7年4月1日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "改訂日",
+     "display": "改訂日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "令和7年10月1日",
+     "display": "令和7年10月1日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "掲載手順数",
+     "display": "掲載手順数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 18,
+     "display": "18",
+     "number_format": "0",
+     "formula": "=COUNTA(手順一覧!C5:C40)",
+     "refs": [
+      "手順一覧!C5:C40"
+     ]
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "うち2名対応",
+     "display": "うち2名対応",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": "=COUNTIF(手順一覧!H5:H40,TRUE)",
+     "refs": [
+      "手順一覧!H5:H40"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "標準所要時間合計",
+     "display": "標準所要時間合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "date",
+     "value": "05:50:00",
+     "display": "5:50",
+     "number_format": "h:mm",
+     "formula": "=SUM(手順一覧!F5:F40)",
+     "refs": [
+      "手順一覧!F5:F40"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "※本書は事業所内での研修・業務用です。手順の変更はサービス提供責任者の承認を得てください。",
+     "display": "※本書は事業所内での研修・業務用です。手順の変更はサービス提供責任者の承認を得てください。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "手順一覧",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": "$4:$4",
+   "header": null,
+   "footer": null,
+   "hidden_rows": [
+    13,
+    19
+   ],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "訪問介護 手順一覧",
+     "display": "訪問介護 手順一覧",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "※廃止した手順は行を非表示にしています。所要時間は1回あたりの目安。",
+     "display": "※廃止した手順は行を非表示にしています。所要時間は1回あたりの目安。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "手順No",
+     "display": "手順No",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "区分",
+     "display": "区分",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "作業名",
+     "display": "作業名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D4",
+     "type": "text",
+     "value": "手順内容",
+     "display": "手順内容",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E4",
+     "type": "text",
+     "value": "開始目安時刻",
+     "display": "開始目安時刻",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F4",
+     "type": "text",
+     "value": "所要時間",
+     "display": "所要時間",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G4",
+     "type": "text",
+     "value": "担当資格",
+     "display": "担当資格",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H4",
+     "type": "text",
+     "value": "2名対応",
+     "display": "2名対応",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I4",
+     "type": "text",
+     "value": "改訂日",
+     "display": "改訂日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "J4",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "001",
+     "display": "001",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "共通",
+     "display": "共通",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "訪問前準備",
+     "display": "訪問前準備",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D5",
+     "type": "text",
+     "value": "利用者情報・前回記録を確認し、必要物品（手袋・エプロン・記録用端末）を準備する。",
+     "display": "利用者情報・前回記録を確認し、必要物品（手袋・エプロン・記録用端末）を準備する。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "date",
+     "value": "08:30:00",
+     "display": "8:30",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "date",
+     "value": "00:10:00",
+     "display": "0:10",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G5",
+     "type": "text",
+     "value": "全職員",
+     "display": "全職員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H5",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I5",
+     "type": "date",
+     "value": "2025-04-01",
+     "display": "2025/4/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "002",
+     "display": "002",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "共通",
+     "display": "共通",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "到着時の確認",
+     "display": "到着時の確認",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "text",
+     "value": "挨拶後、顔色・表情・室温を確認する。体温を測定し記録する。",
+     "display": "挨拶後、顔色・表情・室温を確認する。体温を測定し記録する。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E6",
+     "type": "date",
+     "value": "09:00:00",
+     "display": "9:00",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F6",
+     "type": "date",
+     "value": "00:05:00",
+     "display": "0:05",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G6",
+     "type": "text",
+     "value": "全職員",
+     "display": "全職員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H6",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I6",
+     "type": "date",
+     "value": "2025-04-01",
+     "display": "2025/4/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "J6",
+     "type": "text",
+     "value": "体温３７．５℃以上はサ責へ連絡",
+     "display": "体温３７．５℃以上はサ責へ連絡",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "003",
+     "display": "003",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "身体介護",
+     "display": "身体介護",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C7",
+     "type": "text",
+     "value": "排せつ介助",
+     "display": "排せつ介助",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D7",
+     "type": "text",
+     "value": "トイレ誘導またはおむつ交換を行う。皮膚の発赤・ただれの有無を確認する。",
+     "display": "トイレ誘導またはおむつ交換を行う。皮膚の発赤・ただれの有無を確認する。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E7",
+     "type": "date",
+     "value": "09:05:00",
+     "display": "9:05",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F7",
+     "type": "date",
+     "value": "00:20:00",
+     "display": "0:20",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G7",
+     "type": "text",
+     "value": "初任者研修以上",
+     "display": "初任者研修以上",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H7",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I7",
+     "type": "text",
+     "value": "2025年4月1日",
+     "display": "2025年4月1日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "004",
+     "display": "004",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "身体介護",
+     "display": "身体介護",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "入浴介助（一般浴）",
+     "display": "入浴介助（一般浴）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D8",
+     "type": "text",
+     "value": "湯温を確認（目安４０℃）し、浴室・脱衣室の温度差を少なくする。入浴前後に血圧を測る。",
+     "display": "湯温を確認（目安４０℃）し、浴室・脱衣室の温度差を少なくする。入浴前後に血圧を測る。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E8",
+     "type": "date",
+     "value": "10:00:00",
+     "display": "10:00",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F8",
+     "type": "date",
+     "value": "00:45:00",
+     "display": "0:45",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G8",
+     "type": "text",
+     "value": "初任者研修以上",
+     "display": "初任者研修以上",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H8",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I8",
+     "type": "text",
+     "value": "R7.6.1",
+     "display": "R7.6.1",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "J8",
+     "type": "text",
+     "value": "血圧が基準外の場合は清拭に変更",
+     "display": "血圧が基準外の場合は清拭に変更",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "005",
+     "display": "005",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "身体介護",
+     "display": "身体介護",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "清拭",
+     "display": "清拭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "蒸しタオルで顔・上肢・背部・下肢の順に拭き、すぐに乾いたタオルで水分を取る。",
+     "display": "蒸しタオルで顔・上肢・背部・下肢の順に拭き、すぐに乾いたタオルで水分を取る。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "date",
+     "value": "10:00:00",
+     "display": "10:00",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "date",
+     "value": "00:30:00",
+     "display": "0:30",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G9",
+     "type": "text",
+     "value": "初任者研修以上",
+     "display": "初任者研修以上",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H9",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I9",
+     "type": "date",
+     "value": "2025-04-01",
+     "display": "2025/4/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "006",
+     "display": "006",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "身体介護",
+     "display": "身体介護",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "text",
+     "value": "移乗介助",
+     "display": "移乗介助",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "text",
+     "value": "ベッドから車いすへの移乗。ブレーキ・フットレストを確認してから実施する。",
+     "display": "ベッドから車いすへの移乗。ブレーキ・フットレストを確認してから実施する。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E10",
+     "type": "date",
+     "value": "10:45:00",
+     "display": "10:45",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F10",
+     "type": "date",
+     "value": "00:10:00",
+     "display": "0:10",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G10",
+     "type": "text",
+     "value": "初任者研修以上",
+     "display": "初任者研修以上",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H10",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I10",
+     "type": "date",
+     "value": "2025-06-01",
+     "display": "2025/6/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "J10",
+     "type": "text",
+     "value": "スライディングボード使用可",
+     "display": "スライディングボード使用可",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "007",
+     "display": "007",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "身体介護",
+     "display": "身体介護",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "text",
+     "value": "食事介助",
+     "display": "食事介助",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "text",
+     "value": "姿勢を整え、一口量を少なくする。むせ込みがあれば中止し記録する。",
+     "display": "姿勢を整え、一口量を少なくする。むせ込みがあれば中止し記録する。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E11",
+     "type": "date",
+     "value": "12:00:00",
+     "display": "12:00",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F11",
+     "type": "date",
+     "value": "00:30:00",
+     "display": "0:30",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G11",
+     "type": "text",
+     "value": "初任者研修以上",
+     "display": "初任者研修以上",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H11",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I11",
+     "type": "date",
+     "value": "2025-04-01",
+     "display": "2025/4/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "008",
+     "display": "008",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "身体介護",
+     "display": "身体介護",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "text",
+     "value": "服薬確認",
+     "display": "服薬確認",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "text",
+     "value": "お薬カレンダーで日付と時間帯を確認し、服薬を見守る。介護職は薬の仕分けをしない。",
+     "display": "お薬カレンダーで日付と時間帯を確認し、服薬を見守る。介護職は薬の仕分けをしない。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E12",
+     "type": "date",
+     "value": "12:30:00",
+     "display": "12:30",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F12",
+     "type": "date",
+     "value": "00:05:00",
+     "display": "0:05",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G12",
+     "type": "text",
+     "value": "全職員",
+     "display": "全職員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H12",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I12",
+     "type": "text",
+     "value": "２０２５／１０／１",
+     "display": "２０２５／１０／１",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "J12",
+     "type": "text",
+     "value": "看護師の指示がある場合のみ点眼補助可",
+     "display": "看護師の指示がある場合のみ点眼補助可",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "009",
+     "display": "009",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "身体介護",
+     "display": "身体介護",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "text",
+     "value": "口腔ケア（旧）",
+     "display": "口腔ケア（旧）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "text",
+     "value": "旧手順。新手順No.010に統合。",
+     "display": "旧手順。新手順No.010に統合。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E13",
+     "type": "date",
+     "value": "12:35:00",
+     "display": "12:35",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F13",
+     "type": "date",
+     "value": "00:10:00",
+     "display": "0:10",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G13",
+     "type": "text",
+     "value": "全職員",
+     "display": "全職員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H13",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I13",
+     "type": "date",
+     "value": "2024-04-01",
+     "display": "2024/4/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "J13",
+     "type": "text",
+     "value": "廃止",
+     "display": "廃止",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "010",
+     "display": "010",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "text",
+     "value": "身体介護",
+     "display": "身体介護",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C14",
+     "type": "text",
+     "value": "口腔ケア",
+     "display": "口腔ケア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D14",
+     "type": "text",
+     "value": "うがいまたはスポンジブラシで口腔内を清拭する。入れ歯は外して洗浄する。",
+     "display": "うがいまたはスポンジブラシで口腔内を清拭する。入れ歯は外して洗浄する。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E14",
+     "type": "date",
+     "value": "12:35:00",
+     "display": "12:35",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F14",
+     "type": "date",
+     "value": "00:10:00",
+     "display": "0:10",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G14",
+     "type": "text",
+     "value": "全職員",
+     "display": "全職員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H14",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I14",
+     "type": "date",
+     "value": "2025-04-01",
+     "display": "2025/4/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A15",
+     "type": "text",
+     "value": "011",
+     "display": "011",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B15",
+     "type": "text",
+     "value": "生活援助",
+     "display": "生活援助",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C15",
+     "type": "text",
+     "value": "掃除",
+     "display": "掃除",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D15",
+     "type": "text",
+     "value": "居室・トイレ・台所の掃除。利用者の私物は動かす前に声をかける。",
+     "display": "居室・トイレ・台所の掃除。利用者の私物は動かす前に声をかける。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E15",
+     "type": "date",
+     "value": "14:00:00",
+     "display": "14:00",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F15",
+     "type": "date",
+     "value": "00:30:00",
+     "display": "0:30",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G15",
+     "type": "text",
+     "value": "全職員",
+     "display": "全職員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H15",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I15",
+     "type": "date",
+     "value": "2025-04-01",
+     "display": "2025/4/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "J15",
+     "type": "text",
+     "value": "大掃除・窓拭きは対象外",
+     "display": "大掃除・窓拭きは対象外",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A16",
+     "type": "text",
+     "value": "012",
+     "display": "012",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B16",
+     "type": "text",
+     "value": "生活援助",
+     "display": "生活援助",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C16",
+     "type": "text",
+     "value": "洗濯",
+     "display": "洗濯",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D16",
+     "type": "text",
+     "value": "洗濯機で洗い、干す・取り込む・たたむ。乾燥機の利用は利用者の希望による。",
+     "display": "洗濯機で洗い、干す・取り込む・たたむ。乾燥機の利用は利用者の希望による。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E16",
+     "type": "date",
+     "value": "14:30:00",
+     "display": "14:30",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F16",
+     "type": "date",
+     "value": "00:20:00",
+     "display": "0:20",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G16",
+     "type": "text",
+     "value": "全職員",
+     "display": "全職員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H16",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I16",
+     "type": "date",
+     "value": "2025-04-01",
+     "display": "2025/4/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A17",
+     "type": "text",
+     "value": "013",
+     "display": "013",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B17",
+     "type": "text",
+     "value": "生活援助",
+     "display": "生活援助",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C17",
+     "type": "text",
+     "value": "調理",
+     "display": "調理",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D17",
+     "type": "text",
+     "value": "献立に沿って１食分を調理する。塩分制限のある利用者は計量スプーンを使用する。",
+     "display": "献立に沿って１食分を調理する。塩分制限のある利用者は計量スプーンを使用する。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E17",
+     "type": "date",
+     "value": "16:00:00",
+     "display": "16:00",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F17",
+     "type": "date",
+     "value": "00:40:00",
+     "display": "0:40",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G17",
+     "type": "text",
+     "value": "全職員",
+     "display": "全職員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H17",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I17",
+     "type": "text",
+     "value": "2025年10月1日",
+     "display": "2025年10月1日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "J17",
+     "type": "text",
+     "value": "家族分の調理は対象外",
+     "display": "家族分の調理は対象外",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A18",
+     "type": "text",
+     "value": "014",
+     "display": "014",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B18",
+     "type": "text",
+     "value": "生活援助",
+     "display": "生活援助",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C18",
+     "type": "text",
+     "value": "買い物代行",
+     "display": "買い物代行",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D18",
+     "type": "text",
+     "value": "預かり金は封筒に金額を記入し、レシートと釣り銭を利用者と一緒に確認する。",
+     "display": "預かり金は封筒に金額を記入し、レシートと釣り銭を利用者と一緒に確認する。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E18",
+     "type": "date",
+     "value": "15:00:00",
+     "display": "15:00",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F18",
+     "type": "date",
+     "value": "00:30:00",
+     "display": "0:30",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G18",
+     "type": "text",
+     "value": "全職員",
+     "display": "全職員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H18",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I18",
+     "type": "date",
+     "value": "2025-04-01",
+     "display": "2025/4/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A19",
+     "type": "text",
+     "value": "015",
+     "display": "015",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B19",
+     "type": "text",
+     "value": "生活援助",
+     "display": "生活援助",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "布団干し（旧）",
+     "display": "布団干し（旧）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D19",
+     "type": "text",
+     "value": "旧手順。転倒リスクのため実施しない。",
+     "display": "旧手順。転倒リスクのため実施しない。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "date",
+     "value": "15:30:00",
+     "display": "15:30",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F19",
+     "type": "date",
+     "value": "00:15:00",
+     "display": "0:15",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G19",
+     "type": "text",
+     "value": "全職員",
+     "display": "全職員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H19",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I19",
+     "type": "date",
+     "value": "2024-04-01",
+     "display": "2024/4/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "J19",
+     "type": "text",
+     "value": "廃止",
+     "display": "廃止",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A20",
+     "type": "text",
+     "value": "016",
+     "display": "016",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B20",
+     "type": "text",
+     "value": "共通",
+     "display": "共通",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "記録",
+     "display": "記録",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D20",
+     "type": "text",
+     "value": "サービス内容・バイタル・特記事項を端末に入力する。手書きの場合は黒ボールペンで記入する。",
+     "display": "サービス内容・バイタル・特記事項を端末に入力する。手書きの場合は黒ボールペンで記入する。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "date",
+     "value": "17:00:00",
+     "display": "17:00",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F20",
+     "type": "date",
+     "value": "00:10:00",
+     "display": "0:10",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G20",
+     "type": "text",
+     "value": "全職員",
+     "display": "全職員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H20",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I20",
+     "type": "date",
+     "value": "2025-04-01",
+     "display": "2025/4/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A21",
+     "type": "text",
+     "value": "017",
+     "display": "017",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B21",
+     "type": "text",
+     "value": "共通",
+     "display": "共通",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "緊急時対応",
+     "display": "緊急時対応",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D21",
+     "type": "text",
+     "value": "意識がない・呼吸がおかしい場合は１１９番通報し、サービス提供責任者へ連絡する。",
+     "display": "意識がない・呼吸がおかしい場合は１１９番通報し、サービス提供責任者へ連絡する。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "date",
+     "value": "09:00:00",
+     "display": "9:00",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F21",
+     "type": "date",
+     "value": "00:15:00",
+     "display": "0:15",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G21",
+     "type": "text",
+     "value": "全職員",
+     "display": "全職員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H21",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I21",
+     "type": "text",
+     "value": "R7.10.1",
+     "display": "R7.10.1",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "J21",
+     "type": "text",
+     "value": "AED設置場所を事前確認",
+     "display": "AED設置場所を事前確認",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A22",
+     "type": "text",
+     "value": "018",
+     "display": "018",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B22",
+     "type": "text",
+     "value": "共通",
+     "display": "共通",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "事故・ヒヤリハット報告",
+     "display": "事故・ヒヤリハット報告",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D22",
+     "type": "text",
+     "value": "当日中に報告書を作成し提出する。家族への連絡はサービス提供責任者が行う。",
+     "display": "当日中に報告書を作成し提出する。家族への連絡はサービス提供責任者が行う。",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "date",
+     "value": "17:10:00",
+     "display": "17:10",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "F22",
+     "type": "date",
+     "value": "00:15:00",
+     "display": "0:15",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "G22",
+     "type": "text",
+     "value": "全職員",
+     "display": "全職員",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H22",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I22",
+     "type": "date",
+     "value": "2025-04-01",
+     "display": "2025/4/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "改訂履歴",
+   "state": "hidden",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "版",
+     "display": "版",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B1",
+     "type": "text",
+     "value": "改訂日時",
+     "display": "改訂日時",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C1",
+     "type": "text",
+     "value": "改訂者",
+     "display": "改訂者",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D1",
+     "type": "text",
+     "value": "内容",
+     "display": "内容",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B2",
+     "type": "date",
+     "value": "2023-04-01T09:00:00",
+     "display": "2023/4/1 9:00",
+     "number_format": "yyyy/m/d h:mm",
+     "formula": null
+    },
+    {
+     "addr": "C2",
+     "type": "text",
+     "value": "佐野",
+     "display": "佐野",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D2",
+     "type": "text",
+     "value": "初版作成",
+     "display": "初版作成",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "date",
+     "value": "2024-04-01T13:30:00",
+     "display": "2024/4/1 13:30",
+     "number_format": "yyyy/m/d h:mm",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "佐野",
+     "display": "佐野",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "口腔ケア・布団干しの手順を見直し（旧手順は非表示化）",
+     "display": "口腔ケア・布団干しの手順を見直し（旧手順は非表示化）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "date",
+     "value": "2025-10-01T10:15:00",
+     "display": "2025/10/1 10:15",
+     "number_format": "yyyy/m/d h:mm",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "大川",
+     "display": "大川",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D4",
+     "type": "text",
+     "value": "服薬確認・調理・緊急時対応の記述を改訂",
+     "display": "服薬確認・調理・緊急時対応の記述を改訂",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "sheet": "手順一覧",
+   "range": "A4:J22",
+   "header_rows": [
+    4
+   ],
+   "columns": [
+    "手順No",
+    "区分",
+    "作業名",
+    "手順内容",
+    "開始目安時刻",
+    "所要時間",
+    "担当資格",
+    "2名対応",
+    "改訂日",
+    "備考"
+   ],
+   "data_rows": 18,
+   "data_rows_visible": 16,
+   "title": "訪問介護 手順一覧 (A1)",
+   "route": "RAG",
+   "note": "rows with 備考=廃止 are hidden"
+  },
+  {
+   "sheet": "改訂履歴",
+   "range": "A1:D4",
+   "header_rows": [
+    1
+   ],
+   "columns": [
+    "版",
+    "改訂日時",
+    "改訂者",
+    "内容"
+   ],
+   "data_rows": 3,
+   "title": null,
+   "route": "RAG (hidden sheet)"
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "表紙",
+   "range": "A1:B9",
+   "kind": "header block (label/value pairs)",
+   "route": "JSON"
+  },
+  {
+   "sheet": "表紙",
+   "range": "A11",
+   "kind": "note text",
+   "route": "RAG"
+  },
+  {
+   "sheet": "手順一覧",
+   "range": "A1:A2",
+   "kind": "title + note",
+   "route": "RAG"
+  }
+ ],
+ "relations": [
+  {
+   "target": "表紙!B7",
+   "sources": [
+    "手順一覧!C5:C40"
+   ],
+   "meaning": "number of procedures incl. hidden retired rows"
+  },
+  {
+   "target": "表紙!B8",
+   "sources": [
+    "手順一覧!H5:H40"
+   ],
+   "meaning": "count of procedures needing 2 staff"
+  },
+  {
+   "target": "表紙!B9",
+   "sources": [
+    "手順一覧!F5:F40"
+   ],
+   "meaning": "sum of standard durations incl. hidden rows"
+  }
+ ]
+}

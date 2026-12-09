@@ -1,0 +1,604 @@
+{
+ "file": "A4_賃貸マンション_入居のしおり.xlsx",
+ "pdf": "A4_賃貸マンション_入居のしおり.pdf",
+ "renderer": "LibreOffice 26.2 headless, recalculate-always profile, ja-JP locale",
+ "pages": 3,
+ "scan_pages": 3,
+ "printed_sheets": [
+  "入居のしおり",
+  "設備一覧"
+ ],
+ "not_printed_sheets": [],
+ "notes": [
+  "Every visible sheet is printed in order; sheets without a print area print their used range.",
+  "Text in merged cells may wrap over several lines; match ignoring whitespace.",
+  "Built-in date format 58 is rendered by LibreOffice with zero-padded month/day (Excel ja-JP does not pad).",
+  "Scan PDF is image-only (200 dpi, grey, ~1 degree skew, noise, JPEG q60)."
+ ],
+ "must_appear": [
+  {
+   "sheet": "入居のしおり",
+   "addr": "B2",
+   "text": "グランシエル若葉台 入居のしおり"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B5",
+   "text": "管理会社：若葉台住環境サービス株式会社　〒000-0000 若葉台市中央1-2-3　TEL 000-111-2222"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B7",
+   "text": "1. ゴミの出し方"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B8",
+   "text": "ゴミは収集日の朝8時30分までに、1階東側のゴミ置場へ出してください。前日の夜に出すことはできません。分別は若葉台市のルールに従い、指定袋を使用してください。粗大ゴミは市の受付センターに申し込み、収集日当日の朝に出してください。"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B13",
+   "text": "ゴミ収集日"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "R13",
+   "text": "緊急連絡先"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B14",
+   "text": "種別"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "H14",
+   "text": "曜日"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "M14",
+   "text": "時間"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "R14",
+   "text": "区分"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "X14",
+   "text": "連絡先"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AD14",
+   "text": "受付時間"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B15",
+   "text": "燃やすゴミ"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "H15",
+   "text": "月・木"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "M15",
+   "text": "8:30まで"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "R15",
+   "text": "管理会社"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "X15",
+   "text": "000-111-2222"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AD15",
+   "text": "9:00〜18:00"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B16",
+   "text": "燃やさないゴミ"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "H16",
+   "text": "第2水曜"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "M16",
+   "text": "8:30まで"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "R16",
+   "text": "夜間・休日窓口"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "X16",
+   "text": "000-111-9999"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AD16",
+   "text": "24時間"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B17",
+   "text": "資源（缶・びん）"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "H17",
+   "text": "火"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "M17",
+   "text": "8:30まで"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "R17",
+   "text": "水道"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "X17",
+   "text": "000-222-3333"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AD17",
+   "text": "24時間"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B18",
+   "text": "資源（紙）"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "H18",
+   "text": "金"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "M18",
+   "text": "8:30まで"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "R18",
+   "text": "ガス"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "X18",
+   "text": "000-333-4444"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AD18",
+   "text": "24時間"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B19",
+   "text": "ペットボトル"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "H19",
+   "text": "第1・3水曜"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "M19",
+   "text": "8:30まで"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "R19",
+   "text": "電気"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "X19",
+   "text": "000-444-5555"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AD19",
+   "text": "24時間"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B20",
+   "text": "粗大ゴミ"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "H20",
+   "text": "申込制"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "M20",
+   "text": "受付後に案内"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "R20",
+   "text": "鍵の紛失"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "X20",
+   "text": "000-555-6666"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AD20",
+   "text": "24時間"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B22",
+   "text": "2. 共用部の利用"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B23",
+   "text": "廊下・階段・バルコニーは避難経路です。私物（自転車・植木鉢・物置など）を置かないでください。エントランスのオートロックは、入居時にお渡しする非接触キーで解錠します。宅配ボックスは48時間以内に受け取ってください。共用部での喫煙は禁止です。"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B29",
+   "text": "3. 駐輪場・駐車場"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B41",
+   "text": "4. 退去の手続き"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B42",
+   "text": "退去する場合は、退去日の1か月前までに管理会社へ書面で通知してください。退去立会いでは、鍵（非接触キー含む）をすべて返却していただきます。原状回復の費用負担は国のガイドラインと契約書の特約に基づいて算定します。"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B47",
+   "text": "入居者専用ページ（各種申請書のダウンロード）"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B49",
+   "text": "発行日"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "B50",
+   "text": "令和7年4月1日（第2版）"
+  },
+  {
+   "sheet": "入居のしおり",
+   "textbox_at": "S30",
+   "text": "【重要】水漏れ・漏電に気づいたら\n1. 元栓・ブレーカーを切る\n2. 夜間・休日窓口（000-111-9999）へ連絡\n3. 下の階への被害は入居者の保険で対応する場合があります"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "B2",
+   "text": "共用設備一覧（点検予定）"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "B4",
+   "text": "設備"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "I4",
+   "text": "メーカー・型番"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Q4",
+   "text": "設置日"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "V4",
+   "text": "点検周期"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Z4",
+   "text": "次回点検日"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "B5",
+   "text": "エレベーター"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "I5",
+   "text": "架空昇降機 EV-600"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Q5",
+   "text": "2021/3/15"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "V5",
+   "text": "1",
+   "note": "years"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Z5",
+   "text": "2022/3/15"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "B6",
+   "text": "自動火災報知設備"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "I6",
+   "text": "SF-2000R"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Q6",
+   "text": "2021/3/1"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "V6",
+   "text": "1",
+   "note": "years"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Z6",
+   "text": "2022/3/1"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "B7",
+   "text": "給水ポンプ"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "I7",
+   "text": "WP-50A"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Q7",
+   "text": "2021/2/20"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "V7",
+   "text": "1",
+   "note": "years"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Z7",
+   "text": "2022/2/20"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "B8",
+   "text": "機械式駐車場"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "I8",
+   "text": "PK-12"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Q8",
+   "text": "2021/3/10"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "V8",
+   "text": "1",
+   "note": "years"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Z8",
+   "text": "2022/3/10"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "B9",
+   "text": "防犯カメラ"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "I9",
+   "text": "CAM-4K x8"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Q9",
+   "text": "2023/9/1"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "V9",
+   "text": "2",
+   "note": "years"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Z9",
+   "text": "2025/9/1"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "B11",
+   "text": "※点検周期の単位は「年」。点検日は管理会社から掲示でお知らせします。"
+  }
+ ],
+ "absent": [
+  {
+   "sheet": "入居のしおり",
+   "addr": "AL2",
+   "text": "管理メモ（社内用・印刷範囲外）",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AL3",
+   "text": "部屋",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AO3",
+   "text": "鍵番号",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AR3",
+   "text": "保管",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AL4",
+   "text": "101",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AO4",
+   "text": "K-0457",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AR4",
+   "text": "金庫A",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AL5",
+   "text": "102",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AO5",
+   "text": "K-0458",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AR5",
+   "text": "金庫A",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AL6",
+   "text": "201",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AO6",
+   "text": "K-0512",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AR6",
+   "text": "金庫B",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AL7",
+   "text": "202",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AO7",
+   "text": "K-0513",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "addr": "AR7",
+   "text": "金庫B",
+   "reason": "outside print area"
+  },
+  {
+   "sheet": "入居のしおり",
+   "image_at": "B30",
+   "text": "駐輪場・駐車場のルール / ・駐輪シールのない自転車は撤去します / ・駐車場は契約区画のみ利用可 / ・来客用駐車場は最大3時間まで / ・洗車・オイル交換は禁止",
+   "reason": "text exists only inside an image: visible on the page, absent from the PDF text layer (needs OCR)"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Z5",
+   "text": "=DATE(YEAR(Q5)+V5,MONTH(Q5),DAY(Q5))",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Z6",
+   "text": "=DATE(YEAR(Q6)+V6,MONTH(Q6),DAY(Q6))",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Z7",
+   "text": "=DATE(YEAR(Q7)+V7,MONTH(Q7),DAY(Q7))",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Z8",
+   "text": "=DATE(YEAR(Q8)+V8,MONTH(Q8),DAY(Q8))",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "設備一覧",
+   "addr": "Z9",
+   "text": "=DATE(YEAR(Q9)+V9,MONTH(Q9),DAY(Q9))",
+   "reason": "formula text is not printed (only its result)"
+  }
+ ]
+}

@@ -1,0 +1,712 @@
+{
+ "file": "A5_Inn_Housekeeping_SOP.xlsx",
+ "pdf": "A5_Inn_Housekeeping_SOP.pdf",
+ "renderer": "LibreOffice 26.2 headless, recalculate-always profile, ja-JP locale",
+ "pages": 3,
+ "scan_pages": 3,
+ "printed_sheets": [
+  "Cover",
+  "Checklist"
+ ],
+ "not_printed_sheets": [
+  {
+   "name": "Old_v1",
+   "state": "hidden"
+  }
+ ],
+ "notes": [
+  "Every visible sheet is printed in order; sheets without a print area print their used range.",
+  "Text in merged cells may wrap over several lines; match ignoring whitespace.",
+  "Built-in date format 58 is rendered by LibreOffice with zero-padded month/day (Excel ja-JP does not pad).",
+  "Scan PDF is image-only (200 dpi, grey, ~1 degree skew, noise, JPEG q60)."
+ ],
+ "must_appear": [
+  {
+   "sheet": "Cover",
+   "addr": "A1",
+   "text": "Guest Room Housekeeping - Standard Operating Procedure"
+  },
+  {
+   "sheet": "Cover",
+   "addr": "A3",
+   "text": "Property"
+  },
+  {
+   "sheet": "Cover",
+   "addr": "B3",
+   "text": "Seabreeze Hill Inn"
+  },
+  {
+   "sheet": "Cover",
+   "addr": "A4",
+   "text": "Version"
+  },
+  {
+   "sheet": "Cover",
+   "addr": "B4",
+   "text": "2.1"
+  },
+  {
+   "sheet": "Cover",
+   "addr": "A5",
+   "text": "Effective date"
+  },
+  {
+   "sheet": "Cover",
+   "addr": "B5",
+   "text": "2025-05-01"
+  },
+  {
+   "sheet": "Cover",
+   "addr": "A6",
+   "text": "Guest check-out time"
+  },
+  {
+   "sheet": "Cover",
+   "addr": "B6",
+   "text": "11:00"
+  },
+  {
+   "sheet": "Cover",
+   "addr": "A7",
+   "text": "Rooms ready by"
+  },
+  {
+   "sheet": "Cover",
+   "addr": "B7",
+   "text": "15:00"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "A1",
+   "text": "Departure room checklist"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "A3",
+   "text": "Step"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "B3",
+   "text": "Area"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "C3",
+   "text": "Task"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "D3",
+   "text": "Standard"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E3",
+   "text": "Minutes"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "F3",
+   "text": "Required"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "H3",
+   "text": "Last reviewed"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "A4",
+   "text": "1"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "B4",
+   "text": "Entry"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "C4",
+   "text": "Knock, announce Housekeeping, prop door open"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "D4",
+   "text": "Wait 10 seconds before entering"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E4",
+   "text": "1"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "F4",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "H4",
+   "text": "2025-04-10"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "A5",
+   "text": "2"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "B5",
+   "text": "Bedroom"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "C5",
+   "text": "Strip bed linen"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "D5",
+   "text": "Check linen for stains; bag stained items separately"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E5",
+   "text": "4"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "F5",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "H5",
+   "text": "2025-04-10"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "A6",
+   "text": "3"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "B6",
+   "text": "Bedroom"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "C6",
+   "text": "Make bed"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "D6",
+   "text": "Hospital corners, pillow opening away from door"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E6",
+   "text": "6"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "F6",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "H6",
+   "text": "2025-04-10"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "A7",
+   "text": "4"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "B7",
+   "text": "Bedroom"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "C7",
+   "text": "Dust surfaces"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "D7",
+   "text": "Top to bottom, left to right"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E7",
+   "text": "4"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "F7",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "H7",
+   "text": "Mar 3, 2025"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "A8",
+   "text": "5"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "B8",
+   "text": "Bathroom"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "C8",
+   "text": "Clean toilet"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "D8",
+   "text": "Use the red cloth only for toilets"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E8",
+   "text": "3"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "F8",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "H8",
+   "text": "2025-04-10"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "A9",
+   "text": "6"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "B9",
+   "text": "Bathroom"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "C9",
+   "text": "Clean shower and sink"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "D9",
+   "text": "Remove hair from drains; polish fixtures"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E9",
+   "text": "6"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "F9",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "H9",
+   "text": "2025-04-10"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "A10",
+   "text": "7"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "B10",
+   "text": "Bathroom"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "C10",
+   "text": "Replace towels and amenities"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "D10",
+   "text": "2 bath towels, 2 hand towels, 1 mat per guest room"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E10",
+   "text": "2"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "F10",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "H10",
+   "text": "2025-04-10"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "A11",
+   "text": "8"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "B11",
+   "text": "Bedroom"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "C11",
+   "text": "Restock minibar"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "D11",
+   "text": "Record consumed items on the tablet"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E11",
+   "text": "2"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "F11",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "H11",
+   "text": "2025-04-10"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "A12",
+   "text": "9"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "B12",
+   "text": "Bedroom"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "C12",
+   "text": "Vacuum floor"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "D12",
+   "text": "Include under the bed and behind the door"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E12",
+   "text": "5"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "F12",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "H12",
+   "text": "2025-04-10"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "A13",
+   "text": "10"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "B13",
+   "text": "Exit"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "C13",
+   "text": "Final check"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "D13",
+   "text": "Lights off, curtains half open, A/C set to 24C"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E13",
+   "text": "2"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "F13",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "H13",
+   "text": "2025-04-10"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "A14",
+   "text": "11"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "B14",
+   "text": "Exit"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "C14",
+   "text": "Report lost and found"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "D14",
+   "text": "Hand items to front desk within 1 hour"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E14",
+   "text": "1"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "F14",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "H14",
+   "text": "2025-04-10"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "D15",
+   "text": "Total minutes per room"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E15",
+   "text": "36"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "D16",
+   "text": "Required steps"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E16",
+   "text": "9"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "A18",
+   "text": "Note: rooms with a Do Not Disturb sign are skipped and reported to the front desk at 14:00."
+  }
+ ],
+ "absent": [
+  {
+   "sheet": "Checklist",
+   "addr": "G3",
+   "text": "Internal code",
+   "reason": "hidden column"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "G4",
+   "text": "HK-01",
+   "reason": "hidden column"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "G5",
+   "text": "HK-02",
+   "reason": "hidden column"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "G6",
+   "text": "HK-03",
+   "reason": "hidden column"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "G7",
+   "text": "HK-04",
+   "reason": "hidden column"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "G8",
+   "text": "HK-05",
+   "reason": "hidden column"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "G9",
+   "text": "HK-06",
+   "reason": "hidden column"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "G10",
+   "text": "HK-07",
+   "reason": "hidden column"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "G11",
+   "text": "HK-08",
+   "reason": "hidden column"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "G12",
+   "text": "HK-09",
+   "reason": "hidden column"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "G13",
+   "text": "HK-10",
+   "reason": "hidden column"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "G14",
+   "text": "HK-11",
+   "reason": "hidden column"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E15",
+   "text": "=SUM(E4:E14)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "Checklist",
+   "addr": "E16",
+   "text": "=COUNTIF(F4:F14,TRUE)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "A1",
+   "text": "Step",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "B1",
+   "text": "Task",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "C1",
+   "text": "Minutes",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "A2",
+   "text": "1",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "B2",
+   "text": "Strip bed",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "C2",
+   "text": "5",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "A3",
+   "text": "2",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "B3",
+   "text": "Make bed",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "C3",
+   "text": "8",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "A4",
+   "text": "3",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "B4",
+   "text": "Clean bathroom",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "C4",
+   "text": "12",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "A5",
+   "text": "4",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "B5",
+   "text": "Vacuum",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "C5",
+   "text": "6",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Old_v1",
+   "addr": "A7",
+   "text": "Superseded by version 2.1 - do not use.",
+   "reason": "sheet is hidden"
+  }
+ ]
+}

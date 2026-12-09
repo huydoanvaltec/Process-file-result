@@ -1,0 +1,229 @@
+{
+ "A1_歯科医院_受付FAQ.xlsx": {
+  "pages": 3,
+  "scan_pages": 3,
+  "must_found": 85,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "A2_訪問介護_業務手順書.xlsx": {
+  "pages": 3,
+  "scan_pages": 3,
+  "must_found": 179,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "A3_食品工場_衛生管理規程.xlsx": {
+  "pages": 8,
+  "scan_pages": 8,
+  "must_found": 157,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "A4_賃貸マンション_入居のしおり.xlsx": {
+  "pages": 3,
+  "scan_pages": 3,
+  "must_found": 89,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "A5_Inn_Housekeeping_SOP.xlsx": {
+  "pages": 3,
+  "scan_pages": 3,
+  "must_found": 101,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "B1_自動車部品_品番マスタ.xlsx": {
+  "pages": 4,
+  "scan_pages": 4,
+  "must_found": 488,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "B2_酒類卸_取引先一覧.xls": {
+  "pages": 10,
+  "scan_pages": 10,
+  "must_found": 1005,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "B3_建材卸_価格表.xlsx": {
+  "pages": 2,
+  "scan_pages": 2,
+  "must_found": 227,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "B4_農業資材_出荷実績.xlsx": {
+  "pages": 143,
+  "scan_pages": 12,
+  "must_found": 46882,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "B5_楽器店_商品マスタ.xlsx": {
+  "pages": 7,
+  "scan_pages": 7,
+  "must_found": 226,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "C1_ビル清掃_請求明細.xlsx": {
+  "pages": 2,
+  "scan_pages": 2,
+  "must_found": 84,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "C2_精密板金_注文書.xlsx": {
+  "pages": 4,
+  "scan_pages": 4,
+  "must_found": 134,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "C3_食品卸_請求書.xlsx": {
+  "pages": 1,
+  "scan_pages": 1,
+  "must_found": 192,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "C4_リフォーム_見積書.xlsx": {
+  "pages": 3,
+  "scan_pages": 3,
+  "must_found": 219,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "C5_イベント機材_レンタル見積.xlsx": {
+  "pages": 26,
+  "scan_pages": 12,
+  "must_found": 760,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "D1_ペットホテル_料金表.xlsx": {
+  "pages": 2,
+  "scan_pages": 2,
+  "must_found": 82,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "D2_クリーニング店_料金と規定.xlsx": {
+  "pages": 4,
+  "scan_pages": 4,
+  "must_found": 145,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "D3_産廃処理_料金と見積計算.xlsx": {
+  "pages": 5,
+  "scan_pages": 5,
+  "must_found": 141,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ },
+ "D4_電気工事_積算書.xlsx": {
+  "pages": 4,
+  "scan_pages": 4,
+  "must_found": 216,
+  "must_missing": 0,
+  "accepted": 1,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": [
+   {
+    "sheet": "積算",
+    "addr": "B35",
+    "text": "#REF!",
+    "note": "Excel shows #REF! (reference to a deleted sheet); LibreOffice imports it as #NAME?"
+   }
+  ]
+ },
+ "D5_Bakery_Wholesale_Terms.xlsx": {
+  "pages": 4,
+  "scan_pages": 4,
+  "must_found": 103,
+  "must_missing": 0,
+  "accepted": 0,
+  "absent_leaked": 0,
+  "missing": [],
+  "leaked": [],
+  "accepted_list": []
+ }
+}

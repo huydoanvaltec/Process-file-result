@@ -1,0 +1,531 @@
+{
+ "file": "C1_ビル清掃_請求明細.xlsx",
+ "pdf": "C1_ビル清掃_請求明細.pdf",
+ "renderer": "LibreOffice 26.2 headless, recalculate-always profile, ja-JP locale",
+ "pages": 2,
+ "scan_pages": 2,
+ "printed_sheets": [
+  "請求明細"
+ ],
+ "not_printed_sheets": [],
+ "notes": [
+  "Every visible sheet is printed in order; sheets without a print area print their used range.",
+  "Text in merged cells may wrap over several lines; match ignoring whitespace.",
+  "Built-in date format 58 is rendered by LibreOffice with zero-padded month/day (Excel ja-JP does not pad).",
+  "Scan PDF is image-only (200 dpi, grey, ~1 degree skew, noise, JPEG q60)."
+ ],
+ "must_appear": [
+  {
+   "sheet": "請求明細",
+   "addr": "A1",
+   "text": "作業日"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "B1",
+   "text": "作業内容"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "C1",
+   "text": "数量"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "D1",
+   "text": "単位"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E1",
+   "text": "単価"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F1",
+   "text": "金額"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "A2",
+   "text": "2025/10/1"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "B2",
+   "text": "日常清掃（共用部）"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "C2",
+   "text": "22"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "D2",
+   "text": "日"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E2",
+   "text": "6,500"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F2",
+   "text": "143,000"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "A3",
+   "text": "2025/10/4"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "B3",
+   "text": "定期清掃 床洗浄ワックス 1F"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "C3",
+   "text": "1"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "D3",
+   "text": "式"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E3",
+   "text": "38,000"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F3",
+   "text": "38,000"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "A4",
+   "text": "2025/10/4"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "B4",
+   "text": "定期清掃 床洗浄ワックス 2F"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "C4",
+   "text": "1"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "D4",
+   "text": "式"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E4",
+   "text": "34,000"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F4",
+   "text": "34,000"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "A5",
+   "text": "2025/10/11"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "B5",
+   "text": "ガラス清掃（外面・ゴンドラ不要）"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "C5",
+   "text": "86"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "D5",
+   "text": "㎡"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E5",
+   "text": "280"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F5",
+   "text": "24,080"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "A6",
+   "text": "2025/10/11"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "B6",
+   "text": "ブラインド清掃"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "C6",
+   "text": "14"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "D6",
+   "text": "台"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E6",
+   "text": "1,800"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F6",
+   "text": "25,200"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "A7",
+   "text": "2025/10/15"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "B7",
+   "text": "カーペットシャンプー 会議室"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "C7",
+   "text": "64"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "D7",
+   "text": "㎡"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E7",
+   "text": "450"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F7",
+   "text": "28,800"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "A8",
+   "text": "2025/10/18"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "B8",
+   "text": "トイレ尿石除去"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "C8",
+   "text": "6"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "D8",
+   "text": "基"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E8",
+   "text": "3,500"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F8",
+   "text": "21,000"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "A9",
+   "text": "2025/10/18"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "B9",
+   "text": "排水管高圧洗浄"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "C9",
+   "text": "1"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "D9",
+   "text": "式"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E9",
+   "text": "42,000"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F9",
+   "text": "42,000"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "A10",
+   "text": "2025/10/25"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "B10",
+   "text": "エアコンフィルター清掃"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "C10",
+   "text": "12"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "D10",
+   "text": "台"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E10",
+   "text": "1,200"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F10",
+   "text": "14,400"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "A11",
+   "text": "2025/10/25"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "B11",
+   "text": "粗大ゴミ搬出"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "C11",
+   "text": "2"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "D11",
+   "text": "回"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E11",
+   "text": "8,500"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F11",
+   "text": "17,000"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "A12",
+   "text": "2025/10/31"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "B12",
+   "text": "衛生消耗品補充（トイレットペーパー等）"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "C12",
+   "text": "1"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "D12",
+   "text": "式"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E12",
+   "text": "15,600"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F12",
+   "text": "15,600"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "A13",
+   "text": "2025/10/31"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "B13",
+   "text": "出張費"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "C13",
+   "text": "1"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "D13",
+   "text": "式"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E13",
+   "text": "3,000"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F13",
+   "text": "3,000"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E15",
+   "text": "小計"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F15",
+   "text": "406,080"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E16",
+   "text": "消費税（10%）"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F16",
+   "text": "40,608"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "E17",
+   "text": "合計"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F17",
+   "text": "446,688"
+  }
+ ],
+ "absent": [
+  {
+   "sheet": "請求明細",
+   "addr": "F2",
+   "text": "=C2*E2",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F3",
+   "text": "=C3*E3",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F4",
+   "text": "=C4*E4",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F5",
+   "text": "=C5*E5",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F6",
+   "text": "=C6*E6",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F7",
+   "text": "=C7*E7",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F8",
+   "text": "=C8*E8",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F9",
+   "text": "=C9*E9",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F10",
+   "text": "=C10*E10",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F11",
+   "text": "=C11*E11",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F12",
+   "text": "=C12*E12",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F13",
+   "text": "=C13*E13",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F15",
+   "text": "=SUM(F2:F13)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F16",
+   "text": "=ROUNDDOWN(F15*0.1,0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "請求明細",
+   "addr": "F17",
+   "text": "=F15+F16",
+   "reason": "formula text is not printed (only its result)"
+  }
+ ]
+}

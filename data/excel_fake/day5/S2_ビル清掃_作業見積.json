@@ -1,0 +1,521 @@
+{
+ "file": "S2_ビル清掃_作業見積.xlsx",
+ "group": "Semi-structured",
+ "level": 2,
+ "level_rule": "Trung bình: nhiều sheet / sheet ẩn, header không ở dòng 1, kiểu dữ liệu dễ đọc sai (ngày 和暦, số 0 ở đầu, %, bool), dòng/cột ẩn, công thức đơn giản hoặc khác sheet",
+ "title": "ビル清掃 作業見積",
+ "description": "Báo giá 1 sheet: bảng đơn giá theo loại việc (A3:B6) và bảng chi tiết (A7:E12) nằm sát nhau, không có dòng trống, số cột khác nhau; đơn giá từng dòng tra từ bảng đơn giá bằng VLOOKUP; dòng 13 là tổng, ngay dưới bảng.",
+ "route": "JSON",
+ "features": [
+  "tra bảng trong cùng sheet",
+  "hai bảng sát nhau không dòng trống",
+  "dòng tổng sát dưới bảng"
+ ],
+ "tool_notes": [],
+ "plan_days": [
+  "D5"
+ ],
+ "title_vi": "Báo giá vệ sinh toà nhà",
+ "sheet_vi": {
+  "見積": "Báo giá"
+ },
+ "calc": {
+  "mode": "auto",
+  "iterate": false
+ },
+ "named_ranges": [],
+ "names": [],
+ "external_links": [],
+ "shared_formulas": [],
+ "sheets": [
+  {
+   "name": "見積",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "清掃作業 見積（月額）",
+     "display": "清掃作業 見積（月額）"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "作業区分",
+     "display": "作業区分"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "単価",
+     "display": "単価"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "日常清掃",
+     "display": "日常清掃"
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 3000,
+     "display": "3,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "床ワックス",
+     "display": "床ワックス"
+    },
+    {
+     "addr": "B5",
+     "type": "number",
+     "value": 12000,
+     "display": "12,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "窓ガラス",
+     "display": "窓ガラス"
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 8000,
+     "display": "8,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "作業区分",
+     "display": "作業区分"
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "場所",
+     "display": "場所"
+    },
+    {
+     "addr": "C7",
+     "type": "text",
+     "value": "回数",
+     "display": "回数"
+    },
+    {
+     "addr": "D7",
+     "type": "text",
+     "value": "単価",
+     "display": "単価"
+    },
+    {
+     "addr": "E7",
+     "type": "text",
+     "value": "金額",
+     "display": "金額"
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "日常清掃",
+     "display": "日常清掃"
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "1階ロビー",
+     "display": "1階ロビー"
+    },
+    {
+     "addr": "C8",
+     "type": "number",
+     "value": 20,
+     "display": "20",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": 3000,
+     "display": "3,000",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(A8,$A$4:$B$6,2,FALSE)",
+     "refs": [
+      "見積!A8",
+      "見積!A4:B6"
+     ]
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 60000,
+     "display": "60,000",
+     "number_format": "#,##0",
+     "formula": "=C8*D8",
+     "refs": [
+      "見積!C8",
+      "見積!D8"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "日常清掃",
+     "display": "日常清掃"
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "2階事務所",
+     "display": "2階事務所"
+    },
+    {
+     "addr": "C9",
+     "type": "number",
+     "value": 20,
+     "display": "20",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 3000,
+     "display": "3,000",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(A9,$A$4:$B$6,2,FALSE)",
+     "refs": [
+      "見積!A9",
+      "見積!A4:B6"
+     ]
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 60000,
+     "display": "60,000",
+     "number_format": "#,##0",
+     "formula": "=C9*D9",
+     "refs": [
+      "見積!C9",
+      "見積!D9"
+     ]
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "床ワックス",
+     "display": "床ワックス"
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "1階ロビー",
+     "display": "1階ロビー"
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 12000,
+     "display": "12,000",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(A10,$A$4:$B$6,2,FALSE)",
+     "refs": [
+      "見積!A10",
+      "見積!A4:B6"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 24000,
+     "display": "24,000",
+     "number_format": "#,##0",
+     "formula": "=C10*D10",
+     "refs": [
+      "見積!C10",
+      "見積!D10"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "窓ガラス",
+     "display": "窓ガラス"
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "外周",
+     "display": "外周"
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 8000,
+     "display": "8,000",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(A11,$A$4:$B$6,2,FALSE)",
+     "refs": [
+      "見積!A11",
+      "見積!A4:B6"
+     ]
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 8000,
+     "display": "8,000",
+     "number_format": "#,##0",
+     "formula": "=C11*D11",
+     "refs": [
+      "見積!C11",
+      "見積!D11"
+     ]
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "床ワックス",
+     "display": "床ワックス"
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "2階事務所",
+     "display": "2階事務所"
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 1,
+     "display": "1",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 12000,
+     "display": "12,000",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(A12,$A$4:$B$6,2,FALSE)",
+     "refs": [
+      "見積!A12",
+      "見積!A4:B6"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 12000,
+     "display": "12,000",
+     "number_format": "#,##0",
+     "formula": "=C12*D12",
+     "refs": [
+      "見積!C12",
+      "見積!D12"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 164000,
+     "display": "164,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(E8:E12)",
+     "refs": [
+      "見積!E8:E12"
+     ]
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "T1",
+   "sheet": "見積",
+   "range": "A3:B6",
+   "header_rows": 1,
+   "columns": [
+    "作業区分",
+    "単価"
+   ],
+   "data_rows": 3,
+   "title": "単価表",
+   "route": "JSON",
+   "note": ""
+  },
+  {
+   "id": "T2",
+   "sheet": "見積",
+   "range": "A7:E12",
+   "header_rows": 1,
+   "columns": [
+    "作業区分",
+    "場所",
+    "回数",
+    "単価",
+    "金額"
+   ],
+   "data_rows": 5,
+   "title": "作業明細",
+   "route": "JSON",
+   "note": "sát ngay dưới T1, không dòng trống"
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "見積",
+   "range": "A13:E13",
+   "kind": "totals",
+   "route": "JSON",
+   "note": "合計 ngay dưới T2"
+  }
+ ],
+ "relations": [
+  {
+   "target": "見積!D8",
+   "meaning": "Đơn giá của việc vệ sinh hằng ngày, tra từ bảng đơn giá",
+   "formula": "=VLOOKUP(A8,$A$4:$B$6,2,FALSE)",
+   "sources": [
+    "見積!A8",
+    "見積!A4:B6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積!E8",
+   "meaning": "Thành tiền việc vệ sinh hằng ngày ở 1階ロビー = số lần × đơn giá",
+   "formula": "=C8*D8",
+   "sources": [
+    "見積!C8",
+    "見積!D8"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積!D9",
+   "meaning": "Đơn giá của việc vệ sinh hằng ngày, tra từ bảng đơn giá",
+   "formula": "=VLOOKUP(A9,$A$4:$B$6,2,FALSE)",
+   "sources": [
+    "見積!A9",
+    "見積!A4:B6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積!E9",
+   "meaning": "Thành tiền việc vệ sinh hằng ngày ở 2階事務所 = số lần × đơn giá",
+   "formula": "=C9*D9",
+   "sources": [
+    "見積!C9",
+    "見積!D9"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積!D10",
+   "meaning": "Đơn giá của việc đánh bóng sàn, tra từ bảng đơn giá",
+   "formula": "=VLOOKUP(A10,$A$4:$B$6,2,FALSE)",
+   "sources": [
+    "見積!A10",
+    "見積!A4:B6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積!E10",
+   "meaning": "Thành tiền việc đánh bóng sàn ở 1階ロビー = số lần × đơn giá",
+   "formula": "=C10*D10",
+   "sources": [
+    "見積!C10",
+    "見積!D10"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積!D11",
+   "meaning": "Đơn giá của việc lau kính, tra từ bảng đơn giá",
+   "formula": "=VLOOKUP(A11,$A$4:$B$6,2,FALSE)",
+   "sources": [
+    "見積!A11",
+    "見積!A4:B6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積!E11",
+   "meaning": "Thành tiền việc lau kính ở 外周 = số lần × đơn giá",
+   "formula": "=C11*D11",
+   "sources": [
+    "見積!C11",
+    "見積!D11"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積!D12",
+   "meaning": "Đơn giá của việc đánh bóng sàn, tra từ bảng đơn giá",
+   "formula": "=VLOOKUP(A12,$A$4:$B$6,2,FALSE)",
+   "sources": [
+    "見積!A12",
+    "見積!A4:B6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積!E12",
+   "meaning": "Thành tiền việc đánh bóng sàn ở 2階事務所 = số lần × đơn giá",
+   "formula": "=C12*D12",
+   "sources": [
+    "見積!C12",
+    "見積!D12"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積!E13",
+   "meaning": "Tổng tiền báo giá",
+   "formula": "=SUM(E8:E12)",
+   "sources": [
+    "見積!E8:E12"
+   ],
+   "dependency_depth": 3
+  }
+ ],
+ "table_relations": []
+}

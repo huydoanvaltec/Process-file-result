@@ -1,0 +1,248 @@
+{
+ "建材見積書_2026年5月.xlsx": {
+  "companions": [
+   "建材単価表.xlsx"
+  ],
+  "links": [
+   {
+    "name": "建材単価表.xlsx",
+    "status": "found",
+    "cells": {
+     "単価表!B2": {
+      "status": "same"
+     },
+     "単価表!B3": {
+      "status": "same"
+     },
+     "単価表!B4": {
+      "status": "same"
+     },
+     "単価表!B5": {
+      "status": "changed",
+      "source": "4620"
+     },
+     "単価表!B6": {
+      "status": "same"
+     },
+     "単価表!B7": {
+      "status": "same"
+     }
+    }
+   }
+  ],
+  "flagged": [
+   "見積!C8"
+  ]
+ },
+ "運送請求書_4月.xlsx": {
+  "companions": [
+   "運賃表.xlsx"
+  ],
+  "links": [
+   {
+    "name": "運賃表.xlsx",
+    "status": "found",
+    "cells": {
+     "運賃!C2": {
+      "status": "same"
+     },
+     "運賃!C3": {
+      "status": "same"
+     },
+     "運賃!C4": {
+      "status": "same"
+     },
+     "運賃!C5": {
+      "status": "same"
+     }
+    }
+   }
+  ],
+  "flagged": []
+ },
+ "給与明細_山田.xlsx": {
+  "companions": [],
+  "links": [
+   {
+    "name": "手当マスタ.xlsx",
+    "status": "source_missing",
+    "cells": {
+     "手当!B2": {
+      "status": "source_missing"
+     },
+     "手当!B3": {
+      "status": "source_missing"
+     },
+     "手当!B4": {
+      "status": "source_missing"
+     }
+    }
+   }
+  ],
+  "flagged": []
+ },
+ "店舗別売上集計_Q1.xlsx": {
+  "companions": [
+   "東店売上.xlsx",
+   "西店売上.xlsx"
+  ],
+  "links": [
+   {
+    "name": "東店売上.xlsx",
+    "status": "found",
+    "cells": {
+     "月次!B2": {
+      "status": "same"
+     },
+     "月次!B3": {
+      "status": "changed",
+      "source": "1952000"
+     },
+     "月次!B4": {
+      "status": "changed",
+      "source": "1771500"
+     }
+    }
+   },
+   {
+    "name": "西店売上.xlsx",
+    "status": "found",
+    "cells": {
+     "月次!B2": {
+      "status": "same"
+     },
+     "月次!B3": {
+      "status": "same"
+     },
+     "月次!B4": {
+      "status": "same"
+     }
+    }
+   }
+  ],
+  "flagged": [
+   "集計!B6",
+   "集計!B7"
+  ]
+ },
+ "部品発注書_0512.xlsx": {
+  "companions": [
+   "部品単価.xlsx"
+  ],
+  "links": [
+   {
+    "name": "部品単価.xlsx",
+    "status": "found",
+    "cells": {
+     "部品!C2": {
+      "status": "same"
+     },
+     "部品!C3": {
+      "status": "same"
+     },
+     "部品!C4": {
+      "status": "changed",
+      "source": "420"
+     }
+    }
+   }
+  ],
+  "flagged": [
+   "発注!C7"
+  ]
+ },
+ "研修費精算_6月.xlsx": {
+  "companions": [
+   "研修単価.xlsx"
+  ],
+  "links": [
+   {
+    "name": "研修単価.xlsx",
+    "status": "found",
+    "cells": {
+     "単価!B2": {
+      "status": "sheet_missing"
+     },
+     "単価!B3": {
+      "status": "sheet_missing"
+     }
+    }
+   }
+  ],
+  "flagged": []
+ },
+ "備品貸出票_0601.xlsx": {
+  "companions": [
+   "社員マスタ.xlsx"
+  ],
+  "links": [
+   {
+    "name": "社員マスタ.xlsx",
+    "status": "found",
+    "cells": {
+     "社員!B2": {
+      "status": "changed",
+      "source": "佐藤 健一"
+     },
+     "社員!B3": {
+      "status": "same"
+     },
+     "社員!C2": {
+      "status": "same"
+     },
+     "社員!C3": {
+      "status": "changed",
+      "source": "5"
+     },
+     "社員!C4": {
+      "status": "same"
+     }
+    }
+   }
+  ],
+  "flagged": [
+   "貸出!B3",
+   "貸出!B6"
+  ]
+ },
+ "外注見積_設備.xlsx": {
+  "companions": [
+   "協力会社単価2026.xlsx"
+  ],
+  "links": [
+   {
+    "name": "協力会社単価２０２６.xlsx",
+    "status": "found",
+    "cells": {
+     "単価!B2": {
+      "status": "same"
+     },
+     "単価!B3": {
+      "status": "same"
+     }
+    }
+   }
+  ],
+  "flagged": []
+ },
+ "清掃作業報告_7月.xlsx": {
+  "companions": [
+   "清掃単価表(1).xlsx"
+  ],
+  "links": [
+   {
+    "name": "清掃単価表.xlsx",
+    "status": "source_missing",
+    "cells": {
+     "単価!B2": {
+      "status": "source_missing"
+     },
+     "単価!B3": {
+      "status": "source_missing"
+     }
+    }
+   }
+  ],
+  "flagged": []
+ }
+}

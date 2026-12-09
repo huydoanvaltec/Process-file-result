@@ -324,10 +324,34 @@ dialog textarea { height: 55vh; font-family: var(--mono); font-size: 13px; }
 #viewer .d4tabs button.hid { font-style: italic; }
 #viewer .d4tabs button.all { margin-left: 12px; }
 #viewer .pick { display: flex; gap: 6px 18px; flex-wrap: wrap; margin: 0 0 12px; align-items: center; }
+#pairbody .pick { margin: 0 0 6px; gap: 6px 10px; }
+#vmain:fullscreen { background: var(--paper); padding: 10px 14px; overflow: auto; }
+#vmain:fullscreen .head-row { margin-bottom: 4px; }
+#vmain:fullscreen .head-row h2 { font-size: 16px; }
+#vmain:fullscreen .pair .scroll { max-height: calc(100vh - 130px); }
+#pairbody .pick .modes button { padding: 2px 10px; font-size: 13px; }
+#pairbody .pair h3 .vr2 { float: right; display: flex; gap: 2px; margin-left: 6px; }
+#pairbody .pair h3 .vr2 button { border: 1px solid var(--rule); background: var(--paper); border-radius: 4px; padding: 0 6px; font-size: 11px; line-height: 16px; cursor: pointer; color: var(--soft-ink); }
+#pairbody .pair h3 .vr2 button.on { border-color: var(--blue); color: var(--blue); background: var(--blue-tint); }
+#pairbody details.aboutd { margin: 0 0 8px; font-size: 13px; color: var(--soft-ink); }
+#pairbody details.aboutd summary { cursor: pointer; }
+#pairbody details.aboutd p { margin: 4px 0 0; max-width: 110ch; }
+#pairbody .pair { gap: 8px; }
+#pairbody .pair h3 { font-size: 12px; padding: 4px 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#pairbody .pair .scroll { max-height: calc(100vh - 110px); padding: 4px; }
+#pairbody .blegend { margin: 0 0 4px; gap: 2px 10px; font-size: 11.5px; }
+#viewer .layout.nolist { grid-template-columns: minmax(0, 1fr); }
+#viewer .layout.nolist .filelist { display: none; }
+#viewer .listtog { border: 1px solid var(--rule); background: var(--paper); border-radius: 6px; padding: 2px 10px; font-size: 13px; cursor: pointer; color: var(--soft-ink); }
 #viewer table.sh { border-collapse: collapse; table-layout: fixed; font-size: 13px; background: #fff; color: #1c2433; }
 #viewer table.sh td { border: 1px solid #d4d4d4; padding: 1px 5px; overflow: hidden; white-space: pre-wrap; overflow-wrap: anywhere; vertical-align: middle; height: 22px; }
 #viewer table.sh th, #viewer table.sh td.rn { background: #eef0f3; color: #5d6878; font-size: 11px; text-align: center; font-weight: 500; border: 1px solid #d4d4d4; }
 #viewer table.sh td.st { text-decoration: line-through; }
+#viewer table.sh td.inb { position: relative; }
+#viewer table.sh td.outb { color: #9aa3ae; background: #f6f7f9; }
+#viewer table.sh td .bl { position: absolute; top: 0; left: 0; font-size: 11px; font-weight: 700; line-height: 1.3; color: #fff; padding: 0 4px; border-radius: 0 0 4px 0; z-index: 1; white-space: nowrap; }
+#viewer .blegend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0 0 8px; font-size: 12px; color: var(--soft-ink); }
+#viewer .blegend b { display: inline-block; min-width: 16px; text-align: center; color: #fff; border-radius: 3px; padding: 0 4px; margin-right: 4px; }
 #viewer .blk { margin: 0 0 16px; }
 #viewer .blk .cap { font-size: 13px; font-weight: 600; color: var(--blue); margin: 0 0 4px; }
 #viewer .blk .cap span { font-weight: 400; color: var(--soft-ink); font-family: var(--mono); margin-left: 8px; }
@@ -731,7 +755,9 @@ function extraBody(e) {
 let pairData = null, pairSheet = 0, pairTool = "three", pairRaw = false;
 const colName = n => { let t = ""; for (; n > 0; n = Math.floor((n - 1) / 26)) t = String.fromCharCode(65 + (n - 1) % 26) + t; return t; };
 const rbox = r => { const m = /^([A-Z]+)(\d+)(?::([A-Z]+)(\d+))?$/.exec(r); return m ? { c1: colNum(m[1]), r1: +m[2], c2: colNum(m[3] || m[1]), r2: +(m[4] || m[2]) } : null; };
-function sheetGrid(sh, b, rulers) {  // cells b of a sheet; merged cells, fills, bold and strike-through kept
+const BLK_COLORS = ["#2563eb", "#d9480f", "#2b8a3e", "#ae3ec9", "#c2255c", "#0b7285", "#e67700", "#5f3dc4"];
+function sheetGrid(sh, b, rulers, blocks) {  // cells b of a sheet; merged cells, fills, bold and strike-through kept.
+  // blocks (optional): [{k, n, txt}] drawn as coloured outlines with their number, cells outside every block dimmed
   const at = new Map(), skip = new Set(), span = new Map();
   for (const [r, c, v, fill, bold, strike, f, nf, cls] of sh.cells) at.set(r + "," + c, { v, fill, bold, strike, f, nf, cls });
   for (const m of sh.merged) {
@@ -751,7 +777,23 @@ function sheetGrid(sh, b, rulers) {  // cells b of a sheet; merged cells, fills,
     for (let c = b.c1; c <= b.c2; c++) {
       const k = r + "," + c; if (skip.has(k)) continue;
       const o = at.get(k) || {}, sp = span.get(k) || [1, 1];
-      h += `<td data-rc="${k}"${sp[0] > 1 ? ` rowspan=${sp[0]}` : ""}${sp[1] > 1 ? ` colspan=${sp[1]}` : ""} class="${o.strike ? "st" : ""} ${o.cls || ""}" style="${o.fill ? `background:${o.fill};` : ""}${o.bold ? "font-weight:700;" : ""}">${esc(o.v)}${o.f ? `<div class="fx">${esc(o.f)}</div>` : ""}${o.nf ? `<div class="nf">${esc(o.nf)}</div>` : ""}</td>`;
+      let bc = "", bs = "", bl = "";
+      if (blocks) {
+        const re = r + sp[0] - 1, ce = c + sp[1] - 1;
+        const i = blocks.findIndex(x => r <= x.k.r2 && re >= x.k.r1 && c <= x.k.c2 && ce >= x.k.c1);
+        if (i < 0) bc = o.v != null && o.v !== "" ? "outb" : "";
+        else {
+          const x = blocks[i], col = BLK_COLORS[i % BLK_COLORS.length], line = `2px ${x.txt ? "dashed" : "solid"} ${col}`;
+          bc = "inb";
+          if (r <= x.k.r1) bs += `border-top:${line};`;
+          if (re >= x.k.r2) bs += `border-bottom:${line};`;
+          if (c <= x.k.c1) bs += `border-left:${line};`;
+          if (ce >= x.k.c2) bs += `border-right:${line};`;
+          if (!o.fill) bs += `background:${col}12;`;
+          if (r <= x.k.r1 && c <= x.k.c1) bl = `<span class="bl" style="background:${col}">${x.txt ? "chữ" : x.n}</span>`;
+        }
+      }
+      h += `<td data-rc="${k}"${sp[0] > 1 ? ` rowspan=${sp[0]}` : ""}${sp[1] > 1 ? ` colspan=${sp[1]}` : ""} class="${o.strike ? "st" : ""} ${o.cls || ""} ${bc}" style="${o.fill ? `background:${o.fill};` : ""}${o.bold ? "font-weight:700;" : ""}${bs}">${bl}${esc(o.v)}${o.f ? `<div class="fx">${esc(o.f)}</div>` : ""}${o.nf ? `<div class="nf">${esc(o.nf)}</div>` : ""}</td>`;
     }
     h += "</tr>";
   }
@@ -770,6 +812,17 @@ function doclingTable(src) {  // docling's HTML table: rows, cells and spans onl
   }
   return t.outerHTML;
 }
+function blockSheet(sh, list, info) {  // a tool's blocks (sheet + range) drawn on the whole sheet, so it reads like the original
+  const blocks = []; let n = 0;
+  for (const b of list) {
+    const k = b.sheet === sh.name && rbox(b.range); if (!k) continue;
+    const txt = b.kind === "chữ"; if (!txt) n++;
+    blocks.push({ k, n, txt, range: b.range });
+  }
+  if (!blocks.length) return { n: 0, h: "" };
+  const legend = `<div class="blegend">${blocks.map((x, i) => `<span><b style="background:${BLK_COLORS[i % BLK_COLORS.length]}">${x.txt ? "chữ" : x.n}</b>${x.txt ? "Chữ" : "Bảng " + x.n} ${esc(x.range)}${info ? esc(info(x)) : ""}</span>`).join("")}</div>`;
+  return { n: blocks.length, h: legend + sheetGrid(sh, { c1: 1, r1: 1, c2: Math.max(sh.cols, 1), r2: Math.max(sh.rows, 1) }, true, blocks) };
+}
 function threeBlocks(sh, list, cal) {
   const rows = (cal.find(z => z.sheet === sh.name) || {}).rows || [];
   const show = v => v == null || v === "" ? "" : typeof v === "number" ? String(Number.isInteger(v) ? v : +v.toFixed(6)) : String(v);
@@ -781,17 +834,12 @@ function threeBlocks(sh, list, cal) {
     if (v !== "" || f || (o && o[3])) sh2.cells.push([r, c, v, o ? o[3] : null, o ? o[4] : 0, o ? o[5] : 0, f, nfm.get(r + "," + c)]);
   }
   const fx = (sh.formulas || []).map(([r, c, f]) => ({ r, c, text: f, refs: [...f.replace(/'[^']*'![^,;)\s]*|[A-Za-z_0-9]+![^,;)\s]*/g, "").matchAll(/\$?([A-Z]{1,3})\$?(\d+)(?::\$?([A-Z]{1,3})\$?(\d+))?/g)].map(m => [colNum(m[1]), +m[2]]) }));
-  let n = 0, h = "";
-  for (const b of list) {
-    const k = b.sheet === sh.name && rbox(b.range); if (!k) continue; n++;
-    const inb = (r, c) => r >= k.r1 && r <= k.r2 && c >= k.c1 && c <= k.c2;
+  sh2.cols = sh.cols; sh2.rows = Math.max(sh.rows, rows.length);
+  return blockSheet(sh2, list, x => {
+    const k = x.k, inb = (r, c) => r >= k.r1 && r <= k.r2 && c >= k.c1 && c <= k.c2;
     const mine = fx.filter(f => inb(f.r, f.c)), out = mine.filter(f => f.refs.some(([c, r]) => !inb(r, c) && cells.has(r + "," + c)));
-    h += `<div class="blk ${b.kind === "chữ" ? "txt" : ""}"><div class="cap">${b.kind === "chữ" ? "Chữ" : "Bảng " + n}<span>${esc(b.range)}</span></div>
-      <div class="frame">${sheetGrid(sh2, k, false)}</div>
-      <p class="muted" style="margin:4px 0 0;font-size:12px">Công thức trong khối (openpyxl): ${mine.length}${mine.length ? `, tham chiếu ra ngoài khối: ${out.length}` : ""}</p>
-</div>`;
-  }
-  return { n, h };
+    return mine.length ? ` · ${mine.length} công thức${out.length ? `, ${out.length} lấy số ngoài khối` : ""}` : "";
+  });
 }
 function rawBox() {
   const r = (pairData.raw || {})[pairTool];
@@ -802,10 +850,7 @@ function pairBody() {
   let n = 0, h = "";
   if (pairTool === "combo") {
     const c = pairData.combo, e = pairData.extras;
-    for (const b of pairData.tools.ks || []) {
-      const k = b.sheet === sh.name && rbox(b.range); if (!k) continue; n++;
-      h += `<div class="blk ${b.kind === "chữ" ? "txt" : ""}"><div class="cap">${b.kind === "chữ" ? "Chữ" : "Bảng " + n}<span>${esc(b.range)}</span></div><div class="frame">${sheetGrid(sh, k, false)}</div></div>`;
-    }
+    ({ n, h } = blockSheet(sh, pairData.tools.ks || []));
     const gap = [...c.cells_ks_missed.map(m => `<div class="blk txt"><div class="cap">Ô ks bỏ sót<span>${esc(m.sheet)}!${esc(m.addr)}</span></div><div class="frame">${esc(m.text)}</div></div>`),
       ...c.shapes_ks_missed.map(t => `<div class="blk txt"><div class="cap">Hình / text box ks không đọc</div><div class="frame" style="white-space:pre-wrap">${esc(t)}</div></div>`),
       ...c.comments_ks_missed.map(m => `<div class="blk txt"><div class="cap">Comment ks không đọc<span>${esc(m.sheet)}!${esc(m.addr)}</span></div><div class="frame">${esc(m.text)}</div></div>`)];
@@ -834,7 +879,7 @@ function pairBody() {
   }
   else if (pairTool === "exstruct") {
     const q = list.find(z => z.sheet === sh.name);
-    if (q) q.tables.forEach(a => { const k = rbox(a); if (!k) return; n++; h += `<div class="blk"><div class="cap">Bảng ${n}<span>${esc(a)}</span></div><div class="frame">${sheetGrid(sh, k, false)}</div></div>`; });
+    if (q) ({ n, h } = blockSheet(sh, q.tables.map(a => ({ sheet: sh.name, range: a }))));
     const hs = list.flatMap(z => z.shapes || []);
     if (hs.length) { n++; h += `<h4>Chữ trong hình vẽ ExStruct đọc được (${hs.length}; XML của file có ${pairData.extras.shapes.length})</h4>` + hs.map((t, i) => `<div class="blk txt"><div class="cap">Hình / text box ${i + 1}</div><div class="frame" style="white-space:pre-wrap">${esc(t)}</div></div>`).join(""); }
   }
@@ -848,18 +893,33 @@ function pairBody() {
     n = 1; h = list.split(/(<table>[\s\S]*?<\/table>)/g).map(part => part.startsWith("<table>") ? `<div class="blk"><div class="cap">Bảng</div><div class="frame">${doclingTable(part)}</div></div>` : part.trim() ? `<div class="blk txt"><div class="frame" style="white-space:pre-wrap">${esc(part.trim())}</div></div>` : "").join("");
   }
   else if (pairTool === "docling") list.forEach((b, i) => { n++; h += `<div class="blk"><div class="cap">Bảng ${i + 1}</div><div class="frame">${doclingTable(b.html)}</div></div>`; });
-  else for (const b of list) {
-    const k = b.sheet === sh.name && rbox(b.range); if (!k) continue; n++;
-    h += `<div class="blk ${b.kind === "chữ" ? "txt" : ""}"><div class="cap">${b.kind === "chữ" ? "Chữ" : "Bảng " + n}<span>${esc(b.range)}</span></div><div class="frame">${sheetGrid(sh, k, false)}</div></div>`;
-  }
+  else ({ n, h } = blockSheet(sh, list));
   return `<div class="pick"><div class="modes">${PAIR_TOOLS.filter(x => x.id === "extra" ? !!(pairData.extras && (pairData.extras.comments.length + pairData.extras.shapes.length + pairData.extras.images.length)) : (x.id === "llm" || x.id === "ocr") ? pairData.tools[x.id] != null : true).map(x => `<button data-vt="${x.id}" class="${x.id === pairTool ? "on" : ""}">${esc(x.name)}</button>`).join("")}</div>
     ${pairData.sheets.length > 1 ? `<div class="modes">${pairData.sheets.map((s, i) => `<button data-vs="${i}" class="${i === pairSheet ? "on" : ""}">${esc(s.name)}</button>`).join("")}</div>` : ""}</div>
-    <p class="about">${esc(t.note)}</p>
+    <details class="aboutd"><summary>Công cụ này chạy thế nào</summary><p>${esc(t.note)}</p></details>
     <div class="pair"><section><h3>File gốc</h3><div class="scroll">${sheetGrid(sh, { c1: 1, r1: 1, c2: Math.max(sh.cols, 1), r2: Math.max(sh.rows, 1) }, true)}</div></section>
-    <section><h3>${pairRaw ? "JSON thô" : "Đầu ra dựng thành file"} · ${esc(t.name)}
-      <span class="modes" style="float:right"><button data-vr="0" class="${pairRaw ? "" : "on"}">Dựng lại</button><button data-vr="1" class="${pairRaw ? "on" : ""}">JSON thô</button></span></h3>
+    <section><h3 title="${esc(t.name)}"><span class="vr2"><button data-vr="0" class="${pairRaw ? "" : "on"}">Dựng lại</button><button data-vr="1" class="${pairRaw ? "on" : ""}">JSON thô</button></span>${pairRaw ? "JSON thô" : "Đầu ra"} · ${esc(t.name)}</h3>
       <div class="scroll">${pairRaw ? rawBox() : n ? h : `<p class="muted">Công cụ không trả vùng nào cho sheet này.</p>`}</div></section></div>`;
 }
+document.addEventListener("fullscreenchange", () => {
+  const b = document.querySelector("#viewer [data-fs]"); if (b) b.textContent = document.fullscreenElement ? "Thoát toàn màn hình" : "⛶ Toàn màn hình";
+});
+// the original and the rebuilt sheet scroll together, so the same rows stay side by side
+let pairSyncing = false;
+document.addEventListener("scroll", e => {
+  const a = e.target; if (pairSyncing || !(a instanceof Element) || !a.matches("#vmain .pair .scroll")) return;
+  const b = [...a.closest(".pair").querySelectorAll(".scroll")].find(x => x !== a); if (!b) return;
+  // match by row number, not pixels: the rebuilt side shows formats under values, so its rows can be taller
+  const ra = a.getBoundingClientRect(), top = [...a.querySelectorAll("td.rn")].find(td => td.getBoundingClientRect().bottom > ra.top);
+  pairSyncing = true;
+  b.scrollLeft = a.scrollLeft;
+  const twin = top && [...b.querySelectorAll("td.rn")].find(td => td.textContent === top.textContent);
+  if (twin) {
+    const ta = top.getBoundingClientRect(), tb = twin.getBoundingClientRect(), rb = b.getBoundingClientRect();
+    b.scrollTop += tb.top - rb.top + (ra.top - ta.top) * tb.height / Math.max(ta.height, 1);
+  } else b.scrollTop = a.scrollTop;
+  requestAnimationFrame(() => { pairSyncing = false; });
+}, true);
 async function renderPair() {
   $v("#vmain").innerHTML = `<div class="head-row"><h2>${esc(cur.file || cur.stem)}</h2></div><p class="muted">Đang tải…</p>`;
   const stem = cur.stem;
@@ -869,7 +929,8 @@ async function renderPair() {
     if (cur.stem !== stem) return;
     if (!pairData || pairData.file !== stem) pairSheet = 0;
     pairData = await r.json();
-    $v("#vmain").innerHTML = `<div class="head-row"><h2>${esc(cur.file || cur.stem)}</h2></div><div id="pairbody">${pairBody()}</div>`;
+    const hidden = $v(".layout").classList.contains("nolist");
+    $v("#vmain").innerHTML = `<div class="head-row"><h2>${esc(cur.file || cur.stem)}</h2><span style="display:flex;gap:6px"><button class="listtog" data-listtog>${hidden ? "Hiện danh sách file" : "Ẩn danh sách file"}</button><button class="listtog" data-fs>${document.fullscreenElement ? "Thoát toàn màn hình" : "⛶ Toàn màn hình"}</button></span></div><div id="pairbody">${pairBody()}</div>`;
   } catch (e) { $v("#vmain").innerHTML = `<p class="err">${esc(e.message)}</p>`; }
 }
 
@@ -1239,6 +1300,13 @@ function elementsView(els) {
 
 document.addEventListener("click", e => {
   if (!e.target.closest("#viewer")) return;
+  if (e.target.closest("[data-fs]")) {
+    const el = $v("#vmain");
+    if (document.fullscreenElement) document.exitFullscreen(); else if (el && el.requestFullscreen) el.requestFullscreen();
+    return;
+  }
+  const lt = e.target.closest("[data-listtog]");
+  if (lt) { const l = $v(".layout"); l.classList.toggle("nolist"); lt.textContent = l.classList.contains("nolist") ? "Hiện danh sách file" : "Ẩn danh sách file"; return; }
   const vr = e.target.closest("[data-vr]");
   if (vr) { pairRaw = vr.dataset.vr === "1"; $v("#pairbody").innerHTML = pairBody(); return; }
   const vt = e.target.closest("[data-vt]"), vs = e.target.closest("[data-vs]");

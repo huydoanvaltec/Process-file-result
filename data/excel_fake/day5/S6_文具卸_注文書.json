@@ -1,0 +1,784 @@
+{
+ "file": "S6_文具卸_注文書.xlsx",
+ "group": "Semi-structured",
+ "level": 3,
+ "level_rule": "Khó: ô gộp, header nhiều cấp, nhiều bảng trong một sheet, công thức khác sheet / named range, comment",
+ "title": "文具卸 注文書",
+ "description": "3 sheet: 設定 (2 mức chiết khấu), 一般 và 特約店 có cùng bảng và cùng công thức =-ROUND(D7*割引率,0). Tên 割引率 cấp file trỏ 設定!B2 (5%); sheet 特約店 có tên 割引率 riêng trỏ 設定!B3 (12%), nên cùng công thức ra số khác.",
+ "route": "JSON",
+ "features": [
+  "tên cấp sheet trùng tên cấp file",
+  "cùng công thức khác kết quả",
+  "tham chiếu sheet khác qua tên"
+ ],
+ "tool_notes": [],
+ "plan_days": [
+  "D5"
+ ],
+ "title_vi": "Đơn đặt hàng văn phòng phẩm (2 loại khách)",
+ "sheet_vi": {
+  "設定": "Cài đặt",
+  "一般": "Khách thường",
+  "特約店": "Đại lý"
+ },
+ "calc": {
+  "mode": "auto",
+  "iterate": false
+ },
+ "named_ranges": [
+  {
+   "name": "割引率",
+   "refers_to": "設定!$B$2"
+  }
+ ],
+ "names": [
+  {
+   "name": "割引率",
+   "scope": "workbook",
+   "refers_to": "設定!$B$2",
+   "kind": "range",
+   "depends_on": [
+    "設定!$B$2"
+   ],
+   "note": ""
+  },
+  {
+   "name": "割引率",
+   "scope": "特約店",
+   "refers_to": "設定!$B$3",
+   "kind": "range",
+   "depends_on": [
+    "設定!$B$3"
+   ],
+   "note": ""
+  }
+ ],
+ "external_links": [],
+ "shared_formulas": [],
+ "sheets": [
+  {
+   "name": "設定",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "割引設定",
+     "display": "割引設定"
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "標準割引率",
+     "display": "標準割引率"
+    },
+    {
+     "addr": "B2",
+     "type": "number",
+     "value": 0.05,
+     "display": "5%",
+     "number_format": "0%"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "特約店割引率",
+     "display": "特約店割引率"
+    },
+    {
+     "addr": "B3",
+     "type": "number",
+     "value": 0.12,
+     "display": "12%",
+     "number_format": "0%"
+    }
+   ]
+  },
+  {
+   "name": "一般",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "注文書（一般）",
+     "display": "注文書（一般）"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "品名",
+     "display": "品名"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "数量",
+     "display": "数量"
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "単価",
+     "display": "単価"
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "金額",
+     "display": "金額"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "ボールペン（10本）",
+     "display": "ボールペン（10本）"
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 20,
+     "display": "20",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 1000,
+     "display": "1,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D4",
+     "type": "number",
+     "value": 20000,
+     "display": "20,000",
+     "number_format": "#,##0",
+     "formula": "=B4*C4",
+     "refs": [
+      "一般!B4",
+      "一般!C4"
+     ]
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "コピー用紙（5箱）",
+     "display": "コピー用紙（5箱）"
+    },
+    {
+     "addr": "B5",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "C5",
+     "type": "number",
+     "value": 12500,
+     "display": "12,500",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D5",
+     "type": "number",
+     "value": 50000,
+     "display": "50,000",
+     "number_format": "#,##0",
+     "formula": "=B5*C5",
+     "refs": [
+      "一般!B5",
+      "一般!C5"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "ファイル（10冊）",
+     "display": "ファイル（10冊）"
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 15,
+     "display": "15",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "C6",
+     "type": "number",
+     "value": 2000,
+     "display": "2,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 30000,
+     "display": "30,000",
+     "number_format": "#,##0",
+     "formula": "=B6*C6",
+     "refs": [
+      "一般!B6",
+      "一般!C6"
+     ]
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "小計",
+     "display": "小計"
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 100000,
+     "display": "100,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(D4:D6)",
+     "refs": [
+      "一般!D4:D6"
+     ]
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "割引",
+     "display": "割引"
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": -5000,
+     "display": "-5,000",
+     "number_format": "#,##0",
+     "formula": "=-ROUND(D7*割引率,0)",
+     "refs": [
+      "割引率",
+      "一般!D7"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "割引後",
+     "display": "割引後"
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 95000,
+     "display": "95,000",
+     "number_format": "#,##0",
+     "formula": "=D7+D8",
+     "refs": [
+      "一般!D7",
+      "一般!D8"
+     ]
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "消費税",
+     "display": "消費税"
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 9500,
+     "display": "9,500",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D9*0.1,0)",
+     "refs": [
+      "一般!D9"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 104500,
+     "display": "104,500",
+     "number_format": "#,##0",
+     "formula": "=D9+D10",
+     "refs": [
+      "一般!D9",
+      "一般!D10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "特約店",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "注文書（特約店）",
+     "display": "注文書（特約店）"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "品名",
+     "display": "品名"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "数量",
+     "display": "数量"
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "単価",
+     "display": "単価"
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "金額",
+     "display": "金額"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "ボールペン（10本）",
+     "display": "ボールペン（10本）"
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 20,
+     "display": "20",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 1000,
+     "display": "1,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D4",
+     "type": "number",
+     "value": 20000,
+     "display": "20,000",
+     "number_format": "#,##0",
+     "formula": "=B4*C4",
+     "refs": [
+      "特約店!B4",
+      "特約店!C4"
+     ]
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "コピー用紙（5箱）",
+     "display": "コピー用紙（5箱）"
+    },
+    {
+     "addr": "B5",
+     "type": "number",
+     "value": 4,
+     "display": "4",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "C5",
+     "type": "number",
+     "value": 12500,
+     "display": "12,500",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D5",
+     "type": "number",
+     "value": 50000,
+     "display": "50,000",
+     "number_format": "#,##0",
+     "formula": "=B5*C5",
+     "refs": [
+      "特約店!B5",
+      "特約店!C5"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "ファイル（10冊）",
+     "display": "ファイル（10冊）"
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 15,
+     "display": "15",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "C6",
+     "type": "number",
+     "value": 2000,
+     "display": "2,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 30000,
+     "display": "30,000",
+     "number_format": "#,##0",
+     "formula": "=B6*C6",
+     "refs": [
+      "特約店!B6",
+      "特約店!C6"
+     ]
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "小計",
+     "display": "小計"
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 100000,
+     "display": "100,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(D4:D6)",
+     "refs": [
+      "特約店!D4:D6"
+     ]
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "割引",
+     "display": "割引"
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": -12000,
+     "display": "-12,000",
+     "number_format": "#,##0",
+     "formula": "=-ROUND(D7*割引率,0)",
+     "refs": [
+      "特約店!割引率",
+      "特約店!D7"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "割引後",
+     "display": "割引後"
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 88000,
+     "display": "88,000",
+     "number_format": "#,##0",
+     "formula": "=D7+D8",
+     "refs": [
+      "特約店!D7",
+      "特約店!D8"
+     ]
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "消費税",
+     "display": "消費税"
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 8800,
+     "display": "8,800",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D9*0.1,0)",
+     "refs": [
+      "特約店!D9"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 96800,
+     "display": "96,800",
+     "number_format": "#,##0",
+     "formula": "=D9+D10",
+     "refs": [
+      "特約店!D9",
+      "特約店!D10"
+     ]
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "T1",
+   "sheet": "一般",
+   "range": "A3:D6",
+   "header_rows": 1,
+   "columns": [
+    "品名",
+    "数量",
+    "単価",
+    "金額"
+   ],
+   "data_rows": 3,
+   "title": "注文明細（一般）",
+   "route": "JSON",
+   "note": ""
+  },
+  {
+   "id": "T1",
+   "sheet": "特約店",
+   "range": "A3:D6",
+   "header_rows": 1,
+   "columns": [
+    "品名",
+    "数量",
+    "単価",
+    "金額"
+   ],
+   "data_rows": 3,
+   "title": "注文明細（特約店）",
+   "route": "JSON",
+   "note": ""
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "設定",
+   "range": "A2:B3",
+   "kind": "settings",
+   "route": "JSON",
+   "note": "2 mức chiết khấu"
+  },
+  {
+   "sheet": "一般",
+   "range": "A7:D11",
+   "kind": "totals",
+   "route": "JSON",
+   "note": "小計 / 割引 / 税 / 合計 ngay dưới bảng"
+  },
+  {
+   "sheet": "特約店",
+   "range": "A7:D11",
+   "kind": "totals",
+   "route": "JSON",
+   "note": "小計 / 割引 / 税 / 合計 ngay dưới bảng"
+  }
+ ],
+ "relations": [
+  {
+   "target": "一般!D4",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=B4*C4",
+   "sources": [
+    "一般!B4",
+    "一般!C4"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "一般!D5",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=B5*C5",
+   "sources": [
+    "一般!B5",
+    "一般!C5"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "一般!D6",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=B6*C6",
+   "sources": [
+    "一般!B6",
+    "一般!C6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "一般!D7",
+   "meaning": "Tiểu kế: cộng các dòng hàng",
+   "formula": "=SUM(D4:D6)",
+   "sources": [
+    "一般!D4:D6"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "一般!D8",
+   "meaning": "Chiết khấu = tiểu kế × tỉ lệ chiết khấu của khách thường (5%)",
+   "formula": "=-ROUND(D7*割引率,0)",
+   "sources": [
+    "割引率",
+    "一般!D7"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "一般!D9",
+   "meaning": "Tiền sau chiết khấu",
+   "formula": "=D7+D8",
+   "sources": [
+    "一般!D7",
+    "一般!D8"
+   ],
+   "dependency_depth": 4
+  },
+  {
+   "target": "一般!D10",
+   "meaning": "Thuế 10% của tiền sau chiết khấu",
+   "formula": "=ROUNDDOWN(D9*0.1,0)",
+   "sources": [
+    "一般!D9"
+   ],
+   "dependency_depth": 5
+  },
+  {
+   "target": "一般!D11",
+   "meaning": "Tổng tiền đơn hàng có thuế",
+   "formula": "=D9+D10",
+   "sources": [
+    "一般!D9",
+    "一般!D10"
+   ],
+   "dependency_depth": 6
+  },
+  {
+   "target": "特約店!D4",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=B4*C4",
+   "sources": [
+    "特約店!B4",
+    "特約店!C4"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "特約店!D5",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=B5*C5",
+   "sources": [
+    "特約店!B5",
+    "特約店!C5"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "特約店!D6",
+   "meaning": "Thành tiền = số lượng × đơn giá",
+   "formula": "=B6*C6",
+   "sources": [
+    "特約店!B6",
+    "特約店!C6"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "特約店!D7",
+   "meaning": "Tiểu kế: cộng các dòng hàng",
+   "formula": "=SUM(D4:D6)",
+   "sources": [
+    "特約店!D4:D6"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "特約店!D8",
+   "meaning": "Chiết khấu = tiểu kế × tỉ lệ chiết khấu của đại lý (12%)",
+   "formula": "=-ROUND(D7*割引率,0)",
+   "sources": [
+    "特約店!割引率",
+    "特約店!D7"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "特約店!D9",
+   "meaning": "Tiền sau chiết khấu",
+   "formula": "=D7+D8",
+   "sources": [
+    "特約店!D7",
+    "特約店!D8"
+   ],
+   "dependency_depth": 4
+  },
+  {
+   "target": "特約店!D10",
+   "meaning": "Thuế 10% của tiền sau chiết khấu",
+   "formula": "=ROUNDDOWN(D9*0.1,0)",
+   "sources": [
+    "特約店!D9"
+   ],
+   "dependency_depth": 5
+  },
+  {
+   "target": "特約店!D11",
+   "meaning": "Tổng tiền đơn hàng có thuế",
+   "formula": "=D9+D10",
+   "sources": [
+    "特約店!D9",
+    "特約店!D10"
+   ],
+   "dependency_depth": 6
+  }
+ ],
+ "table_relations": []
+}

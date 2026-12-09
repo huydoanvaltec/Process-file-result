@@ -1,0 +1,3974 @@
+{
+ "file": "B1_自動車部品_品番マスタ.xlsx",
+ "generated_from": null,
+ "group": "B",
+ "level": 1,
+ "route": "DB",
+ "features": [
+  "1 sheet",
+  "1 table from A1",
+  "1 header row",
+  "13-digit JAN codes stored as text",
+  "dates",
+  "currency format"
+ ],
+ "difficulty_notes": "Clean master table. JANコード is 13-digit text (must not become a float / exponent); 仕入先コード has leading letters+zeros.",
+ "defined_names": {},
+ "excel_tables": [],
+ "sheets": [
+  {
+   "name": "品番マスタ",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "品番",
+     "display": "品番",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B1",
+     "type": "text",
+     "value": "品名",
+     "display": "品名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C1",
+     "type": "text",
+     "value": "適合車種",
+     "display": "適合車種",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D1",
+     "type": "text",
+     "value": "JANコード",
+     "display": "JANコード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E1",
+     "type": "text",
+     "value": "単位",
+     "display": "単位",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F1",
+     "type": "text",
+     "value": "標準単価",
+     "display": "標準単価",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G1",
+     "type": "text",
+     "value": "仕入先コード",
+     "display": "仕入先コード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H1",
+     "type": "text",
+     "value": "登録日",
+     "display": "登録日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "BRK-4190",
+     "display": "BRK-4190",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B2",
+     "type": "text",
+     "value": "ブレーキパッド フロント",
+     "display": "ブレーキパッド フロント",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C2",
+     "type": "text",
+     "value": "ミニバン 2014-2022",
+     "display": "ミニバン 2014-2022",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D2",
+     "type": "text",
+     "value": "4595015863390",
+     "display": "4595015863390",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E2",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F2",
+     "type": "number",
+     "value": 5760,
+     "display": "¥5,760",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G2",
+     "type": "text",
+     "value": "S0012",
+     "display": "S0012",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H2",
+     "type": "date",
+     "value": "2024-11-19",
+     "display": "2024/11/19",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "BRK-9249",
+     "display": "BRK-9249",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "ブレーキパッド リア",
+     "display": "ブレーキパッド リア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "軽トラック 2014-",
+     "display": "軽トラック 2014-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "4592380445336",
+     "display": "4592380445336",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "number",
+     "value": 4200,
+     "display": "¥4,200",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G3",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H3",
+     "type": "date",
+     "value": "2024-05-21",
+     "display": "2024/5/21",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "BRK-4479",
+     "display": "BRK-4479",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "ブレーキローター",
+     "display": "ブレーキローター",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "SUV 2019-",
+     "display": "SUV 2019-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D4",
+     "type": "text",
+     "value": "4590755436255",
+     "display": "4590755436255",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E4",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F4",
+     "type": "number",
+     "value": 9800,
+     "display": "¥9,800",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G4",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H4",
+     "type": "date",
+     "value": "2023-07-26",
+     "display": "2023/7/26",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "FLT-3638",
+     "display": "FLT-3638",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "オイルフィルター",
+     "display": "オイルフィルター",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "SUV 2019-",
+     "display": "SUV 2019-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D5",
+     "type": "text",
+     "value": "4598266651747",
+     "display": "4598266651747",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "number",
+     "value": 880,
+     "display": "¥880",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G5",
+     "type": "text",
+     "value": "S0007",
+     "display": "S0007",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H5",
+     "type": "date",
+     "value": "2024-01-20",
+     "display": "2024/1/20",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "FLT-4139",
+     "display": "FLT-4139",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "エアフィルター",
+     "display": "エアフィルター",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "汎用",
+     "display": "汎用",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "text",
+     "value": "4593500701882",
+     "display": "4593500701882",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E6",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F6",
+     "type": "number",
+     "value": 2420,
+     "display": "¥2,420",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G6",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H6",
+     "type": "date",
+     "value": "2024-10-23",
+     "display": "2024/10/23",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "FLT-7617",
+     "display": "FLT-7617",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "エアコンフィルター 活性炭",
+     "display": "エアコンフィルター 活性炭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C7",
+     "type": "text",
+     "value": "コンパクト 2017-",
+     "display": "コンパクト 2017-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D7",
+     "type": "text",
+     "value": "4590675372343",
+     "display": "4590675372343",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E7",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F7",
+     "type": "number",
+     "value": 2860,
+     "display": "¥2,860",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G7",
+     "type": "text",
+     "value": "S0220",
+     "display": "S0220",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H7",
+     "type": "date",
+     "value": "2024-05-02",
+     "display": "2024/5/2",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "WPR-5985",
+     "display": "WPR-5985",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "ワイパーブレード 600mm",
+     "display": "ワイパーブレード 600mm",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "軽乗用 2015-2020",
+     "display": "軽乗用 2015-2020",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D8",
+     "type": "text",
+     "value": "4597003779591",
+     "display": "4597003779591",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E8",
+     "type": "text",
+     "value": "本",
+     "display": "本",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F8",
+     "type": "number",
+     "value": 1500,
+     "display": "¥1,500",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G8",
+     "type": "text",
+     "value": "S0007",
+     "display": "S0007",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H8",
+     "type": "date",
+     "value": "2024-12-06",
+     "display": "2024/12/6",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "WPR-6382",
+     "display": "WPR-6382",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "ワイパーブレード 350mm",
+     "display": "ワイパーブレード 350mm",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "汎用",
+     "display": "汎用",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "4599475197897",
+     "display": "4599475197897",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "本",
+     "display": "本",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "number",
+     "value": 1480,
+     "display": "¥1,480",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G9",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H9",
+     "type": "date",
+     "value": "2024-02-18",
+     "display": "2024/2/18",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "PLG-7214",
+     "display": "PLG-7214",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "スパークプラグ イリジウム",
+     "display": "スパークプラグ イリジウム",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "text",
+     "value": "SUV 2019-",
+     "display": "SUV 2019-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "text",
+     "value": "4590825050008",
+     "display": "4590825050008",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E10",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F10",
+     "type": "number",
+     "value": 1650,
+     "display": "¥1,650",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G10",
+     "type": "text",
+     "value": "S0220",
+     "display": "S0220",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H10",
+     "type": "date",
+     "value": "2025-02-10",
+     "display": "2025/2/10",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "BLT-7855",
+     "display": "BLT-7855",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "ファンベルト",
+     "display": "ファンベルト",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "text",
+     "value": "汎用",
+     "display": "汎用",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "text",
+     "value": "4594983293871",
+     "display": "4594983293871",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E11",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F11",
+     "type": "number",
+     "value": 2610,
+     "display": "¥2,610",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G11",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H11",
+     "type": "date",
+     "value": "2024-07-10",
+     "display": "2024/7/10",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "LMP-2551",
+     "display": "LMP-2551",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "LEDヘッドランプバルブ H4",
+     "display": "LEDヘッドランプバルブ H4",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "text",
+     "value": "汎用",
+     "display": "汎用",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "text",
+     "value": "4590234786116",
+     "display": "4590234786116",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E12",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F12",
+     "type": "number",
+     "value": 7800,
+     "display": "¥7,800",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G12",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H12",
+     "type": "date",
+     "value": "2024-12-31",
+     "display": "2024/12/31",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "LMP-6891",
+     "display": "LMP-6891",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "ポジションランプ T10",
+     "display": "ポジションランプ T10",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "text",
+     "value": "ミニバン 2014-2022",
+     "display": "ミニバン 2014-2022",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "text",
+     "value": "4596060311164",
+     "display": "4596060311164",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E13",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F13",
+     "type": "number",
+     "value": 790,
+     "display": "¥790",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G13",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H13",
+     "type": "date",
+     "value": "2023-02-14",
+     "display": "2023/2/14",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "BAT-8074",
+     "display": "BAT-8074",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "text",
+     "value": "バッテリー 60B24L",
+     "display": "バッテリー 60B24L",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C14",
+     "type": "text",
+     "value": "ミニバン 2014-2022",
+     "display": "ミニバン 2014-2022",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D14",
+     "type": "text",
+     "value": "4590705867580",
+     "display": "4590705867580",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E14",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F14",
+     "type": "number",
+     "value": 13800,
+     "display": "¥13,800",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G14",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H14",
+     "type": "date",
+     "value": "2024-02-28",
+     "display": "2024/2/28",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A15",
+     "type": "text",
+     "value": "BAT-6943",
+     "display": "BAT-6943",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B15",
+     "type": "text",
+     "value": "バッテリー 80D26R",
+     "display": "バッテリー 80D26R",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C15",
+     "type": "text",
+     "value": "軽トラック 2014-",
+     "display": "軽トラック 2014-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D15",
+     "type": "text",
+     "value": "4595101713899",
+     "display": "4595101713899",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E15",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F15",
+     "type": "number",
+     "value": 26730,
+     "display": "¥26,730",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G15",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H15",
+     "type": "date",
+     "value": "2024-06-03",
+     "display": "2024/6/3",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A16",
+     "type": "text",
+     "value": "SUS-9362",
+     "display": "SUS-9362",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B16",
+     "type": "text",
+     "value": "ショックアブソーバー フロント",
+     "display": "ショックアブソーバー フロント",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C16",
+     "type": "text",
+     "value": "汎用",
+     "display": "汎用",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D16",
+     "type": "text",
+     "value": "4599341452006",
+     "display": "4599341452006",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E16",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F16",
+     "type": "number",
+     "value": 15600,
+     "display": "¥15,600",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G16",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H16",
+     "type": "date",
+     "value": "2024-12-17",
+     "display": "2024/12/17",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A17",
+     "type": "text",
+     "value": "CLT-9692",
+     "display": "CLT-9692",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B17",
+     "type": "text",
+     "value": "クラッチディスク",
+     "display": "クラッチディスク",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C17",
+     "type": "text",
+     "value": "汎用",
+     "display": "汎用",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D17",
+     "type": "text",
+     "value": "4590063863156",
+     "display": "4590063863156",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E17",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F17",
+     "type": "number",
+     "value": 16740,
+     "display": "¥16,740",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G17",
+     "type": "text",
+     "value": "S0012",
+     "display": "S0012",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H17",
+     "type": "date",
+     "value": "2023-03-18",
+     "display": "2023/3/18",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A18",
+     "type": "text",
+     "value": "RAD-1524",
+     "display": "RAD-1524",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B18",
+     "type": "text",
+     "value": "ラジエーターキャップ",
+     "display": "ラジエーターキャップ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C18",
+     "type": "text",
+     "value": "ミニバン 2014-2022",
+     "display": "ミニバン 2014-2022",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D18",
+     "type": "text",
+     "value": "4595735815402",
+     "display": "4595735815402",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E18",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F18",
+     "type": "number",
+     "value": 1740,
+     "display": "¥1,740",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G18",
+     "type": "text",
+     "value": "S0220",
+     "display": "S0220",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H18",
+     "type": "date",
+     "value": "2025-05-17",
+     "display": "2025/5/17",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A19",
+     "type": "text",
+     "value": "HOS-2947",
+     "display": "HOS-2947",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B19",
+     "type": "text",
+     "value": "ラジエーターホース アッパー",
+     "display": "ラジエーターホース アッパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "セダン 2016-2023",
+     "display": "セダン 2016-2023",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D19",
+     "type": "text",
+     "value": "4596548443448",
+     "display": "4596548443448",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F19",
+     "type": "number",
+     "value": 4460,
+     "display": "¥4,460",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G19",
+     "type": "text",
+     "value": "S0007",
+     "display": "S0007",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H19",
+     "type": "date",
+     "value": "2025-04-17",
+     "display": "2025/4/17",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A20",
+     "type": "text",
+     "value": "BRK-8546",
+     "display": "BRK-8546",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B20",
+     "type": "text",
+     "value": "ブレーキパッド フロント",
+     "display": "ブレーキパッド フロント",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "コンパクト 2017-",
+     "display": "コンパクト 2017-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D20",
+     "type": "text",
+     "value": "4597363379608",
+     "display": "4597363379608",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F20",
+     "type": "number",
+     "value": 6480,
+     "display": "¥6,480",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G20",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H20",
+     "type": "date",
+     "value": "2025-08-13",
+     "display": "2025/8/13",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A21",
+     "type": "text",
+     "value": "BRK-4290",
+     "display": "BRK-4290",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B21",
+     "type": "text",
+     "value": "ブレーキパッド リア",
+     "display": "ブレーキパッド リア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "軽トラック 2014-",
+     "display": "軽トラック 2014-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D21",
+     "type": "text",
+     "value": "4594794002259",
+     "display": "4594794002259",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F21",
+     "type": "number",
+     "value": 5670,
+     "display": "¥5,670",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G21",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H21",
+     "type": "date",
+     "value": "2023-04-03",
+     "display": "2023/4/3",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A22",
+     "type": "text",
+     "value": "BRK-3457",
+     "display": "BRK-3457",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B22",
+     "type": "text",
+     "value": "ブレーキローター",
+     "display": "ブレーキローター",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "ミニバン 2014-2022",
+     "display": "ミニバン 2014-2022",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D22",
+     "type": "text",
+     "value": "4594026726366",
+     "display": "4594026726366",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F22",
+     "type": "number",
+     "value": 9800,
+     "display": "¥9,800",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G22",
+     "type": "text",
+     "value": "S0012",
+     "display": "S0012",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H22",
+     "type": "date",
+     "value": "2023-03-12",
+     "display": "2023/3/12",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A23",
+     "type": "text",
+     "value": "FLT-6740",
+     "display": "FLT-6740",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B23",
+     "type": "text",
+     "value": "オイルフィルター",
+     "display": "オイルフィルター",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C23",
+     "type": "text",
+     "value": "軽乗用 2015-2020",
+     "display": "軽乗用 2015-2020",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D23",
+     "type": "text",
+     "value": "4592067116382",
+     "display": "4592067116382",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E23",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F23",
+     "type": "number",
+     "value": 1080,
+     "display": "¥1,080",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G23",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H23",
+     "type": "date",
+     "value": "2024-12-05",
+     "display": "2024/12/5",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A24",
+     "type": "text",
+     "value": "FLT-6366",
+     "display": "FLT-6366",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B24",
+     "type": "text",
+     "value": "エアフィルター",
+     "display": "エアフィルター",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C24",
+     "type": "text",
+     "value": "ミニバン 2014-2022",
+     "display": "ミニバン 2014-2022",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D24",
+     "type": "text",
+     "value": "4591654038809",
+     "display": "4591654038809",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E24",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F24",
+     "type": "number",
+     "value": 1980,
+     "display": "¥1,980",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G24",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H24",
+     "type": "date",
+     "value": "2024-05-01",
+     "display": "2024/5/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "FLT-4349",
+     "display": "FLT-4349",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B25",
+     "type": "text",
+     "value": "エアコンフィルター 活性炭",
+     "display": "エアコンフィルター 活性炭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C25",
+     "type": "text",
+     "value": "軽乗用 2015-2020",
+     "display": "軽乗用 2015-2020",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D25",
+     "type": "text",
+     "value": "4595630594853",
+     "display": "4595630594853",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E25",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F25",
+     "type": "number",
+     "value": 2860,
+     "display": "¥2,860",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G25",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H25",
+     "type": "date",
+     "value": "2023-09-17",
+     "display": "2023/9/17",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A26",
+     "type": "text",
+     "value": "WPR-2566",
+     "display": "WPR-2566",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B26",
+     "type": "text",
+     "value": "ワイパーブレード 600mm",
+     "display": "ワイパーブレード 600mm",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C26",
+     "type": "text",
+     "value": "セダン 2016-2023",
+     "display": "セダン 2016-2023",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D26",
+     "type": "text",
+     "value": "4599530261006",
+     "display": "4599530261006",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E26",
+     "type": "text",
+     "value": "本",
+     "display": "本",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F26",
+     "type": "number",
+     "value": 1500,
+     "display": "¥1,500",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G26",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H26",
+     "type": "date",
+     "value": "2023-01-22",
+     "display": "2023/1/22",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A27",
+     "type": "text",
+     "value": "WPR-1231",
+     "display": "WPR-1231",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B27",
+     "type": "text",
+     "value": "ワイパーブレード 350mm",
+     "display": "ワイパーブレード 350mm",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C27",
+     "type": "text",
+     "value": "SUV 2019-",
+     "display": "SUV 2019-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D27",
+     "type": "text",
+     "value": "4599198937541",
+     "display": "4599198937541",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E27",
+     "type": "text",
+     "value": "本",
+     "display": "本",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F27",
+     "type": "number",
+     "value": 1480,
+     "display": "¥1,480",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G27",
+     "type": "text",
+     "value": "S0007",
+     "display": "S0007",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H27",
+     "type": "date",
+     "value": "2024-04-23",
+     "display": "2024/4/23",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A28",
+     "type": "text",
+     "value": "PLG-1728",
+     "display": "PLG-1728",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B28",
+     "type": "text",
+     "value": "スパークプラグ イリジウム",
+     "display": "スパークプラグ イリジウム",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C28",
+     "type": "text",
+     "value": "コンパクト 2017-",
+     "display": "コンパクト 2017-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D28",
+     "type": "text",
+     "value": "4598491675860",
+     "display": "4598491675860",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E28",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F28",
+     "type": "number",
+     "value": 1650,
+     "display": "¥1,650",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G28",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H28",
+     "type": "date",
+     "value": "2024-05-06",
+     "display": "2024/5/6",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A29",
+     "type": "text",
+     "value": "BLT-4207",
+     "display": "BLT-4207",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B29",
+     "type": "text",
+     "value": "ファンベルト",
+     "display": "ファンベルト",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C29",
+     "type": "text",
+     "value": "軽トラック 2014-",
+     "display": "軽トラック 2014-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D29",
+     "type": "text",
+     "value": "4595748248129",
+     "display": "4595748248129",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E29",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F29",
+     "type": "number",
+     "value": 3480,
+     "display": "¥3,480",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G29",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H29",
+     "type": "date",
+     "value": "2023-12-18",
+     "display": "2023/12/18",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A30",
+     "type": "text",
+     "value": "LMP-1303",
+     "display": "LMP-1303",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B30",
+     "type": "text",
+     "value": "LEDヘッドランプバルブ H4",
+     "display": "LEDヘッドランプバルブ H4",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C30",
+     "type": "text",
+     "value": "ミニバン 2014-2022",
+     "display": "ミニバン 2014-2022",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D30",
+     "type": "text",
+     "value": "4593710253942",
+     "display": "4593710253942",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E30",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F30",
+     "type": "number",
+     "value": 7800,
+     "display": "¥7,800",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G30",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H30",
+     "type": "date",
+     "value": "2025-07-13",
+     "display": "2025/7/13",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A31",
+     "type": "text",
+     "value": "LMP-7606",
+     "display": "LMP-7606",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B31",
+     "type": "text",
+     "value": "ポジションランプ T10",
+     "display": "ポジションランプ T10",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C31",
+     "type": "text",
+     "value": "セダン 2016-2023",
+     "display": "セダン 2016-2023",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D31",
+     "type": "text",
+     "value": "4590583386104",
+     "display": "4590583386104",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E31",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F31",
+     "type": "number",
+     "value": 970,
+     "display": "¥970",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G31",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H31",
+     "type": "date",
+     "value": "2024-06-21",
+     "display": "2024/6/21",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A32",
+     "type": "text",
+     "value": "BAT-2086",
+     "display": "BAT-2086",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B32",
+     "type": "text",
+     "value": "バッテリー 60B24L",
+     "display": "バッテリー 60B24L",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C32",
+     "type": "text",
+     "value": "コンパクト 2017-",
+     "display": "コンパクト 2017-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D32",
+     "type": "text",
+     "value": "4597139582171",
+     "display": "4597139582171",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E32",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F32",
+     "type": "number",
+     "value": 13800,
+     "display": "¥13,800",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G32",
+     "type": "text",
+     "value": "S0012",
+     "display": "S0012",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H32",
+     "type": "date",
+     "value": "2023-06-08",
+     "display": "2023/6/8",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A33",
+     "type": "text",
+     "value": "BAT-6611",
+     "display": "BAT-6611",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B33",
+     "type": "text",
+     "value": "バッテリー 80D26R",
+     "display": "バッテリー 80D26R",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C33",
+     "type": "text",
+     "value": "ミニバン 2014-2022",
+     "display": "ミニバン 2014-2022",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D33",
+     "type": "text",
+     "value": "4590255355285",
+     "display": "4590255355285",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E33",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F33",
+     "type": "number",
+     "value": 17820,
+     "display": "¥17,820",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G33",
+     "type": "text",
+     "value": "S0220",
+     "display": "S0220",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H33",
+     "type": "date",
+     "value": "2025-06-08",
+     "display": "2025/6/8",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A34",
+     "type": "text",
+     "value": "SUS-4316",
+     "display": "SUS-4316",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B34",
+     "type": "text",
+     "value": "ショックアブソーバー フロント",
+     "display": "ショックアブソーバー フロント",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C34",
+     "type": "text",
+     "value": "セダン 2016-2023",
+     "display": "セダン 2016-2023",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D34",
+     "type": "text",
+     "value": "4597379217093",
+     "display": "4597379217093",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E34",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F34",
+     "type": "number",
+     "value": 21060,
+     "display": "¥21,060",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G34",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H34",
+     "type": "date",
+     "value": "2024-06-18",
+     "display": "2024/6/18",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A35",
+     "type": "text",
+     "value": "CLT-4423",
+     "display": "CLT-4423",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B35",
+     "type": "text",
+     "value": "クラッチディスク",
+     "display": "クラッチディスク",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C35",
+     "type": "text",
+     "value": "SUV 2019-",
+     "display": "SUV 2019-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D35",
+     "type": "text",
+     "value": "4595860930438",
+     "display": "4595860930438",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E35",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F35",
+     "type": "number",
+     "value": 12400,
+     "display": "¥12,400",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G35",
+     "type": "text",
+     "value": "S0007",
+     "display": "S0007",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H35",
+     "type": "date",
+     "value": "2023-12-01",
+     "display": "2023/12/1",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A36",
+     "type": "text",
+     "value": "RAD-5918",
+     "display": "RAD-5918",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B36",
+     "type": "text",
+     "value": "ラジエーターキャップ",
+     "display": "ラジエーターキャップ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C36",
+     "type": "text",
+     "value": "ミニバン 2014-2022",
+     "display": "ミニバン 2014-2022",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D36",
+     "type": "text",
+     "value": "4597889583145",
+     "display": "4597889583145",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E36",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F36",
+     "type": "number",
+     "value": 1960,
+     "display": "¥1,960",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G36",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H36",
+     "type": "date",
+     "value": "2023-09-13",
+     "display": "2023/9/13",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A37",
+     "type": "text",
+     "value": "HOS-8129",
+     "display": "HOS-8129",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B37",
+     "type": "text",
+     "value": "ラジエーターホース アッパー",
+     "display": "ラジエーターホース アッパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C37",
+     "type": "text",
+     "value": "SUV 2019-",
+     "display": "SUV 2019-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D37",
+     "type": "text",
+     "value": "4593187871823",
+     "display": "4593187871823",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E37",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F37",
+     "type": "number",
+     "value": 3300,
+     "display": "¥3,300",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G37",
+     "type": "text",
+     "value": "S0012",
+     "display": "S0012",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H37",
+     "type": "date",
+     "value": "2023-09-18",
+     "display": "2023/9/18",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A38",
+     "type": "text",
+     "value": "BRK-1812",
+     "display": "BRK-1812",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B38",
+     "type": "text",
+     "value": "ブレーキパッド フロント",
+     "display": "ブレーキパッド フロント",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C38",
+     "type": "text",
+     "value": "ミニバン 2014-2022",
+     "display": "ミニバン 2014-2022",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D38",
+     "type": "text",
+     "value": "4597944957256",
+     "display": "4597944957256",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E38",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F38",
+     "type": "number",
+     "value": 5760,
+     "display": "¥5,760",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G38",
+     "type": "text",
+     "value": "S0220",
+     "display": "S0220",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H38",
+     "type": "date",
+     "value": "2024-04-03",
+     "display": "2024/4/3",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A39",
+     "type": "text",
+     "value": "BRK-1845",
+     "display": "BRK-1845",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B39",
+     "type": "text",
+     "value": "ブレーキパッド リア",
+     "display": "ブレーキパッド リア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C39",
+     "type": "text",
+     "value": "軽トラック 2014-",
+     "display": "軽トラック 2014-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D39",
+     "type": "text",
+     "value": "4597627658616",
+     "display": "4597627658616",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E39",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F39",
+     "type": "number",
+     "value": 4200,
+     "display": "¥4,200",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G39",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H39",
+     "type": "date",
+     "value": "2023-02-13",
+     "display": "2023/2/13",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A40",
+     "type": "text",
+     "value": "BRK-8621",
+     "display": "BRK-8621",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B40",
+     "type": "text",
+     "value": "ブレーキローター",
+     "display": "ブレーキローター",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C40",
+     "type": "text",
+     "value": "汎用",
+     "display": "汎用",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D40",
+     "type": "text",
+     "value": "4590625411276",
+     "display": "4590625411276",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E40",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F40",
+     "type": "number",
+     "value": 11760,
+     "display": "¥11,760",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G40",
+     "type": "text",
+     "value": "S0012",
+     "display": "S0012",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H40",
+     "type": "date",
+     "value": "2024-03-06",
+     "display": "2024/3/6",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A41",
+     "type": "text",
+     "value": "FLT-8406",
+     "display": "FLT-8406",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B41",
+     "type": "text",
+     "value": "オイルフィルター",
+     "display": "オイルフィルター",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C41",
+     "type": "text",
+     "value": "ミニバン 2014-2022",
+     "display": "ミニバン 2014-2022",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D41",
+     "type": "text",
+     "value": "4598268278546",
+     "display": "4598268278546",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E41",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F41",
+     "type": "number",
+     "value": 1320,
+     "display": "¥1,320",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G41",
+     "type": "text",
+     "value": "S0007",
+     "display": "S0007",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H41",
+     "type": "date",
+     "value": "2023-06-05",
+     "display": "2023/6/5",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A42",
+     "type": "text",
+     "value": "FLT-8985",
+     "display": "FLT-8985",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B42",
+     "type": "text",
+     "value": "エアフィルター",
+     "display": "エアフィルター",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C42",
+     "type": "text",
+     "value": "汎用",
+     "display": "汎用",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D42",
+     "type": "text",
+     "value": "4599209367428",
+     "display": "4599209367428",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E42",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F42",
+     "type": "number",
+     "value": 2970,
+     "display": "¥2,970",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G42",
+     "type": "text",
+     "value": "S0012",
+     "display": "S0012",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H42",
+     "type": "date",
+     "value": "2023-02-15",
+     "display": "2023/2/15",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A43",
+     "type": "text",
+     "value": "FLT-5357",
+     "display": "FLT-5357",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B43",
+     "type": "text",
+     "value": "エアコンフィルター 活性炭",
+     "display": "エアコンフィルター 活性炭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C43",
+     "type": "text",
+     "value": "セダン 2016-2023",
+     "display": "セダン 2016-2023",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D43",
+     "type": "text",
+     "value": "4591301189106",
+     "display": "4591301189106",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E43",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F43",
+     "type": "number",
+     "value": 3120,
+     "display": "¥3,120",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G43",
+     "type": "text",
+     "value": "S0012",
+     "display": "S0012",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H43",
+     "type": "date",
+     "value": "2024-10-10",
+     "display": "2024/10/10",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A44",
+     "type": "text",
+     "value": "WPR-8368",
+     "display": "WPR-8368",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B44",
+     "type": "text",
+     "value": "ワイパーブレード 600mm",
+     "display": "ワイパーブレード 600mm",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C44",
+     "type": "text",
+     "value": "軽トラック 2014-",
+     "display": "軽トラック 2014-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D44",
+     "type": "text",
+     "value": "4597838677925",
+     "display": "4597838677925",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E44",
+     "type": "text",
+     "value": "本",
+     "display": "本",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F44",
+     "type": "number",
+     "value": 1500,
+     "display": "¥1,500",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G44",
+     "type": "text",
+     "value": "S0012",
+     "display": "S0012",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H44",
+     "type": "date",
+     "value": "2023-06-09",
+     "display": "2023/6/9",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A45",
+     "type": "text",
+     "value": "WPR-8693",
+     "display": "WPR-8693",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B45",
+     "type": "text",
+     "value": "ワイパーブレード 350mm",
+     "display": "ワイパーブレード 350mm",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C45",
+     "type": "text",
+     "value": "SUV 2019-",
+     "display": "SUV 2019-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D45",
+     "type": "text",
+     "value": "4591166690137",
+     "display": "4591166690137",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E45",
+     "type": "text",
+     "value": "本",
+     "display": "本",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F45",
+     "type": "number",
+     "value": 1480,
+     "display": "¥1,480",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G45",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H45",
+     "type": "date",
+     "value": "2023-01-16",
+     "display": "2023/1/16",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A46",
+     "type": "text",
+     "value": "PLG-4907",
+     "display": "PLG-4907",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B46",
+     "type": "text",
+     "value": "スパークプラグ イリジウム",
+     "display": "スパークプラグ イリジウム",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C46",
+     "type": "text",
+     "value": "コンパクト 2017-",
+     "display": "コンパクト 2017-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D46",
+     "type": "text",
+     "value": "4596917561100",
+     "display": "4596917561100",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E46",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F46",
+     "type": "number",
+     "value": 1650,
+     "display": "¥1,650",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G46",
+     "type": "text",
+     "value": "S0007",
+     "display": "S0007",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H46",
+     "type": "date",
+     "value": "2023-04-18",
+     "display": "2023/4/18",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A47",
+     "type": "text",
+     "value": "BLT-4806",
+     "display": "BLT-4806",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B47",
+     "type": "text",
+     "value": "ファンベルト",
+     "display": "ファンベルト",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C47",
+     "type": "text",
+     "value": "コンパクト 2017-",
+     "display": "コンパクト 2017-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D47",
+     "type": "text",
+     "value": "4596992680574",
+     "display": "4596992680574",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E47",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F47",
+     "type": "number",
+     "value": 3920,
+     "display": "¥3,920",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G47",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H47",
+     "type": "date",
+     "value": "2023-07-05",
+     "display": "2023/7/5",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A48",
+     "type": "text",
+     "value": "LMP-4144",
+     "display": "LMP-4144",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B48",
+     "type": "text",
+     "value": "LEDヘッドランプバルブ H4",
+     "display": "LEDヘッドランプバルブ H4",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C48",
+     "type": "text",
+     "value": "コンパクト 2017-",
+     "display": "コンパクト 2017-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D48",
+     "type": "text",
+     "value": "4590406037060",
+     "display": "4590406037060",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E48",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F48",
+     "type": "number",
+     "value": 8580,
+     "display": "¥8,580",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G48",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H48",
+     "type": "date",
+     "value": "2025-07-15",
+     "display": "2025/7/15",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A49",
+     "type": "text",
+     "value": "LMP-9463",
+     "display": "LMP-9463",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B49",
+     "type": "text",
+     "value": "ポジションランプ T10",
+     "display": "ポジションランプ T10",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C49",
+     "type": "text",
+     "value": "汎用",
+     "display": "汎用",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D49",
+     "type": "text",
+     "value": "4599862657485",
+     "display": "4599862657485",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E49",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F49",
+     "type": "number",
+     "value": 1190,
+     "display": "¥1,190",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G49",
+     "type": "text",
+     "value": "S0007",
+     "display": "S0007",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H49",
+     "type": "date",
+     "value": "2025-06-29",
+     "display": "2025/6/29",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A50",
+     "type": "text",
+     "value": "BAT-4715",
+     "display": "BAT-4715",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B50",
+     "type": "text",
+     "value": "バッテリー 60B24L",
+     "display": "バッテリー 60B24L",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C50",
+     "type": "text",
+     "value": "軽トラック 2014-",
+     "display": "軽トラック 2014-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D50",
+     "type": "text",
+     "value": "4595664025569",
+     "display": "4595664025569",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E50",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F50",
+     "type": "number",
+     "value": 12420,
+     "display": "¥12,420",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G50",
+     "type": "text",
+     "value": "S0012",
+     "display": "S0012",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H50",
+     "type": "date",
+     "value": "2023-12-16",
+     "display": "2023/12/16",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A51",
+     "type": "text",
+     "value": "BAT-9331",
+     "display": "BAT-9331",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B51",
+     "type": "text",
+     "value": "バッテリー 80D26R",
+     "display": "バッテリー 80D26R",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C51",
+     "type": "text",
+     "value": "軽トラック 2014-",
+     "display": "軽トラック 2014-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D51",
+     "type": "text",
+     "value": "4597084225611",
+     "display": "4597084225611",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E51",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F51",
+     "type": "number",
+     "value": 19800,
+     "display": "¥19,800",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G51",
+     "type": "text",
+     "value": "S0220",
+     "display": "S0220",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H51",
+     "type": "date",
+     "value": "2025-07-27",
+     "display": "2025/7/27",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A52",
+     "type": "text",
+     "value": "SUS-3111",
+     "display": "SUS-3111",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B52",
+     "type": "text",
+     "value": "ショックアブソーバー フロント",
+     "display": "ショックアブソーバー フロント",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C52",
+     "type": "text",
+     "value": "軽乗用 2015-2020",
+     "display": "軽乗用 2015-2020",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D52",
+     "type": "text",
+     "value": "4590439465489",
+     "display": "4590439465489",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E52",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F52",
+     "type": "number",
+     "value": 14040,
+     "display": "¥14,040",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G52",
+     "type": "text",
+     "value": "S0220",
+     "display": "S0220",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H52",
+     "type": "date",
+     "value": "2024-09-27",
+     "display": "2024/9/27",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A53",
+     "type": "text",
+     "value": "CLT-2495",
+     "display": "CLT-2495",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B53",
+     "type": "text",
+     "value": "クラッチディスク",
+     "display": "クラッチディスク",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C53",
+     "type": "text",
+     "value": "SUV 2019-",
+     "display": "SUV 2019-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D53",
+     "type": "text",
+     "value": "4598094811528",
+     "display": "4598094811528",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E53",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F53",
+     "type": "number",
+     "value": 12400,
+     "display": "¥12,400",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G53",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H53",
+     "type": "date",
+     "value": "2024-12-26",
+     "display": "2024/12/26",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A54",
+     "type": "text",
+     "value": "RAD-1976",
+     "display": "RAD-1976",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B54",
+     "type": "text",
+     "value": "ラジエーターキャップ",
+     "display": "ラジエーターキャップ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C54",
+     "type": "text",
+     "value": "ミニバン 2014-2022",
+     "display": "ミニバン 2014-2022",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D54",
+     "type": "text",
+     "value": "4597350478185",
+     "display": "4597350478185",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E54",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F54",
+     "type": "number",
+     "value": 1300,
+     "display": "¥1,300",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G54",
+     "type": "text",
+     "value": "S0007",
+     "display": "S0007",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H54",
+     "type": "date",
+     "value": "2023-03-14",
+     "display": "2023/3/14",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A55",
+     "type": "text",
+     "value": "HOS-2577",
+     "display": "HOS-2577",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B55",
+     "type": "text",
+     "value": "ラジエーターホース アッパー",
+     "display": "ラジエーターホース アッパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C55",
+     "type": "text",
+     "value": "ミニバン 2014-2022",
+     "display": "ミニバン 2014-2022",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D55",
+     "type": "text",
+     "value": "4592525370981",
+     "display": "4592525370981",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E55",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F55",
+     "type": "number",
+     "value": 3300,
+     "display": "¥3,300",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G55",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H55",
+     "type": "date",
+     "value": "2025-01-19",
+     "display": "2025/1/19",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A56",
+     "type": "text",
+     "value": "BRK-7363",
+     "display": "BRK-7363",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B56",
+     "type": "text",
+     "value": "ブレーキパッド フロント",
+     "display": "ブレーキパッド フロント",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C56",
+     "type": "text",
+     "value": "軽トラック 2014-",
+     "display": "軽トラック 2014-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D56",
+     "type": "text",
+     "value": "4594069621413",
+     "display": "4594069621413",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E56",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F56",
+     "type": "number",
+     "value": 6480,
+     "display": "¥6,480",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G56",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H56",
+     "type": "date",
+     "value": "2025-04-04",
+     "display": "2025/4/4",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A57",
+     "type": "text",
+     "value": "BRK-6448",
+     "display": "BRK-6448",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B57",
+     "type": "text",
+     "value": "ブレーキパッド リア",
+     "display": "ブレーキパッド リア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C57",
+     "type": "text",
+     "value": "軽乗用 2015-2020",
+     "display": "軽乗用 2015-2020",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D57",
+     "type": "text",
+     "value": "4592578558947",
+     "display": "4592578558947",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E57",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F57",
+     "type": "number",
+     "value": 5670,
+     "display": "¥5,670",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G57",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H57",
+     "type": "date",
+     "value": "2024-02-12",
+     "display": "2024/2/12",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A58",
+     "type": "text",
+     "value": "BRK-4957",
+     "display": "BRK-4957",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B58",
+     "type": "text",
+     "value": "ブレーキローター",
+     "display": "ブレーキローター",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C58",
+     "type": "text",
+     "value": "コンパクト 2017-",
+     "display": "コンパクト 2017-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D58",
+     "type": "text",
+     "value": "4592151645255",
+     "display": "4592151645255",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E58",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F58",
+     "type": "number",
+     "value": 10780,
+     "display": "¥10,780",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G58",
+     "type": "text",
+     "value": "S0220",
+     "display": "S0220",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H58",
+     "type": "date",
+     "value": "2023-06-13",
+     "display": "2023/6/13",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A59",
+     "type": "text",
+     "value": "FLT-3690",
+     "display": "FLT-3690",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B59",
+     "type": "text",
+     "value": "オイルフィルター",
+     "display": "オイルフィルター",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C59",
+     "type": "text",
+     "value": "SUV 2019-",
+     "display": "SUV 2019-",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D59",
+     "type": "text",
+     "value": "4595228239975",
+     "display": "4595228239975",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E59",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F59",
+     "type": "number",
+     "value": 1080,
+     "display": "¥1,080",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G59",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H59",
+     "type": "date",
+     "value": "2025-07-03",
+     "display": "2025/7/3",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A60",
+     "type": "text",
+     "value": "FLT-5485",
+     "display": "FLT-5485",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B60",
+     "type": "text",
+     "value": "エアフィルター",
+     "display": "エアフィルター",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C60",
+     "type": "text",
+     "value": "汎用",
+     "display": "汎用",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D60",
+     "type": "text",
+     "value": "4599746992848",
+     "display": "4599746992848",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E60",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F60",
+     "type": "number",
+     "value": 1980,
+     "display": "¥1,980",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G60",
+     "type": "text",
+     "value": "S0034",
+     "display": "S0034",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H60",
+     "type": "date",
+     "value": "2023-12-13",
+     "display": "2023/12/13",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    },
+    {
+     "addr": "A61",
+     "type": "text",
+     "value": "FLT-1630",
+     "display": "FLT-1630",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B61",
+     "type": "text",
+     "value": "エアコンフィルター 活性炭",
+     "display": "エアコンフィルター 活性炭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C61",
+     "type": "text",
+     "value": "ミニバン 2014-2022",
+     "display": "ミニバン 2014-2022",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D61",
+     "type": "text",
+     "value": "4595644492268",
+     "display": "4595644492268",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E61",
+     "type": "text",
+     "value": "個",
+     "display": "個",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F61",
+     "type": "number",
+     "value": 2600,
+     "display": "¥2,600",
+     "number_format": "\"¥\"#,##0",
+     "formula": null
+    },
+    {
+     "addr": "G61",
+     "type": "text",
+     "value": "S0105",
+     "display": "S0105",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H61",
+     "type": "date",
+     "value": "2023-02-13",
+     "display": "2023/2/13",
+     "number_format": "yyyy/m/d",
+     "formula": null
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "sheet": "品番マスタ",
+   "range": "A1:H61",
+   "header_rows": [
+    1
+   ],
+   "columns": [
+    "品番",
+    "品名",
+    "適合車種",
+    "JANコード",
+    "単位",
+    "標準単価",
+    "仕入先コード",
+    "登録日"
+   ],
+   "data_rows": 60,
+   "title": null,
+   "route": "DB",
+   "keys": [
+    "品番"
+   ]
+  }
+ ],
+ "regions": [],
+ "relations": []
+}

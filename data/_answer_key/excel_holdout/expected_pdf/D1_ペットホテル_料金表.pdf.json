@@ -1,0 +1,430 @@
+{
+ "file": "D1_ペットホテル_料金表.xlsx",
+ "pdf": "D1_ペットホテル_料金表.pdf",
+ "renderer": "LibreOffice 26.2 headless, recalculate-always profile, ja-JP locale",
+ "pages": 2,
+ "scan_pages": 2,
+ "printed_sheets": [
+  "料金表"
+ ],
+ "not_printed_sheets": [],
+ "notes": [
+  "Every visible sheet is printed in order; sheets without a print area print their used range.",
+  "Text in merged cells may wrap over several lines; match ignoring whitespace.",
+  "Built-in date format 58 is rendered by LibreOffice with zero-padded month/day (Excel ja-JP does not pad).",
+  "Scan PDF is image-only (200 dpi, grey, ~1 degree skew, noise, JPEG q60)."
+ ],
+ "must_appear": [
+  {
+   "sheet": "料金表",
+   "addr": "A1",
+   "text": "区分"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B1",
+   "text": "サイズ"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C1",
+   "text": "体重目安"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D1",
+   "text": "1泊料金"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E1",
+   "text": "日帰り(1日)"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F1",
+   "text": "延長1時間"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G1",
+   "text": "備考"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A2",
+   "text": "犬"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B2",
+   "text": "超小型"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C2",
+   "text": "〜3kg"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D2",
+   "text": "3,800"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E2",
+   "text": "2,400"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F2",
+   "text": "500"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G2",
+   "text": "2頭目以降は1泊料金の20%引き（同室の場合）"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A3",
+   "text": "犬"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B3",
+   "text": "小型"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C3",
+   "text": "3〜8kg"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D3",
+   "text": "4,400"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E3",
+   "text": "2,800"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F3",
+   "text": "500"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G3",
+   "text": "2頭目以降は1泊料金の20%引き（同室の場合）"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A4",
+   "text": "犬"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B4",
+   "text": "中型"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C4",
+   "text": "8〜18kg"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D4",
+   "text": "5,500"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E4",
+   "text": "3,500"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F4",
+   "text": "600"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A5",
+   "text": "犬"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B5",
+   "text": "大型"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C5",
+   "text": "18〜30kg"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D5",
+   "text": "7,200"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E5",
+   "text": "4,600"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F5",
+   "text": "800"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G5",
+   "text": "散歩1日2回込み"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A6",
+   "text": "犬"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B6",
+   "text": "超大型"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C6",
+   "text": "30kg〜"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D6",
+   "text": "9,000"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E6",
+   "text": "5,800"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F6",
+   "text": "1,000"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G6",
+   "text": "事前面談が必要"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A7",
+   "text": "猫"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B7",
+   "text": "全サイズ"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C7",
+   "text": "—"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D7",
+   "text": "3,800"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E7",
+   "text": "2,400"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F7",
+   "text": "500"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G7",
+   "text": "個室（ケージ2段）。2頭目以降20%引き"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A8",
+   "text": "うさぎ"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B8",
+   "text": "全サイズ"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C8",
+   "text": "—"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D8",
+   "text": "2,800"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E8",
+   "text": "1,800"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F8",
+   "text": "300"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G8",
+   "text": "牧草は持参をお願いします"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A9",
+   "text": "小動物"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B9",
+   "text": "ハムスター等"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C9",
+   "text": "—"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D9",
+   "text": "1,500"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "E9",
+   "text": "1,000"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "F9",
+   "text": "200"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G9",
+   "text": "ケージ持参の場合は1泊500円引き"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A10",
+   "text": "オプション"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B10",
+   "text": "シャンプー"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C10",
+   "text": "小型"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D10",
+   "text": "3,300"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G10",
+   "text": "中型 +1,100円、大型 +2,200円"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A11",
+   "text": "オプション"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B11",
+   "text": "お迎え送迎"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C11",
+   "text": "片道"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D11",
+   "text": "1,500"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G11",
+   "text": "10kmを超える場合 1kmあたり100円加算"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A12",
+   "text": "オプション"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B12",
+   "text": "投薬"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C12",
+   "text": "1回"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D12",
+   "text": "300"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G12",
+   "text": "獣医師の処方がある薬のみ"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "A13",
+   "text": "繁忙期"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "B13",
+   "text": "加算"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "C13",
+   "text": "1泊"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "D13",
+   "text": "1,000"
+  },
+  {
+   "sheet": "料金表",
+   "addr": "G13",
+   "text": "GW・お盆・年末年始は1泊ごとに加算"
+  }
+ ],
+ "absent": []
+}

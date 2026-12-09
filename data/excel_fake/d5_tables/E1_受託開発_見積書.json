@@ -1,0 +1,815 @@
+{
+ "file": "E1_受託開発_見積書.xlsx",
+ "group": "Semi-structured",
+ "level": 3,
+ "level_rule": "Khó: ô gộp, header nhiều cấp, nhiều bảng trong một sheet, công thức khác sheet / named range, comment",
+ "title": "システム受託開発 御見積書",
+ "description": "Báo giá phát triển phần mềm: bảng đơn giá theo vai trò nằm bên phải bảng công số (cách 2 cột trống); đơn giá của từng dòng tra từ bảng đó bằng VLOOKUP; 3 tiểu kế theo giai đoạn, tổng = cộng 3 tiểu kế; ô tóm tắt đầu trang lấy tổng.",
+ "route": "JSON",
+ "features": [
+  "2 bảng cạnh nhau trên 1 sheet",
+  "VLOOKUP sang bảng bên cạnh",
+  "tiểu kế theo nhóm",
+  "tổng = cộng tiểu kế",
+  "ô tóm tắt tham chiếu tổng"
+ ],
+ "tool_notes": [],
+ "plan_days": [
+  "D5"
+ ],
+ "calc": {
+  "mode": "auto",
+  "iterate": false
+ },
+ "named_ranges": [],
+ "names": [],
+ "external_links": [],
+ "shared_formulas": [],
+ "sheets": [
+  {
+   "name": "見積書",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "御見積書（システム受託開発）",
+     "display": "御見積書（システム受託開発）"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "見積金額（税抜）",
+     "display": "見積金額（税抜）"
+    },
+    {
+     "addr": "B3",
+     "type": "number",
+     "value": 5755000,
+     "display": "5,755,000",
+     "number_format": "#,##0",
+     "formula": "=E19",
+     "refs": [
+      "見積書!E19"
+     ]
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "消費税（10%）",
+     "display": "消費税（10%）"
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 575500,
+     "display": "575,500",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(B3*0.1,0)",
+     "refs": [
+      "見積書!B3"
+     ]
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "合計（税込）",
+     "display": "合計（税込）"
+    },
+    {
+     "addr": "B5",
+     "type": "number",
+     "value": 6330500,
+     "display": "6,330,500",
+     "number_format": "#,##0",
+     "formula": "=B3+B4",
+     "refs": [
+      "見積書!B3",
+      "見積書!B4"
+     ]
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "工程",
+     "display": "工程"
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "役割",
+     "display": "役割"
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "人日",
+     "display": "人日"
+    },
+    {
+     "addr": "D8",
+     "type": "text",
+     "value": "単価",
+     "display": "単価"
+    },
+    {
+     "addr": "E8",
+     "type": "text",
+     "value": "金額",
+     "display": "金額"
+    },
+    {
+     "addr": "H8",
+     "type": "text",
+     "value": "役割",
+     "display": "役割"
+    },
+    {
+     "addr": "I8",
+     "type": "text",
+     "value": "日額単価",
+     "display": "日額単価"
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "要件定義",
+     "display": "要件定義"
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "PM",
+     "display": "PM"
+    },
+    {
+     "addr": "C9",
+     "type": "number",
+     "value": 5,
+     "display": "5"
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 80000,
+     "display": "80,000",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B9,$H$9:$I$12,2,FALSE)",
+     "refs": [
+      "見積書!B9",
+      "見積書!H9:I12"
+     ]
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 400000,
+     "display": "400,000",
+     "number_format": "#,##0",
+     "formula": "=C9*D9",
+     "refs": [
+      "見積書!C9",
+      "見積書!D9"
+     ]
+    },
+    {
+     "addr": "H9",
+     "type": "text",
+     "value": "PM",
+     "display": "PM"
+    },
+    {
+     "addr": "I9",
+     "type": "number",
+     "value": 80000,
+     "display": "80,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "要件定義",
+     "display": "要件定義"
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "SE",
+     "display": "SE"
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 10,
+     "display": "10"
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 65000,
+     "display": "65,000",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B10,$H$9:$I$12,2,FALSE)",
+     "refs": [
+      "見積書!B10",
+      "見積書!H9:I12"
+     ]
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 650000,
+     "display": "650,000",
+     "number_format": "#,##0",
+     "formula": "=C10*D10",
+     "refs": [
+      "見積書!C10",
+      "見積書!D10"
+     ]
+    },
+    {
+     "addr": "H10",
+     "type": "text",
+     "value": "SE",
+     "display": "SE"
+    },
+    {
+     "addr": "I10",
+     "type": "number",
+     "value": 65000,
+     "display": "65,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "要件定義 小計",
+     "display": "要件定義 小計"
+    },
+    {
+     "addr": "E11",
+     "type": "number",
+     "value": 1050000,
+     "display": "1,050,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(E9:E10)",
+     "refs": [
+      "見積書!E9:E10"
+     ]
+    },
+    {
+     "addr": "H11",
+     "type": "text",
+     "value": "PG",
+     "display": "PG"
+    },
+    {
+     "addr": "I11",
+     "type": "number",
+     "value": 50000,
+     "display": "50,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "設計開発",
+     "display": "設計開発"
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "SE",
+     "display": "SE"
+    },
+    {
+     "addr": "C12",
+     "type": "number",
+     "value": 20,
+     "display": "20"
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 65000,
+     "display": "65,000",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B12,$H$9:$I$12,2,FALSE)",
+     "refs": [
+      "見積書!B12",
+      "見積書!H9:I12"
+     ]
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 1300000,
+     "display": "1,300,000",
+     "number_format": "#,##0",
+     "formula": "=C12*D12",
+     "refs": [
+      "見積書!C12",
+      "見積書!D12"
+     ]
+    },
+    {
+     "addr": "H12",
+     "type": "text",
+     "value": "テスター",
+     "display": "テスター"
+    },
+    {
+     "addr": "I12",
+     "type": "number",
+     "value": 40000,
+     "display": "40,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "設計開発",
+     "display": "設計開発"
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "PG",
+     "display": "PG"
+    },
+    {
+     "addr": "C13",
+     "type": "number",
+     "value": 40,
+     "display": "40"
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 50000,
+     "display": "50,000",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B13,$H$9:$I$12,2,FALSE)",
+     "refs": [
+      "見積書!B13",
+      "見積書!H9:I12"
+     ]
+    },
+    {
+     "addr": "E13",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": "=C13*D13",
+     "refs": [
+      "見積書!C13",
+      "見積書!D13"
+     ]
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "設計開発",
+     "display": "設計開発"
+    },
+    {
+     "addr": "B14",
+     "type": "text",
+     "value": "PM",
+     "display": "PM"
+    },
+    {
+     "addr": "C14",
+     "type": "number",
+     "value": 6,
+     "display": "6"
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 80000,
+     "display": "80,000",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B14,$H$9:$I$12,2,FALSE)",
+     "refs": [
+      "見積書!B14",
+      "見積書!H9:I12"
+     ]
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 480000,
+     "display": "480,000",
+     "number_format": "#,##0",
+     "formula": "=C14*D14",
+     "refs": [
+      "見積書!C14",
+      "見積書!D14"
+     ]
+    },
+    {
+     "addr": "A15",
+     "type": "text",
+     "value": "設計開発 小計",
+     "display": "設計開発 小計"
+    },
+    {
+     "addr": "E15",
+     "type": "number",
+     "value": 3780000,
+     "display": "3,780,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(E12:E14)",
+     "refs": [
+      "見積書!E12:E14"
+     ]
+    },
+    {
+     "addr": "A16",
+     "type": "text",
+     "value": "テスト",
+     "display": "テスト"
+    },
+    {
+     "addr": "B16",
+     "type": "text",
+     "value": "テスター",
+     "display": "テスター"
+    },
+    {
+     "addr": "C16",
+     "type": "number",
+     "value": 15,
+     "display": "15"
+    },
+    {
+     "addr": "D16",
+     "type": "number",
+     "value": 40000,
+     "display": "40,000",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B16,$H$9:$I$12,2,FALSE)",
+     "refs": [
+      "見積書!B16",
+      "見積書!H9:I12"
+     ]
+    },
+    {
+     "addr": "E16",
+     "type": "number",
+     "value": 600000,
+     "display": "600,000",
+     "number_format": "#,##0",
+     "formula": "=C16*D16",
+     "refs": [
+      "見積書!C16",
+      "見積書!D16"
+     ]
+    },
+    {
+     "addr": "A17",
+     "type": "text",
+     "value": "テスト",
+     "display": "テスト"
+    },
+    {
+     "addr": "B17",
+     "type": "text",
+     "value": "SE",
+     "display": "SE"
+    },
+    {
+     "addr": "C17",
+     "type": "number",
+     "value": 5,
+     "display": "5"
+    },
+    {
+     "addr": "D17",
+     "type": "number",
+     "value": 65000,
+     "display": "65,000",
+     "number_format": "#,##0",
+     "formula": "=VLOOKUP(B17,$H$9:$I$12,2,FALSE)",
+     "refs": [
+      "見積書!B17",
+      "見積書!H9:I12"
+     ]
+    },
+    {
+     "addr": "E17",
+     "type": "number",
+     "value": 325000,
+     "display": "325,000",
+     "number_format": "#,##0",
+     "formula": "=C17*D17",
+     "refs": [
+      "見積書!C17",
+      "見積書!D17"
+     ]
+    },
+    {
+     "addr": "A18",
+     "type": "text",
+     "value": "テスト 小計",
+     "display": "テスト 小計"
+    },
+    {
+     "addr": "E18",
+     "type": "number",
+     "value": 925000,
+     "display": "925,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(E16:E17)",
+     "refs": [
+      "見積書!E16:E17"
+     ]
+    },
+    {
+     "addr": "A19",
+     "type": "text",
+     "value": "合計",
+     "display": "合計"
+    },
+    {
+     "addr": "E19",
+     "type": "number",
+     "value": 5755000,
+     "display": "5,755,000",
+     "number_format": "#,##0",
+     "formula": "=E11+E15+E18",
+     "refs": [
+      "見積書!E11",
+      "見積書!E15",
+      "見積書!E18"
+     ]
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "T1",
+   "sheet": "見積書",
+   "range": "A8:E19",
+   "header_rows": 1,
+   "columns": [
+    "工程",
+    "役割",
+    "人日",
+    "単価",
+    "金額"
+   ],
+   "data_rows": 11,
+   "title": "工数明細",
+   "route": "JSON",
+   "note": ""
+  },
+  {
+   "id": "T2",
+   "sheet": "見積書",
+   "range": "H8:I12",
+   "header_rows": 1,
+   "columns": [
+    "役割",
+    "日額単価"
+   ],
+   "data_rows": 4,
+   "title": "単価表",
+   "route": "JSON",
+   "note": ""
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "見積書",
+   "range": "A3:B5",
+   "kind": "summary_box",
+   "route": "JSON",
+   "note": "B3 = tổng của 工数明細"
+  }
+ ],
+ "relations": [
+  {
+   "target": "見積書!B3",
+   "meaning": "tóm tắt = 合計",
+   "formula": "=E19",
+   "sources": [
+    "見積書!E19"
+   ],
+   "dependency_depth": 5,
+   "kind": "reference_copy",
+   "same_as": "見積書!E19"
+  },
+  {
+   "target": "見積書!B4",
+   "meaning": "消費税 = 税抜 × 10%",
+   "formula": "=ROUNDDOWN(B3*0.1,0)",
+   "sources": [
+    "見積書!B3"
+   ],
+   "dependency_depth": 6
+  },
+  {
+   "target": "見積書!B5",
+   "meaning": "税込 = 税抜 + 消費税",
+   "formula": "=B3+B4",
+   "sources": [
+    "見積書!B3",
+    "見積書!B4"
+   ],
+   "dependency_depth": 7
+  },
+  {
+   "target": "見積書!D9",
+   "meaning": "単価 = 単価表から役割で検索",
+   "formula": "=VLOOKUP(B9,$H$9:$I$12,2,FALSE)",
+   "sources": [
+    "見積書!B9",
+    "見積書!H9:I12"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積書!E9",
+   "meaning": "金額 = 人日 × 単価",
+   "formula": "=C9*D9",
+   "sources": [
+    "見積書!C9",
+    "見積書!D9"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積書!D10",
+   "meaning": "単価 = 単価表から役割で検索",
+   "formula": "=VLOOKUP(B10,$H$9:$I$12,2,FALSE)",
+   "sources": [
+    "見積書!B10",
+    "見積書!H9:I12"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積書!E10",
+   "meaning": "金額 = 人日 × 単価",
+   "formula": "=C10*D10",
+   "sources": [
+    "見積書!C10",
+    "見積書!D10"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積書!E11",
+   "meaning": "要件定義 小計",
+   "formula": "=SUM(E9:E10)",
+   "sources": [
+    "見積書!E9:E10"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "見積書!D12",
+   "meaning": "単価 = 単価表から役割で検索",
+   "formula": "=VLOOKUP(B12,$H$9:$I$12,2,FALSE)",
+   "sources": [
+    "見積書!B12",
+    "見積書!H9:I12"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積書!E12",
+   "meaning": "金額 = 人日 × 単価",
+   "formula": "=C12*D12",
+   "sources": [
+    "見積書!C12",
+    "見積書!D12"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積書!D13",
+   "meaning": "単価 = 単価表から役割で検索",
+   "formula": "=VLOOKUP(B13,$H$9:$I$12,2,FALSE)",
+   "sources": [
+    "見積書!B13",
+    "見積書!H9:I12"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積書!E13",
+   "meaning": "金額 = 人日 × 単価",
+   "formula": "=C13*D13",
+   "sources": [
+    "見積書!C13",
+    "見積書!D13"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積書!D14",
+   "meaning": "単価 = 単価表から役割で検索",
+   "formula": "=VLOOKUP(B14,$H$9:$I$12,2,FALSE)",
+   "sources": [
+    "見積書!B14",
+    "見積書!H9:I12"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積書!E14",
+   "meaning": "金額 = 人日 × 単価",
+   "formula": "=C14*D14",
+   "sources": [
+    "見積書!C14",
+    "見積書!D14"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積書!E15",
+   "meaning": "設計開発 小計",
+   "formula": "=SUM(E12:E14)",
+   "sources": [
+    "見積書!E12:E14"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "見積書!D16",
+   "meaning": "単価 = 単価表から役割で検索",
+   "formula": "=VLOOKUP(B16,$H$9:$I$12,2,FALSE)",
+   "sources": [
+    "見積書!B16",
+    "見積書!H9:I12"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積書!E16",
+   "meaning": "金額 = 人日 × 単価",
+   "formula": "=C16*D16",
+   "sources": [
+    "見積書!C16",
+    "見積書!D16"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積書!D17",
+   "meaning": "単価 = 単価表から役割で検索",
+   "formula": "=VLOOKUP(B17,$H$9:$I$12,2,FALSE)",
+   "sources": [
+    "見積書!B17",
+    "見積書!H9:I12"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "見積書!E17",
+   "meaning": "金額 = 人日 × 単価",
+   "formula": "=C17*D17",
+   "sources": [
+    "見積書!C17",
+    "見積書!D17"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "見積書!E18",
+   "meaning": "テスト 小計",
+   "formula": "=SUM(E16:E17)",
+   "sources": [
+    "見積書!E16:E17"
+   ],
+   "dependency_depth": 3
+  },
+  {
+   "target": "見積書!E19",
+   "meaning": "合計 = 工程小計の和",
+   "formula": "=E11+E15+E18",
+   "sources": [
+    "見積書!E11",
+    "見積書!E15",
+    "見積書!E18"
+   ],
+   "dependency_depth": 4
+  }
+ ],
+ "table_relations": []
+}

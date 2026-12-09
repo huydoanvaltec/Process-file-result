@@ -1,0 +1,1661 @@
+{
+ "file": "D2_クリーニング店_料金と規定.xlsx",
+ "generated_from": null,
+ "group": "D",
+ "level": 2,
+ "route": "DB (料金表) + Rules (規定, 設定)",
+ "features": [
+  "several sheets",
+  "hidden sheet",
+  "header not on row 1",
+  "cross-sheet formulas",
+  "percent",
+  "bool",
+  "time values",
+  "datetime values",
+  "hidden rows",
+  "leading zeros (text codes)",
+  "ROUND to tens"
+ ],
+ "difficulty_notes": "Express and member prices are formulas on parameters stored on a hidden 設定 sheet; the 規定 sheet shows the same parameters via cross-sheet formulas plus time-of-day cutoffs. Two suspended items are on hidden rows.",
+ "defined_names": {},
+ "excel_tables": [],
+ "sheets": [
+  {
+   "name": "料金表",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [
+    16,
+    17
+   ],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "クリーニング料金表",
+     "display": "クリーニング料金表",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "（税込・円）2025年4月改定",
+     "display": "（税込・円）2025年4月改定",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "品目コード",
+     "display": "品目コード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "区分",
+     "display": "区分",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "品目",
+     "display": "品目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D3",
+     "type": "text",
+     "value": "通常料金",
+     "display": "通常料金",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "特急料金",
+     "display": "特急料金",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F3",
+     "type": "text",
+     "value": "会員価格",
+     "display": "会員価格",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G3",
+     "type": "text",
+     "value": "撥水加工可",
+     "display": "撥水加工可",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H3",
+     "type": "text",
+     "value": "仕上がり日数",
+     "display": "仕上がり日数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I3",
+     "type": "text",
+     "value": "備考",
+     "display": "備考",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "0101",
+     "display": "0101",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "衣類",
+     "display": "衣類",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "ワイシャツ（たたみ）",
+     "display": "ワイシャツ（たたみ）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D4",
+     "type": "number",
+     "value": 330,
+     "display": "330",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E4",
+     "type": "number",
+     "value": 500,
+     "display": "500",
+     "number_format": "#,##0",
+     "formula": "=ROUND(D4*(1+設定!$B$3),-1)",
+     "refs": [
+      "D4",
+      "設定!$B$3"
+     ]
+    },
+    {
+     "addr": "F4",
+     "type": "number",
+     "value": 297,
+     "display": "297",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D4*(1-設定!$B$4),0)",
+     "refs": [
+      "D4",
+      "設定!$B$4"
+     ]
+    },
+    {
+     "addr": "G4",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H4",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "0102",
+     "display": "0102",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "衣類",
+     "display": "衣類",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "ワイシャツ（ハンガー）",
+     "display": "ワイシャツ（ハンガー）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D5",
+     "type": "number",
+     "value": 280,
+     "display": "280",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "number",
+     "value": 420,
+     "display": "420",
+     "number_format": "#,##0",
+     "formula": "=ROUND(D5*(1+設定!$B$3),-1)",
+     "refs": [
+      "D5",
+      "設定!$B$3"
+     ]
+    },
+    {
+     "addr": "F5",
+     "type": "number",
+     "value": 252,
+     "display": "252",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D5*(1-設定!$B$4),0)",
+     "refs": [
+      "D5",
+      "設定!$B$4"
+     ]
+    },
+    {
+     "addr": "G5",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H5",
+     "type": "number",
+     "value": 2,
+     "display": "2",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "0110",
+     "display": "0110",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "衣類",
+     "display": "衣類",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "スーツ上下",
+     "display": "スーツ上下",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "number",
+     "value": 1650,
+     "display": "1,650",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E6",
+     "type": "number",
+     "value": 2480,
+     "display": "2,480",
+     "number_format": "#,##0",
+     "formula": "=ROUND(D6*(1+設定!$B$3),-1)",
+     "refs": [
+      "D6",
+      "設定!$B$3"
+     ]
+    },
+    {
+     "addr": "F6",
+     "type": "number",
+     "value": 1485,
+     "display": "1,485",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D6*(1-設定!$B$4),0)",
+     "refs": [
+      "D6",
+      "設定!$B$4"
+     ]
+    },
+    {
+     "addr": "G6",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H6",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "0111",
+     "display": "0111",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "衣類",
+     "display": "衣類",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C7",
+     "type": "text",
+     "value": "ジャケット",
+     "display": "ジャケット",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D7",
+     "type": "number",
+     "value": 990,
+     "display": "990",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E7",
+     "type": "number",
+     "value": 1490,
+     "display": "1,490",
+     "number_format": "#,##0",
+     "formula": "=ROUND(D7*(1+設定!$B$3),-1)",
+     "refs": [
+      "D7",
+      "設定!$B$3"
+     ]
+    },
+    {
+     "addr": "F7",
+     "type": "number",
+     "value": 891,
+     "display": "891",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D7*(1-設定!$B$4),0)",
+     "refs": [
+      "D7",
+      "設定!$B$4"
+     ]
+    },
+    {
+     "addr": "G7",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H7",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "0112",
+     "display": "0112",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "衣類",
+     "display": "衣類",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "スラックス",
+     "display": "スラックス",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D8",
+     "type": "number",
+     "value": 660,
+     "display": "660",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E8",
+     "type": "number",
+     "value": 990,
+     "display": "990",
+     "number_format": "#,##0",
+     "formula": "=ROUND(D8*(1+設定!$B$3),-1)",
+     "refs": [
+      "D8",
+      "設定!$B$3"
+     ]
+    },
+    {
+     "addr": "F8",
+     "type": "number",
+     "value": 594,
+     "display": "594",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D8*(1-設定!$B$4),0)",
+     "refs": [
+      "D8",
+      "設定!$B$4"
+     ]
+    },
+    {
+     "addr": "G8",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H8",
+     "type": "number",
+     "value": 3,
+     "display": "3",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "0120",
+     "display": "0120",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "衣類",
+     "display": "衣類",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "ダウンジャケット",
+     "display": "ダウンジャケット",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "number",
+     "value": 2970,
+     "display": "2,970",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "number",
+     "value": 4460,
+     "display": "4,460",
+     "number_format": "#,##0",
+     "formula": "=ROUND(D9*(1+設定!$B$3),-1)",
+     "refs": [
+      "D9",
+      "設定!$B$3"
+     ]
+    },
+    {
+     "addr": "F9",
+     "type": "number",
+     "value": 2673,
+     "display": "2,673",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D9*(1-設定!$B$4),0)",
+     "refs": [
+      "D9",
+      "設定!$B$4"
+     ]
+    },
+    {
+     "addr": "G9",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H9",
+     "type": "number",
+     "value": 7,
+     "display": "7",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "I9",
+     "type": "text",
+     "value": "撥水加工は＋1,100円",
+     "display": "撥水加工は＋1,100円",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "0121",
+     "display": "0121",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "衣類",
+     "display": "衣類",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "text",
+     "value": "コート（ウール）",
+     "display": "コート（ウール）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "number",
+     "value": 1980,
+     "display": "1,980",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E10",
+     "type": "number",
+     "value": 2970,
+     "display": "2,970",
+     "number_format": "#,##0",
+     "formula": "=ROUND(D10*(1+設定!$B$3),-1)",
+     "refs": [
+      "D10",
+      "設定!$B$3"
+     ]
+    },
+    {
+     "addr": "F10",
+     "type": "number",
+     "value": 1782,
+     "display": "1,782",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D10*(1-設定!$B$4),0)",
+     "refs": [
+      "D10",
+      "設定!$B$4"
+     ]
+    },
+    {
+     "addr": "G10",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H10",
+     "type": "number",
+     "value": 5,
+     "display": "5",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "0130",
+     "display": "0130",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "衣類",
+     "display": "衣類",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "text",
+     "value": "着物（正絹）",
+     "display": "着物（正絹）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "number",
+     "value": 8800,
+     "display": "8,800",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E11",
+     "type": "text",
+     "value": "—",
+     "display": "—",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F11",
+     "type": "number",
+     "value": 7920,
+     "display": "7,920",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D11*(1-設定!$B$4),0)",
+     "refs": [
+      "D11",
+      "設定!$B$4"
+     ]
+    },
+    {
+     "addr": "G11",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H11",
+     "type": "number",
+     "value": 21,
+     "display": "21",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "I11",
+     "type": "text",
+     "value": "特急不可",
+     "display": "特急不可",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "0201",
+     "display": "0201",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "寝具",
+     "display": "寝具",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "text",
+     "value": "毛布",
+     "display": "毛布",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "number",
+     "value": 2200,
+     "display": "2,200",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E12",
+     "type": "number",
+     "value": 3300,
+     "display": "3,300",
+     "number_format": "#,##0",
+     "formula": "=ROUND(D12*(1+設定!$B$3),-1)",
+     "refs": [
+      "D12",
+      "設定!$B$3"
+     ]
+    },
+    {
+     "addr": "F12",
+     "type": "number",
+     "value": 1980,
+     "display": "1,980",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D12*(1-設定!$B$4),0)",
+     "refs": [
+      "D12",
+      "設定!$B$4"
+     ]
+    },
+    {
+     "addr": "G12",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H12",
+     "type": "number",
+     "value": 7,
+     "display": "7",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "0202",
+     "display": "0202",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "寝具",
+     "display": "寝具",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "text",
+     "value": "羽毛布団（シングル）",
+     "display": "羽毛布団（シングル）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "number",
+     "value": 6600,
+     "display": "6,600",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E13",
+     "type": "text",
+     "value": "—",
+     "display": "—",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F13",
+     "type": "number",
+     "value": 5940,
+     "display": "5,940",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D13*(1-設定!$B$4),0)",
+     "refs": [
+      "D13",
+      "設定!$B$4"
+     ]
+    },
+    {
+     "addr": "G13",
+     "type": "bool",
+     "value": true,
+     "display": "TRUE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H13",
+     "type": "number",
+     "value": 14,
+     "display": "14",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "I13",
+     "type": "text",
+     "value": "特急不可",
+     "display": "特急不可",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "0301",
+     "display": "0301",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "text",
+     "value": "その他",
+     "display": "その他",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C14",
+     "type": "text",
+     "value": "カーテン（1㎡あたり）",
+     "display": "カーテン（1㎡あたり）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D14",
+     "type": "number",
+     "value": 770,
+     "display": "770",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E14",
+     "type": "number",
+     "value": 1160,
+     "display": "1,160",
+     "number_format": "#,##0",
+     "formula": "=ROUND(D14*(1+設定!$B$3),-1)",
+     "refs": [
+      "D14",
+      "設定!$B$3"
+     ]
+    },
+    {
+     "addr": "F14",
+     "type": "number",
+     "value": 693,
+     "display": "693",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D14*(1-設定!$B$4),0)",
+     "refs": [
+      "D14",
+      "設定!$B$4"
+     ]
+    },
+    {
+     "addr": "G14",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H14",
+     "type": "number",
+     "value": 7,
+     "display": "7",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "A15",
+     "type": "text",
+     "value": "0302",
+     "display": "0302",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B15",
+     "type": "text",
+     "value": "その他",
+     "display": "その他",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C15",
+     "type": "text",
+     "value": "ぬいぐるみ（30cm以下）",
+     "display": "ぬいぐるみ（30cm以下）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D15",
+     "type": "number",
+     "value": 2200,
+     "display": "2,200",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E15",
+     "type": "number",
+     "value": 3300,
+     "display": "3,300",
+     "number_format": "#,##0",
+     "formula": "=ROUND(D15*(1+設定!$B$3),-1)",
+     "refs": [
+      "D15",
+      "設定!$B$3"
+     ]
+    },
+    {
+     "addr": "F15",
+     "type": "number",
+     "value": 1980,
+     "display": "1,980",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D15*(1-設定!$B$4),0)",
+     "refs": [
+      "D15",
+      "設定!$B$4"
+     ]
+    },
+    {
+     "addr": "G15",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H15",
+     "type": "number",
+     "value": 10,
+     "display": "10",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "I15",
+     "type": "text",
+     "value": "受付可否は店頭で確認",
+     "display": "受付可否は店頭で確認",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A16",
+     "type": "text",
+     "value": "0401",
+     "display": "0401",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B16",
+     "type": "text",
+     "value": "その他",
+     "display": "その他",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C16",
+     "type": "text",
+     "value": "革ジャケット",
+     "display": "革ジャケット",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D16",
+     "type": "number",
+     "value": 9900,
+     "display": "9,900",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E16",
+     "type": "text",
+     "value": "—",
+     "display": "—",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F16",
+     "type": "number",
+     "value": 8910,
+     "display": "8,910",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D16*(1-設定!$B$4),0)",
+     "refs": [
+      "D16",
+      "設定!$B$4"
+     ]
+    },
+    {
+     "addr": "G16",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H16",
+     "type": "number",
+     "value": 21,
+     "display": "21",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "I16",
+     "type": "text",
+     "value": "取扱停止",
+     "display": "取扱停止",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A17",
+     "type": "text",
+     "value": "0402",
+     "display": "0402",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B17",
+     "type": "text",
+     "value": "その他",
+     "display": "その他",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C17",
+     "type": "text",
+     "value": "ムートンコート",
+     "display": "ムートンコート",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D17",
+     "type": "number",
+     "value": 13200,
+     "display": "13,200",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "E17",
+     "type": "text",
+     "value": "—",
+     "display": "—",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F17",
+     "type": "number",
+     "value": 11880,
+     "display": "11,880",
+     "number_format": "#,##0",
+     "formula": "=ROUNDDOWN(D17*(1-設定!$B$4),0)",
+     "refs": [
+      "D17",
+      "設定!$B$4"
+     ]
+    },
+    {
+     "addr": "G17",
+     "type": "bool",
+     "value": false,
+     "display": "FALSE",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H17",
+     "type": "number",
+     "value": 28,
+     "display": "28",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "I17",
+     "type": "text",
+     "value": "取扱停止",
+     "display": "取扱停止",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A19",
+     "type": "text",
+     "value": "※特急料金は通常料金の1.5倍（10円単位で四捨五入）。会員価格は会員証提示で適用（特急との併用不可）。",
+     "display": "※特急料金は通常料金の1.5倍（10円単位で四捨五入）。会員価格は会員証提示で適用（特急との併用不可）。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "規定",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "受付・お渡しの規定",
+     "display": "受付・お渡しの規定",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "項目",
+     "display": "項目",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B2",
+     "type": "text",
+     "value": "内容",
+     "display": "内容",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C2",
+     "type": "text",
+     "value": "値",
+     "display": "値",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "受付締切（通常）",
+     "display": "受付締切（通常）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "当日受付分として扱う締切時刻",
+     "display": "当日受付分として扱う締切時刻",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "date",
+     "value": "18:30:00",
+     "display": "18:30",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "受付締切（特急）",
+     "display": "受付締切（特急）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "翌日仕上げの特急は午前中の受付分のみ",
+     "display": "翌日仕上げの特急は午前中の受付分のみ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "date",
+     "value": "10:00:00",
+     "display": "10:00",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "営業時間（開店）",
+     "display": "営業時間（開店）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "平日・土曜",
+     "display": "平日・土曜",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C5",
+     "type": "date",
+     "value": "09:00:00",
+     "display": "9:00",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "営業時間（閉店）",
+     "display": "営業時間（閉店）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "平日・土曜（日曜・祝日は17:00）",
+     "display": "平日・土曜（日曜・祝日は17:00）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "date",
+     "value": "19:00:00",
+     "display": "19:00",
+     "number_format": "h:mm",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "保管期限（日）",
+     "display": "保管期限（日）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "仕上がり予定日から起算。過ぎた品物は処分する場合があります",
+     "display": "仕上がり予定日から起算。過ぎた品物は処分する場合があります",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C7",
+     "type": "number",
+     "value": 90,
+     "display": "90",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "再仕上げ無料期間（日）",
+     "display": "再仕上げ無料期間（日）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "お渡し日から起算。仕上がりにご不満の場合",
+     "display": "お渡し日から起算。仕上がりにご不満の場合",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C8",
+     "type": "number",
+     "value": 7,
+     "display": "7",
+     "number_format": "0",
+     "formula": null
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "特急割増率",
+     "display": "特急割増率",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "通常料金に対する割増",
+     "display": "通常料金に対する割増",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "number",
+     "value": 0.5,
+     "display": "50%",
+     "number_format": "0%",
+     "formula": "=設定!B3",
+     "refs": [
+      "設定!B3"
+     ]
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "会員割引率",
+     "display": "会員割引率",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "会員価格の割引率（1円未満切捨て）",
+     "display": "会員価格の割引率（1円未満切捨て）",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 0.1,
+     "display": "10%",
+     "number_format": "0%",
+     "formula": "=設定!B4",
+     "refs": [
+      "設定!B4"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "最終改定",
+     "display": "最終改定",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "料金・規定の改定日時",
+     "display": "料金・規定の改定日時",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "date",
+     "value": "2025-04-01T09:00:00",
+     "display": "2025/4/1 9:00",
+     "number_format": "yyyy/m/d h:mm",
+     "formula": "=設定!B5",
+     "refs": [
+      "設定!B5"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "事故賠償",
+     "display": "事故賠償",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "クリーニング事故賠償基準に基づき補償します。ボタン・付属品の破損は対象外です。",
+     "display": "クリーニング事故賠償基準に基づき補償します。ボタン・付属品の破損は対象外です。",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "設定",
+   "state": "hidden",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "パラメータ",
+     "display": "パラメータ",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "特急割増率",
+     "display": "特急割増率",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "number",
+     "value": 0.5,
+     "display": "50%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "会員割引率",
+     "display": "会員割引率",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 0.1,
+     "display": "10%",
+     "number_format": "0%",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "改定日時",
+     "display": "改定日時",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "date",
+     "value": "2025-04-01T09:00:00",
+     "display": "2025/4/1 9:00",
+     "number_format": "yyyy/m/d h:mm",
+     "formula": null
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "sheet": "料金表",
+   "range": "A3:I17",
+   "header_rows": [
+    3
+   ],
+   "columns": [
+    "品目コード",
+    "区分",
+    "品目",
+    "通常料金",
+    "特急料金",
+    "会員価格",
+    "撥水加工可",
+    "仕上がり日数",
+    "備考"
+   ],
+   "data_rows": 14,
+   "data_rows_visible": 12,
+   "title": "クリーニング料金表",
+   "route": "DB",
+   "note": "特急料金 is '—' (text) where express is not available; hidden rows = 取扱停止"
+  },
+  {
+   "sheet": "規定",
+   "range": "A2:C11",
+   "header_rows": [
+    2
+   ],
+   "columns": [
+    "項目",
+    "内容",
+    "値"
+   ],
+   "data_rows": 9,
+   "title": "受付・お渡しの規定",
+   "route": "Rules"
+  },
+  {
+   "sheet": "設定",
+   "range": "A3:B5",
+   "header_rows": [],
+   "columns": [
+    "パラメータ",
+    "値"
+   ],
+   "data_rows": 3,
+   "title": "パラメータ",
+   "route": "Rules (hidden)"
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "料金表",
+   "range": "A1:A2",
+   "kind": "title + tax note",
+   "route": "Rules (prices incl. tax)"
+  },
+  {
+   "sheet": "料金表",
+   "range": "A19",
+   "kind": "pricing rule note",
+   "route": "Rules"
+  },
+  {
+   "sheet": "規定",
+   "range": "A13:B13",
+   "kind": "rule text",
+   "route": "RAG"
+  }
+ ],
+ "relations": [
+  {
+   "target": "料金表!E (each row with express)",
+   "sources": [
+    "料金表!D",
+    "設定!B3"
+   ],
+   "meaning": "express price"
+  },
+  {
+   "target": "料金表!F (each row)",
+   "sources": [
+    "料金表!D",
+    "設定!B4"
+   ],
+   "meaning": "member price"
+  },
+  {
+   "target": "規定!C9:C11",
+   "sources": [
+    "設定!B3",
+    "設定!B4",
+    "設定!B5"
+   ],
+   "meaning": "parameters shown on rules sheet"
+  }
+ ]
+}

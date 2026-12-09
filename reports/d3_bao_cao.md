@@ -27,6 +27,7 @@
 - Độ chính xác của phương án kết hợp: giữ đủ chữ trong ô (771/771) và ô gộp (787/787); không có ô nào nằm ngoài mọi khối hoặc thuộc hai khối.
 - Tốc độ: ks-xlsx-parser 0,4 s mỗi file; calamine + openpyxl 0,08 s mỗi file (trung bình 13 file).
 - Hạn chế: **bảng có đường nối chưa xử lý được.** Khi một ô gộp trải qua cả hai bảng hoặc nằm sát bảng, ks-xlsx-parser đưa ô đó vào khối và hai bảng bị gộp thành một (C5, C6, C7). Các trường hợp này cần người rà soát.
+- Hạn chế: **nhãn nhóm dùng chung cho hai bảng cạnh nhau chỉ nằm ở bảng bên trái.** Dòng nhóm (ví dụ tên chi nhánh) chỉ lưu chữ ở ô đầu dòng, nên khi tách bảng, nhãn luôn thuộc khối bên trái. Bảng bên phải mất thông tin dòng nào thuộc nhóm nào (Estimate_03).
 
 **[KÉO ẢNH: 01_D3_xep_hang_chia_bang.png]**
 
@@ -76,6 +77,20 @@ File Excel gốc (dòng 13–24):
 **[KÉO ẢNH: 06_D3_C6_nhan_gop_file_goc.png]**
 Đầu ra sau khi kết hợp ks-xlsx-parser, calamine và openpyxl:
 **[KÉO ẢNH: 07_D3_C6_nhan_gop_dau_ra_ket_hop.png]**
+
+**Nhãn nhóm dùng chung bị kẹt ở bảng bên trái (Estimate_03).**
+- Estimate_03 có hai bảng cạnh nhau: 機器代金 `A30:W65` và 工事・設定代金 `Y30:AP65`, cách nhau cột X trống. Dòng nhóm 「A：弊社DC（ハウジング）」 (hàng 32) và 「B：本社」 (hàng 39) có màu nền và viền trải từ cột A đến AP, nhìn như một dải chung cho cả hai bảng.
+- Dòng nhóm này không phải ô gộp: chữ chỉ nằm ở ô A32 và A39, các ô còn lại trống. ks-xlsx-parser xác định khối theo giá trị ô, không theo màu nền hay viền, nên cột X vẫn là khoảng trống và hai bảng được tách đúng. Cùng bố cục này, khi dòng nhóm là ô gộp trải từ A đến AP thì hai bảng bị gộp thành một khối (C5, C6).
+- Dù tách đúng, nhãn nhóm chỉ thuộc khối bên trái. Trong khối `Y30:AP65`, hàng 32 và 39 là hàng trống, nên không còn biết dòng công việc nào thuộc chi nhánh A, dòng nào thuộc chi nhánh B.
+- Nguyên nhân: mỗi ô chỉ được đưa vào một khối, trong khi nhãn nhóm là ngữ cảnh theo hàng, dùng chung cho mọi bảng nằm trên các hàng đó. Vì vậy, kết quả "không có ô nào thuộc hai khối" ở mục 2 không phát hiện được lỗi này.
+
+File Estimate_03: dòng nhóm trải qua hai bảng nhưng không phải ô gộp; ks tách đúng hai khối, nhãn nhóm chỉ nằm ở khối bên trái.
+File Excel gốc (dòng 29–45):
+Link file: https://drive.google.com/file/d/1vP6-zHrym7UqNVcMolAk62kMPO_0w5Tq/view
+**[KÉO ẢNH: 12_D3_Estimate03_file_goc.png]**
+Đầu ra sau khi kết hợp ks-xlsx-parser, calamine và openpyxl: khối 3 `A30:W65` chứa nhãn nhóm, khối 4 `Y30:AP65` trống ở hàng 32 và 39:
+Link file: https://drive.google.com/file/d/1vP6-zHrym7UqNVcMolAk62kMPO_0w5Tq/view
+**[KÉO ẢNH: 13_D3_Estimate03_dau_ra_ket_hop.png]**
 
 **Các trường hợp nhận diện chính xác:**
 - File C6, hai bảng giá vốn `AR29:BB64` và `BD29:BN64`: cách nhau một cột trống và không có ô gộp trải qua; ks tách thành hai khối đúng.

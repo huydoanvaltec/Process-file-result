@@ -1,0 +1,479 @@
+{
+ "file": "S7_イベント運営_実施予算.xlsx",
+ "group": "Semi-structured",
+ "level": 3,
+ "level_rule": "Khó: ô gộp, header nhiều cấp, nhiều bảng trong một sheet, công thức khác sheet / named range, comment",
+ "title": "イベント運営 実施予算",
+ "description": "1 sheet: bảng chi tiết chi phí (A3:C11) và bảng tổng theo nhóm (E3:F7) bên phải, cách 1 cột trống; mỗi nhóm = SUMIF trên bảng chi tiết. 予備費 = 5% của 総予算, mà 総予算 = 小計 + 予備費 (tham chiếu vòng, file bật tính lặp).",
+ "route": "JSON",
+ "features": [
+  "bảng → bảng trên cùng sheet (SUMIF)",
+  "ô tự tham chiếu (vòng), tính lặp"
+ ],
+ "tool_notes": [],
+ "plan_days": [
+  "D5"
+ ],
+ "title_vi": "Ngân sách tổ chức sự kiện",
+ "sheet_vi": {
+  "予算": "Ngân sách"
+ },
+ "calc": {
+  "mode": "auto",
+  "iterate": true
+ },
+ "named_ranges": [],
+ "names": [],
+ "external_links": [],
+ "shared_formulas": [],
+ "sheets": [
+  {
+   "name": "予算",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "イベント実施予算",
+     "display": "イベント実施予算"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "区分",
+     "display": "区分"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "項目",
+     "display": "項目"
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "金額",
+     "display": "金額"
+    },
+    {
+     "addr": "E3",
+     "type": "text",
+     "value": "区分",
+     "display": "区分"
+    },
+    {
+     "addr": "F3",
+     "type": "text",
+     "value": "金額",
+     "display": "金額"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "会場",
+     "display": "会場"
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "会場使用料",
+     "display": "会場使用料"
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 450000,
+     "display": "450,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E4",
+     "type": "text",
+     "value": "会場",
+     "display": "会場"
+    },
+    {
+     "addr": "F4",
+     "type": "number",
+     "value": 630000,
+     "display": "630,000",
+     "number_format": "#,##0",
+     "formula": "=SUMIF($A$4:$A$11,E4,$C$4:$C$11)",
+     "refs": [
+      "予算!A4:A11",
+      "予算!E4",
+      "予算!C4:C11"
+     ]
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "会場",
+     "display": "会場"
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "音響・照明",
+     "display": "音響・照明"
+    },
+    {
+     "addr": "C5",
+     "type": "number",
+     "value": 180000,
+     "display": "180,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "人件費",
+     "display": "人件費"
+    },
+    {
+     "addr": "F5",
+     "type": "number",
+     "value": 320000,
+     "display": "320,000",
+     "number_format": "#,##0",
+     "formula": "=SUMIF($A$4:$A$11,E5,$C$4:$C$11)",
+     "refs": [
+      "予算!A4:A11",
+      "予算!E5",
+      "予算!C4:C11"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "人件費",
+     "display": "人件費"
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "スタッフ",
+     "display": "スタッフ"
+    },
+    {
+     "addr": "C6",
+     "type": "number",
+     "value": 240000,
+     "display": "240,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E6",
+     "type": "text",
+     "value": "制作",
+     "display": "制作"
+    },
+    {
+     "addr": "F6",
+     "type": "number",
+     "value": 225000,
+     "display": "225,000",
+     "number_format": "#,##0",
+     "formula": "=SUMIF($A$4:$A$11,E6,$C$4:$C$11)",
+     "refs": [
+      "予算!A4:A11",
+      "予算!E6",
+      "予算!C4:C11"
+     ]
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "人件費",
+     "display": "人件費"
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "司会",
+     "display": "司会"
+    },
+    {
+     "addr": "C7",
+     "type": "number",
+     "value": 80000,
+     "display": "80,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E7",
+     "type": "text",
+     "value": "飲食",
+     "display": "飲食"
+    },
+    {
+     "addr": "F7",
+     "type": "number",
+     "value": 345000,
+     "display": "345,000",
+     "number_format": "#,##0",
+     "formula": "=SUMIF($A$4:$A$11,E7,$C$4:$C$11)",
+     "refs": [
+      "予算!A4:A11",
+      "予算!E7",
+      "予算!C4:C11"
+     ]
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "制作",
+     "display": "制作"
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "パンフレット",
+     "display": "パンフレット"
+    },
+    {
+     "addr": "C8",
+     "type": "number",
+     "value": 95000,
+     "display": "95,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E8",
+     "type": "text",
+     "value": "小計",
+     "display": "小計"
+    },
+    {
+     "addr": "F8",
+     "type": "number",
+     "value": 1520000,
+     "display": "1,520,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(F4:F7)",
+     "refs": [
+      "予算!F4:F7"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "制作",
+     "display": "制作"
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "看板・装飾",
+     "display": "看板・装飾"
+    },
+    {
+     "addr": "C9",
+     "type": "number",
+     "value": 130000,
+     "display": "130,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "予備費（総予算の5%）",
+     "display": "予備費（総予算の5%）"
+    },
+    {
+     "addr": "F9",
+     "type": "number",
+     "value": 80000,
+     "display": "80,000",
+     "number_format": "#,##0",
+     "formula": "=ROUND(F10*0.05,0)",
+     "refs": [
+      "予算!F10"
+     ]
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "飲食",
+     "display": "飲食"
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "ケータリング",
+     "display": "ケータリング"
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 270000,
+     "display": "270,000",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "E10",
+     "type": "text",
+     "value": "総予算",
+     "display": "総予算"
+    },
+    {
+     "addr": "F10",
+     "type": "number",
+     "value": 1600000,
+     "display": "1,600,000",
+     "number_format": "#,##0",
+     "formula": "=F8+F9",
+     "refs": [
+      "予算!F8",
+      "予算!F9"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "飲食",
+     "display": "飲食"
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "ドリンク",
+     "display": "ドリンク"
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 75000,
+     "display": "75,000",
+     "number_format": "#,##0"
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "T1",
+   "sheet": "予算",
+   "range": "A3:C11",
+   "header_rows": 1,
+   "columns": [
+    "区分",
+    "項目",
+    "金額"
+   ],
+   "data_rows": 8,
+   "title": "予算明細",
+   "route": "JSON",
+   "note": ""
+  },
+  {
+   "id": "T2",
+   "sheet": "予算",
+   "range": "E3:F7",
+   "header_rows": 1,
+   "columns": [
+    "区分",
+    "金額"
+   ],
+   "data_rows": 4,
+   "title": "区分別集計",
+   "route": "JSON",
+   "note": ""
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "予算",
+   "range": "E8:F10",
+   "kind": "totals",
+   "route": "JSON",
+   "note": "小計 / 予備費 / 総予算 ngay dưới T2"
+  }
+ ],
+ "relations": [
+  {
+   "target": "予算!F4",
+   "meaning": "Tổng chi phí nhóm 会場 (địa điểm) = cộng các dòng nhóm này ở bảng chi tiết",
+   "formula": "=SUMIF($A$4:$A$11,E4,$C$4:$C$11)",
+   "sources": [
+    "予算!A4:A11",
+    "予算!E4",
+    "予算!C4:C11"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "予算!F5",
+   "meaning": "Tổng chi phí nhóm 人件費 (nhân sự) = cộng các dòng nhóm này ở bảng chi tiết",
+   "formula": "=SUMIF($A$4:$A$11,E5,$C$4:$C$11)",
+   "sources": [
+    "予算!A4:A11",
+    "予算!E5",
+    "予算!C4:C11"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "予算!F6",
+   "meaning": "Tổng chi phí nhóm 制作 (làm ấn phẩm) = cộng các dòng nhóm này ở bảng chi tiết",
+   "formula": "=SUMIF($A$4:$A$11,E6,$C$4:$C$11)",
+   "sources": [
+    "予算!A4:A11",
+    "予算!E6",
+    "予算!C4:C11"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "予算!F7",
+   "meaning": "Tổng chi phí nhóm 飲食 (ăn uống) = cộng các dòng nhóm này ở bảng chi tiết",
+   "formula": "=SUMIF($A$4:$A$11,E7,$C$4:$C$11)",
+   "sources": [
+    "予算!A4:A11",
+    "予算!E7",
+    "予算!C4:C11"
+   ],
+   "dependency_depth": 1
+  },
+  {
+   "target": "予算!F8",
+   "meaning": "Tổng chi phí 4 nhóm",
+   "formula": "=SUM(F4:F7)",
+   "sources": [
+    "予算!F4:F7"
+   ],
+   "dependency_depth": 2
+  },
+  {
+   "target": "予算!F9",
+   "meaning": "Dự phòng = 5% tổng ngân sách (tổng ngân sách lại có chứa dự phòng)",
+   "formula": "=ROUND(F10*0.05,0)",
+   "sources": [
+    "予算!F10"
+   ],
+   "dependency_depth": 4,
+   "circular": true
+  },
+  {
+   "target": "予算!F10",
+   "meaning": "Tổng ngân sách = tổng chi phí + dự phòng",
+   "formula": "=F8+F9",
+   "sources": [
+    "予算!F8",
+    "予算!F9"
+   ],
+   "dependency_depth": 3
+  }
+ ],
+ "table_relations": []
+}

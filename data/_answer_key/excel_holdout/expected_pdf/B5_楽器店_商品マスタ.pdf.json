@@ -1,0 +1,1561 @@
+{
+ "file": "B5_楽器店_商品マスタ.xlsx",
+ "pdf": "B5_楽器店_商品マスタ.pdf",
+ "renderer": "LibreOffice 26.2 headless, recalculate-always profile, ja-JP locale",
+ "pages": 7,
+ "scan_pages": 7,
+ "printed_sheets": [
+  "一覧表紙",
+  "ギター",
+  "管楽器",
+  "周辺機器"
+ ],
+ "not_printed_sheets": [
+  {
+   "name": "旧価格",
+   "state": "hidden"
+  }
+ ],
+ "notes": [
+  "Every visible sheet is printed in order; sheets without a print area print their used range.",
+  "Text in merged cells may wrap over several lines; match ignoring whitespace.",
+  "Built-in date format 58 is rendered by LibreOffice with zero-padded month/day (Excel ja-JP does not pad).",
+  "Scan PDF is image-only (200 dpi, grey, ~1 degree skew, noise, JPEG q60)."
+ ],
+ "must_appear": [
+  {
+   "sheet": "一覧表紙",
+   "addr": "A1",
+   "text": "商品マスタ 一覧"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "A3",
+   "text": "カテゴリ"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "B3",
+   "text": "登録件数"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "C3",
+   "text": "廃番除く"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "A4",
+   "text": "ギター"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "B4",
+   "text": "8"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "C4",
+   "text": "7"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "A5",
+   "text": "管楽器"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "B5",
+   "text": "6"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "C5",
+   "text": "6"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "A6",
+   "text": "周辺機器"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "B6",
+   "text": "9"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "C6",
+   "text": "7"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "A7",
+   "text": "合計"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "B7",
+   "text": "23"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "C7",
+   "text": "20"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "A9",
+   "text": "※価格はすべて税込。販売価格は10円未満切捨て。"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "A1",
+   "text": "商品マスタ（ギター）"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "F1",
+   "text": "更新日"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G1",
+   "text": "2025/11/1"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "A3",
+   "text": "商品コード"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "B3",
+   "text": "JANコード"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "C3",
+   "text": "メーカー"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "D3",
+   "text": "商品名"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "E3",
+   "text": "定価"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "F3",
+   "text": "値引率"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G3",
+   "text": "販売価格"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "H3",
+   "text": "在庫あり"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "I3",
+   "text": "入荷予定"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "J3",
+   "text": "備考"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "A4",
+   "text": "0100001"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "B4",
+   "text": "4955809442116"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "C4",
+   "text": "ヤマビコ"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "D4",
+   "text": "アコースティックギター AG-120"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "E4",
+   "text": "39,800"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "F4",
+   "text": "0%"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G4",
+   "text": "39,800"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "H4",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "A5",
+   "text": "0100002"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "B5",
+   "text": "4998521678609"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "C5",
+   "text": "ヤマビコ"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "D5",
+   "text": "エレキギター ST-300"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "E5",
+   "text": "64,800"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "F5",
+   "text": "5%"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G5",
+   "text": "61,560"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "H5",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "I5",
+   "text": "未定"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "A6",
+   "text": "0100003"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "B6",
+   "text": "4969192402251"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "C6",
+   "text": "カゼノネ"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "D6",
+   "text": "クラシックギター CG-50"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "E6",
+   "text": "29,800"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "F6",
+   "text": "20%"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G6",
+   "text": "23,840"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "H6",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "A7",
+   "text": "0100004"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "B7",
+   "text": "4931003461962"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "C7",
+   "text": "カゼノネ"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "D7",
+   "text": "ウクレレ コンサート UK-23"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "E7",
+   "text": "15,800"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "F7",
+   "text": "15%"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G7",
+   "text": "13,430"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "H7",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "A8",
+   "text": "0100005"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "B8",
+   "text": "4919611862678"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "C8",
+   "text": "ホシゾラ"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "D8",
+   "text": "エレキベース PB-400"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "E8",
+   "text": "72,800"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "F8",
+   "text": "20%"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G8",
+   "text": "58,240"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "H8",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "I8",
+   "text": "2025/11/24"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "A10",
+   "text": "0100007"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "B10",
+   "text": "4953541647509"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "C10",
+   "text": "ヤマビコ"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "D10",
+   "text": "12弦ギター AG-212"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "E10",
+   "text": "88,000"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "F10",
+   "text": "5%"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G10",
+   "text": "83,600"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "H10",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "I10",
+   "text": "2025/11/10"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "A11",
+   "text": "0100008"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "B11",
+   "text": "4981984718753"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "C11",
+   "text": "カゼノネ"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "D11",
+   "text": "エレアコ EA-70"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "E11",
+   "text": "54,800"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "F11",
+   "text": "10%"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G11",
+   "text": "49,320"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "H11",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "I11",
+   "text": "2025/11/29"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "A1",
+   "text": "商品マスタ（管楽器）"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "F1",
+   "text": "更新日"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "G1",
+   "text": "2025/11/1"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "A3",
+   "text": "商品コード"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "B3",
+   "text": "JANコード"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "C3",
+   "text": "メーカー"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "D3",
+   "text": "商品名"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "E3",
+   "text": "定価"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "F3",
+   "text": "値引率"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "G3",
+   "text": "販売価格"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "H3",
+   "text": "在庫あり"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "I3",
+   "text": "入荷予定"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "J3",
+   "text": "備考"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "A4",
+   "text": "0200001"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "B4",
+   "text": "4993230541985"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "C4",
+   "text": "シロガネ"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "D4",
+   "text": "アルトサックス AS-500"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "E4",
+   "text": "168,000"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "F4",
+   "text": "5%"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "G4",
+   "text": "159,600"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "H4",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "A5",
+   "text": "0200002"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "B5",
+   "text": "4927716705158"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "C5",
+   "text": "シロガネ"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "D5",
+   "text": "トランペット TR-200"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "E5",
+   "text": "98,000"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "F5",
+   "text": "20%"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "G5",
+   "text": "78,400"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "H5",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "A6",
+   "text": "0200003"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "B6",
+   "text": "4969762971422"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "C6",
+   "text": "アオイ"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "D6",
+   "text": "フルート FL-300"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "E6",
+   "text": "118,000"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "F6",
+   "text": "15%"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "G6",
+   "text": "100,300"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "H6",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "I6",
+   "text": "未定"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "A7",
+   "text": "0200004"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "B7",
+   "text": "4957095776319"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "C7",
+   "text": "アオイ"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "D7",
+   "text": "クラリネット CL-150"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "E7",
+   "text": "89,800"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "F7",
+   "text": "20%"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "G7",
+   "text": "71,840"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "H7",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "I7",
+   "text": "未定"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "A8",
+   "text": "0200005"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "B8",
+   "text": "4990725392169"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "C8",
+   "text": "シロガネ"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "D8",
+   "text": "トロンボーン TB-260"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "E8",
+   "text": "112,000"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "F8",
+   "text": "15%"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "G8",
+   "text": "95,200"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "H8",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "A9",
+   "text": "0200006"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "B9",
+   "text": "4959715036476"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "C9",
+   "text": "アオイ"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "D9",
+   "text": "ピッコロ PC-100"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "E9",
+   "text": "76,000"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "F9",
+   "text": "10%"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "G9",
+   "text": "68,400"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "H9",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "I9",
+   "text": "2025/12/6"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "A1",
+   "text": "商品マスタ（周辺機器）"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "F1",
+   "text": "更新日"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G1",
+   "text": "2025/11/1"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "A3",
+   "text": "商品コード"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "B3",
+   "text": "JANコード"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "C3",
+   "text": "メーカー"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "D3",
+   "text": "商品名"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "E3",
+   "text": "定価"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "F3",
+   "text": "値引率"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G3",
+   "text": "販売価格"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "H3",
+   "text": "在庫あり"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "I3",
+   "text": "入荷予定"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "J3",
+   "text": "備考"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "A4",
+   "text": "0300001"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "B4",
+   "text": "4991933862406"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "C4",
+   "text": "オトノハ"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "D4",
+   "text": "ギターアンプ 20W"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "E4",
+   "text": "18,800"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "F4",
+   "text": "0%"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G4",
+   "text": "18,800"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "H4",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "A5",
+   "text": "0300002"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "B5",
+   "text": "4927425772670"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "C5",
+   "text": "オトノハ"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "D5",
+   "text": "チューナー クリップ式"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "E5",
+   "text": "1,980"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "F5",
+   "text": "10%"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G5",
+   "text": "1,780"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "H5",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "A7",
+   "text": "0300004"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "B7",
+   "text": "4943859375638"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "C7",
+   "text": "ナミマ"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "D7",
+   "text": "譜面台 折りたたみ"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "E7",
+   "text": "2,480"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "F7",
+   "text": "0%"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G7",
+   "text": "2,480"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "H7",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "A8",
+   "text": "0300005"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "B8",
+   "text": "4946017465967"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "C8",
+   "text": "ナミマ"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "D8",
+   "text": "ギタースタンド"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "E8",
+   "text": "2,980"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "F8",
+   "text": "0%"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G8",
+   "text": "2,980"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "H8",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "I8",
+   "text": "2025/11/13"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "A9",
+   "text": "0300006"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "B9",
+   "text": "4929805787823"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "C9",
+   "text": "ナミマ"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "D9",
+   "text": "メトロノーム 電子"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "E9",
+   "text": "3,480"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "F9",
+   "text": "15%"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G9",
+   "text": "2,950"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "H9",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "A10",
+   "text": "0300007"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "B10",
+   "text": "4965159272455"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "C10",
+   "text": "オトノハ"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "D10",
+   "text": "エフェクター ディストーション"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "E10",
+   "text": "9,800"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "F10",
+   "text": "0%"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G10",
+   "text": "9,800"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "H10",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "I10",
+   "text": "2025/12/6"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "A12",
+   "text": "0300009"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "B12",
+   "text": "4994054082982"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "C12",
+   "text": "ナミマ"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "D12",
+   "text": "リード アルトサックス 10枚"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "E12",
+   "text": "3,280"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "F12",
+   "text": "10%"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G12",
+   "text": "2,950"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "H12",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "I12",
+   "text": "未定"
+  }
+ ],
+ "absent": [
+  {
+   "sheet": "一覧表紙",
+   "addr": "B4",
+   "text": "=COUNTA(ギター!A4:A11)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "C4",
+   "text": "=B4-COUNTIF(ギター!J4:J11,\"廃番\")",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "B5",
+   "text": "=COUNTA(管楽器!A4:A9)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "C5",
+   "text": "=B5-COUNTIF(管楽器!J4:J9,\"廃番\")",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "B6",
+   "text": "=COUNTA(周辺機器!A4:A12)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "C6",
+   "text": "=B6-COUNTIF(周辺機器!J4:J12,\"廃番\")",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "B7",
+   "text": "=SUM(B4:B6)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "一覧表紙",
+   "addr": "C7",
+   "text": "=SUM(C4:C6)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "A9",
+   "text": "0100006",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "B9",
+   "text": "4945234423866",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "C9",
+   "text": "ホシゾラ",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "D9",
+   "text": "ミニギター TR-10",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "E9",
+   "text": "19,800",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "F9",
+   "text": "5%",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G9",
+   "text": "18,810",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "H9",
+   "text": "TRUE",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "J9",
+   "text": "廃番",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G4",
+   "text": "=ROUNDDOWN(E4*(1-F4),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G5",
+   "text": "=ROUNDDOWN(E5*(1-F5),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G6",
+   "text": "=ROUNDDOWN(E6*(1-F6),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G7",
+   "text": "=ROUNDDOWN(E7*(1-F7),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G8",
+   "text": "=ROUNDDOWN(E8*(1-F8),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G9",
+   "text": "=ROUNDDOWN(E9*(1-F9),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G10",
+   "text": "=ROUNDDOWN(E10*(1-F10),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "ギター",
+   "addr": "G11",
+   "text": "=ROUNDDOWN(E11*(1-F11),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "G4",
+   "text": "=ROUNDDOWN(E4*(1-F4),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "G5",
+   "text": "=ROUNDDOWN(E5*(1-F5),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "G6",
+   "text": "=ROUNDDOWN(E6*(1-F6),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "G7",
+   "text": "=ROUNDDOWN(E7*(1-F7),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "G8",
+   "text": "=ROUNDDOWN(E8*(1-F8),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "管楽器",
+   "addr": "G9",
+   "text": "=ROUNDDOWN(E9*(1-F9),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "A6",
+   "text": "0300003",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "B6",
+   "text": "4916430162941",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "C6",
+   "text": "オトノハ",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "D6",
+   "text": "シールド 3m",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "E6",
+   "text": "1,480",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "F6",
+   "text": "20%",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G6",
+   "text": "1,180",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "H6",
+   "text": "TRUE",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "J6",
+   "text": "廃番",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "A11",
+   "text": "0300008",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "B11",
+   "text": "4905697353018",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "C11",
+   "text": "ナミマ",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "D11",
+   "text": "弦 エレキ用 10-46",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "E11",
+   "text": "980",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "F11",
+   "text": "5%",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G11",
+   "text": "930",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "H11",
+   "text": "TRUE",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "J11",
+   "text": "廃番",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G4",
+   "text": "=ROUNDDOWN(E4*(1-F4),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G5",
+   "text": "=ROUNDDOWN(E5*(1-F5),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G6",
+   "text": "=ROUNDDOWN(E6*(1-F6),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G7",
+   "text": "=ROUNDDOWN(E7*(1-F7),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G8",
+   "text": "=ROUNDDOWN(E8*(1-F8),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G9",
+   "text": "=ROUNDDOWN(E9*(1-F9),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G10",
+   "text": "=ROUNDDOWN(E10*(1-F10),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G11",
+   "text": "=ROUNDDOWN(E11*(1-F11),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "周辺機器",
+   "addr": "G12",
+   "text": "=ROUNDDOWN(E12*(1-F12),-1)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "旧価格",
+   "addr": "A1",
+   "text": "商品コード",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "旧価格",
+   "addr": "B1",
+   "text": "旧定価",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "旧価格",
+   "addr": "C1",
+   "text": "改定日",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "旧価格",
+   "addr": "A2",
+   "text": "0100001",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "旧価格",
+   "addr": "B2",
+   "text": "36,800",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "旧価格",
+   "addr": "C2",
+   "text": "2025/4/1",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "旧価格",
+   "addr": "A3",
+   "text": "0200003",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "旧価格",
+   "addr": "B3",
+   "text": "112,000",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "旧価格",
+   "addr": "C3",
+   "text": "2025/4/1",
+   "reason": "sheet is hidden"
+  }
+ ]
+}

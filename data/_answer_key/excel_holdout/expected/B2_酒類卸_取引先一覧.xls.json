@@ -1,0 +1,9414 @@
+{
+ "file": "B2_酒類卸_取引先一覧.xls",
+ "generated_from": "B2_酒類卸_取引先一覧.xlsx",
+ "group": "B",
+ "level": 2,
+ "route": "DB",
+ "features": [
+  "xls (BIFF8)",
+  "several sheets",
+  "hidden sheet",
+  "header not on row 1",
+  "leading zeros (text and number format)",
+  "era date (built-in format 58)",
+  "percent",
+  "flag column 有/無",
+  "hidden column",
+  "cross-sheet formulas (VLOOKUP)"
+ ],
+ "difficulty_notes": "Legacy .xls. Header on row 4 under a title and an extraction date (era format). 取引先コード is text with leading zeros; 担当者コード is a number shown with leading zeros by format 0000. 担当者名 is a VLOOKUP into a hidden sheet. 内部評価 column M is hidden. 酒類販売免許 is a 有/無 text flag (booleans do not survive LibreOffice's BIFF export).",
+ "defined_names": {},
+ "excel_tables": [],
+ "sheets": [
+  {
+   "name": "取引先一覧",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [
+    "M"
+   ],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "業務用 取引先一覧",
+     "display": "業務用 取引先一覧",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "抽出日",
+     "display": "抽出日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B2",
+     "type": "date",
+     "value": "2025-10-31",
+     "display": "令和7年10月31日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "取引先コード",
+     "display": "取引先コード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "取引先名",
+     "display": "取引先名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "業態",
+     "display": "業態",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D4",
+     "type": "text",
+     "value": "郵便番号",
+     "display": "郵便番号",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "E4",
+     "type": "text",
+     "value": "住所",
+     "display": "住所",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F4",
+     "type": "text",
+     "value": "電話番号",
+     "display": "電話番号",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "G4",
+     "type": "text",
+     "value": "担当者コード",
+     "display": "担当者コード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "H4",
+     "type": "text",
+     "value": "担当者名",
+     "display": "担当者名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "I4",
+     "type": "text",
+     "value": "掛率",
+     "display": "掛率",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "J4",
+     "type": "text",
+     "value": "酒類販売免許",
+     "display": "酒類販売免許",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K4",
+     "type": "text",
+     "value": "取引開始日",
+     "display": "取引開始日",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "L4",
+     "type": "text",
+     "value": "与信限度額",
+     "display": "与信限度額",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "M4",
+     "type": "text",
+     "value": "内部評価",
+     "display": "内部評価",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "000101",
+     "display": "000101",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "葵蒼鮨",
+     "display": "葵蒼鮨",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "寿司店",
+     "display": "寿司店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D5",
+     "type": "text",
+     "value": "300-6520",
+     "display": "300-6520",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E5",
+     "type": "text",
+     "value": "若葉台市中央7-15-15",
+     "display": "若葉台市中央7-15-15",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F5",
+     "type": "text",
+     "value": "014-640-5341",
+     "display": "014-640-5341",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G5",
+     "type": "number",
+     "value": 12,
+     "display": "0012",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H5",
+     "type": "text",
+     "value": "三好 亜紀",
+     "display": "三好 亜紀",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G5,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G5",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I5",
+     "type": "number",
+     "value": 0.72,
+     "display": "72.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J5",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K5",
+     "type": "date",
+     "value": "2013-07-29",
+     "display": "平成25年7月29日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L5",
+     "type": "number",
+     "value": 1000000,
+     "display": "1,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M5",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "000138",
+     "display": "000138",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "葵暁鮨",
+     "display": "葵暁鮨",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "寿司店",
+     "display": "寿司店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D6",
+     "type": "text",
+     "value": "576-0602",
+     "display": "576-0602",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E6",
+     "type": "text",
+     "value": "月見野町4-25-9",
+     "display": "月見野町4-25-9",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F6",
+     "type": "text",
+     "value": "067-582-8065",
+     "display": "067-582-8065",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G6",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H6",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G6,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G6",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I6",
+     "type": "number",
+     "value": 0.73,
+     "display": "73.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J6",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K6",
+     "type": "date",
+     "value": "2009-04-11",
+     "display": "平成21年4月11日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L6",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M6",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "000175",
+     "display": "000175",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "text",
+     "value": "葵楓酒場",
+     "display": "葵楓酒場",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C7",
+     "type": "text",
+     "value": "居酒屋",
+     "display": "居酒屋",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D7",
+     "type": "text",
+     "value": "306-2044",
+     "display": "306-2044",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E7",
+     "type": "text",
+     "value": "白鷺市本町3-29-8",
+     "display": "白鷺市本町3-29-8",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F7",
+     "type": "text",
+     "value": "098-909-3244",
+     "display": "098-909-3244",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G7",
+     "type": "number",
+     "value": 12,
+     "display": "0012",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H7",
+     "type": "text",
+     "value": "三好 亜紀",
+     "display": "三好 亜紀",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G7,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G7",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I7",
+     "type": "number",
+     "value": 0.72,
+     "display": "72.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J7",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K7",
+     "type": "date",
+     "value": "2013-07-31",
+     "display": "平成25年7月31日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L7",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M7",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "000212",
+     "display": "000212",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "text",
+     "value": "楓楓亭",
+     "display": "楓楓亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C8",
+     "type": "text",
+     "value": "料亭",
+     "display": "料亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D8",
+     "type": "text",
+     "value": "884-3970",
+     "display": "884-3970",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E8",
+     "type": "text",
+     "value": "白鷺市本町1-20-7",
+     "display": "白鷺市本町1-20-7",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F8",
+     "type": "text",
+     "value": "059-500-8538",
+     "display": "059-500-8538",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G8",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H8",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G8,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G8",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I8",
+     "type": "number",
+     "value": 0.76,
+     "display": "76.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J8",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K8",
+     "type": "date",
+     "value": "2016-01-05",
+     "display": "平成28年1月5日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L8",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M8",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "000249",
+     "display": "000249",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "text",
+     "value": "凪椿亭 駅前店",
+     "display": "凪椿亭 駅前店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C9",
+     "type": "text",
+     "value": "料亭",
+     "display": "料亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D9",
+     "type": "text",
+     "value": "302-9621",
+     "display": "302-9621",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E9",
+     "type": "text",
+     "value": "白鷺市本町1-3-17",
+     "display": "白鷺市本町1-3-17",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F9",
+     "type": "text",
+     "value": "059-683-5228",
+     "display": "059-683-5228",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G9",
+     "type": "number",
+     "value": 7,
+     "display": "0007",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H9",
+     "type": "text",
+     "value": "北村 誠",
+     "display": "北村 誠",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G9,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G9",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I9",
+     "type": "number",
+     "value": 0.73,
+     "display": "73.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J9",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K9",
+     "type": "date",
+     "value": "2014-09-15",
+     "display": "平成26年9月15日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L9",
+     "type": "number",
+     "value": 3000000,
+     "display": "3,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M9",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "000286",
+     "display": "000286",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "text",
+     "value": "澪蒼ホテル",
+     "display": "澪蒼ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C10",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D10",
+     "type": "text",
+     "value": "769-2111",
+     "display": "769-2111",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E10",
+     "type": "text",
+     "value": "月見野町3-22-18",
+     "display": "月見野町3-22-18",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F10",
+     "type": "text",
+     "value": "069-236-7204",
+     "display": "069-236-7204",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G10",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H10",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G10,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G10",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I10",
+     "type": "number",
+     "value": 0.68,
+     "display": "68.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J10",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K10",
+     "type": "date",
+     "value": "2008-08-06",
+     "display": "平成20年8月6日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L10",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M10",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "000323",
+     "display": "000323",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "text",
+     "value": "蒼朔バー",
+     "display": "蒼朔バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C11",
+     "type": "text",
+     "value": "バー",
+     "display": "バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D11",
+     "type": "text",
+     "value": "239-0432",
+     "display": "239-0432",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E11",
+     "type": "text",
+     "value": "白鷺市港南2-7-19",
+     "display": "白鷺市港南2-7-19",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F11",
+     "type": "text",
+     "value": "030-752-0210",
+     "display": "030-752-0210",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G11",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H11",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G11,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G11",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I11",
+     "type": "number",
+     "value": 0.72,
+     "display": "72.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J11",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K11",
+     "type": "date",
+     "value": "2022-11-14",
+     "display": "令和4年11月14日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L11",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M11",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A12",
+     "type": "text",
+     "value": "000360",
+     "display": "000360",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B12",
+     "type": "text",
+     "value": "縁暁酒店",
+     "display": "縁暁酒店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C12",
+     "type": "text",
+     "value": "酒販店",
+     "display": "酒販店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D12",
+     "type": "text",
+     "value": "310-6753",
+     "display": "310-6753",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E12",
+     "type": "text",
+     "value": "白鷺市港南1-30-18",
+     "display": "白鷺市港南1-30-18",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F12",
+     "type": "text",
+     "value": "042-874-7003",
+     "display": "042-874-7003",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G12",
+     "type": "number",
+     "value": 7,
+     "display": "0007",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H12",
+     "type": "text",
+     "value": "北村 誠",
+     "display": "北村 誠",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G12,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G12",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I12",
+     "type": "number",
+     "value": 0.65,
+     "display": "65.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J12",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K12",
+     "type": "date",
+     "value": "2013-09-17",
+     "display": "平成25年9月17日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L12",
+     "type": "number",
+     "value": 3000000,
+     "display": "3,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M12",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "000397",
+     "display": "000397",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "text",
+     "value": "蒼朔鮨 本店",
+     "display": "蒼朔鮨 本店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C13",
+     "type": "text",
+     "value": "寿司店",
+     "display": "寿司店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D13",
+     "type": "text",
+     "value": "330-7436",
+     "display": "330-7436",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E13",
+     "type": "text",
+     "value": "白鷺市港南4-3-18",
+     "display": "白鷺市港南4-3-18",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F13",
+     "type": "text",
+     "value": "036-120-0693",
+     "display": "036-120-0693",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G13",
+     "type": "number",
+     "value": 7,
+     "display": "0007",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H13",
+     "type": "text",
+     "value": "北村 誠",
+     "display": "北村 誠",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G13,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G13",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I13",
+     "type": "number",
+     "value": 0.73,
+     "display": "73.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J13",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K13",
+     "type": "date",
+     "value": "2009-08-06",
+     "display": "平成21年8月6日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L13",
+     "type": "number",
+     "value": 3000000,
+     "display": "3,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M13",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A14",
+     "type": "text",
+     "value": "000434",
+     "display": "000434",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B14",
+     "type": "text",
+     "value": "蒼蛍ストア",
+     "display": "蒼蛍ストア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C14",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D14",
+     "type": "text",
+     "value": "994-6441",
+     "display": "994-6441",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E14",
+     "type": "text",
+     "value": "月見野町8-12-10",
+     "display": "月見野町8-12-10",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F14",
+     "type": "text",
+     "value": "029-355-3120",
+     "display": "029-355-3120",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G14",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H14",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G14,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G14",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I14",
+     "type": "number",
+     "value": 0.6,
+     "display": "60.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J14",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K14",
+     "type": "date",
+     "value": "2021-10-05",
+     "display": "令和3年10月5日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L14",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M14",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A15",
+     "type": "text",
+     "value": "000471",
+     "display": "000471",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B15",
+     "type": "text",
+     "value": "葵椿酒店",
+     "display": "葵椿酒店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C15",
+     "type": "text",
+     "value": "酒販店",
+     "display": "酒販店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D15",
+     "type": "text",
+     "value": "941-4024",
+     "display": "941-4024",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E15",
+     "type": "text",
+     "value": "桜川市栄町5-22-16",
+     "display": "桜川市栄町5-22-16",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F15",
+     "type": "text",
+     "value": "080-960-1967",
+     "display": "080-960-1967",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G15",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H15",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G15,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G15",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I15",
+     "type": "number",
+     "value": 0.66,
+     "display": "66.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J15",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K15",
+     "type": "date",
+     "value": "2023-12-12",
+     "display": "令和5年12月12日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L15",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M15",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A16",
+     "type": "text",
+     "value": "000508",
+     "display": "000508",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B16",
+     "type": "text",
+     "value": "澪葵ホテル 本店",
+     "display": "澪葵ホテル 本店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C16",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D16",
+     "type": "text",
+     "value": "705-9048",
+     "display": "705-9048",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E16",
+     "type": "text",
+     "value": "若葉台市北町8-11-11",
+     "display": "若葉台市北町8-11-11",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F16",
+     "type": "text",
+     "value": "040-856-9484",
+     "display": "040-856-9484",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G16",
+     "type": "number",
+     "value": 7,
+     "display": "0007",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H16",
+     "type": "text",
+     "value": "北村 誠",
+     "display": "北村 誠",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G16,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G16",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I16",
+     "type": "number",
+     "value": 0.69,
+     "display": "69.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J16",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K16",
+     "type": "date",
+     "value": "2013-05-09",
+     "display": "平成25年5月9日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L16",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M16",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A17",
+     "type": "text",
+     "value": "000545",
+     "display": "000545",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B17",
+     "type": "text",
+     "value": "楓蒼バー 本店",
+     "display": "楓蒼バー 本店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C17",
+     "type": "text",
+     "value": "バー",
+     "display": "バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D17",
+     "type": "text",
+     "value": "300-2582",
+     "display": "300-2582",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E17",
+     "type": "text",
+     "value": "白鷺市港南1-23-2",
+     "display": "白鷺市港南1-23-2",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F17",
+     "type": "text",
+     "value": "098-451-4732",
+     "display": "098-451-4732",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G17",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H17",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G17,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G17",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I17",
+     "type": "number",
+     "value": 0.74,
+     "display": "74.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J17",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K17",
+     "type": "date",
+     "value": "2012-10-10",
+     "display": "平成24年10月10日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L17",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M17",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A18",
+     "type": "text",
+     "value": "000582",
+     "display": "000582",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B18",
+     "type": "text",
+     "value": "葵縁バー",
+     "display": "葵縁バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C18",
+     "type": "text",
+     "value": "バー",
+     "display": "バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D18",
+     "type": "text",
+     "value": "984-6641",
+     "display": "984-6641",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E18",
+     "type": "text",
+     "value": "白鷺市本町3-19-3",
+     "display": "白鷺市本町3-19-3",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F18",
+     "type": "text",
+     "value": "059-150-9369",
+     "display": "059-150-9369",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G18",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H18",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G18,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G18",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I18",
+     "type": "number",
+     "value": 0.74,
+     "display": "74.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J18",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K18",
+     "type": "date",
+     "value": "2016-06-21",
+     "display": "平成28年6月21日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L18",
+     "type": "number",
+     "value": 3000000,
+     "display": "3,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M18",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A19",
+     "type": "text",
+     "value": "000619",
+     "display": "000619",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B19",
+     "type": "text",
+     "value": "楓椿ホテル",
+     "display": "楓椿ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C19",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D19",
+     "type": "text",
+     "value": "810-3079",
+     "display": "810-3079",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E19",
+     "type": "text",
+     "value": "白鷺市本町4-14-12",
+     "display": "白鷺市本町4-14-12",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F19",
+     "type": "text",
+     "value": "067-745-3887",
+     "display": "067-745-3887",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G19",
+     "type": "number",
+     "value": 12,
+     "display": "0012",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H19",
+     "type": "text",
+     "value": "三好 亜紀",
+     "display": "三好 亜紀",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G19,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G19",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I19",
+     "type": "number",
+     "value": 0.7,
+     "display": "70.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J19",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K19",
+     "type": "date",
+     "value": "2012-10-07",
+     "display": "平成24年10月7日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L19",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M19",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A20",
+     "type": "text",
+     "value": "000656",
+     "display": "000656",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B20",
+     "type": "text",
+     "value": "凪凪バー",
+     "display": "凪凪バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C20",
+     "type": "text",
+     "value": "バー",
+     "display": "バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D20",
+     "type": "text",
+     "value": "444-3531",
+     "display": "444-3531",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E20",
+     "type": "text",
+     "value": "若葉台市中央9-22-20",
+     "display": "若葉台市中央9-22-20",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F20",
+     "type": "text",
+     "value": "040-440-5076",
+     "display": "040-440-5076",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G20",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H20",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G20,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G20",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I20",
+     "type": "number",
+     "value": 0.73,
+     "display": "73.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J20",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K20",
+     "type": "date",
+     "value": "2016-06-10",
+     "display": "平成28年6月10日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L20",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M20",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A21",
+     "type": "text",
+     "value": "000693",
+     "display": "000693",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B21",
+     "type": "text",
+     "value": "朔澪亭 駅前店",
+     "display": "朔澪亭 駅前店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C21",
+     "type": "text",
+     "value": "料亭",
+     "display": "料亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D21",
+     "type": "text",
+     "value": "543-6262",
+     "display": "543-6262",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E21",
+     "type": "text",
+     "value": "月見野町5-18-18",
+     "display": "月見野町5-18-18",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F21",
+     "type": "text",
+     "value": "034-179-1438",
+     "display": "034-179-1438",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G21",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H21",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G21,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G21",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I21",
+     "type": "number",
+     "value": 0.75,
+     "display": "75.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J21",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K21",
+     "type": "date",
+     "value": "2013-03-21",
+     "display": "平成25年3月21日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L21",
+     "type": "number",
+     "value": 3000000,
+     "display": "3,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M21",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A22",
+     "type": "text",
+     "value": "000730",
+     "display": "000730",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B22",
+     "type": "text",
+     "value": "蒼蛍鮨",
+     "display": "蒼蛍鮨",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C22",
+     "type": "text",
+     "value": "寿司店",
+     "display": "寿司店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D22",
+     "type": "text",
+     "value": "864-4060",
+     "display": "864-4060",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E22",
+     "type": "text",
+     "value": "白鷺市港南5-16-8",
+     "display": "白鷺市港南5-16-8",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F22",
+     "type": "text",
+     "value": "010-168-1502",
+     "display": "010-168-1502",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G22",
+     "type": "number",
+     "value": 7,
+     "display": "0007",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H22",
+     "type": "text",
+     "value": "北村 誠",
+     "display": "北村 誠",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G22,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G22",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I22",
+     "type": "number",
+     "value": 0.73,
+     "display": "73.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J22",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K22",
+     "type": "date",
+     "value": "2009-12-08",
+     "display": "平成21年12月8日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L22",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M22",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A23",
+     "type": "text",
+     "value": "000767",
+     "display": "000767",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B23",
+     "type": "text",
+     "value": "暁椿酒店",
+     "display": "暁椿酒店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C23",
+     "type": "text",
+     "value": "酒販店",
+     "display": "酒販店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D23",
+     "type": "text",
+     "value": "908-0366",
+     "display": "908-0366",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E23",
+     "type": "text",
+     "value": "桜川市栄町6-29-8",
+     "display": "桜川市栄町6-29-8",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F23",
+     "type": "text",
+     "value": "017-304-5610",
+     "display": "017-304-5610",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G23",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H23",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G23,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G23",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I23",
+     "type": "number",
+     "value": 0.66,
+     "display": "66.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J23",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K23",
+     "type": "date",
+     "value": "2018-01-15",
+     "display": "平成30年1月15日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L23",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M23",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A24",
+     "type": "text",
+     "value": "000804",
+     "display": "000804",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B24",
+     "type": "text",
+     "value": "暁結ストア",
+     "display": "暁結ストア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C24",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D24",
+     "type": "text",
+     "value": "116-8264",
+     "display": "116-8264",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E24",
+     "type": "text",
+     "value": "若葉台市北町1-4-5",
+     "display": "若葉台市北町1-4-5",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F24",
+     "type": "text",
+     "value": "088-979-3856",
+     "display": "088-979-3856",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G24",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H24",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G24,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G24",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I24",
+     "type": "number",
+     "value": 0.62,
+     "display": "62.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J24",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K24",
+     "type": "date",
+     "value": "2019-05-01",
+     "display": "令和1年5月1日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L24",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M24",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A25",
+     "type": "text",
+     "value": "000841",
+     "display": "000841",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B25",
+     "type": "text",
+     "value": "暁楓バー 駅前店",
+     "display": "暁楓バー 駅前店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C25",
+     "type": "text",
+     "value": "バー",
+     "display": "バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D25",
+     "type": "text",
+     "value": "131-5435",
+     "display": "131-5435",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E25",
+     "type": "text",
+     "value": "白鷺市本町4-12-16",
+     "display": "白鷺市本町4-12-16",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F25",
+     "type": "text",
+     "value": "017-553-1000",
+     "display": "017-553-1000",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G25",
+     "type": "number",
+     "value": 12,
+     "display": "0012",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H25",
+     "type": "text",
+     "value": "三好 亜紀",
+     "display": "三好 亜紀",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G25,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G25",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I25",
+     "type": "number",
+     "value": 0.75,
+     "display": "75.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J25",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K25",
+     "type": "date",
+     "value": "2021-07-01",
+     "display": "令和3年7月1日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L25",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M25",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A26",
+     "type": "text",
+     "value": "000878",
+     "display": "000878",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B26",
+     "type": "text",
+     "value": "朔結酒店 本店",
+     "display": "朔結酒店 本店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C26",
+     "type": "text",
+     "value": "酒販店",
+     "display": "酒販店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D26",
+     "type": "text",
+     "value": "888-4498",
+     "display": "888-4498",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E26",
+     "type": "text",
+     "value": "若葉台市北町9-29-12",
+     "display": "若葉台市北町9-29-12",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F26",
+     "type": "text",
+     "value": "015-715-1376",
+     "display": "015-715-1376",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G26",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H26",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G26,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G26",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I26",
+     "type": "number",
+     "value": 0.65,
+     "display": "65.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J26",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K26",
+     "type": "date",
+     "value": "2017-08-16",
+     "display": "平成29年8月16日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L26",
+     "type": "number",
+     "value": 3000000,
+     "display": "3,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M26",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A27",
+     "type": "text",
+     "value": "000915",
+     "display": "000915",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B27",
+     "type": "text",
+     "value": "結結ホテル",
+     "display": "結結ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C27",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D27",
+     "type": "text",
+     "value": "164-5763",
+     "display": "164-5763",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E27",
+     "type": "text",
+     "value": "月見野町1-27-3",
+     "display": "月見野町1-27-3",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F27",
+     "type": "text",
+     "value": "019-659-4174",
+     "display": "019-659-4174",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G27",
+     "type": "number",
+     "value": 7,
+     "display": "0007",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H27",
+     "type": "text",
+     "value": "北村 誠",
+     "display": "北村 誠",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G27,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G27",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I27",
+     "type": "number",
+     "value": 0.72,
+     "display": "72.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J27",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K27",
+     "type": "date",
+     "value": "2016-10-16",
+     "display": "平成28年10月16日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L27",
+     "type": "number",
+     "value": 3000000,
+     "display": "3,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M27",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A28",
+     "type": "text",
+     "value": "000952",
+     "display": "000952",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B28",
+     "type": "text",
+     "value": "椿凪酒店 本店",
+     "display": "椿凪酒店 本店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C28",
+     "type": "text",
+     "value": "酒販店",
+     "display": "酒販店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D28",
+     "type": "text",
+     "value": "994-4965",
+     "display": "994-4965",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E28",
+     "type": "text",
+     "value": "若葉台市中央1-18-14",
+     "display": "若葉台市中央1-18-14",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F28",
+     "type": "text",
+     "value": "040-494-3878",
+     "display": "040-494-3878",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G28",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H28",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G28,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G28",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I28",
+     "type": "number",
+     "value": 0.63,
+     "display": "63.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J28",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K28",
+     "type": "date",
+     "value": "2021-07-27",
+     "display": "令和3年7月27日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L28",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M28",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A29",
+     "type": "text",
+     "value": "000989",
+     "display": "000989",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B29",
+     "type": "text",
+     "value": "暁葵ストア 本店",
+     "display": "暁葵ストア 本店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C29",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D29",
+     "type": "text",
+     "value": "500-9070",
+     "display": "500-9070",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E29",
+     "type": "text",
+     "value": "桜川市栄町4-30-19",
+     "display": "桜川市栄町4-30-19",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F29",
+     "type": "text",
+     "value": "055-417-2578",
+     "display": "055-417-2578",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G29",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H29",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G29,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G29",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I29",
+     "type": "number",
+     "value": 0.62,
+     "display": "62.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J29",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K29",
+     "type": "date",
+     "value": "2024-08-07",
+     "display": "令和6年8月7日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L29",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M29",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A30",
+     "type": "text",
+     "value": "001026",
+     "display": "001026",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B30",
+     "type": "text",
+     "value": "椿灯ホテル",
+     "display": "椿灯ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C30",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D30",
+     "type": "text",
+     "value": "771-9703",
+     "display": "771-9703",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E30",
+     "type": "text",
+     "value": "月見野町7-7-4",
+     "display": "月見野町7-7-4",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F30",
+     "type": "text",
+     "value": "043-798-2194",
+     "display": "043-798-2194",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G30",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H30",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G30,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G30",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I30",
+     "type": "number",
+     "value": 0.68,
+     "display": "68.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J30",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K30",
+     "type": "date",
+     "value": "2018-03-26",
+     "display": "平成30年3月26日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L30",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M30",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A31",
+     "type": "text",
+     "value": "001063",
+     "display": "001063",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B31",
+     "type": "text",
+     "value": "縁朔酒店",
+     "display": "縁朔酒店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C31",
+     "type": "text",
+     "value": "酒販店",
+     "display": "酒販店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D31",
+     "type": "text",
+     "value": "855-4045",
+     "display": "855-4045",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E31",
+     "type": "text",
+     "value": "桜川市栄町1-12-1",
+     "display": "桜川市栄町1-12-1",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F31",
+     "type": "text",
+     "value": "013-134-9966",
+     "display": "013-134-9966",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G31",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H31",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G31,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G31",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I31",
+     "type": "number",
+     "value": 0.65,
+     "display": "65.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J31",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K31",
+     "type": "date",
+     "value": "2022-04-05",
+     "display": "令和4年4月5日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L31",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M31",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A32",
+     "type": "text",
+     "value": "001100",
+     "display": "001100",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B32",
+     "type": "text",
+     "value": "楓楓酒店",
+     "display": "楓楓酒店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C32",
+     "type": "text",
+     "value": "酒販店",
+     "display": "酒販店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D32",
+     "type": "text",
+     "value": "731-8957",
+     "display": "731-8957",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E32",
+     "type": "text",
+     "value": "若葉台市中央9-16-2",
+     "display": "若葉台市中央9-16-2",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F32",
+     "type": "text",
+     "value": "064-220-2301",
+     "display": "064-220-2301",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G32",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H32",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G32,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G32",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I32",
+     "type": "number",
+     "value": 0.65,
+     "display": "65.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J32",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K32",
+     "type": "date",
+     "value": "2012-02-07",
+     "display": "平成24年2月7日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L32",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M32",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A33",
+     "type": "text",
+     "value": "001137",
+     "display": "001137",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B33",
+     "type": "text",
+     "value": "葵暁酒店",
+     "display": "葵暁酒店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C33",
+     "type": "text",
+     "value": "酒販店",
+     "display": "酒販店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D33",
+     "type": "text",
+     "value": "981-2913",
+     "display": "981-2913",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E33",
+     "type": "text",
+     "value": "桜川市栄町7-30-1",
+     "display": "桜川市栄町7-30-1",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F33",
+     "type": "text",
+     "value": "053-813-3033",
+     "display": "053-813-3033",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G33",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H33",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G33,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G33",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I33",
+     "type": "number",
+     "value": 0.65,
+     "display": "65.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J33",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K33",
+     "type": "date",
+     "value": "2024-05-18",
+     "display": "令和6年5月18日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L33",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M33",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A34",
+     "type": "text",
+     "value": "001174",
+     "display": "001174",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B34",
+     "type": "text",
+     "value": "澪灯バー",
+     "display": "澪灯バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C34",
+     "type": "text",
+     "value": "バー",
+     "display": "バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D34",
+     "type": "text",
+     "value": "339-0803",
+     "display": "339-0803",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E34",
+     "type": "text",
+     "value": "若葉台市中央4-12-13",
+     "display": "若葉台市中央4-12-13",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F34",
+     "type": "text",
+     "value": "082-760-3678",
+     "display": "082-760-3678",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G34",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H34",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G34,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G34",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I34",
+     "type": "number",
+     "value": 0.76,
+     "display": "76.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J34",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K34",
+     "type": "date",
+     "value": "2017-05-02",
+     "display": "平成29年5月2日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L34",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M34",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A35",
+     "type": "text",
+     "value": "001211",
+     "display": "001211",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B35",
+     "type": "text",
+     "value": "澪楓亭",
+     "display": "澪楓亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C35",
+     "type": "text",
+     "value": "料亭",
+     "display": "料亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D35",
+     "type": "text",
+     "value": "272-9410",
+     "display": "272-9410",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E35",
+     "type": "text",
+     "value": "白鷺市港南7-28-5",
+     "display": "白鷺市港南7-28-5",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F35",
+     "type": "text",
+     "value": "077-533-7971",
+     "display": "077-533-7971",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G35",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H35",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G35,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G35",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I35",
+     "type": "number",
+     "value": 0.75,
+     "display": "75.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J35",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K35",
+     "type": "date",
+     "value": "2013-02-21",
+     "display": "平成25年2月21日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L35",
+     "type": "number",
+     "value": 3000000,
+     "display": "3,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M35",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A36",
+     "type": "text",
+     "value": "001248",
+     "display": "001248",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B36",
+     "type": "text",
+     "value": "朔蒼ホテル",
+     "display": "朔蒼ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C36",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D36",
+     "type": "text",
+     "value": "969-0356",
+     "display": "969-0356",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E36",
+     "type": "text",
+     "value": "月見野町7-13-10",
+     "display": "月見野町7-13-10",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F36",
+     "type": "text",
+     "value": "021-867-6521",
+     "display": "021-867-6521",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G36",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H36",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G36,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G36",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I36",
+     "type": "number",
+     "value": 0.72,
+     "display": "72.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J36",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K36",
+     "type": "date",
+     "value": "2023-10-10",
+     "display": "令和5年10月10日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L36",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M36",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A37",
+     "type": "text",
+     "value": "001285",
+     "display": "001285",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B37",
+     "type": "text",
+     "value": "椿蒼ストア 駅前店",
+     "display": "椿蒼ストア 駅前店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C37",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D37",
+     "type": "text",
+     "value": "678-2575",
+     "display": "678-2575",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E37",
+     "type": "text",
+     "value": "若葉台市中央8-24-17",
+     "display": "若葉台市中央8-24-17",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F37",
+     "type": "text",
+     "value": "083-557-3056",
+     "display": "083-557-3056",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G37",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H37",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G37,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G37",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I37",
+     "type": "number",
+     "value": 0.62,
+     "display": "62.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J37",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K37",
+     "type": "date",
+     "value": "2023-10-07",
+     "display": "令和5年10月7日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L37",
+     "type": "number",
+     "value": 3000000,
+     "display": "3,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M37",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A38",
+     "type": "text",
+     "value": "001322",
+     "display": "001322",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B38",
+     "type": "text",
+     "value": "朔灯バー 駅前店",
+     "display": "朔灯バー 駅前店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C38",
+     "type": "text",
+     "value": "バー",
+     "display": "バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D38",
+     "type": "text",
+     "value": "350-7566",
+     "display": "350-7566",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E38",
+     "type": "text",
+     "value": "白鷺市本町9-20-11",
+     "display": "白鷺市本町9-20-11",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F38",
+     "type": "text",
+     "value": "093-431-3705",
+     "display": "093-431-3705",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G38",
+     "type": "number",
+     "value": 7,
+     "display": "0007",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H38",
+     "type": "text",
+     "value": "北村 誠",
+     "display": "北村 誠",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G38,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G38",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I38",
+     "type": "number",
+     "value": 0.74,
+     "display": "74.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J38",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K38",
+     "type": "date",
+     "value": "2021-10-08",
+     "display": "令和3年10月8日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L38",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M38",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A39",
+     "type": "text",
+     "value": "001359",
+     "display": "001359",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B39",
+     "type": "text",
+     "value": "凪暁亭",
+     "display": "凪暁亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C39",
+     "type": "text",
+     "value": "料亭",
+     "display": "料亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D39",
+     "type": "text",
+     "value": "530-2918",
+     "display": "530-2918",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E39",
+     "type": "text",
+     "value": "桜川市栄町2-20-6",
+     "display": "桜川市栄町2-20-6",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F39",
+     "type": "text",
+     "value": "087-503-1171",
+     "display": "087-503-1171",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G39",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H39",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G39,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G39",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I39",
+     "type": "number",
+     "value": 0.75,
+     "display": "75.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J39",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K39",
+     "type": "date",
+     "value": "2016-05-27",
+     "display": "平成28年5月27日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L39",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M39",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A40",
+     "type": "text",
+     "value": "001396",
+     "display": "001396",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B40",
+     "type": "text",
+     "value": "灯灯鮨",
+     "display": "灯灯鮨",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C40",
+     "type": "text",
+     "value": "寿司店",
+     "display": "寿司店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D40",
+     "type": "text",
+     "value": "416-3064",
+     "display": "416-3064",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E40",
+     "type": "text",
+     "value": "月見野町4-6-10",
+     "display": "月見野町4-6-10",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F40",
+     "type": "text",
+     "value": "087-689-3685",
+     "display": "087-689-3685",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G40",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H40",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G40,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G40",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I40",
+     "type": "number",
+     "value": 0.74,
+     "display": "74.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J40",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K40",
+     "type": "date",
+     "value": "2014-05-21",
+     "display": "平成26年5月21日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L40",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M40",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A41",
+     "type": "text",
+     "value": "001433",
+     "display": "001433",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B41",
+     "type": "text",
+     "value": "結蛍ストア",
+     "display": "結蛍ストア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C41",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D41",
+     "type": "text",
+     "value": "668-6870",
+     "display": "668-6870",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E41",
+     "type": "text",
+     "value": "若葉台市中央5-14-3",
+     "display": "若葉台市中央5-14-3",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F41",
+     "type": "text",
+     "value": "064-658-8141",
+     "display": "064-658-8141",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G41",
+     "type": "number",
+     "value": 12,
+     "display": "0012",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H41",
+     "type": "text",
+     "value": "三好 亜紀",
+     "display": "三好 亜紀",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G41,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G41",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I41",
+     "type": "number",
+     "value": 0.63,
+     "display": "63.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J41",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K41",
+     "type": "date",
+     "value": "2009-06-19",
+     "display": "平成21年6月19日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L41",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M41",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A42",
+     "type": "text",
+     "value": "001470",
+     "display": "001470",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B42",
+     "type": "text",
+     "value": "椿楓鮨 本店",
+     "display": "椿楓鮨 本店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C42",
+     "type": "text",
+     "value": "寿司店",
+     "display": "寿司店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D42",
+     "type": "text",
+     "value": "566-4439",
+     "display": "566-4439",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E42",
+     "type": "text",
+     "value": "白鷺市本町1-20-10",
+     "display": "白鷺市本町1-20-10",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F42",
+     "type": "text",
+     "value": "081-785-4934",
+     "display": "081-785-4934",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G42",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H42",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G42,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G42",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I42",
+     "type": "number",
+     "value": 0.75,
+     "display": "75.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J42",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K42",
+     "type": "date",
+     "value": "2013-02-03",
+     "display": "平成25年2月3日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L42",
+     "type": "number",
+     "value": 1000000,
+     "display": "1,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M42",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A43",
+     "type": "text",
+     "value": "001507",
+     "display": "001507",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B43",
+     "type": "text",
+     "value": "凪蛍鮨",
+     "display": "凪蛍鮨",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C43",
+     "type": "text",
+     "value": "寿司店",
+     "display": "寿司店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D43",
+     "type": "text",
+     "value": "117-0514",
+     "display": "117-0514",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E43",
+     "type": "text",
+     "value": "若葉台市中央2-21-4",
+     "display": "若葉台市中央2-21-4",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F43",
+     "type": "text",
+     "value": "088-109-9674",
+     "display": "088-109-9674",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G43",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H43",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G43,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G43",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I43",
+     "type": "number",
+     "value": 0.73,
+     "display": "73.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J43",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K43",
+     "type": "date",
+     "value": "2014-04-22",
+     "display": "平成26年4月22日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L43",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M43",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A44",
+     "type": "text",
+     "value": "001544",
+     "display": "001544",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B44",
+     "type": "text",
+     "value": "葵灯亭 本店",
+     "display": "葵灯亭 本店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C44",
+     "type": "text",
+     "value": "料亭",
+     "display": "料亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D44",
+     "type": "text",
+     "value": "892-3742",
+     "display": "892-3742",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E44",
+     "type": "text",
+     "value": "桜川市栄町4-26-15",
+     "display": "桜川市栄町4-26-15",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F44",
+     "type": "text",
+     "value": "034-663-7802",
+     "display": "034-663-7802",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G44",
+     "type": "number",
+     "value": 12,
+     "display": "0012",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H44",
+     "type": "text",
+     "value": "三好 亜紀",
+     "display": "三好 亜紀",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G44,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G44",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I44",
+     "type": "number",
+     "value": 0.74,
+     "display": "74.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J44",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K44",
+     "type": "date",
+     "value": "2008-12-10",
+     "display": "平成20年12月10日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L44",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M44",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A45",
+     "type": "text",
+     "value": "001581",
+     "display": "001581",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B45",
+     "type": "text",
+     "value": "凪葵亭",
+     "display": "凪葵亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C45",
+     "type": "text",
+     "value": "料亭",
+     "display": "料亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D45",
+     "type": "text",
+     "value": "336-4122",
+     "display": "336-4122",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E45",
+     "type": "text",
+     "value": "若葉台市中央1-3-12",
+     "display": "若葉台市中央1-3-12",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F45",
+     "type": "text",
+     "value": "080-205-8269",
+     "display": "080-205-8269",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G45",
+     "type": "number",
+     "value": 12,
+     "display": "0012",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H45",
+     "type": "text",
+     "value": "三好 亜紀",
+     "display": "三好 亜紀",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G45,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G45",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I45",
+     "type": "number",
+     "value": 0.75,
+     "display": "75.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J45",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K45",
+     "type": "date",
+     "value": "2016-10-23",
+     "display": "平成28年10月23日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L45",
+     "type": "number",
+     "value": 1000000,
+     "display": "1,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M45",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A46",
+     "type": "text",
+     "value": "001618",
+     "display": "001618",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B46",
+     "type": "text",
+     "value": "凪朔ストア",
+     "display": "凪朔ストア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C46",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D46",
+     "type": "text",
+     "value": "367-0988",
+     "display": "367-0988",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E46",
+     "type": "text",
+     "value": "白鷺市港南6-12-3",
+     "display": "白鷺市港南6-12-3",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F46",
+     "type": "text",
+     "value": "012-239-0855",
+     "display": "012-239-0855",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G46",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H46",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G46,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G46",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I46",
+     "type": "number",
+     "value": 0.63,
+     "display": "63.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J46",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K46",
+     "type": "date",
+     "value": "2016-04-30",
+     "display": "平成28年4月30日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L46",
+     "type": "number",
+     "value": 1000000,
+     "display": "1,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M46",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A47",
+     "type": "text",
+     "value": "001655",
+     "display": "001655",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B47",
+     "type": "text",
+     "value": "澪縁ホテル 駅前店",
+     "display": "澪縁ホテル 駅前店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C47",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D47",
+     "type": "text",
+     "value": "156-7766",
+     "display": "156-7766",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E47",
+     "type": "text",
+     "value": "桜川市栄町1-4-8",
+     "display": "桜川市栄町1-4-8",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F47",
+     "type": "text",
+     "value": "096-131-3824",
+     "display": "096-131-3824",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G47",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H47",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G47,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G47",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I47",
+     "type": "number",
+     "value": 0.68,
+     "display": "68.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J47",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K47",
+     "type": "date",
+     "value": "2017-11-03",
+     "display": "平成29年11月3日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L47",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M47",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A48",
+     "type": "text",
+     "value": "001692",
+     "display": "001692",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B48",
+     "type": "text",
+     "value": "朔楓酒店 2号店",
+     "display": "朔楓酒店 2号店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C48",
+     "type": "text",
+     "value": "酒販店",
+     "display": "酒販店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D48",
+     "type": "text",
+     "value": "530-7671",
+     "display": "530-7671",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E48",
+     "type": "text",
+     "value": "月見野町2-14-19",
+     "display": "月見野町2-14-19",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F48",
+     "type": "text",
+     "value": "071-840-5670",
+     "display": "071-840-5670",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G48",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H48",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G48,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G48",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I48",
+     "type": "number",
+     "value": 0.65,
+     "display": "65.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J48",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K48",
+     "type": "date",
+     "value": "2017-06-18",
+     "display": "平成29年6月18日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L48",
+     "type": "number",
+     "value": 1000000,
+     "display": "1,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M48",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A49",
+     "type": "text",
+     "value": "001729",
+     "display": "001729",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B49",
+     "type": "text",
+     "value": "灯椿ホテル 駅前店",
+     "display": "灯椿ホテル 駅前店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C49",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D49",
+     "type": "text",
+     "value": "695-8351",
+     "display": "695-8351",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E49",
+     "type": "text",
+     "value": "白鷺市本町2-4-11",
+     "display": "白鷺市本町2-4-11",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F49",
+     "type": "text",
+     "value": "052-762-9921",
+     "display": "052-762-9921",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G49",
+     "type": "number",
+     "value": 12,
+     "display": "0012",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H49",
+     "type": "text",
+     "value": "三好 亜紀",
+     "display": "三好 亜紀",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G49,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G49",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I49",
+     "type": "number",
+     "value": 0.71,
+     "display": "71.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J49",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K49",
+     "type": "date",
+     "value": "2011-08-09",
+     "display": "平成23年8月9日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L49",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M49",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A50",
+     "type": "text",
+     "value": "001766",
+     "display": "001766",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B50",
+     "type": "text",
+     "value": "朔楓酒場 本店",
+     "display": "朔楓酒場 本店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C50",
+     "type": "text",
+     "value": "居酒屋",
+     "display": "居酒屋",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D50",
+     "type": "text",
+     "value": "756-3509",
+     "display": "756-3509",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E50",
+     "type": "text",
+     "value": "月見野町9-10-18",
+     "display": "月見野町9-10-18",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F50",
+     "type": "text",
+     "value": "087-151-0023",
+     "display": "087-151-0023",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G50",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H50",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G50,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G50",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I50",
+     "type": "number",
+     "value": 0.74,
+     "display": "74.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J50",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K50",
+     "type": "date",
+     "value": "2023-03-21",
+     "display": "令和5年3月21日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L50",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M50",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A51",
+     "type": "text",
+     "value": "001803",
+     "display": "001803",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B51",
+     "type": "text",
+     "value": "蒼澪鮨",
+     "display": "蒼澪鮨",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C51",
+     "type": "text",
+     "value": "寿司店",
+     "display": "寿司店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D51",
+     "type": "text",
+     "value": "936-3813",
+     "display": "936-3813",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E51",
+     "type": "text",
+     "value": "白鷺市本町2-19-14",
+     "display": "白鷺市本町2-19-14",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F51",
+     "type": "text",
+     "value": "069-552-8795",
+     "display": "069-552-8795",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G51",
+     "type": "number",
+     "value": 12,
+     "display": "0012",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H51",
+     "type": "text",
+     "value": "三好 亜紀",
+     "display": "三好 亜紀",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G51,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G51",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I51",
+     "type": "number",
+     "value": 0.75,
+     "display": "75.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J51",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K51",
+     "type": "date",
+     "value": "2023-06-03",
+     "display": "令和5年6月3日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L51",
+     "type": "number",
+     "value": 3000000,
+     "display": "3,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M51",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A52",
+     "type": "text",
+     "value": "001840",
+     "display": "001840",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B52",
+     "type": "text",
+     "value": "結楓ストア 駅前店",
+     "display": "結楓ストア 駅前店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C52",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D52",
+     "type": "text",
+     "value": "463-5337",
+     "display": "463-5337",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E52",
+     "type": "text",
+     "value": "月見野町1-26-11",
+     "display": "月見野町1-26-11",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F52",
+     "type": "text",
+     "value": "032-553-2394",
+     "display": "032-553-2394",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G52",
+     "type": "number",
+     "value": 7,
+     "display": "0007",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H52",
+     "type": "text",
+     "value": "北村 誠",
+     "display": "北村 誠",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G52,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G52",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I52",
+     "type": "number",
+     "value": 0.62,
+     "display": "62.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J52",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K52",
+     "type": "date",
+     "value": "2015-10-12",
+     "display": "平成27年10月12日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L52",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M52",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A53",
+     "type": "text",
+     "value": "001877",
+     "display": "001877",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B53",
+     "type": "text",
+     "value": "灯凪バー 本店",
+     "display": "灯凪バー 本店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C53",
+     "type": "text",
+     "value": "バー",
+     "display": "バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D53",
+     "type": "text",
+     "value": "385-9226",
+     "display": "385-9226",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E53",
+     "type": "text",
+     "value": "白鷺市港南7-21-8",
+     "display": "白鷺市港南7-21-8",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F53",
+     "type": "text",
+     "value": "061-800-5749",
+     "display": "061-800-5749",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G53",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H53",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G53,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G53",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I53",
+     "type": "number",
+     "value": 0.74,
+     "display": "74.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J53",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K53",
+     "type": "date",
+     "value": "2021-11-07",
+     "display": "令和3年11月7日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L53",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M53",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A54",
+     "type": "text",
+     "value": "001914",
+     "display": "001914",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B54",
+     "type": "text",
+     "value": "結蛍ホテル",
+     "display": "結蛍ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C54",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D54",
+     "type": "text",
+     "value": "831-4979",
+     "display": "831-4979",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E54",
+     "type": "text",
+     "value": "若葉台市北町4-18-4",
+     "display": "若葉台市北町4-18-4",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F54",
+     "type": "text",
+     "value": "048-559-9244",
+     "display": "048-559-9244",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G54",
+     "type": "number",
+     "value": 7,
+     "display": "0007",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H54",
+     "type": "text",
+     "value": "北村 誠",
+     "display": "北村 誠",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G54,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G54",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I54",
+     "type": "number",
+     "value": 0.68,
+     "display": "68.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J54",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K54",
+     "type": "date",
+     "value": "2013-08-08",
+     "display": "平成25年8月8日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L54",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M54",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A55",
+     "type": "text",
+     "value": "001951",
+     "display": "001951",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B55",
+     "type": "text",
+     "value": "葵葵ストア",
+     "display": "葵葵ストア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C55",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D55",
+     "type": "text",
+     "value": "302-6373",
+     "display": "302-6373",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E55",
+     "type": "text",
+     "value": "桜川市栄町3-14-18",
+     "display": "桜川市栄町3-14-18",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F55",
+     "type": "text",
+     "value": "045-629-6643",
+     "display": "045-629-6643",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G55",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H55",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G55,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G55",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I55",
+     "type": "number",
+     "value": 0.62,
+     "display": "62.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J55",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K55",
+     "type": "date",
+     "value": "2019-05-07",
+     "display": "令和1年5月7日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L55",
+     "type": "number",
+     "value": 3000000,
+     "display": "3,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M55",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A56",
+     "type": "text",
+     "value": "001988",
+     "display": "001988",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B56",
+     "type": "text",
+     "value": "蒼蛍酒場",
+     "display": "蒼蛍酒場",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C56",
+     "type": "text",
+     "value": "居酒屋",
+     "display": "居酒屋",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D56",
+     "type": "text",
+     "value": "989-6814",
+     "display": "989-6814",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E56",
+     "type": "text",
+     "value": "白鷺市本町7-3-19",
+     "display": "白鷺市本町7-3-19",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F56",
+     "type": "text",
+     "value": "085-275-8018",
+     "display": "085-275-8018",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G56",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H56",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G56,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G56",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I56",
+     "type": "number",
+     "value": 0.74,
+     "display": "74.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J56",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K56",
+     "type": "date",
+     "value": "2010-03-24",
+     "display": "平成22年3月24日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L56",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M56",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A57",
+     "type": "text",
+     "value": "002025",
+     "display": "002025",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B57",
+     "type": "text",
+     "value": "縁葵ホテル",
+     "display": "縁葵ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C57",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D57",
+     "type": "text",
+     "value": "106-6811",
+     "display": "106-6811",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E57",
+     "type": "text",
+     "value": "白鷺市港南3-8-11",
+     "display": "白鷺市港南3-8-11",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F57",
+     "type": "text",
+     "value": "055-465-0942",
+     "display": "055-465-0942",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G57",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H57",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G57,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G57",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I57",
+     "type": "number",
+     "value": 0.72,
+     "display": "72.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J57",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K57",
+     "type": "date",
+     "value": "2016-03-12",
+     "display": "平成28年3月12日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L57",
+     "type": "number",
+     "value": 3000000,
+     "display": "3,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M57",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A58",
+     "type": "text",
+     "value": "002062",
+     "display": "002062",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B58",
+     "type": "text",
+     "value": "暁朔亭 2号店",
+     "display": "暁朔亭 2号店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C58",
+     "type": "text",
+     "value": "料亭",
+     "display": "料亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D58",
+     "type": "text",
+     "value": "641-2085",
+     "display": "641-2085",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E58",
+     "type": "text",
+     "value": "白鷺市港南9-25-20",
+     "display": "白鷺市港南9-25-20",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F58",
+     "type": "text",
+     "value": "047-346-2490",
+     "display": "047-346-2490",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G58",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H58",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G58,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G58",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I58",
+     "type": "number",
+     "value": 0.75,
+     "display": "75.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J58",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K58",
+     "type": "date",
+     "value": "2019-02-16",
+     "display": "平成31年2月16日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L58",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M58",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A59",
+     "type": "text",
+     "value": "002099",
+     "display": "002099",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B59",
+     "type": "text",
+     "value": "蒼暁ホテル",
+     "display": "蒼暁ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C59",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D59",
+     "type": "text",
+     "value": "993-8714",
+     "display": "993-8714",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E59",
+     "type": "text",
+     "value": "若葉台市北町7-26-4",
+     "display": "若葉台市北町7-26-4",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F59",
+     "type": "text",
+     "value": "084-291-5909",
+     "display": "084-291-5909",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G59",
+     "type": "number",
+     "value": 7,
+     "display": "0007",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H59",
+     "type": "text",
+     "value": "北村 誠",
+     "display": "北村 誠",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G59,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G59",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I59",
+     "type": "number",
+     "value": 0.7,
+     "display": "70.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J59",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K59",
+     "type": "date",
+     "value": "2008-06-20",
+     "display": "平成20年6月20日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L59",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M59",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A60",
+     "type": "text",
+     "value": "002136",
+     "display": "002136",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B60",
+     "type": "text",
+     "value": "暁椿亭 2号店",
+     "display": "暁椿亭 2号店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C60",
+     "type": "text",
+     "value": "料亭",
+     "display": "料亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D60",
+     "type": "text",
+     "value": "880-4473",
+     "display": "880-4473",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E60",
+     "type": "text",
+     "value": "月見野町9-9-8",
+     "display": "月見野町9-9-8",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F60",
+     "type": "text",
+     "value": "032-473-4263",
+     "display": "032-473-4263",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G60",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H60",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G60,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G60",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I60",
+     "type": "number",
+     "value": 0.74,
+     "display": "74.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J60",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K60",
+     "type": "date",
+     "value": "2016-12-29",
+     "display": "平成28年12月29日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L60",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M60",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A61",
+     "type": "text",
+     "value": "002173",
+     "display": "002173",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B61",
+     "type": "text",
+     "value": "楓朔ストア",
+     "display": "楓朔ストア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C61",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D61",
+     "type": "text",
+     "value": "280-3053",
+     "display": "280-3053",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E61",
+     "type": "text",
+     "value": "白鷺市港南2-14-12",
+     "display": "白鷺市港南2-14-12",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F61",
+     "type": "text",
+     "value": "077-912-4629",
+     "display": "077-912-4629",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G61",
+     "type": "number",
+     "value": 7,
+     "display": "0007",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H61",
+     "type": "text",
+     "value": "北村 誠",
+     "display": "北村 誠",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G61,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G61",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I61",
+     "type": "number",
+     "value": 0.62,
+     "display": "62.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J61",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K61",
+     "type": "date",
+     "value": "2023-11-08",
+     "display": "令和5年11月8日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L61",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M61",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A62",
+     "type": "text",
+     "value": "002210",
+     "display": "002210",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B62",
+     "type": "text",
+     "value": "蛍灯ホテル",
+     "display": "蛍灯ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C62",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D62",
+     "type": "text",
+     "value": "201-7229",
+     "display": "201-7229",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E62",
+     "type": "text",
+     "value": "若葉台市中央4-14-4",
+     "display": "若葉台市中央4-14-4",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F62",
+     "type": "text",
+     "value": "054-265-7621",
+     "display": "054-265-7621",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G62",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H62",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G62,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G62",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I62",
+     "type": "number",
+     "value": 0.7,
+     "display": "70.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J62",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K62",
+     "type": "date",
+     "value": "2013-09-06",
+     "display": "平成25年9月6日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L62",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M62",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A63",
+     "type": "text",
+     "value": "002247",
+     "display": "002247",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B63",
+     "type": "text",
+     "value": "結葵鮨",
+     "display": "結葵鮨",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C63",
+     "type": "text",
+     "value": "寿司店",
+     "display": "寿司店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D63",
+     "type": "text",
+     "value": "581-4540",
+     "display": "581-4540",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E63",
+     "type": "text",
+     "value": "桜川市栄町6-6-16",
+     "display": "桜川市栄町6-6-16",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F63",
+     "type": "text",
+     "value": "048-780-1812",
+     "display": "048-780-1812",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G63",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H63",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G63,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G63",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I63",
+     "type": "number",
+     "value": 0.73,
+     "display": "73.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J63",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K63",
+     "type": "date",
+     "value": "2023-07-04",
+     "display": "令和5年7月4日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L63",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M63",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A64",
+     "type": "text",
+     "value": "002284",
+     "display": "002284",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B64",
+     "type": "text",
+     "value": "葵暁鮨",
+     "display": "葵暁鮨",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C64",
+     "type": "text",
+     "value": "寿司店",
+     "display": "寿司店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D64",
+     "type": "text",
+     "value": "494-0173",
+     "display": "494-0173",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E64",
+     "type": "text",
+     "value": "若葉台市北町2-8-2",
+     "display": "若葉台市北町2-8-2",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F64",
+     "type": "text",
+     "value": "014-733-6660",
+     "display": "014-733-6660",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G64",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H64",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G64,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G64",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I64",
+     "type": "number",
+     "value": 0.73,
+     "display": "73.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J64",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K64",
+     "type": "date",
+     "value": "2016-12-27",
+     "display": "平成28年12月27日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L64",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M64",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A65",
+     "type": "text",
+     "value": "002321",
+     "display": "002321",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B65",
+     "type": "text",
+     "value": "蒼澪ストア",
+     "display": "蒼澪ストア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C65",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D65",
+     "type": "text",
+     "value": "729-4856",
+     "display": "729-4856",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E65",
+     "type": "text",
+     "value": "月見野町3-29-19",
+     "display": "月見野町3-29-19",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F65",
+     "type": "text",
+     "value": "039-372-3617",
+     "display": "039-372-3617",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G65",
+     "type": "number",
+     "value": 12,
+     "display": "0012",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H65",
+     "type": "text",
+     "value": "三好 亜紀",
+     "display": "三好 亜紀",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G65,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G65",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I65",
+     "type": "number",
+     "value": 0.6,
+     "display": "60.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J65",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K65",
+     "type": "date",
+     "value": "2020-01-09",
+     "display": "令和2年1月9日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L65",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M65",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A66",
+     "type": "text",
+     "value": "002358",
+     "display": "002358",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B66",
+     "type": "text",
+     "value": "暁結ホテル 駅前店",
+     "display": "暁結ホテル 駅前店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C66",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D66",
+     "type": "text",
+     "value": "146-4725",
+     "display": "146-4725",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E66",
+     "type": "text",
+     "value": "若葉台市中央5-10-12",
+     "display": "若葉台市中央5-10-12",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F66",
+     "type": "text",
+     "value": "056-615-8423",
+     "display": "056-615-8423",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G66",
+     "type": "number",
+     "value": 12,
+     "display": "0012",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H66",
+     "type": "text",
+     "value": "三好 亜紀",
+     "display": "三好 亜紀",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G66,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G66",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I66",
+     "type": "number",
+     "value": 0.71,
+     "display": "71.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J66",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K66",
+     "type": "date",
+     "value": "2021-01-13",
+     "display": "令和3年1月13日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L66",
+     "type": "number",
+     "value": 3000000,
+     "display": "3,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M66",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A67",
+     "type": "text",
+     "value": "002395",
+     "display": "002395",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B67",
+     "type": "text",
+     "value": "楓蒼ストア 駅前店",
+     "display": "楓蒼ストア 駅前店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C67",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D67",
+     "type": "text",
+     "value": "729-0634",
+     "display": "729-0634",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E67",
+     "type": "text",
+     "value": "白鷺市港南8-12-3",
+     "display": "白鷺市港南8-12-3",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F67",
+     "type": "text",
+     "value": "094-841-6725",
+     "display": "094-841-6725",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G67",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H67",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G67,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G67",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I67",
+     "type": "number",
+     "value": 0.62,
+     "display": "62.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J67",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K67",
+     "type": "date",
+     "value": "2010-12-03",
+     "display": "平成22年12月3日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L67",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M67",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A68",
+     "type": "text",
+     "value": "002432",
+     "display": "002432",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B68",
+     "type": "text",
+     "value": "葵椿ホテル",
+     "display": "葵椿ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C68",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D68",
+     "type": "text",
+     "value": "814-6152",
+     "display": "814-6152",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E68",
+     "type": "text",
+     "value": "若葉台市中央7-18-19",
+     "display": "若葉台市中央7-18-19",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F68",
+     "type": "text",
+     "value": "013-868-2947",
+     "display": "013-868-2947",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G68",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H68",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G68,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G68",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I68",
+     "type": "number",
+     "value": 0.69,
+     "display": "69.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J68",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K68",
+     "type": "date",
+     "value": "2018-05-15",
+     "display": "平成30年5月15日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L68",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M68",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A69",
+     "type": "text",
+     "value": "002469",
+     "display": "002469",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B69",
+     "type": "text",
+     "value": "澪灯酒店",
+     "display": "澪灯酒店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C69",
+     "type": "text",
+     "value": "酒販店",
+     "display": "酒販店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D69",
+     "type": "text",
+     "value": "612-1253",
+     "display": "612-1253",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E69",
+     "type": "text",
+     "value": "若葉台市北町9-12-19",
+     "display": "若葉台市北町9-12-19",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F69",
+     "type": "text",
+     "value": "074-268-5104",
+     "display": "074-268-5104",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G69",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H69",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G69,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G69",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I69",
+     "type": "number",
+     "value": 0.66,
+     "display": "66.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J69",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K69",
+     "type": "date",
+     "value": "2011-12-24",
+     "display": "平成23年12月24日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L69",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M69",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A70",
+     "type": "text",
+     "value": "002506",
+     "display": "002506",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B70",
+     "type": "text",
+     "value": "朔結酒店 本店",
+     "display": "朔結酒店 本店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C70",
+     "type": "text",
+     "value": "酒販店",
+     "display": "酒販店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D70",
+     "type": "text",
+     "value": "114-9514",
+     "display": "114-9514",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E70",
+     "type": "text",
+     "value": "若葉台市中央5-12-14",
+     "display": "若葉台市中央5-12-14",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F70",
+     "type": "text",
+     "value": "077-497-2833",
+     "display": "077-497-2833",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G70",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H70",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G70,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G70",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I70",
+     "type": "number",
+     "value": 0.67,
+     "display": "67.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J70",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K70",
+     "type": "date",
+     "value": "2022-09-23",
+     "display": "令和4年9月23日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L70",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M70",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A71",
+     "type": "text",
+     "value": "002543",
+     "display": "002543",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B71",
+     "type": "text",
+     "value": "葵蛍ホテル",
+     "display": "葵蛍ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C71",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D71",
+     "type": "text",
+     "value": "302-4476",
+     "display": "302-4476",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E71",
+     "type": "text",
+     "value": "若葉台市北町1-17-5",
+     "display": "若葉台市北町1-17-5",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F71",
+     "type": "text",
+     "value": "017-114-6796",
+     "display": "017-114-6796",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G71",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H71",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G71,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G71",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I71",
+     "type": "number",
+     "value": 0.68,
+     "display": "68.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J71",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K71",
+     "type": "date",
+     "value": "2009-08-11",
+     "display": "平成21年8月11日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L71",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M71",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A72",
+     "type": "text",
+     "value": "002580",
+     "display": "002580",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B72",
+     "type": "text",
+     "value": "葵葵ストア",
+     "display": "葵葵ストア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C72",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D72",
+     "type": "text",
+     "value": "135-1221",
+     "display": "135-1221",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E72",
+     "type": "text",
+     "value": "白鷺市港南7-26-20",
+     "display": "白鷺市港南7-26-20",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F72",
+     "type": "text",
+     "value": "039-446-4373",
+     "display": "039-446-4373",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G72",
+     "type": "number",
+     "value": 12,
+     "display": "0012",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H72",
+     "type": "text",
+     "value": "三好 亜紀",
+     "display": "三好 亜紀",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G72,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G72",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I72",
+     "type": "number",
+     "value": 0.6,
+     "display": "60.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J72",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K72",
+     "type": "date",
+     "value": "2008-09-23",
+     "display": "平成20年9月23日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L72",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M72",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A73",
+     "type": "text",
+     "value": "002617",
+     "display": "002617",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B73",
+     "type": "text",
+     "value": "灯椿酒店",
+     "display": "灯椿酒店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C73",
+     "type": "text",
+     "value": "酒販店",
+     "display": "酒販店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D73",
+     "type": "text",
+     "value": "323-9257",
+     "display": "323-9257",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E73",
+     "type": "text",
+     "value": "白鷺市本町1-19-15",
+     "display": "白鷺市本町1-19-15",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F73",
+     "type": "text",
+     "value": "017-369-9677",
+     "display": "017-369-9677",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G73",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H73",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G73,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G73",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I73",
+     "type": "number",
+     "value": 0.63,
+     "display": "63.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J73",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K73",
+     "type": "date",
+     "value": "2018-07-19",
+     "display": "平成30年7月19日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L73",
+     "type": "number",
+     "value": 1000000,
+     "display": "1,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M73",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A74",
+     "type": "text",
+     "value": "002654",
+     "display": "002654",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B74",
+     "type": "text",
+     "value": "蒼縁鮨 駅前店",
+     "display": "蒼縁鮨 駅前店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C74",
+     "type": "text",
+     "value": "寿司店",
+     "display": "寿司店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D74",
+     "type": "text",
+     "value": "218-8522",
+     "display": "218-8522",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E74",
+     "type": "text",
+     "value": "桜川市栄町3-12-5",
+     "display": "桜川市栄町3-12-5",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F74",
+     "type": "text",
+     "value": "082-108-7299",
+     "display": "082-108-7299",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G74",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H74",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G74,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G74",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I74",
+     "type": "number",
+     "value": 0.73,
+     "display": "73.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J74",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K74",
+     "type": "date",
+     "value": "2011-05-19",
+     "display": "平成23年5月19日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L74",
+     "type": "number",
+     "value": 2000000,
+     "display": "2,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M74",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A75",
+     "type": "text",
+     "value": "002691",
+     "display": "002691",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B75",
+     "type": "text",
+     "value": "灯凪酒場 本店",
+     "display": "灯凪酒場 本店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C75",
+     "type": "text",
+     "value": "居酒屋",
+     "display": "居酒屋",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D75",
+     "type": "text",
+     "value": "181-7893",
+     "display": "181-7893",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E75",
+     "type": "text",
+     "value": "桜川市栄町9-23-1",
+     "display": "桜川市栄町9-23-1",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F75",
+     "type": "text",
+     "value": "091-882-3014",
+     "display": "091-882-3014",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G75",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H75",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G75,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G75",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I75",
+     "type": "number",
+     "value": 0.72,
+     "display": "72.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J75",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K75",
+     "type": "date",
+     "value": "2018-02-27",
+     "display": "平成30年2月27日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L75",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M75",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A76",
+     "type": "text",
+     "value": "002728",
+     "display": "002728",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B76",
+     "type": "text",
+     "value": "灯蒼鮨",
+     "display": "灯蒼鮨",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C76",
+     "type": "text",
+     "value": "寿司店",
+     "display": "寿司店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D76",
+     "type": "text",
+     "value": "597-8516",
+     "display": "597-8516",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E76",
+     "type": "text",
+     "value": "白鷺市港南7-25-20",
+     "display": "白鷺市港南7-25-20",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F76",
+     "type": "text",
+     "value": "084-209-0537",
+     "display": "084-209-0537",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G76",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H76",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G76,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G76",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I76",
+     "type": "number",
+     "value": 0.73,
+     "display": "73.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J76",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K76",
+     "type": "date",
+     "value": "2008-04-17",
+     "display": "平成20年4月17日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L76",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M76",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A77",
+     "type": "text",
+     "value": "002765",
+     "display": "002765",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B77",
+     "type": "text",
+     "value": "凪凪鮨",
+     "display": "凪凪鮨",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C77",
+     "type": "text",
+     "value": "寿司店",
+     "display": "寿司店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D77",
+     "type": "text",
+     "value": "697-3930",
+     "display": "697-3930",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E77",
+     "type": "text",
+     "value": "白鷺市港南7-29-20",
+     "display": "白鷺市港南7-29-20",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F77",
+     "type": "text",
+     "value": "010-435-3404",
+     "display": "010-435-3404",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G77",
+     "type": "number",
+     "value": 7,
+     "display": "0007",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H77",
+     "type": "text",
+     "value": "北村 誠",
+     "display": "北村 誠",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G77,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G77",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I77",
+     "type": "number",
+     "value": 0.73,
+     "display": "73.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J77",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K77",
+     "type": "date",
+     "value": "2015-08-27",
+     "display": "平成27年8月27日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L77",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M77",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A78",
+     "type": "text",
+     "value": "002802",
+     "display": "002802",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B78",
+     "type": "text",
+     "value": "暁楓亭",
+     "display": "暁楓亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C78",
+     "type": "text",
+     "value": "料亭",
+     "display": "料亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D78",
+     "type": "text",
+     "value": "684-7276",
+     "display": "684-7276",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E78",
+     "type": "text",
+     "value": "月見野町9-17-14",
+     "display": "月見野町9-17-14",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F78",
+     "type": "text",
+     "value": "078-121-8933",
+     "display": "078-121-8933",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G78",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H78",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G78,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G78",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I78",
+     "type": "number",
+     "value": 0.76,
+     "display": "76.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J78",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K78",
+     "type": "date",
+     "value": "2009-03-13",
+     "display": "平成21年3月13日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L78",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M78",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A79",
+     "type": "text",
+     "value": "002839",
+     "display": "002839",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B79",
+     "type": "text",
+     "value": "蛍凪ストア",
+     "display": "蛍凪ストア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C79",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D79",
+     "type": "text",
+     "value": "829-0741",
+     "display": "829-0741",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E79",
+     "type": "text",
+     "value": "若葉台市中央8-12-1",
+     "display": "若葉台市中央8-12-1",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F79",
+     "type": "text",
+     "value": "034-249-7489",
+     "display": "034-249-7489",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G79",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H79",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G79,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G79",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I79",
+     "type": "number",
+     "value": 0.62,
+     "display": "62.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J79",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K79",
+     "type": "date",
+     "value": "2021-12-19",
+     "display": "令和3年12月19日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L79",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M79",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A80",
+     "type": "text",
+     "value": "002876",
+     "display": "002876",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B80",
+     "type": "text",
+     "value": "朔蒼酒場 本店",
+     "display": "朔蒼酒場 本店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C80",
+     "type": "text",
+     "value": "居酒屋",
+     "display": "居酒屋",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D80",
+     "type": "text",
+     "value": "143-4222",
+     "display": "143-4222",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E80",
+     "type": "text",
+     "value": "若葉台市北町2-11-6",
+     "display": "若葉台市北町2-11-6",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F80",
+     "type": "text",
+     "value": "054-235-3958",
+     "display": "054-235-3958",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G80",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H80",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G80,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G80",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I80",
+     "type": "number",
+     "value": 0.71,
+     "display": "71.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J80",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K80",
+     "type": "date",
+     "value": "2018-07-21",
+     "display": "平成30年7月21日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L80",
+     "type": "number",
+     "value": 300000,
+     "display": "300,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M80",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A81",
+     "type": "text",
+     "value": "002913",
+     "display": "002913",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B81",
+     "type": "text",
+     "value": "暁朔酒店",
+     "display": "暁朔酒店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C81",
+     "type": "text",
+     "value": "酒販店",
+     "display": "酒販店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D81",
+     "type": "text",
+     "value": "750-3343",
+     "display": "750-3343",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E81",
+     "type": "text",
+     "value": "白鷺市港南3-17-16",
+     "display": "白鷺市港南3-17-16",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F81",
+     "type": "text",
+     "value": "063-292-5137",
+     "display": "063-292-5137",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G81",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H81",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G81,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G81",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I81",
+     "type": "number",
+     "value": 0.65,
+     "display": "65.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J81",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K81",
+     "type": "date",
+     "value": "2019-09-17",
+     "display": "令和1年9月17日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L81",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M81",
+     "type": "text",
+     "value": "A",
+     "display": "A",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A82",
+     "type": "text",
+     "value": "002950",
+     "display": "002950",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B82",
+     "type": "text",
+     "value": "楓灯ストア",
+     "display": "楓灯ストア",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C82",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D82",
+     "type": "text",
+     "value": "740-7040",
+     "display": "740-7040",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E82",
+     "type": "text",
+     "value": "月見野町9-7-9",
+     "display": "月見野町9-7-9",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F82",
+     "type": "text",
+     "value": "072-182-2563",
+     "display": "072-182-2563",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G82",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H82",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G82,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G82",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I82",
+     "type": "number",
+     "value": 0.63,
+     "display": "63.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J82",
+     "type": "text",
+     "value": "有",
+     "display": "有",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K82",
+     "type": "date",
+     "value": "2015-12-09",
+     "display": "平成27年12月9日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L82",
+     "type": "number",
+     "value": 3000000,
+     "display": "3,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M82",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A83",
+     "type": "text",
+     "value": "002987",
+     "display": "002987",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B83",
+     "type": "text",
+     "value": "凪凪ホテル",
+     "display": "凪凪ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C83",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D83",
+     "type": "text",
+     "value": "257-4546",
+     "display": "257-4546",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E83",
+     "type": "text",
+     "value": "若葉台市中央3-3-9",
+     "display": "若葉台市中央3-3-9",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F83",
+     "type": "text",
+     "value": "050-514-6141",
+     "display": "050-514-6141",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G83",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H83",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G83,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G83",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I83",
+     "type": "number",
+     "value": 0.69,
+     "display": "69.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J83",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K83",
+     "type": "date",
+     "value": "2012-10-14",
+     "display": "平成24年10月14日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L83",
+     "type": "number",
+     "value": 1000000,
+     "display": "1,000,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M83",
+     "type": "text",
+     "value": "B",
+     "display": "B",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A84",
+     "type": "text",
+     "value": "003024",
+     "display": "003024",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "B84",
+     "type": "text",
+     "value": "楓椿バー",
+     "display": "楓椿バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C84",
+     "type": "text",
+     "value": "バー",
+     "display": "バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "D84",
+     "type": "text",
+     "value": "959-5149",
+     "display": "959-5149",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "E84",
+     "type": "text",
+     "value": "若葉台市北町6-3-9",
+     "display": "若葉台市北町6-3-9",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "F84",
+     "type": "text",
+     "value": "012-556-8586",
+     "display": "012-556-8586",
+     "number_format": "@",
+     "formula": null
+    },
+    {
+     "addr": "G84",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "H84",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": "=VLOOKUP(G84,担当者!$A$2:$B$6,2,FALSE)",
+     "refs": [
+      "G84",
+      "担当者!$A$2:$B$6"
+     ]
+    },
+    {
+     "addr": "I84",
+     "type": "number",
+     "value": 0.72,
+     "display": "72.0%",
+     "number_format": "0.0%",
+     "formula": null
+    },
+    {
+     "addr": "J84",
+     "type": "text",
+     "value": "無",
+     "display": "無",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "K84",
+     "type": "date",
+     "value": "2008-05-15",
+     "display": "平成20年5月15日",
+     "number_format": 58,
+     "formula": null
+    },
+    {
+     "addr": "L84",
+     "type": "number",
+     "value": 500000,
+     "display": "500,000",
+     "number_format": "#,##0",
+     "formula": null
+    },
+    {
+     "addr": "M84",
+     "type": "text",
+     "value": "C",
+     "display": "C",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  },
+  {
+   "name": "集計",
+   "state": "visible",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "業態別 集計",
+     "display": "業態別 集計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "業態",
+     "display": "業態",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "件数",
+     "display": "件数",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "与信限度額計",
+     "display": "与信限度額計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "居酒屋",
+     "display": "居酒屋",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "number",
+     "value": 5,
+     "display": "5",
+     "number_format": "0",
+     "formula": "=COUNTIF(取引先一覧!$C$5:$C$84,A4)",
+     "refs": [
+      "取引先一覧!$C$5:$C$84",
+      "A4"
+     ]
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 3400000,
+     "display": "3,400,000",
+     "number_format": "#,##0",
+     "formula": "=SUMIF(取引先一覧!$C$5:$C$84,A4,取引先一覧!$L$5:$L$84)",
+     "refs": [
+      "取引先一覧!$C$5:$C$84",
+      "A4",
+      "取引先一覧!$L$5:$L$84"
+     ]
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "料亭",
+     "display": "料亭",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "number",
+     "value": 10,
+     "display": "10",
+     "number_format": "0",
+     "formula": "=COUNTIF(取引先一覧!$C$5:$C$84,A5)",
+     "refs": [
+      "取引先一覧!$C$5:$C$84",
+      "A5"
+     ]
+    },
+    {
+     "addr": "C5",
+     "type": "number",
+     "value": 12800000,
+     "display": "12,800,000",
+     "number_format": "#,##0",
+     "formula": "=SUMIF(取引先一覧!$C$5:$C$84,A5,取引先一覧!$L$5:$L$84)",
+     "refs": [
+      "取引先一覧!$C$5:$C$84",
+      "A5",
+      "取引先一覧!$L$5:$L$84"
+     ]
+    },
+    {
+     "addr": "A6",
+     "type": "text",
+     "value": "ホテル",
+     "display": "ホテル",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "number",
+     "value": 16,
+     "display": "16",
+     "number_format": "0",
+     "formula": "=COUNTIF(取引先一覧!$C$5:$C$84,A6)",
+     "refs": [
+      "取引先一覧!$C$5:$C$84",
+      "A6"
+     ]
+    },
+    {
+     "addr": "C6",
+     "type": "number",
+     "value": 19700000,
+     "display": "19,700,000",
+     "number_format": "#,##0",
+     "formula": "=SUMIF(取引先一覧!$C$5:$C$84,A6,取引先一覧!$L$5:$L$84)",
+     "refs": [
+      "取引先一覧!$C$5:$C$84",
+      "A6",
+      "取引先一覧!$L$5:$L$84"
+     ]
+    },
+    {
+     "addr": "A7",
+     "type": "text",
+     "value": "酒販店",
+     "display": "酒販店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B7",
+     "type": "number",
+     "value": 13,
+     "display": "13",
+     "number_format": "0",
+     "formula": "=COUNTIF(取引先一覧!$C$5:$C$84,A7)",
+     "refs": [
+      "取引先一覧!$C$5:$C$84",
+      "A7"
+     ]
+    },
+    {
+     "addr": "C7",
+     "type": "number",
+     "value": 15300000,
+     "display": "15,300,000",
+     "number_format": "#,##0",
+     "formula": "=SUMIF(取引先一覧!$C$5:$C$84,A7,取引先一覧!$L$5:$L$84)",
+     "refs": [
+      "取引先一覧!$C$5:$C$84",
+      "A7",
+      "取引先一覧!$L$5:$L$84"
+     ]
+    },
+    {
+     "addr": "A8",
+     "type": "text",
+     "value": "スーパー",
+     "display": "スーパー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B8",
+     "type": "number",
+     "value": 14,
+     "display": "14",
+     "number_format": "0",
+     "formula": "=COUNTIF(取引先一覧!$C$5:$C$84,A8)",
+     "refs": [
+      "取引先一覧!$C$5:$C$84",
+      "A8"
+     ]
+    },
+    {
+     "addr": "C8",
+     "type": "number",
+     "value": 18700000,
+     "display": "18,700,000",
+     "number_format": "#,##0",
+     "formula": "=SUMIF(取引先一覧!$C$5:$C$84,A8,取引先一覧!$L$5:$L$84)",
+     "refs": [
+      "取引先一覧!$C$5:$C$84",
+      "A8",
+      "取引先一覧!$L$5:$L$84"
+     ]
+    },
+    {
+     "addr": "A9",
+     "type": "text",
+     "value": "バー",
+     "display": "バー",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B9",
+     "type": "number",
+     "value": 9,
+     "display": "9",
+     "number_format": "0",
+     "formula": "=COUNTIF(取引先一覧!$C$5:$C$84,A9)",
+     "refs": [
+      "取引先一覧!$C$5:$C$84",
+      "A9"
+     ]
+    },
+    {
+     "addr": "C9",
+     "type": "number",
+     "value": 11100000,
+     "display": "11,100,000",
+     "number_format": "#,##0",
+     "formula": "=SUMIF(取引先一覧!$C$5:$C$84,A9,取引先一覧!$L$5:$L$84)",
+     "refs": [
+      "取引先一覧!$C$5:$C$84",
+      "A9",
+      "取引先一覧!$L$5:$L$84"
+     ]
+    },
+    {
+     "addr": "A10",
+     "type": "text",
+     "value": "寿司店",
+     "display": "寿司店",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B10",
+     "type": "number",
+     "value": 13,
+     "display": "13",
+     "number_format": "0",
+     "formula": "=COUNTIF(取引先一覧!$C$5:$C$84,A10)",
+     "refs": [
+      "取引先一覧!$C$5:$C$84",
+      "A10"
+     ]
+    },
+    {
+     "addr": "C10",
+     "type": "number",
+     "value": 14900000,
+     "display": "14,900,000",
+     "number_format": "#,##0",
+     "formula": "=SUMIF(取引先一覧!$C$5:$C$84,A10,取引先一覧!$L$5:$L$84)",
+     "refs": [
+      "取引先一覧!$C$5:$C$84",
+      "A10",
+      "取引先一覧!$L$5:$L$84"
+     ]
+    },
+    {
+     "addr": "A11",
+     "type": "text",
+     "value": "合計",
+     "display": "合計",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B11",
+     "type": "number",
+     "value": 80,
+     "display": "80",
+     "number_format": "0",
+     "formula": "=SUM(B4:B10)",
+     "refs": [
+      "B4:B10"
+     ]
+    },
+    {
+     "addr": "C11",
+     "type": "number",
+     "value": 95900000,
+     "display": "95,900,000",
+     "number_format": "#,##0",
+     "formula": "=SUM(C4:C10)",
+     "refs": [
+      "C4:C10"
+     ]
+    },
+    {
+     "addr": "A13",
+     "type": "text",
+     "value": "免許保有先",
+     "display": "免許保有先",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B13",
+     "type": "number",
+     "value": 27,
+     "display": "27",
+     "number_format": "0",
+     "formula": "=COUNTIF(取引先一覧!$J$5:$J$84,\"有\")",
+     "refs": [
+      "取引先一覧!$J$5:$J$84"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "担当者",
+   "state": "hidden",
+   "protected": false,
+   "print_area": null,
+   "print_titles": null,
+   "header": null,
+   "footer": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "outline_rows": {},
+   "outline_cols": {},
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "charts": [],
+   "notes": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "コード",
+     "display": "コード",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "B1",
+     "type": "text",
+     "value": "氏名",
+     "display": "氏名",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C1",
+     "type": "text",
+     "value": "営業所",
+     "display": "営業所",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A2",
+     "type": "number",
+     "value": 7,
+     "display": "0007",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "B2",
+     "type": "text",
+     "value": "北村 誠",
+     "display": "北村 誠",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C2",
+     "type": "text",
+     "value": "本社",
+     "display": "本社",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A3",
+     "type": "number",
+     "value": 12,
+     "display": "0012",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "三好 亜紀",
+     "display": "三好 亜紀",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C3",
+     "type": "text",
+     "value": "本社",
+     "display": "本社",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A4",
+     "type": "number",
+     "value": 25,
+     "display": "0025",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "柏木 拓也",
+     "display": "柏木 拓也",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C4",
+     "type": "text",
+     "value": "東営業所",
+     "display": "東営業所",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A5",
+     "type": "number",
+     "value": 31,
+     "display": "0031",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "長谷 由美",
+     "display": "長谷 由美",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C5",
+     "type": "text",
+     "value": "東営業所",
+     "display": "東営業所",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "A6",
+     "type": "number",
+     "value": 48,
+     "display": "0048",
+     "number_format": "0000",
+     "formula": null
+    },
+    {
+     "addr": "B6",
+     "type": "text",
+     "value": "平松 健",
+     "display": "平松 健",
+     "number_format": "General",
+     "formula": null
+    },
+    {
+     "addr": "C6",
+     "type": "text",
+     "value": "西営業所",
+     "display": "西営業所",
+     "number_format": "General",
+     "formula": null
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "sheet": "取引先一覧",
+   "range": "A4:M84",
+   "header_rows": [
+    4
+   ],
+   "columns": [
+    "取引先コード",
+    "取引先名",
+    "業態",
+    "郵便番号",
+    "住所",
+    "電話番号",
+    "担当者コード",
+    "担当者名",
+    "掛率",
+    "酒類販売免許",
+    "取引開始日",
+    "与信限度額",
+    "内部評価"
+   ],
+   "data_rows": 80,
+   "title": "業務用 取引先一覧 (A1)",
+   "route": "DB",
+   "keys": [
+    "取引先コード"
+   ],
+   "note": "column M hidden (internal)"
+  },
+  {
+   "sheet": "集計",
+   "range": "A3:C11",
+   "header_rows": [
+    3
+   ],
+   "columns": [
+    "業態",
+    "件数",
+    "与信限度額計"
+   ],
+   "data_rows": 7,
+   "total_row": 11,
+   "title": "業態別 集計",
+   "route": "DB (derived)"
+  },
+  {
+   "sheet": "担当者",
+   "range": "A1:C6",
+   "header_rows": [
+    1
+   ],
+   "columns": [
+    "コード",
+    "氏名",
+    "営業所"
+   ],
+   "data_rows": 5,
+   "title": null,
+   "route": "DB (hidden lookup)"
+  }
+ ],
+ "regions": [
+  {
+   "sheet": "取引先一覧",
+   "range": "A1:B2",
+   "kind": "title + extraction date",
+   "route": "JSON metadata"
+  },
+  {
+   "sheet": "集計",
+   "range": "A13:B13",
+   "kind": "single KPI",
+   "route": "DB (derived)"
+  }
+ ],
+ "relations": [
+  {
+   "target": "取引先一覧!H5:H84",
+   "sources": [
+    "取引先一覧!G (same row)",
+    "担当者!A2:B6"
+   ],
+   "meaning": "staff name lookup"
+  },
+  {
+   "target": "集計!B4:C10",
+   "sources": [
+    "取引先一覧!C5:C84",
+    "取引先一覧!L5:L84"
+   ],
+   "meaning": "count / credit sum per 業態"
+  }
+ ],
+ "xls_note": "Workbook authored as xlsx then converted to BIFF8 .xls with LibreOffice; cached values in the .xls are LibreOffice's recalculated values."
+}

@@ -1,0 +1,764 @@
+{
+ "file": "D5_Bakery_Wholesale_Terms.xlsx",
+ "pdf": "D5_Bakery_Wholesale_Terms.pdf",
+ "renderer": "LibreOffice 26.2 headless, recalculate-always profile, ja-JP locale",
+ "pages": 4,
+ "scan_pages": 4,
+ "printed_sheets": [
+  "Price List",
+  "Terms"
+ ],
+ "not_printed_sheets": [
+  {
+   "name": "Volume Discounts",
+   "state": "hidden"
+  }
+ ],
+ "notes": [
+  "Every visible sheet is printed in order; sheets without a print area print their used range.",
+  "Text in merged cells may wrap over several lines; match ignoring whitespace.",
+  "Built-in date format 58 is rendered by LibreOffice with zero-padded month/day (Excel ja-JP does not pad).",
+  "Scan PDF is image-only (200 dpi, grey, ~1 degree skew, noise, JPEG q60)."
+ ],
+ "must_appear": [
+  {
+   "sheet": "Price List",
+   "addr": "A1",
+   "text": "Wholesale Price List"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "A2",
+   "text": "Prices in JPY excluding consumption tax. Valid from 2025-09-01."
+  },
+  {
+   "sheet": "Price List",
+   "addr": "A4",
+   "text": "SKU"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "B4",
+   "text": "Product"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "C4",
+   "text": "Pack"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "D4",
+   "text": "Unit price"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "E4",
+   "text": "Contains nuts"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "F4",
+   "text": "Order cutoff"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "G4",
+   "text": "Lead days"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H4",
+   "text": "Price at 5% tier"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "I4",
+   "text": "Note"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "A5",
+   "text": "000417"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "B5",
+   "text": "Country loaf"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "C5",
+   "text": "1 loaf"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "D5",
+   "text": "420"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "E5",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "F5",
+   "text": "14:00"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "G5",
+   "text": "1"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H5",
+   "text": "399"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "A6",
+   "text": "000418"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "B6",
+   "text": "Rye sourdough"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "C6",
+   "text": "1 loaf"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "D6",
+   "text": "560"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "E6",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "F6",
+   "text": "14:00"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "G6",
+   "text": "2"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H6",
+   "text": "532"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "A7",
+   "text": "000502"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "B7",
+   "text": "Butter croissant"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "C7",
+   "text": "10 pcs"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "D7",
+   "text": "1,650"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "E7",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "F7",
+   "text": "16:00"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "G7",
+   "text": "1"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H7",
+   "text": "1,567"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "I7",
+   "text": "Frozen dough option available"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "A8",
+   "text": "000503"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "B8",
+   "text": "Almond croissant"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "C8",
+   "text": "10 pcs"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "D8",
+   "text": "2,100"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "E8",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "F8",
+   "text": "16:00"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "G8",
+   "text": "1"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H8",
+   "text": "1,995"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "A9",
+   "text": "000611"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "B9",
+   "text": "Walnut raisin bread"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "C9",
+   "text": "1 loaf"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "D9",
+   "text": "640"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "E9",
+   "text": "TRUE"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "F9",
+   "text": "14:00"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "G9",
+   "text": "2"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H9",
+   "text": "608"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "A10",
+   "text": "000720"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "B10",
+   "text": "Brioche bun"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "C10",
+   "text": "12 pcs"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "D10",
+   "text": "1,440"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "E10",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "F10",
+   "text": "16:00"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "G10",
+   "text": "1"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H10",
+   "text": "1,368"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "A11",
+   "text": "000731"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "B11",
+   "text": "Pumpkin bread"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "C11",
+   "text": "1 loaf"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "D11",
+   "text": "580"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "E11",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "F11",
+   "text": "14:00"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "G11",
+   "text": "2"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H11",
+   "text": "551"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "I11",
+   "text": "Seasonal: Oct-Nov"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "A13",
+   "text": "000801"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "B13",
+   "text": "Baguette"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "C13",
+   "text": "1 pc"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "D13",
+   "text": "300"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "E13",
+   "text": "FALSE"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "F13",
+   "text": "17:00"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "G13",
+   "text": "1"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H13",
+   "text": "285"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "A16",
+   "text": "Cutoff = latest order time on the day before delivery (for lead days 1)."
+  },
+  {
+   "sheet": "Terms",
+   "addr": "A1",
+   "text": "Terms of Trade"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "A3",
+   "text": "1"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "B3",
+   "text": "Delivery window"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "C3",
+   "text": "Deliveries arrive between 6:00 and 8:00. Saturday deliveries carry a JPY 1,500 fee."
+  },
+  {
+   "sheet": "Terms",
+   "addr": "A4",
+   "text": "2"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "B4",
+   "text": "Minimum order"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "C4",
+   "text": "JPY 5,000 per delivery (excluding tax). Smaller orders can be collected at the bakery."
+  },
+  {
+   "sheet": "Terms",
+   "addr": "A5",
+   "text": "3"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "B5",
+   "text": "Volume discount"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "C5",
+   "text": "Monthly totals of JPY 20,000 / 50,000 / 100,000 or more get 3% / 5% / 8% off the following month."
+  },
+  {
+   "sheet": "Terms",
+   "addr": "A6",
+   "text": "4"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "B6",
+   "text": "Returns"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "C6",
+   "text": "Unsold bread is not returnable. Damaged goods must be reported within 2 hours of delivery."
+  },
+  {
+   "sheet": "Terms",
+   "addr": "A7",
+   "text": "5"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "B7",
+   "text": "Allergens"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "C7",
+   "text": "All products are made in a facility that handles wheat, milk, egg and tree nuts."
+  },
+  {
+   "sheet": "Terms",
+   "addr": "A8",
+   "text": "6"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "B8",
+   "text": "Payment"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "C8",
+   "text": "Invoice at month end; payment by bank transfer within 30 days."
+  },
+  {
+   "sheet": "Terms",
+   "addr": "B10",
+   "text": "Delivery start"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "C10",
+   "text": "6:00"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "B11",
+   "text": "Delivery end"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "C11",
+   "text": "8:00"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "B12",
+   "text": "Top discount"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "C12",
+   "text": "8%"
+  }
+ ],
+ "absent": [
+  {
+   "sheet": "Price List",
+   "addr": "A12",
+   "text": "000732",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "B12",
+   "text": "Chestnut danish",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "C12",
+   "text": "10 pcs",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "D12",
+   "text": "2,400",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "E12",
+   "text": "TRUE",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "F12",
+   "text": "14:00",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "G12",
+   "text": "2",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H12",
+   "text": "2,280",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "I12",
+   "text": "Seasonal: winter only",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "A14",
+   "text": "000802",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "B14",
+   "text": "Strawberry tart",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "C14",
+   "text": "6 pcs",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "D14",
+   "text": "2,700",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "E14",
+   "text": "FALSE",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "F14",
+   "text": "12:00",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "G14",
+   "text": "3",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H14",
+   "text": "2,565",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "I14",
+   "text": "Seasonal: spring only",
+   "reason": "hidden row"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H5",
+   "text": "=ROUNDDOWN(D5*(1-'Volume Discounts'!$B$3),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H6",
+   "text": "=ROUNDDOWN(D6*(1-'Volume Discounts'!$B$3),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H7",
+   "text": "=ROUNDDOWN(D7*(1-'Volume Discounts'!$B$3),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H8",
+   "text": "=ROUNDDOWN(D8*(1-'Volume Discounts'!$B$3),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H9",
+   "text": "=ROUNDDOWN(D9*(1-'Volume Discounts'!$B$3),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H10",
+   "text": "=ROUNDDOWN(D10*(1-'Volume Discounts'!$B$3),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H11",
+   "text": "=ROUNDDOWN(D11*(1-'Volume Discounts'!$B$3),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H12",
+   "text": "=ROUNDDOWN(D12*(1-'Volume Discounts'!$B$3),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H13",
+   "text": "=ROUNDDOWN(D13*(1-'Volume Discounts'!$B$3),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "Price List",
+   "addr": "H14",
+   "text": "=ROUNDDOWN(D14*(1-'Volume Discounts'!$B$3),0)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "Terms",
+   "addr": "C12",
+   "text": "=MAX('Volume Discounts'!B2:B4)",
+   "reason": "formula text is not printed (only its result)"
+  },
+  {
+   "sheet": "Volume Discounts",
+   "addr": "A1",
+   "text": "Minimum order (JPY, excl. tax)",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Volume Discounts",
+   "addr": "B1",
+   "text": "Discount",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Volume Discounts",
+   "addr": "A2",
+   "text": "20,000",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Volume Discounts",
+   "addr": "B2",
+   "text": "3%",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Volume Discounts",
+   "addr": "A3",
+   "text": "50,000",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Volume Discounts",
+   "addr": "B3",
+   "text": "5%",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Volume Discounts",
+   "addr": "A4",
+   "text": "100,000",
+   "reason": "sheet is hidden"
+  },
+  {
+   "sheet": "Volume Discounts",
+   "addr": "B4",
+   "text": "8%",
+   "reason": "sheet is hidden"
+  }
+ ]
+}

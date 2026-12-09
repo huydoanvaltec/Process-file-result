@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dữ liệu đã lưu</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--line:#e3e6eb;--ink:#1f2633;--mute:#6b7280;
+--db:#2457c5;--dbbg:#eef3fd;--rag:#15803d;--ragbg:#eefaf2;--rule:#c2410c;--rulebg:#fff4ec;--flag:#b91c1c;--flagbg:#fdf1f1}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 system-ui,-apple-system,"Segoe UI","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink)}
+header{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:12px 20px;background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header h1{font-size:16px;margin:0 8px 0 0}
+select{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;max-width:340px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{font:inherit;border:0;background:#fff;padding:6px 14px;cursor:pointer;border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}.seg button.on{background:var(--ink);color:#fff}
+.sum{padding:10px 20px;font-size:14px;background:var(--card);border-bottom:1px solid var(--line)}
+.sum b.db{color:var(--db)}.sum b.rag{color:var(--rag)}.sum b.rule{color:var(--rule)}.sum b.flag{color:var(--flag)}
+.wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0;height:calc(100vh - 100px)}
+.orig{overflow:auto;padding:16px;border-right:1px solid var(--line)}
+.orig h2,.out h2{font-size:13px;color:var(--mute);margin:0 0 10px;font-weight:600}
+.pg{position:relative;background:#fff;border:1px solid var(--line);margin-bottom:12px}
+.pg img{width:100%;display:block;min-height:200px}
+.pg .no{position:absolute;top:4px;left:6px;font-size:11px;color:var(--mute);background:#fffc;padding:0 4px;border-radius:3px}
+.box{position:absolute;border:2px solid #f59e0b;background:#f59e0b40;pointer-events:none}
+.out{overflow:auto;padding:16px 20px 80px}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:16px;overflow:hidden}
+section>h3{margin:0;padding:10px 14px;font-size:15px;display:flex;align-items:baseline;gap:10px}
+section>h3 small{font-weight:400;color:var(--mute);font-size:13px}
+section.db>h3{background:var(--dbbg);color:var(--db)}section.rag>h3{background:var(--ragbg);color:var(--rag)}
+section.rule>h3{background:var(--rulebg);color:var(--rule)}section.flag>h3{background:var(--flagbg);color:var(--flag)}
+.in{padding:12px 14px}
+.tbl{margin-bottom:18px}
+.tbl .cap{font-size:13px;color:var(--mute);margin-bottom:4px}
+.tbl .cap b{color:var(--ink)}
+.scroll{overflow:auto;max-width:100%;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;font-size:13px;width:max-content;min-width:100%}
+th,td{border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top;max-width:260px}
+th{background:#f7f8fa;font-weight:600}
+td{cursor:pointer}td:hover{background:#eef3fd}
+td.merged{color:#7c8494;font-style:italic}td.inferred{background:#fff8dc}td.uncertain{background:#fde7e7}td.on{outline:2px solid #f59e0b;outline-offset:-2px}
+tr.total td{font-weight:600}
+.morerows{font-size:12px;color:var(--mute);padding:4px 2px}
+.note{font-size:12px;color:var(--mute);margin:0 0 10px}
+.dec{margin-top:4px;font-size:12px}.dec button{font-size:12px;padding:1px 6px;cursor:pointer}.dec .st{color:#2a7a2a;font-weight:600}
+.chunk{border:1px solid var(--line);border-left:3px solid var(--rag);border-radius:6px;padding:8px 10px;margin-bottom:8px;white-space:pre-wrap;font-size:13px}
+.rl{border:1px solid var(--line);border-left:3px solid var(--rule);border-radius:6px;padding:8px 10px;margin-bottom:8px;font-size:13px}
+.rl code{background:#f5f5f5;padding:1px 4px;border-radius:3px}
+.fl{padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}.fl:last-child{border-bottom:0}
+.fl .why{color:var(--mute);font-size:12px}
+.where{color:var(--mute);font-size:12px}
+.more{color:var(--db);cursor:pointer;font-size:13px}
+.empty{color:var(--mute);font-size:13px}
+#cell{position:fixed;right:20px;bottom:20px;width:380px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px #0002;padding:12px 14px;display:none;z-index:9;font-size:13px}
+#cell h4{margin:0 0 8px;font-size:14px}#cell .x{position:absolute;right:10px;top:6px;cursor:pointer;color:var(--mute);font-size:18px}
+#cell dl{display:grid;grid-template-columns:120px 1fr;gap:4px 8px;margin:0}#cell dt{color:var(--mute)}#cell dd{margin:0;word-break:break-all}
+.legend{font-size:12px;color:var(--mute);margin-bottom:10px}
+.legend i{display:inline-block;width:11px;height:11px;border:1px solid var(--line);vertical-align:-1px;margin:0 3px 0 10px}
+/* region view */
+.tabs{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px}.tabs button{font:inherit;font-size:12px;border:1px solid var(--line);background:#fff;border-radius:5px;padding:3px 9px;cursor:pointer}
+.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.gw{position:relative;overflow:auto;background:#fff;border:1px solid var(--line);max-height:calc(100vh - 190px)}
+.gw table{font-size:11.5px;width:max-content;min-width:0}
+.gw th,.gw td{padding:2px 6px;max-width:170px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;cursor:default}
+.gw td:hover{background:inherit}.gw th{color:var(--mute);font-weight:400;text-align:center;position:sticky;top:0;z-index:1}
+.gw th.rn{position:sticky;left:0;z-index:1}
+.rg{position:absolute;border:2px solid;border-radius:3px;cursor:pointer;z-index:2}
+.rg.tb{border-color:var(--db);background:#2457c514}.rg.tx{border-color:#7c3aed;background:#7c3aed12;border-style:dashed}
+.rg:hover{background:#f59e0b2e}.rg.sel{border-color:#f59e0b;background:#f59e0b33;border-style:solid}
+.rg .lb{position:absolute;top:-17px;left:-2px;font-size:10.5px;color:#fff;background:var(--db);padding:0 4px;border-radius:3px;white-space:nowrap}
+.rg.tx .lb{background:#7c3aed;display:none}.rg.tx:hover .lb,.rg.tx.sel .lb{display:block}.rg.sel .lb{background:#f59e0b}
+.pg .rg{z-index:2}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 12px}.chip{font-size:12px;border:1px solid var(--line);border-radius:12px;padding:1px 9px;cursor:pointer;background:#fff;max-width:300px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip.tb{border-color:#2457c566;color:var(--db)}.chip.tx{border-color:#7c3aed55;color:#7c3aed}.chip.sel{background:#f59e0b;color:#fff;border-color:#f59e0b}
+.flow .src{background:#fff;border:2px solid #f59e0b;border-radius:10px;padding:10px 14px;font-size:14px}
+.flow .src small{color:var(--mute)}
+.flow .down{text-align:center;color:var(--mute);font-size:12px;margin:6px 0}
+.lanes{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lane{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:14px}
+.lane>h4{margin:0;padding:8px 12px;font-size:14px}.lane>h4 small{font-weight:400;font-size:12px;opacity:.8;display:block}
+.lane.db>h4{background:var(--dbbg);color:var(--db)}.lane.rag>h4{background:var(--ragbg);color:var(--rag)}.lane.rev>h4{background:var(--rulebg);color:var(--rule)}
+.steps{padding:10px 12px}
+.step{position:relative;border:1px solid var(--line);border-radius:8px;padding:6px 10px;margin:0 0 14px;font-size:12.5px}
+.step:not(:last-child)::after{content:"";position:absolute;left:18px;bottom:-15px;height:14px;border-left:2px solid #c9d3e6}
+.lane.rag .step:not(:last-child)::after{border-color:#bfe3cb}
+.step .t{font-family:ui-monospace,monospace;font-weight:700;color:var(--db);margin-right:6px}.lane.rag .step .t{color:var(--rag)}.lane.rev .step .t{color:var(--rule)}
+.step .n{color:var(--mute)}
+.step .tg{display:inline-block;font-size:11.5px;border:1px solid var(--line);border-radius:4px;padding:0 5px;margin:2px 3px 0 0;background:#fafbfc}
+.step pre{white-space:pre-wrap;margin:6px 0 0;font:12px/1.45 inherit;background:#f6fbf8;border-radius:5px;padding:6px 8px;max-height:220px;overflow:auto}
+.step table{font-size:11.5px;margin-top:6px}.step td,.step th{padding:2px 6px;cursor:default;max-width:180px}.step td:hover{background:inherit}
+.use{background:#fff;border:1px dashed var(--line);border-radius:10px;padding:10px 14px;font-size:13px;color:#374151}
+.hint{color:var(--mute);font-size:13px;padding:30px 10px;text-align:center}
+@media (max-width:1100px){.lanes{grid-template-columns:1fr}}
+/* story */
+.story{font-size:14.5px}
+.stepper{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:8px}
+.stepper .ln{flex:1;height:3px;background:var(--line);margin:0 4px;border-radius:2px;min-width:8px}
+.dot{font:inherit;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:1px;padding:2px 4px;border-radius:10px;color:var(--mute);max-width:150px}
+.dot .ic{font-size:22px;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#f1f3f6;border:3px solid var(--line);transition:all .3s}
+.dot .nm{font-size:11px}.dot .tt{font-size:12px;text-align:center;line-height:1.25}
+.dot.on .ic{background:#fff7e6;border-color:#f59e0b;transform:scale(1.15)}.dot.on{color:var(--ink);font-weight:600}
+.dot.done .ic{background:#ecfdf3;border-color:#10b981}
+.ctl{display:flex;gap:6px;justify-content:center;margin-bottom:10px}.ctl button{font:inherit;font-size:13px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:4px 12px;cursor:pointer}
+.ctl #sPlay{background:var(--ink);color:#fff;border-color:var(--ink)}
+.scene{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;min-height:360px}
+.scene.in{animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.scene h3{margin:0 0 8px;font-size:19px}
+.say{font-size:15px;margin:4px 0 12px}
+.bubble{background:#fffbea;border:1px solid #fde68a;border-radius:12px;padding:10px 14px;margin-top:14px}
+.dbw{color:var(--db)}.ragw{color:var(--rag)}
+.mini{overflow:auto}.mini table{font-size:14px}.mini th,.mini td{padding:6px 10px;cursor:default}.mini td:hover{background:inherit}.mini th.rh{color:var(--mute);font-weight:400;background:#fafafa}
+.moreR{color:var(--mute);font-size:13px;margin:6px 2px}
+.cab{font-size:13px;color:var(--mute);margin:4px 0 12px}.cab span{background:#f3f4f6;border-radius:6px;padding:2px 8px}
+.drawers{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.drawer{background:linear-gradient(#f8fafc,#eef2f7);border:2px solid #cbd5e1;border-radius:12px;padding:10px;box-shadow:inset 0 -6px 0 #dbe2ea}
+.drawer.wide{grid-column:1/-1}.drawer h4{margin:0 0 2px;font-size:15px}.drawer p{margin:0 0 8px;font-size:12.5px;color:#4b5563}
+.drawer code,.bubble code,.strings code{font-size:11.5px;background:#e8edf5;padding:0 5px;border-radius:4px;color:var(--db)}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:5px 9px;margin:0 0 6px;display:flex;flex-direction:column}
+.card small{color:var(--mute);font-size:12px}
+.cells{display:flex;flex-wrap:wrap;gap:6px}
+.cell{position:relative;background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px 8px;min-width:76px;max-width:170px}
+.cell b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cell small{color:var(--mute);font-size:11px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cell i,.fx{position:absolute;top:2px;right:5px;font-style:italic;font-weight:700;color:#7c3aed}.fx{position:static}
+.pop{animation:pop .45s both cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{opacity:0;transform:translateY(-18px) scale(.85)}to{opacity:1;transform:none}}
+.pair{display:inline-block;background:#fff;border:1px solid #fde68a;border-radius:6px;padding:0 6px;margin:2px}
+.papers{display:flex;flex-wrap:wrap;gap:14px}
+.paper{flex:1 1 320px;background:repeating-linear-gradient(#fff 0 23px,#e8f0fb 23px 24px);border:1px solid #d6dde8;border-radius:4px;padding:30px 14px 10px 30px;position:relative;box-shadow:3px 4px 0 #e5e7eb;font-size:12.5px;line-height:24px}
+.paper::before{content:"";position:absolute;left:20px;top:0;bottom:0;border-left:2px solid #fca5a5}
+.ptag{position:absolute;top:4px;left:30px;font-size:11px;color:var(--rag);font-weight:600}
+.pl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strings{margin-top:6px;font-size:12px;color:#92400e;line-height:1.4}
+.labels{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.lab{background:var(--ragbg);color:var(--rag);border-radius:20px;padding:3px 12px;font-size:13px}
+.path{display:flex;align-items:stretch;gap:6px;margin:14px 0}
+.node{flex:1;background:#f8fafc;border:2px solid #cbd5e1;border-radius:12px;padding:10px;text-align:center;opacity:0;animation:pop .5s both;font-size:13px}
+.node .nic{font-size:26px}.node b{display:block;margin-bottom:4px}.node small{color:var(--mute)}
+.node .big{font-size:22px;color:var(--db)}
+.n1{animation-delay:.1s}.n2{animation-delay:.9s}.n3{animation-delay:1.7s}.n4{animation-delay:2.5s;border-color:#10b981;background:#ecfdf3}
+.node.ok{border-color:#10b981}.node.miss{border-color:#ef4444;background:#fef2f2}
+.arr{align-self:center;font-size:22px;color:#94a3b8;opacity:0;animation:pop .4s both}.a1{animation-delay:.6s}.a2{animation-delay:1.4s}.a3{animation-delay:2.2s}
+details.tech{margin-top:14px}details.tech summary{cursor:pointer;color:var(--mute);font-size:13px;padding:6px 0}
+details.tech .flow{margin-top:8px}
+@media (max-width:1100px){.drawers{grid-template-columns:1fr}.path{flex-direction:column}.arr{transform:rotate(90deg)}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Dữ liệu đã lưu</h1>
+  <label>Tài liệu <select id="doc"></select></label>
+  <span class="seg" id="kind"></span>
+  <span class="seg" id="mode"><button data-m="all">Toàn bộ</button><button data-m="region">Theo vùng: dữ liệu đi đâu</button></span>
+</header>
+<div class="sum" id="sum"></div>
+<div class="wrap">
+  <div class="orig"><h2 id="origt">File gốc</h2><div id="pages"></div></div>
+  <div class="out" id="out"></div>
+</div>
+<div id="cell"><span class="x" onclick="this.parentElement.style.display='none'">×</span><div id="cellin"></div></div>
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const api=u=>fetch(u).then(r=>r.json());
+const KIND={excel:"Excel",pdf:"PDF",scan:"Scan"};
+const STATUS={certain:"chắc chắn (đọc thẳng từ file)",inferred:"suy ra, cần xác nhận",uncertain:"có cờ, chưa dùng để tính"};
+const TYPE={decimal:"số",percent:"phần trăm",date:"ngày",text:"chữ",bool:"đúng/sai",empty:"trống",unknown:"chưa biết"};
+const FLAG={type_odd:"Ô khác kiểu với cả cột",layout_ambiguous:"Bố cục bảng không rõ",two_readers:"Hai bộ đọc ra chữ khác nhau",
+  struck:"Chữ bị gạch ngang",hidden:"Dòng, cột hoặc sheet bị ẩn",uncached:"Công thức không có kết quả đã lưu",total_sum:"Dòng tổng không khớp tổng các dòng",
+  percent_mixed:"Cột lẫn % và số thường",formula_odd:"Công thức khác các ô cùng cột",mark_unpaired:"Ký hiệu ※ không tìm thấy cặp",
+  not_in_table_shape:"Ô có chữ bị che dưới ô gộp, không nằm trong bảng nào",
+  stale:"Kết quả công thức đã lưu khác kết quả tính lại (file chưa tính lại sau khi sửa)",formula_error:"Công thức ra lỗi",
+  indirect:"Công thức đọc ô chọn lúc chạy (INDIRECT/OFFSET)",not_printed:"Ô nằm ngoài vùng in của sheet"};
+const RULEK={formula:"Công thức trong Excel",note:"Ghi chú",comment:"Comment trong ô"};
+let FILES=[], cur=null, T=[];
+
+async function init(){
+  FILES=(await api("/api/db/summary")).files;
+  const fams=[...new Set(FILES.map(f=>f.family))];
+  $("#doc").innerHTML=fams.map(f=>`<option>${esc(f)}</option>`).join("");
+  $("#kind").innerHTML=["excel","pdf","scan"].map(k=>`<button data-k="${k}">${KIND[k]}</button>`).join("");
+  const h=new URLSearchParams(location.hash.slice(1));
+  $("#doc").value=h.get("doc")||fams[0];
+  $("#doc").onchange=()=>show($("#doc").value,cur?.kind||"excel");
+  $("#kind").onclick=e=>{const b=e.target.closest("button");if(b)show($("#doc").value,b.dataset.k)};
+  MODE=h.get("m")==="region"?"region":"all";
+  $("#mode").onclick=e=>{const b=e.target.closest("button");if(b){MODE=b.dataset.m;show($("#doc").value,cur?.kind||"excel")}};
+  show($("#doc").value,h.get("k")||"excel");
+}
+
+async function show(fam,kind){
+  const f=FILES.find(x=>x.family===fam&&x.kind===kind); if(!f)return;
+  const keep=new URLSearchParams(location.hash.slice(1)), same=keep.get("doc")===fam&&keep.get("k")===kind&&MODE==="region";
+  location.hash=`doc=${encodeURIComponent(fam)}&k=${kind}`+(MODE==="region"?"&m=region":"")+(same&&keep.get("r")?"&r="+keep.get("r")+(keep.get("s")?"&s="+keep.get("s"):""):"");
+  document.querySelectorAll("#kind button").forEach(b=>b.classList.toggle("on",b.dataset.k===kind));
+  document.querySelectorAll("#mode button").forEach(b=>b.classList.toggle("on",b.dataset.m===MODE));
+  $("#cell").style.display="none";
+  if(MODE==="region"){cur={...f};return showRegions(f)}
+  const [F,tabs]=await Promise.all([api("/api/db/file/"+f.id),api("/api/db/tables/"+f.id)]);
+  cur={...F.file,pages:F.pages}; T=tabs; CURF=F;
+  const nval=F.sheets.reduce((a,s)=>a+s.n_values,0);
+  $("#sum").innerHTML=`<b>${esc(F.file.name)}</b> được lưu thành: <b class="db">${tabs.length} bảng, ${nval.toLocaleString()} ô</b> trong DB · <b class="rag">${F.chunks.length} đoạn</b> cho RAG · <b class="rule">${F.rules.length} rule</b> chờ duyệt · <b class="flag">${F.flags.length} chỗ</b> cần người xem`+
+    (F.merges.length?` · <b>${F.merges.length} vùng ô gộp</b>`:"");
+  $("#origt").textContent=kind==="excel"?`File gốc (bản in của file Excel, ${F.pages} trang)`:`File gốc (${F.pages} trang)`;
+  $("#pages").innerHTML=Array.from({length:F.pages},(_,i)=>`<div class="pg" id="pg${i+1}"><span class="no">trang ${i+1}</span><img loading="lazy" src="/api/db/page/${f.id}/${i+1}.png"></div>`).join("");
+
+  const where=b=>kind==="excel"?`sheet ${esc(b.sheet)}`:`trang ${b.page}`;
+  const dbHTML=tabs.map((b,i)=>{
+    const head=b.cols.map(c=>c.header?`<th>${esc(c.header)}</th>`:c.header_prev_page?`<th title="tiêu đề lấy từ bảng ở trang trước"><i>${esc(c.header_prev_page)}</i></th>`:"<th></th>").join("");
+    const fields=(b.fields||[]).length?`<div class="morerows">Cặp nhãn → giá trị: ${b.fields.map(x=>`<b>${esc(x.label)}</b> ${esc(x.norm??x.raw)}${x.norm_to?" ～ "+esc(x.norm_to):""}`).join(" · ")}</div>`:"";
+    const idx=Object.fromEntries(b.cols.map((c,j)=>[c.id,j]));
+    const rows=b.records.map((r,ri)=>{const cells=Array(b.cols.length).fill(null);r.values.forEach(v=>{if(v.col_id in idx)cells[idx[v.col_id]]=v});
+      return `<tr class="${r.kind}">`+cells.map((v,ci)=>v?`<td class="${v.status}${v.via_merge?" merged":""}" data-b="${i}" data-r="${ri}" data-c="${ci}">${esc(v.raw)}</td>`:"<td></td>").join("")+"</tr>"}).join("");
+    const left=b.n_records-b.records.length;
+    return `<div class="tbl"><div class="cap"><b>Bảng ${i+1}</b> · ${where(b)} · ${b.n_records} dòng, ${b.cols.length} cột</div>
+      <div class="scroll"><table><tr>${head}</tr>${rows}</table></div>${fields}${left>0?`<div class="morerows">… còn ${left.toLocaleString()} dòng nữa trong DB</div>`:""}</div>`}).join("")||'<p class="empty">Không có bảng.</p>';
+
+  const ragHTML=list(F.chunks,c=>`<div class="chunk">${esc(c.text.split("\n").slice(1).join("\n"))}</div>`,10)||'<p class="empty">Không có.</p>';
+  const ruleHTML=list(F.rules,r=>{const cs=JSON.parse(r.cells);return `<div class="rl"><b>${RULEK[r.kind]||r.kind}</b>${r.label&&r.kind==="formula"?`: ${esc(r.label)}`:""}<br>
+      ${r.formula?`<code>${esc(r.formula)}</code>`:esc(r.text)}<div class="where">${esc(cs.slice(0,3).join(", "))}${cs.length>3?` và ${cs.length-3} ô khác cùng công thức`:""}</div>${decideHTML("rule",r.id,r.status,[["approve","Duyệt"],["reject","Bỏ"]])}</div>`},10)||'<p class="empty">Không có.</p>';
+  const flagHTML=list(F.flags,x=>`<div class="fl"><b>${FLAG[x.kind]||esc(x.kind)}</b> <span class="where">${esc(JSON.parse(x.cells||"[]").slice(0,4).join(", "))}</span><div class="why">${esc(x.reason||"")}</div>${decideHTML("flag",x.id,x.status,[["ok","Đã xem, số đúng"],["wrong","Số sai"]])}</div>`,10)||'<p class="empty">Không có.</p>';
+
+  $("#out").innerHTML=`
+   <section class="db"><h3>Vào DB <small>bảng có cấu trúc, nơi duy nhất lấy số để tính</small></h3><div class="in">
+     <div class="legend">Bấm vào một ô để xem ô đó được lưu thế nào.<i style="background:#fff8dc"></i>suy ra, cần xác nhận<i style="background:#fde7e7"></i>có cờ${F.merges.length?'<span style="margin-left:10px;font-style:italic">chữ nghiêng xám: ô nằm trong vùng gộp, giá trị lặp lại từ ô đầu vùng</span>':""}</div>${dbHTML}</div></section>
+   <section class="rag"><h3>Vào RAG <small>đoạn chữ để tìm bằng câu hỏi; mỗi đoạn trỏ về ô hoặc trang gốc</small></h3><div class="in">${ragHTML}</div></section>
+   <section class="rule"><h3>Thành rule <small>code chỉ gom lại, người phụ trách viết và duyệt</small></h3><div class="in">${ruleHTML}</div></section>
+   <section class="flag"><h3>Cần người xem <small>code không tự sửa số</small></h3><div class="in">${flagHTML}</div></section>`;
+  $("#out").querySelectorAll(".more").forEach(m=>m.onclick=()=>{m.previousElementSibling.style.display="";m.remove()});
+  $("#out").querySelector("section.db").onclick=cellClick;
+}
+// A person's decision on a flag or a rule candidate, saved by the server (store.db decide) and kept across rebuilds.
+const DSTATUS={open:"",ok:"đã xem: số đúng",wrong:"số sai","chờ duyệt":"","đã duyệt":"đã duyệt","bỏ":"đã bỏ"};
+function decideHTML(target,id,status,acts){
+  return `<div class="dec" data-t="${target}" data-id="${id}">${DSTATUS[status]?`<span class="st">${esc(DSTATUS[status])}</span> `:""}`+
+    acts.map(([a,l])=>`<button data-a="${a}">${l}</button>`).join(" ")+`</div>`;
+}
+document.addEventListener("click",async e=>{
+  const b=e.target.closest(".dec button"); if(!b)return;
+  const d=b.parentElement, note=prompt("Ghi chú (không bắt buộc)")??null; if(note===null)return;
+  b.disabled=true;
+  const r=await fetch("/api/db/decide",{method:"POST",headers:{"content-type":"application/json"},
+    body:JSON.stringify({target:d.dataset.t,id:+d.dataset.id,action:b.dataset.a,note})}).then(r=>r.json());
+  if(r.error){b.disabled=false;alert(r.error);return}
+  let st=d.querySelector(".st"); if(!st){st=document.createElement("span");st.className="st";d.prepend(st)}
+  st.textContent={ok:"đã xem: số đúng",wrong:"số sai",approve:"đã duyệt",reject:"đã bỏ"}[r.action]+
+    (r.rag_refreshed===false?" (RAG chưa làm mới: dịch vụ embedding không trả lời; chạy store.rag add sau)":"")+" ";
+});
+function list(items,fn,n){
+  if(!items.length)return "";
+  const a=items.slice(0,n).map(fn).join(""), b=items.slice(n).map(fn).join("");
+  return a+(b?`<div style="display:none">${b}</div><div class="more">Xem thêm ${items.length-n} mục</div>`:"");
+}
+function mergeOf(v){const m=(CURF.merges||[]).find(m=>m.range.split(":")[0]===v.cell);return m?m.range:""}
+let CURF=null;
+function cellClick(e){
+  const td=e.target.closest("td[data-b]"); if(!td)return;
+  document.querySelectorAll("td.on").forEach(x=>x.classList.remove("on")); td.classList.add("on");
+  const b=T[+td.dataset.b], r=b.records[+td.dataset.r], col=b.cols[+td.dataset.c];
+  const v=r.values.find(x=>x.col_id===col.id);
+  const src=cur.kind==="excel"?`sheet ${b.sheet}, ô ${v.cell}`:cur.kind==="pdf"?`trang ${v.page}, vùng khoanh trên ảnh bên trái`:`trang ${v.page} (scan không có toạ độ)`;
+  const rows=[["Cột",col.header||col.letter],["Chữ trên file",v.raw],["Giá trị để tính",v.norm==null?"—":v.norm],["Kiểu",TYPE[v.norm_type]||v.norm_type],
+    v.formula&&["Công thức",v.formula],v.recalculated&&["Tính lại được",v.recalculated],v.unit&&["Đơn vị",v.unit],
+    v.via_merge&&["Ô gộp",`dòng này là ô ${v.at}, nằm trong vùng gộp bắt đầu ở ${v.cell}${mergeOf(v)?` (${mergeOf(v)})`:""}; giá trị lặp lại từ ô ${v.cell}`],
+    ["Độ tin",STATUS[v.status]||v.status],["Nguồn",src],["Loại dòng",{data:"dòng dữ liệu",total:"dòng tổng",section:"dòng tên nhóm",note:"ghi chú"}[r.kind]||r.kind]].filter(Boolean);
+  $("#cellin").innerHTML=`<h4>Ô này được lưu như sau</h4><dl>${rows.map(([k,x])=>`<dt>${k}</dt><dd>${esc(x)}</dd>`).join("")}</dl>`;
+  $("#cell").style.display="block";
+  document.querySelectorAll(".box").forEach(x=>x.remove());
+  const pg=document.getElementById("pg"+(v.page||b.page));
+  if(cur.kind!=="excel"&&pg){
+    if(v.bbox){const [x0,y0,x1,y1]=JSON.parse(v.bbox),img=pg.querySelector("img");
+      const draw=()=>{const k=img.clientWidth/(img.naturalWidth*72/110),d=document.createElement("div");d.className="box";
+        Object.assign(d.style,{left:x0*k+"px",top:y0*k+"px",width:(x1-x0)*k+"px",height:(y1-y0)*k+"px"});pg.appendChild(d);d.scrollIntoView({block:"center",behavior:"smooth"})};
+      img.complete&&img.naturalWidth?draw():(img.loading="eager",img.onload=draw);}
+    else pg.scrollIntoView({block:"start",behavior:"smooth"});
+  }
+}
+// ---- Region view: a region drawn on the original (a table, a line of text) and where its data goes when stored ----
+let MODE="all", RG=null;
+const RKIND={card:"thẻ bảng",row:"hàng thành đoạn chữ",note:"ghi chú",text:"đoạn chữ ngoài bảng"};
+const TKIND={title:"tiêu đề",note:"ghi chú",text:"dòng chữ",caption:"chú thích bảng",comment:"comment trong ô",not_in_table_shape:"chữ dưới ô gộp"};
+const RKIND_REL={reads:"công thức đọc ô khác",table_reads:"bảng đọc số của bảng khác",sheet_reads:"sheet đọc sheet khác",
+  total_of:"dòng tổng của các dòng",continues:"bảng nối sang trang sau",mark:"dấu ※ trỏ tới ô"};
+const ROWK={data:"dữ liệu",total:"dòng tổng",summary:"dòng tổng kết",section:"tên nhóm",note:"ghi chú",header:"tiêu đề"};
+const colNo=l=>[...l].reduce((a,c)=>a*26+c.charCodeAt(0)-64,0);
+const parseRange=r=>{const m=String(r||"").match(/^([A-Z]+)(\d+)(?::([A-Z]+)(\d+))?$/);if(!m)return null;
+  return {c0:colNo(m[1]),r0:+m[2],c1:colNo(m[3]||m[1]),r1:+(m[4]||m[2])}};
+
+async function showRegions(f){
+  RG=await api("/api/db/regions/"+f.id);
+  const nb=RG.sheets.reduce((a,s)=>a+s.blocks.length,0), nt=RG.sheets.reduce((a,s)=>a+s.texts.length,0);
+  $("#sum").innerHTML=`<b>${esc(f.name)}</b>: bấm vào một vùng khoanh trên file gốc để xem dữ liệu vùng đó được lưu vào <b class="db">DB</b> và <b class="rag">RAG</b> thế nào. `+
+    `<span style="margin-left:6px"><i style="display:inline-block;width:12px;height:10px;border:2px solid var(--db);vertical-align:-1px"></i> ${nb} bảng</span>`+
+    `<span style="margin-left:10px"><i style="display:inline-block;width:12px;height:10px;border:2px dashed #7c3aed;vertical-align:-1px"></i> ${nt} dòng chữ ngoài bảng</span>`;
+  $("#out").innerHTML=`<div class="hint">← ${f.kind==="scan"?"Chọn một vùng trong danh sách phía trên mỗi trang (xanh: bảng, tím: chữ ngoài bảng).":"Chọn một vùng trên file gốc (khung xanh: bảng, khung tím đứt: chữ ngoài bảng)."}</div>`;
+  if(f.kind==="excel"){
+    const first=RG.sheets.find(s=>s.blocks.length)||RG.sheets[0];
+    $("#origt").textContent="File gốc (file Excel, đọc thẳng từ file; khoanh theo vùng ô)";
+    $("#pages").innerHTML=`<div class="tabs">${RG.sheets.map(s=>`<button data-s="${esc(s.name)}">${esc(s.name)} <span style="opacity:.6">${s.blocks.length}</span></button>`).join("")}</div><div id="grid"></div>`;
+    $("#pages .tabs").onclick=e=>{const b=e.target.closest("button");if(b)excelSheet(f,b.dataset.s)};
+    const want=new URLSearchParams(location.hash.slice(1)).get("r")?.split(":");
+    const ws=want&&RG.sheets.find(s=>(want[0]==="block"?s.blocks:s.texts).some(x=>x.id===+want[1]));
+    await excelSheet(f,(ws||first).name); return openWanted();
+  }
+  $("#origt").textContent=f.kind==="pdf"?`File gốc (${RG.sizes.length} trang; khoanh theo toạ độ trên trang)`:
+    `File gốc (${RG.sizes.length} trang scan; bộ đọc OCR không trả toạ độ nên các vùng liệt kê theo trang, không khoanh được)`;
+  const byPage={}; RG.sheets.forEach(s=>byPage[s.page]=s);
+  $("#pages").innerHTML=RG.sizes.map((sz,i)=>{const s=byPage[i+1];
+    const boxes=f.kind==="pdf"&&s?[...s.blocks.filter(b=>b.bbox).map((b,j)=>box("block",b.id,b.bbox,sz,`Bảng ${b.range} · ${b.n_records} hàng`)),
+      ...s.texts.filter(t=>t.bbox).map(t=>box("text",t.id,t.bbox,sz,(TKIND[t.kind]||t.kind)+": "+t.text))].join(""):"";
+    const loose=s?[...s.blocks.filter(b=>f.kind!=="pdf"||!b.bbox),...s.texts.filter(t=>f.kind!=="pdf"||!t.bbox)]:[];
+    return `${loose.length?`<div class="chips">${chips(s,f.kind!=="pdf"||true,loose)}</div>`:""}<div class="pg" id="pg${i+1}"><span class="no">trang ${i+1}</span><img loading="lazy" style="aspect-ratio:${sz[0]}/${sz[1]};min-height:0" src="/api/db/page/${f.id}/${i+1}.png">${boxes}</div>`}).join("");
+  bindRegions($("#pages")); openWanted();
+}
+function openWanted(){const w=new URLSearchParams(location.hash.slice(1)).get("r")?.split(":");
+  if(w&&["block","text"].includes(w[0])){pickRegion(w[0],+w[1]);document.querySelector(`.rg[data-t="${w[0]}"][data-id="${w[1]}"],.chip[data-t="${w[0]}"][data-id="${w[1]}"]`)?.scrollIntoView({block:"center"})}}
+function box(t,id,b,sz,label){const [x0,y0,x1,y1]=b,[w,h]=sz;
+  return `<div class="rg ${t==="block"?"tb":"tx"}" data-t="${t}" data-id="${id}" title="${esc(label)}" style="left:${x0/w*100}%;top:${y0/h*100}%;width:${(x1-x0)/w*100}%;height:${(y1-y0)/h*100}%"><span class="lb">${esc(label)}</span></div>`}
+function chips(s,_,items){
+  return items.map(x=>x.range!==undefined?`<span class="chip tb" data-t="block" data-id="${x.id}">Bảng ${esc(x.range)} · ${x.n_records} hàng${x.heads?` · ${esc(x.heads)}`:""}</span>`:
+    `<span class="chip tx" data-t="text" data-id="${x.id}">${esc(TKIND[x.kind]||x.kind)}: ${esc(x.text)}</span>`).join("")}
+function bindRegions(root){root.onclick=e=>{const r=e.target.closest("[data-t][data-id]");if(r)pickRegion(r.dataset.t,+r.dataset.id)}}
+
+async function excelSheet(f,name){
+  document.querySelectorAll("#pages .tabs button").forEach(b=>b.classList.toggle("on",b.dataset.s===name));
+  const s=RG.sheets.find(x=>x.name===name), G=await api(`/api/db/grid/${f.id}?sheet=${encodeURIComponent(name)}`);
+  const body=G.rows.map((row,ri)=>`<tr><th class="rn">${ri+1}</th>`+row.map(c=>c===null?"":`<td${c[1]>1?` rowspan="${c[1]}"`:""}${c[2]>1?` colspan="${c[2]}"`:""} title="${esc(c[0])}">${esc(c[0])}</td>`).join("")+"</tr>").join("");
+  const over=[...s.blocks,...s.texts].filter(x=>{const r=parseRange(x.range??x.cell);return r&&r.r0>G.shown});
+  $("#grid").innerHTML=`<div class="gw"><table id="gt"><tr><th class="rn"></th>${G.cols.map(c=>`<th>${c}</th>`).join("")}</tr>${body}</table></div>`+
+    (G.n_rows>G.shown?`<div class="morerows">Hiện ${G.shown} / ${G.n_rows.toLocaleString()} hàng của sheet.</div>`:"")+
+    (over.length?`<div class="morerows">Vùng nằm dưới phần đang hiện:</div><div class="chips">${chips(s,0,over)}</div>`:"");
+  const gw=$("#grid .gw"), tbl=$("#gt"), head=tbl.rows[0].cells;
+  const spanOf={}; G.rows.forEach((row,ri)=>row.forEach((c,ci)=>{if(c)spanOf[`${ri+1},${ci+1}`]=c}));
+  const rect=(r0,c0,r1,c1)=>{r1=Math.min(r1,G.shown);c1=Math.min(c1,G.cols.length);if(r0>r1||c0>c1||!head[c0])return null;
+    const a=head[c0],b=head[c1],ra=tbl.rows[r0].cells[0],rb=tbl.rows[r1].cells[0];
+    return {left:tbl.offsetLeft+a.offsetLeft,top:tbl.offsetTop+ra.offsetTop,width:b.offsetLeft+b.offsetWidth-a.offsetLeft,height:rb.offsetTop+rb.offsetHeight-ra.offsetTop}};
+  const add=(t,id,r,label)=>{if(!r)return;const d=document.createElement("div");d.className=`rg ${t==="block"?"tb":"tx"}`;d.dataset.t=t;d.dataset.id=id;d.title=label;
+    Object.assign(d.style,{left:r.left+"px",top:r.top+"px",width:r.width+"px",height:r.height+"px"});d.innerHTML=`<span class="lb">${esc(label)}</span>`;gw.appendChild(d)};
+  s.blocks.forEach(b=>{const r=parseRange(b.range);if(r)add("block",b.id,rect(r.r0,r.c0,r.r1,r.c1),`Bảng ${b.range} · ${b.n_records} hàng`)});
+  s.texts.forEach(t=>{const r=parseRange(t.cell);if(!r)return;const sp=spanOf[`${r.r0},${r.c0}`]||[0,1,1];
+    add("text",t.id,rect(r.r0,r.c0,r.r0+sp[1]-1,r.c0+sp[2]-1),(TKIND[t.kind]||t.kind)+": "+t.text)});
+  bindRegions($("#grid"));
+}
+
+async function pickRegion(t,id){
+  const h=new URLSearchParams(location.hash.slice(1)); if(h.get("r")!==`${t}:${id}`)h.delete("s"); h.set("r",`${t}:${id}`); history.replaceState(null,"","#"+h.toString());
+  document.querySelectorAll(".rg.sel,.chip.sel").forEach(x=>x.classList.remove("sel"));
+  document.querySelectorAll(`[data-t="${t}"][data-id="${id}"]`).forEach(x=>x.classList.add("sel"));
+  $("#out").innerHTML=`<div class="hint">Đang đọc…</div>`;
+  const R=await api(`/api/db/region/${t}/${id}`);
+  $("#out").innerHTML=t==="block"?flowBlock(R):flowText(R);
+  startStory();
+}
+const step=(table,n,body)=>`<div class="step"><span class="t">${table}</span><span class="n">${n}</span>${body?`<div>${body}</div>`:""}</div>`;
+const place=R=>R.file.kind==="excel"?`sheet ${esc(R.sheet.name)}`:`trang ${R.sheet.page}`;
+function ragLane(R,extra){
+  const ch=R.chunks.map(c=>step("chunk",`#${c.id} · ${esc(c.kind_label)}`,
+    `<div class="n">chunk_source: ${c.n_here} nguồn trỏ về vùng này${c.n_all>c.n_here?` (đoạn gom ${c.n_all} nguồn, gồm cả vùng khác)`:""} · vector bge-m3 · từ khoá chunk_fts</div><pre>${esc(c.text.split("\n").slice(1,13).join("\n"))}${c.text.split("\n").length>13?"\n…":""}</pre>`)).join("");
+  return `<div class="lane rag"><h4>RAG<small>để tìm bằng câu hỏi; đoạn chữ chép từ DB, không đọc lại file</small></h4><div class="steps">${ch||step("chunk","không có đoạn nào","")}${extra||""}</div></div>`;
+}
+function revLane(R){
+  const fl=(R.flags||[]).map(x=>`<div><b>${FLAG[x.kind]||esc(x.kind)}</b>${x.n_values?` · ${x.n_values} ô`:""} <span class="n">${esc(x.reason||"")}</span></div>`).join("");
+  const ru=(R.rules||[]).map(r=>`<div><b>${RULEK[r.kind]||r.kind}</b>: ${r.formula?`<code>${esc(r.formula)}</code>`:esc((r.text||"").slice(0,80))} <span class="n">${esc(r.status)}</span></div>`).join("");
+  const re=(R.relations||[]).map(r=>`<span class="tg">${RKIND_REL[r.kind]||r.kind}: ${r.n.toLocaleString()}</span>`).join("");
+  return `<div class="lane rev"><h4>Cho người kiểm<small>cờ, rule chờ duyệt, quan hệ giữa các ô</small></h4><div class="steps">
+    ${step("flag",(R.flags||[]).length?`${R.flags.length} cờ`:"không có cờ",fl)}${step("rule_candidate",(R.rules||[]).length?`${R.rules.length} rule`:"không có",ru)}${step("relation",re?"":"không có",re)}</div></div>`;
+}
+function techBlock(R){
+  const b=R.block, cols=R.cols.map(c=>`<span class="tg">${c.letter} ${esc(c.header||"(không tiêu đề)")}${c.inherited?" ↩":""} · ${TYPE[c.value_type]||c.value_type||"trống"}</span>`).join("");
+  const rk=R.record_kinds.map(k=>`<span class="tg">${ROWK[k.kind]||k.kind}: ${k.n.toLocaleString()}</span>`).join("");
+  const st=R.status.map(x=>`<span class="tg">${esc(x.status)}: ${x.n.toLocaleString()}</span>`).join("");
+  const sample=`<div class="scroll"><table><tr><th>id</th><th>record</th><th>ô</th><th>raw</th><th>norm</th><th>công thức</th><th>status</th></tr>${R.sample.map(v=>
+    `<tr><td>${v.id}</td><td>${v.record_id}</td><td>${esc(v.cell)}</td><td>${esc(v.raw)}</td><td>${esc(v.norm)} <span class="n">${TYPE[v.norm_type]||""}</span></td><td>${esc(v.formula||"")}</td><td>${esc(v.status)}</td></tr>`).join("")}</table></div>${R.n_values>R.sample.length?`<div class="n">… ${(R.n_values-R.sample.length).toLocaleString()} ô nữa</div>`:""}`;
+  const fields=R.n_fields?step("field",`${R.n_fields} cặp nhãn → giá trị (bảng không có hàng tiêu đề)`,R.fields.map(x=>`<span class="tg">${esc(x.label)} → ${esc(x.raw)}</span>`).join("")):"";
+  const card=R.chunks.find(c=>c.kind==="card");
+  const fts=step("value_fts",`${R.n_fts.toLocaleString()} ô vào chỉ mục từ khoá`,`<span class="n">tìm thẳng tới từng hàng bằng tên, mã${card&&R.n_records>8?"; thẻ bảng chỉ chép vài hàng đầu, các hàng còn lại tìm qua chỉ mục này":""}</span>`);
+  return `<div class="flow"><div class="src">Vùng đã chọn: <b>Bảng ${esc(b.range)}</b> · ${place(R)} · ${R.n_records.toLocaleString()} hàng × ${R.cols.length} cột<br><small>${esc(R.file.name)}</small></div>
+   <div class="down">▼ khi lưu, dữ liệu của vùng này đi vào</div>
+   <div class="lanes"><div class="lane db"><h4>DB (SQLite)<small>có cấu trúc; nơi duy nhất lấy số để tính</small></h4><div class="steps">
+     ${step("file",`#${R.file.id}`,esc(R.file.name))}${step("sheet",`#${R.sheet.id}`,place(R))}
+     ${step("block",`#${b.id}`,`vùng ${esc(b.range)} · hàng tiêu đề ${esc(JSON.parse(b.header_rows||"[]").join(", ")||"không có")}`)}
+     ${step("col",`${R.cols.length} dòng (mỗi cột 1 dòng; tên cột là dữ liệu)`,cols)}
+     ${step("record",`${R.n_records.toLocaleString()} dòng (mỗi hàng 1 dòng)`,rk)}
+     ${step("value",`${R.n_values.toLocaleString()} dòng (mỗi ô 1 dòng) · ${R.n_formula.toLocaleString()} ô có công thức`,st+sample)}${fields}
+   </div></div>${ragLane(R,fts)}</div>${revLane(R)}
+   <div class="use"><b>Khi có câu hỏi:</b> RAG (đoạn chữ + chỉ mục từ khoá) tìm ra vùng này → agent đọc con số từ bảng <code>value</code> (kèm công thức, trạng thái, ô nguồn), không lấy số từ đoạn chữ.</div></div>`;
+}
+function techText(R){
+  const t=R.text;
+  return `<div class="flow"><div class="src">Vùng đã chọn: <b>${esc(TKIND[t.kind]||t.kind)}</b> ngoài bảng · ${place(R)}${t.cell?` · ô ${esc(t.cell)}`:""}<br><small>${esc(R.file.name)}</small></div>
+   <div class="down">▼ khi lưu, dữ liệu của vùng này đi vào</div>
+   <div class="lanes"><div class="lane db"><h4>DB (SQLite)<small>giữ nguyên câu chữ và vị trí để trỏ nguồn</small></h4><div class="steps">
+     ${step("file",`#${R.file.id}`,esc(R.file.name))}${step("sheet",`#${R.sheet.id}`,place(R))}
+     ${step("text",`#${t.id} · ${esc(TKIND[t.kind]||t.kind)}`,`<pre style="background:#f5f7fb">${esc(t.text)}</pre>${t.formula?`<div class="n">công thức ${esc(t.formula)} → ${esc(t.recalculated??"")}</div>`:""}${t.bbox?`<div class="n">toạ độ trên trang: ${esc(t.bbox)}</div>`:""}`)}
+   </div></div>${ragLane(R)}</div>${revLane(R)}
+   <div class="use"><b>Khi có câu hỏi:</b> câu chữ ngoài bảng (tiêu đề, ghi chú, điều kiện) chủ yếu được tìm qua RAG; bảng <code>text</code> giữ bản gốc để trích dẫn đúng chỗ.</div></div>`;
+}
+// ---- Story view: the same region told in four steps, with the region's own data, for someone new to databases ----
+const PAL=["#3b82f6","#10b981","#f59e0b","#ef4444","#8b5cf6","#06b6d4","#ec4899","#84cc16"];
+const STEPS=[["📄","Vùng bạn chọn"],["✂️","Cắt ra, cất vào ngăn kéo (DB)"],["📝","Chép thành trang giấy (RAG)"],["🔍","Khi có người hỏi"]];
+let STORY=null;
+function flowBlock(R){STORY={R,type:"block"};return storyShell(R,techBlock(R))}
+function flowText(R){STORY={R,type:"text"};return storyShell(R,techText(R))}
+function storyShell(R,tech){
+  return `<div class="story"><div class="stepper">${STEPS.map(([i,t],k)=>`<button class="dot" data-s="${k}"><span class="ic">${i}</span><span class="nm">Bước ${k+1}</span><span class="tt">${t}</span></button>`).join('<span class="ln"></span>')}</div>
+   <div class="ctl"><button id="sPrev">◀ Lùi</button><button id="sPlay">▶ Tự chạy</button><button id="sNext">Tiếp ▶</button></div>
+   <div class="scene" id="scene"></div>
+   <details class="tech"><summary>Chi tiết kỹ thuật: các dòng thật trong DB và RAG</summary>${tech}</details></div>`;
+}
+function startStory(){
+  let k=0,timer=null;
+  const go=n=>{k=Math.max(0,Math.min(3,n));document.querySelectorAll(".stepper .dot").forEach((d,i)=>{d.classList.toggle("on",i===k);d.classList.toggle("done",i<k)});
+    const sc=$("#scene");sc.innerHTML=(STORY.type==="block"?sceneBlock:sceneText)(k);sc.classList.remove("in");void sc.offsetWidth;sc.classList.add("in");
+    if(k===3)liveSearch();
+    const h=new URLSearchParams(location.hash.slice(1));h.set("s",k+1);history.replaceState(null,"","#"+h.toString())};
+  document.querySelector(".stepper").onclick=e=>{const d=e.target.closest(".dot");if(d){stop();go(+d.dataset.s)}};
+  const stop=()=>{clearInterval(timer);timer=null;$("#sPlay").textContent="▶ Tự chạy"};
+  $("#sPrev").onclick=()=>{stop();go(k-1)};$("#sNext").onclick=()=>{stop();go(k+1)};
+  $("#sPlay").onclick=()=>{if(timer)return stop();go(0);$("#sPlay").textContent="⏸ Dừng";timer=setInterval(()=>{if(k>=3)return stop();go(k+1)},6000)};
+  go((+new URLSearchParams(location.hash.slice(1)).get("s")||1)-1);
+}
+// The cells of the region shown in the story: the first rows, the columns that hold something in them.
+function grid(R){
+  const by={};R.sample.forEach(v=>(by[v.record_id]??={})[v.col_id]=v);
+  const cols=R.cols.filter(c=>R.records.some(r=>by[r.id]?.[c.id])).slice(0,6);
+  return {by,cols,color:Object.fromEntries(cols.map((c,i)=>[c.id,PAL[i%PAL.length]])),name:c=>c.header||`cột ${c.letter}`};
+}
+function example(R){  // a question someone could ask of this region, and the cell that answers it
+  const G=grid(R);
+  if(R.n_fields&&R.fields.length){const f=R.fields.find(x=>/\d/.test(x.raw))||R.fields[0];
+    const v=R.sample.find(x=>x.cell===f.cell);return v&&{q:`「${f.label}」は？`,vi:`"${f.label}" là bao nhiêu?`,v,col:null,rec:R.records.find(r=>r.id===v.record_id)}}
+  for(const r of R.records.filter(r=>r.kind==="data").concat(R.records)){const row=G.by[r.id]||{};
+    const num=[...G.cols].reverse().find(c=>c.header&&row[c.id]&&["decimal","percent","date"].includes(row[c.id].norm_type));
+    const key=G.cols.find(c=>row[c.id]&&row[c.id].norm_type==="text"&&c!==num);
+    if(num&&key)return {q:`「${row[key.id].raw}」の${num.header}は？`,vi:`"${row[key.id].raw}" thì ${num.header} là bao nhiêu?`,v:row[num.id],col:num,rec:r}}
+  const v=R.sample.find(x=>x.raw);return v&&{q:`「${v.raw}」`,vi:`tìm "${v.raw}"`,v,col:null,rec:R.records.find(r=>r.id===v.record_id)};
+}
+function sceneBlock(k){
+  const R=STORY.R,G=grid(R),b=R.block,more=R.n_records-R.records.length;
+  if(k===0){
+    const head=`<tr><th class="rh"></th>${G.cols.map(c=>`<th style="background:${G.color[c.id]}22;border-top:4px solid ${G.color[c.id]}">${esc(G.name(c))}</th>`).join("")}</tr>`;
+    const rows=R.records.map(r=>`<tr><th class="rh">${r.row_no}</th>${G.cols.map(c=>{const v=G.by[r.id]?.[c.id];return `<td>${esc(v?.raw??"")}</td>`}).join("")}</tr>`).join("");
+    return `<h3>📄 Đây là vùng bạn vừa chọn</h3>
+      <p class="say">Một <b>bảng</b> có <b>${R.n_records.toLocaleString()} hàng</b> và <b>${R.cols.length} cột</b>, nằm ở ${place(R)}, vùng ô <b>${esc(b.range)}</b>.</p>
+      <div class="mini"><table>${head}${rows}</table>${more>0?`<div class="moreR">… và ${more.toLocaleString()} hàng nữa</div>`:""}</div>
+      <p class="bubble">💡 Máy tính <b>không</b> cất cả bảng như một bức ảnh. Nó <b>cắt bảng thành từng mẩu nhỏ</b> rồi xếp vào ngăn kéo, để sau này tìm đúng một con số thật nhanh.</p>`;
+  }
+  if(k===1){
+    let n=0;const d=()=>`animation-delay:${(n++)*45}ms;`;
+    const colCards=G.cols.map(c=>`<div class="card pop" style="${d()}border-left:6px solid ${G.color[c.id]}"><b>${esc(G.name(c))}</b><small>${TYPE[c.value_type]||"trống"}</small></div>`).join("");
+    const recCards=R.records.map(r=>`<div class="card pop" style="${d()}"><b>Hàng ${r.row_no}</b><small>${esc(r.label||"")}${r.kind!=="data"?` · ${ROWK[r.kind]||r.kind}`:""}</small></div>`).join("")+(more>0?`<div class="moreR">+ ${more.toLocaleString()} hàng</div>`:"");
+    const cells=R.records.flatMap(r=>G.cols.map(c=>G.by[r.id]?.[c.id]).filter(Boolean)).slice(0,24);
+    const valCards=cells.map(v=>{const c=R.cols.find(x=>x.id===v.col_id);return `<div class="cell pop" style="${d()}border-top:5px solid ${G.color[v.col_id]}"><b>${esc(v.raw)}</b><small>hàng ${v.row_no} · ${esc(G.name(c))}</small>${v.formula?`<i title="${esc(v.formula)}">ƒ</i>`:""}</div>`}).join("")+(R.n_values>cells.length?`<div class="moreR">+ ${(R.n_values-cells.length).toLocaleString()} ô</div>`:"");
+    return `<h3>✂️ Cắt bảng ra, cất vào 3 ngăn kéo của <span class="dbw">DB</span></h3>
+      <div class="cab"><span>🗄️ Tủ <b>${esc(R.file.name)}</b></span> › <span>ngăn lớn <b>${place(R)}</b></span> › <span>hộp <b>vùng ${esc(b.range)}</b></span></div>
+      <div class="drawers">
+        <div class="drawer"><h4>🏷️ Ngăn CỘT <code>col</code></h4><p>Mỗi cột 1 thẻ. Tên cột chỉ là chữ ghi trên thẻ.</p>${colCards}</div>
+        <div class="drawer"><h4>📏 Ngăn HÀNG <code>record</code></h4><p>Mỗi hàng 1 thẻ.</p>${recCards}</div>
+        <div class="drawer wide"><h4>🔢 Ngăn Ô <code>value</code></h4><p>Mỗi ô 1 thẻ. Thẻ nhớ mình ở <b>hàng nào, cột nào</b> (màu = cột), nên ghép lại được bảng như cũ.${R.n_formula?` Thẻ có <i class="fx">ƒ</i> là ô có công thức, máy giữ cả công thức.`:""}</p><div class="cells">${valCards}</div></div>
+      </div>
+      ${R.n_fields?`<p class="bubble">💡 Bảng này không có hàng tiêu đề, nên máy ghép thêm từng cặp <b>nhãn → giá trị</b> (ngăn <code>field</code>): ${R.fields.slice(0,4).map(f=>`<span class="pair">${esc(f.label)} → ${esc(f.raw)}</span>`).join(" ")}</p>`:""}`;
+  }
+  if(k===2){const card=R.chunks.find(c=>c.kind==="card");
+    return scenePaper(R,card&&R.n_records>R.records.length?`<p class="bubble">💡 Trang giấy chỉ chép <b>vài hàng đầu</b>. Các hàng còn lại vẫn tìm được: <b>${R.n_fts.toLocaleString()} ô</b> có tên trong <b>mục lục từ khoá</b> <code>value_fts</code>, tra thẳng tới từng hàng.</p>`:`<p class="bubble">💡 Ngoài trang giấy, <b>${R.n_fts.toLocaleString()} ô</b> còn có tên trong <b>mục lục từ khoá</b> <code>value_fts</code>.</p>`)}
+  return sceneAsk(example(R));
+}
+function scenePaper(R,note){
+    const papers=R.chunks.slice(0,2).map((c,i)=>{const lines=c.text.split("\n").slice(1,12);
+      return `<div class="paper pop" style="animation-delay:${i*150}ms"><div class="ptag">trang giấy #${c.id} · ${esc(c.kind_label)}</div>${lines.map(l=>`<div class="pl">${esc(l)}</div>`).join("")}${c.text.split("\n").length>12?'<div class="pl">…</div>':""}
+        <div class="strings">🧵 buộc dây về <b>${c.n_here}</b> mẩu trong ngăn kéo <code>chunk_source</code></div></div>`}).join("");
+    return `<h3>📝 Chép thành trang giấy cho thư viện <span class="ragw">RAG</span></h3>
+      <p class="say">Máy <b>chép lại</b> chữ từ ngăn kéo thành trang giấy dễ đọc (không đọc lại file gốc). Trang giấy dùng để <b>tìm bằng câu hỏi</b>.</p>
+      <div class="papers">${papers||'<div class="paper"><div class="pl">Vùng này không có trang giấy riêng.</div></div>'}</div>
+      <div class="labels"><span class="lab">🧭 Nhãn "ý nghĩa" (vector): tìm được cả khi hỏi bằng từ khác</span><span class="lab">🔤 Nhãn "từ khoá": tìm đúng tên, mã</span></div>
+      ${note}`;
+}
+function sceneText(k){
+  const R=STORY.R,t=R.text,lab=TKIND[t.kind]||t.kind;
+  if(k===0)return `<h3>📄 Đây là vùng bạn vừa chọn</h3><p class="say">Một <b>${esc(lab)}</b> nằm ngoài bảng, ở ${place(R)}${t.cell?`, ô <b>${esc(t.cell)}</b>`:""}.</p>
+    <div class="paper" style="max-width:560px"><div class="pl" style="font-size:15px">${esc(t.text)}</div></div>
+    <p class="bubble">💡 Chữ ngoài bảng (tiêu đề, ghi chú, điều kiện) không có hàng hay cột, nên máy cất nguyên câu.</p>`;
+  if(k===1)return `<h3>✂️ Cất vào ngăn CHỮ của <span class="dbw">DB</span></h3>
+    <div class="cab"><span>🗄️ Tủ <b>${esc(R.file.name)}</b></span> › <span>ngăn lớn <b>${place(R)}</b></span></div>
+    <div class="drawers"><div class="drawer wide"><h4>💬 Ngăn CHỮ <code>text</code></h4><p>Giữ nguyên câu chữ và <b>vị trí</b>, để khi trả lời trích dẫn đúng chỗ.</p>
+    <div class="card pop"><b>${esc(t.text)}</b><small>${esc(lab)} · ${t.cell?"ô "+esc(t.cell):"trang "+R.sheet.page}${t.formula?` · công thức ${esc(t.formula)}`:""}</small></div></div></div>
+    ${R.rules.length?`<p class="bubble">💡 Câu này giống một <b>điều kiện</b>, nên còn được đưa vào danh sách <b>rule chờ người duyệt</b>.</p>`:""}`;
+  if(k===2)return scenePaper(R,`<p class="bubble">💡 Một trang giấy thường chép <b>nhiều dòng chữ</b> của cùng trang hoặc sheet, nên câu này nằm chung với các câu bên cạnh.</p>`);
+  const v={id:null,raw:t.text,cell:t.cell,formula:t.formula,status:"certain"};
+  return sceneAsk({q:`「${t.text.slice(0,18)}${t.text.length>18?"…":""}」`,vi:"hỏi về câu này",v,text:true});
+}
+function sceneAsk(ex){
+  if(!ex)return `<h3>🔍 Khi có người hỏi</h3><p class="say">Vùng này không có ô nào để làm ví dụ.</p>`;
+  STORY.ex=ex;
+  const ans=ex.text?`câu chữ ở ${ex.v.cell?"ô "+esc(ex.v.cell):"trang "+STORY.R.sheet.page}`:`<b class="big">${esc(ex.v.raw)}</b><br><small>ô ${esc(ex.v.cell)}${ex.v.formula?` · công thức ${esc(ex.v.formula)}`:""} · ${STATUS[ex.v.status]||ex.v.status}</small>`;
+  return `<h3>🔍 Khi có người hỏi</h3>
+    <div class="path">
+      <div class="node n1"><div class="nic">💬</div><b>Câu hỏi</b><div>${esc(ex.q)}</div><small>${esc(ex.vi)}</small></div><div class="arr a1">➜</div>
+      <div class="node n2"><div class="nic">📚</div><b>Tìm trong thư viện</b><div id="liveHit">đang tìm thật…</div></div><div class="arr a2">➜</div>
+      <div class="node n3"><div class="nic">🧵</div><b>Lần theo dây về ngăn kéo</b><div>${ex.text?"ngăn CHỮ <code>text</code>":`ngăn Ô <code>value</code>, thẻ <b>${esc(ex.v.cell)}</b>`}</div></div><div class="arr a3">➜</div>
+      <div class="node n4"><div class="nic">✅</div><b>Trả lời</b><div>${ans}</div></div>
+    </div>
+    <p class="bubble">💡 ${ex.text?"Câu trả lời <b>trích nguyên câu từ ngăn kéo</b> (DB), kèm vị trí trong file.":"Con số trong câu trả lời <b>luôn lấy từ ngăn kéo</b> (DB), kèm ô nguồn và công thức."} Trang giấy (RAG) chỉ giúp <b>tìm ra chỗ</b>, không lấy số từ trang giấy.</p>`;
+}
+async function liveSearch(){  // run the real search for the example question and say where this region came
+  const ex=STORY.ex,R=STORY.R,el=$("#liveHit");if(!ex||!el)return;
+  const hits=await api("/api/db/search?k=10&q="+encodeURIComponent(ex.q.replace(/[「」は？の]/g," ")));
+  const mine=new Set(R.chunks.filter(c=>!ex.v.id||(c.value_ids||[]).includes(ex.v.id)||STORY.type==="text").map(c=>c.id));
+  const i=hits.findIndex(h=>(h.chunk&&mine.has(h.chunk))||(ex.rec&&h.record===ex.rec.id));
+  if(!document.body.contains(el))return;
+  el.innerHTML=i>=0?`tìm thật: <b>hạng ${i+1}/10</b> là ${hits[i].chunk?`trang giấy #${hits[i].chunk}`:"hàng này (qua mục lục từ khoá)"} ✔`:
+    `tìm thật: <b>không có</b> trong 10 kết quả đầu ✘<br><small>đây là chỗ tìm kiếm cần cải thiện</small>`;
+  el.closest(".node").classList.add(i>=0?"ok":"miss");
+}
+init();
+</script>
+</body>
+</html>

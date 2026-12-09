@@ -1,0 +1,161 @@
+{
+ "file": "S4s_共通単価表.xlsx",
+ "group": "Semi-structured",
+ "level": 1,
+ "level_rule": "Dễ: 1 sheet, 1 bảng bắt đầu từ A1, header 1 dòng, không ô gộp, kiểu dữ liệu đơn giản",
+ "title": "共通単価表",
+ "description": "File bảng giá chung: 1 bảng mã hàng / tên / đơn giá. Báo giá S4 lấy đơn giá từ file này qua liên kết ngoài.",
+ "route": "JSON",
+ "features": [
+  "nguồn của liên kết ngoài",
+  "1 bảng từ A1"
+ ],
+ "tool_notes": [],
+ "plan_days": [
+  "D5"
+ ],
+ "title_vi": "Bảng giá chung (file nguồn của S4)",
+ "sheet_vi": {
+  "単価": "Bảng giá"
+ },
+ "calc": {
+  "mode": "auto",
+  "iterate": false
+ },
+ "named_ranges": [],
+ "names": [],
+ "external_links": [],
+ "shared_formulas": [],
+ "sheets": [
+  {
+   "name": "単価",
+   "state": "visible",
+   "print_area": null,
+   "hidden_rows": [],
+   "hidden_cols": [],
+   "merged": [],
+   "images": [],
+   "textboxes": [],
+   "comments": [],
+   "validations": [],
+   "hyperlinks": [],
+   "excel_tables": [],
+   "cells": [
+    {
+     "addr": "A1",
+     "type": "text",
+     "value": "品番",
+     "display": "品番"
+    },
+    {
+     "addr": "B1",
+     "type": "text",
+     "value": "品名",
+     "display": "品名"
+    },
+    {
+     "addr": "C1",
+     "type": "text",
+     "value": "単価",
+     "display": "単価"
+    },
+    {
+     "addr": "A2",
+     "type": "text",
+     "value": "K-01",
+     "display": "K-01"
+    },
+    {
+     "addr": "B2",
+     "type": "text",
+     "value": "コピー用紙A4（500枚）",
+     "display": "コピー用紙A4（500枚）"
+    },
+    {
+     "addr": "C2",
+     "type": "number",
+     "value": 980,
+     "display": "980",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A3",
+     "type": "text",
+     "value": "K-02",
+     "display": "K-02"
+    },
+    {
+     "addr": "B3",
+     "type": "text",
+     "value": "ボールペン（10本）",
+     "display": "ボールペン（10本）"
+    },
+    {
+     "addr": "C3",
+     "type": "number",
+     "value": 450,
+     "display": "450",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A4",
+     "type": "text",
+     "value": "K-03",
+     "display": "K-03"
+    },
+    {
+     "addr": "B4",
+     "type": "text",
+     "value": "クリアファイル（50枚）",
+     "display": "クリアファイル（50枚）"
+    },
+    {
+     "addr": "C4",
+     "type": "number",
+     "value": 1200,
+     "display": "1,200",
+     "number_format": "#,##0"
+    },
+    {
+     "addr": "A5",
+     "type": "text",
+     "value": "K-04",
+     "display": "K-04"
+    },
+    {
+     "addr": "B5",
+     "type": "text",
+     "value": "トナーカートリッジ",
+     "display": "トナーカートリッジ"
+    },
+    {
+     "addr": "C5",
+     "type": "number",
+     "value": 3600,
+     "display": "3,600",
+     "number_format": "#,##0"
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "T1",
+   "sheet": "単価",
+   "range": "A1:C5",
+   "header_rows": 1,
+   "columns": [
+    "品番",
+    "品名",
+    "単価"
+   ],
+   "data_rows": 4,
+   "title": "共通単価",
+   "route": "DB",
+   "note": ""
+  }
+ ],
+ "regions": [],
+ "relations": [],
+ "table_relations": []
+}

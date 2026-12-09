@@ -1,0 +1,21 @@
+{"id": "p01", "type": "exact", "file": "B3_建材卸_価格表_scan.pdf", "sheet": "p1", "answer": "920", "alt": [{"sheet": "p1", "answer": "1012"}]}
+{"id": "p02", "type": "link", "file": "B3_建材卸_価格表_scan.pdf", "sheet": "p1", "answer": "640"}
+{"id": "p03", "type": "list", "answers": [{"file": "B3_建材卸_価格表_scan.pdf", "sheet": "p1", "answer": "GB-1250"}, {"file": "B3_建材卸_価格表_scan.pdf", "sheet": "p1", "answer": "GB-1251"}]}
+{"id": "p04", "type": "rank", "file": "B3_建材卸_価格表_scan.pdf", "sheet": "p1", "answer": "IN-CF00"}
+{"id": "p05", "type": "status", "answers": [{"file": "B3_建材卸_価格表_scan.pdf", "sheet": "p1", "answer": "ラワン合板"}, {"file": "B3_建材卸_価格表_scan.pdf", "sheet": "p1", "answer": "取り消し線は廃番"}]}
+{"id": "p06", "type": "link", "answers": [{"file": "B3_建材卸_価格表_scan.pdf", "sheet": "p1", "answer": "後継品MD-0302"}, {"file": "B3_建材卸_価格表_scan.pdf", "sheet": "p1", "answer": "1020"}]}
+{"id": "p07", "type": "note", "file": "B3_建材卸_価格表_scan.pdf", "sheet": "p1", "answer": "市内配送無料"}
+{"id": "p08", "type": "exact", "file": "B1_自動車部品_品番マスタ_scan.pdf", "sheet": "p3", "answer": "880"}
+{"id": "p09", "type": "rank", "file": "B1_自動車部品_品番マスタ_scan.pdf", "sheet": "p1", "answer": "BAT-6611"}
+{"id": "p10", "type": "variant", "file": "B5_楽器店_商品マスタ_scan.pdf", "sheet": "p3", "answer": "58240"}
+{"id": "p11", "type": "link", "file": "B5_楽器店_商品マスタ_scan.pdf", "sheet": "p5", "answer": "118000"}
+{"id": "p14", "type": "exact", "file": "C3_食品卸_請求書_scan.pdf", "sheet": "p1", "answer": "2380"}
+{"id": "p15", "type": "note", "file": "D3_産廃処理_料金と見積計算_scan.pdf", "sheet": "p1", "answer": "2400"}
+{"id": "p16", "type": "exact", "file": "D4_電気工事_積算書_scan.pdf", "sheet": "p3", "answer": "9600"}
+{"id": "p17", "type": "link", "file": "C4_リフォーム_見積書_scan.pdf", "sheet": "p1", "answer": "698000"}
+{"id": "p18", "type": "exact", "file": "C5_イベント機材_レンタル見積_scan.pdf", "sheet": "p3", "answer": "15000", "alt": [{"sheet": "p5", "answer": "15000"}, {"sheet": "p9", "answer": "15000"}]}
+{"id": "p19", "type": "paraphrase", "file": "B3_建材卸_価格表_scan.pdf", "sheet": "p1", "answer": "520"}
+{"id": "p20", "type": "variant", "file": "B3_建材卸_価格表_scan.pdf", "sheet": "p1", "answer": "1180", "alt": [{"sheet": "p1", "answer": "920"}, {"sheet": "p1", "answer": "1012"}]}
+{"id": "p21", "type": "list", "answers": [{"file": "B1_自動車部品_品番マスタ_scan.pdf", "sheet": "p3", "answer": "5760"}, {"file": "B1_自動車部品_品番マスタ_scan.pdf", "sheet": "p3", "answer": "6480", "alt": [{"sheet": "p4", "answer": "6480"}]}]}
+{"id": "p22", "type": "exact", "answers": [{"file": "C2_精密板金_注文書_scan.pdf", "sheet": "p2", "answer": "別途協議"}, {"file": "C2_精密板金_注文書_scan.pdf", "sheet": "p2", "answer": "3650"}]}
+{"id": "p23", "type": "paraphrase", "file": "D1_ペットホテル_料金表_scan.pdf", "sheet": "p1", "answer": "7200"}
