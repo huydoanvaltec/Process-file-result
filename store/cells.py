@@ -3,7 +3,8 @@ here: no header rows, no column names, no row kinds. A wrong guess about a table
 
     file    one per workbook, PDF or scan
     cell    every cell the readers gave: its text as shown, its number (Decimal, as text), formula, comment, place
-            (Excel sheet!A1, a PDF / scan page and the table's grid address, a PDF bbox) and the flags on it
+            (Excel sheet!A1, a PDF / scan page and the table's grid address, a PDF bbox) and the flags on it; a
+            formula the workbook holds no result for gets LibreOffice's result, flagged uncached
     region  the areas the tools found: Excel blocks (ks-xlsx-parser), PDF tables (Camelot), scan tables (OCR); the
             Excel cells outside every block are one more region per sheet, a page's text lines one per page
     unit    what search returns: one row of a table region, or the text of a text region cut at line ends; every
@@ -137,6 +138,12 @@ def read_excel(path: Path) -> dict:
         fl = list(flags.get((sheet, addr), [])) + (["hidden"] if sheet in hidden_sheets else [])
         sheets.setdefault(sheet, {"regions": [], "cells": {}})["cells"][addr] = {
             "v": v, "formula": formulas.get((sheet, addr)), "comment": comments.get((sheet, addr)), "flags": fl}
+    for c in o["layers"]["cells"]:  # a formula the file holds no result for: LibreOffice's result, flagged uncached
+        if o["values"].get(f"{c['sheet']}!{c['cell']}") in (None, "") and c.get("recalculated") not in (None, ""):
+            fl = list(dict.fromkeys(flags.get((c["sheet"], c["cell"]), []) + c.get("flags", []) + ["uncached"]))
+            sheets.setdefault(c["sheet"], {"regions": [], "cells": {}})["cells"][c["cell"]] = {
+                "v": c["recalculated"], "formula": c["formula"], "comment": comments.get((c["sheet"], c["cell"])),
+                "flags": fl}
     for (sheet, addr), text in comments.items():  # a comment on an empty cell is still what the file says there
         sheets[sheet]["cells"].setdefault(addr, {"v": "", "formula": None, "comment": text, "flags": []})
     for i, b in enumerate(o["blocks"]):

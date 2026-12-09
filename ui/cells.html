@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kho ô</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--line:#e3e6eb;--ink:#1f2633;--mute:#6b7280;
+--db:#2457c5;--dbbg:#eef3fd;--rag:#15803d;--ragbg:#eefaf2;--flag:#b91c1c;--flagbg:#fdf1f1;--ask:#7c3aed;--askbg:#f5f0ff}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 system-ui,-apple-system,"Segoe UI","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink)}
+header{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 16px;background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header h1{font-size:16px;margin:0 6px 0 0}
+select,input{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:#fff}
+select{max-width:320px}input{width:260px}
+button{font:inherit;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:pointer}
+button.go{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sum{padding:8px 16px;font-size:13px;color:var(--mute);background:var(--card);border-bottom:1px solid var(--line)}
+.wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);height:calc(100vh - 96px)}
+.orig{overflow:auto;padding:14px;border-right:1px solid var(--line)}
+.orig h2,.out h2{font-size:13px;color:var(--mute);margin:0 0 8px;font-weight:600}
+.pg{position:relative;background:#fff;border:1px solid var(--line);margin-bottom:12px}
+.pg img{width:100%;display:block;min-height:200px}
+.pg .no{position:absolute;top:4px;left:6px;font-size:11px;color:var(--mute);background:#fffc;padding:0 4px;border-radius:3px}
+.box{position:absolute;border:2px solid #f59e0b;background:#f59e0b40;pointer-events:none}
+.out{overflow:auto;padding:14px 18px 80px}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:14px;overflow:hidden}
+section>h3{margin:0;padding:9px 14px;font-size:15px;display:flex;align-items:baseline;gap:10px}
+section>h3 small{font-weight:400;color:var(--mute);font-size:13px}
+section.db>h3{background:var(--dbbg);color:var(--db)}section.rag>h3{background:var(--ragbg);color:var(--rag)}
+section.flag>h3{background:var(--flagbg);color:var(--flag)}section.ask>h3{background:var(--askbg);color:var(--ask)}
+.in{padding:10px 14px}
+.reg{margin-bottom:16px}.reg .cap{font-size:13px;color:var(--mute);margin-bottom:4px}.reg .cap b{color:var(--ink)}
+.scroll{overflow:auto;max-width:100%;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;font-size:13px;width:max-content;min-width:100%}
+th,td{border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:3px 7px;text-align:left;vertical-align:top;max-width:280px}
+th{background:#f7f8fa;font-weight:600;color:var(--mute);font-size:12px}
+td.c{cursor:pointer}td.c:hover{background:var(--dbbg)}
+td.struck{text-decoration:line-through;color:#9a3412}td.hidden{color:#9ca3af;font-style:italic}
+td.uncached{text-decoration:underline dotted}td.two{background:#fff4e5}td.cm::after{content:"◤";color:#f59e0b;font-size:9px;vertical-align:top;margin-left:2px}
+td.on{outline:2px solid #f59e0b;outline-offset:-2px}td.hit{background:#fef9c3}
+.unit{border:1px solid var(--line);border-left:3px solid var(--rag);border-radius:6px;padding:6px 10px;margin-bottom:6px;white-space:pre-wrap;font-size:13px}
+.unit .k{color:var(--mute);font-size:11px}
+.fl{padding:5px 0;border-bottom:1px solid var(--line);font-size:13px}.fl:last-child{border-bottom:0}.fl .why{color:var(--mute);font-size:12px}
+.more{color:var(--db);cursor:pointer;font-size:13px}.empty{color:var(--mute);font-size:13px}
+.res{border:1px solid var(--line);border-radius:6px;padding:6px 10px;margin-bottom:6px;white-space:pre-wrap;font-size:13px;cursor:pointer}
+.res:hover{background:var(--dbbg)}
+.ans{font-size:15px;white-space:pre-wrap;margin-bottom:8px}
+.cite{display:inline-block;border:1px solid var(--line);border-radius:5px;padding:1px 6px;margin:2px 4px 2px 0;cursor:pointer;font-size:12px}
+.cite:hover{background:var(--dbbg)}
+.bad{color:var(--flag)}.ok{color:var(--rag)}.mute{color:var(--mute);font-size:12px}
+#cell{position:fixed;right:18px;bottom:18px;width:380px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px #0002;padding:12px 14px;display:none;z-index:9;font-size:13px}
+#cell h4{margin:0 0 8px;font-size:14px}#cell .x{position:absolute;right:10px;top:6px;cursor:pointer;color:var(--mute);font-size:18px}
+#cell dl{display:grid;grid-template-columns:110px 1fr;gap:4px 8px;margin:0}#cell dt{color:var(--mute)}#cell dd{margin:0;word-break:break-all}
+.legend{font-size:12px;color:var(--mute);margin-bottom:8px}
+@media (max-width:900px){.wrap{grid-template-columns:1fr;height:auto}.orig{border-right:0}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Kho ô</h1>
+  <select id="store"></select>
+  <select id="file"></select>
+  <input id="q" placeholder="Tìm (tên, mã, nội dung)…"><button id="bs">Tìm</button>
+  <input id="a" placeholder="Hỏi (tiếng Nhật)…"><button class="go" id="ba">Hỏi</button>
+</header>
+<div class="sum" id="sum"></div>
+<div class="wrap">
+  <div class="orig"><h2>File gốc</h2><div id="pages"></div></div>
+  <div class="out">
+    <section class="ask" id="askbox" style="display:none"><h3 id="askh">Kết quả</h3><div class="in" id="askin"></div></section>
+    <section class="db"><h3>Vào DB <small>các vùng, mỗi ô đúng như file có; bấm ô để xem chi tiết</small></h3>
+      <div class="in"><div class="legend">gạch = chữ gạch ngang · <i>nghiêng</i> = dòng/sheet ẩn · gạch chấm = công thức không lưu kết quả (LibreOffice tính lại) · nền cam = hai bộ đọc khác nhau · ◤ = có comment</div><div id="regs"></div></div></section>
+    <section class="rag"><h3>Vào RAG <small>đơn vị tìm: mỗi dòng của vùng bảng, đoạn chữ của vùng chữ</small></h3><div class="in" id="units"></div></section>
+    <section class="flag"><h3>Cần người xem <small>cờ của bộ đọc</small></h3><div class="in" id="flags"></div></section>
+  </div>
+</div>
+<div id="cell"><span class="x" onclick="this.parentNode.style.display='none'">×</span><h4 id="ch"></h4><dl id="cd"></dl></div>
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const api=(p,o={})=>fetch(p+(p.includes("?")?"&":"?")+"store="+encodeURIComponent(S.store)).then(r=>r.json());
+const S={store:"d10",file:null,data:null,cells:{}};
+const colName=n=>{let s="";while(n>0){const m=(n-1)%26;s=String.fromCharCode(65+m)+s;n=Math.floor((n-1)/26)}return s};
+const flagsOf=c=>JSON.parse(c.flags||"[]");
+
+async function init(){
+  const st=await fetch("/api/cells/stores").then(r=>r.json());
+  $("#store").innerHTML=st.map(s=>`<option value="${s.id}" ${s.ready?"":"disabled"}>${s.id.toUpperCase()}${s.ready?"":" (chưa dựng)"}</option>`).join("");
+  $("#store").onchange=()=>{S.store=$("#store").value;loadFiles()};
+  $("#file").onchange=()=>openFile(+$("#file").value);
+  $("#bs").onclick=doSearch;$("#q").onkeydown=e=>e.key==="Enter"&&doSearch();
+  $("#ba").onclick=doAsk;$("#a").onkeydown=e=>e.key==="Enter"&&doAsk();
+  loadFiles();
+}
+async function loadFiles(){
+  const fs=await api("/api/cells/files");
+  $("#file").innerHTML=fs.map(f=>`<option value="${f.id}">${esc(f.name)}</option>`).join("");
+  const t=fs.reduce((a,f)=>({c:a.c+f.n_cells,r:a.r+f.n_regions,u:a.u+f.n_units}),{c:0,r:0,u:0});
+  $("#sum").textContent=`${fs.length} file · ${t.c.toLocaleString()} ô · ${t.r} vùng · ${t.u.toLocaleString()} đơn vị tìm`;
+  if(fs.length)openFile(fs[0].id);
+}
+async function openFile(fid,then){
+  if(S.file===fid&&S.data){then&&then();return}
+  S.file=fid;$("#file").value=fid;S.data=await api(`/api/cells/file/${fid}`);S.cells={};
+  const d=S.data;
+  $("#pages").innerHTML=Array.from({length:d.pages},(_,i)=>`<div class="pg" data-p="${i+1}"><span class="no">trang ${i+1}</span><img loading="lazy" src="/api/cells/page/${fid}/${i+1}.png?store=${S.store}"></div>`).join("")||'<div class="empty">Không có file gốc để hiện.</div>';
+  $("#regs").innerHTML=d.regions.map(region).join("")||'<div class="empty">Không có vùng.</div>';
+  $("#units").innerHTML=d.units.slice(0,60).map(unit).join("")+(d.units.length>60?`<div class="mute">… còn ${d.units.length-60} đơn vị</div>`:"");
+  $("#flags").innerHTML=d.flags.map(f=>`<div class="fl"><b>${esc(f.kind)}</b> ${esc(f.sheet||"")} ${esc(JSON.parse(f.cells||"[]").join(", "))}<div class="why">${esc(f.reason)}</div></div>`).join("")||'<div class="empty">Không có cờ.</div>';
+  document.querySelectorAll("td.c").forEach(td=>td.onclick=()=>showCell(+td.dataset.id));
+  then&&then();
+}
+function region(r){
+  const cols=[...new Set(r.rows.flatMap(x=>x.cells.map(c=>c.col)))].sort((a,b)=>a-b);
+  const text=r.kind==="text"&&r.tool!=="ks-xlsx-parser"&&r.ref.includes("#text");
+  r.rows.forEach(x=>x.cells.forEach(c=>S.cells[c.id]={...c,region:r}));
+  const head=text?"":`<tr><th></th>${cols.map(c=>`<th>${colName(c)}</th>`).join("")}</tr>`;
+  const body=r.rows.slice(0,300).map(x=>{const by=Object.fromEntries(x.cells.map(c=>[c.col,c]));
+    return `<tr><th>${text?"":x.row}</th>${cols.map(k=>{const c=by[k];if(!c)return"<td></td>";const f=flagsOf(c);
+      const cl=["c",f.includes("struck")&&"struck",f.includes("hidden")&&"hidden",f.includes("uncached")&&"uncached",(c.alt||f.includes("two_readers"))&&"two",c.comment&&"cm"].filter(Boolean).join(" ");
+      return `<td class="${cl}" data-id="${c.id}" id="c${c.id}">${esc(c.raw)}${c.alt?` <span class="mute">(${esc(c.alt)})</span>`:""}</td>`}).join("")}</tr>`}).join("");
+  const where=r.page?`trang ${r.page}`:esc(r.sheet);
+  return `<div class="reg" id="r${r.id}"><div class="cap"><b>${where}</b> · ${esc(r.ref)}${r.range?" "+esc(r.range):""} · ${r.kind==="table"?"bảng":"chữ"} · ${esc(r.tool||"phần còn lại của sheet")} · ${r.rows.length} dòng</div><div class="scroll"><table>${head}${body}</table></div>${r.rows.length>300?`<div class="mute">… ${r.rows.length-300} dòng nữa</div>`:""}</div>`;
+}
+function unit(u){return `<div class="unit"><span class="k">${u.kind==="row"?"dòng":"đoạn chữ"} · ${u.n_cells} ô</span>\n${esc(u.text)}</div>`}
+function showCell(id,scroll){
+  const c=S.cells[id];if(!c)return;
+  document.querySelectorAll("td.on").forEach(x=>x.classList.remove("on"));
+  const td=$("#c"+id);if(td){td.classList.add("on");scroll&&td.scrollIntoView({block:"center"})}
+  const f=flagsOf(c);
+  $("#ch").textContent=`${c.region.page?"trang "+c.region.page:c.region.sheet} · ${c.addr}`;
+  const rows=[["Chữ trong file",c.raw],["Số (Decimal)",c.norm_type==="decimal"?c.norm:"—"],["Công thức",c.formula],["Comment",c.comment],["Bộ đọc thứ hai",c.alt],["Cờ",f.join(", ")],["Vùng",c.region.ref+" ("+(c.region.tool||"")+")"],["Toạ độ trang",c.bbox]].filter(x=>x[1]);
+  $("#cd").innerHTML=rows.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join("");$("#cell").style.display="block";
+  document.querySelectorAll(".box").forEach(b=>b.remove());
+  if(c.bbox&&c.region.page){const pg=document.querySelector(`.pg[data-p="${c.region.page}"]`),img=pg&&pg.querySelector("img");
+    if(img){const b=JSON.parse(c.bbox),place=()=>{const k=img.clientWidth/(img.naturalWidth*72/110);const d=document.createElement("div");d.className="box";
+      Object.assign(d.style,{left:b[0]*k+"px",top:b[1]*k+"px",width:(b[2]-b[0])*k+"px",height:(b[3]-b[1])*k+"px"});pg.appendChild(d);scroll&&pg.scrollIntoView({block:"start"})};
+      img.complete&&img.naturalWidth?place():img.onload=place}}
+  else if(c.region.page&&scroll){const pg=document.querySelector(`.pg[data-p="${c.region.page}"]`);pg&&pg.scrollIntoView({block:"start"})}
+}
+function goto(fid,cellIds){openFile(fid,()=>{document.querySelectorAll("td.hit").forEach(x=>x.classList.remove("hit"));
+  cellIds.forEach(i=>{const td=$("#c"+i);td&&td.classList.add("hit")});cellIds.length&&showCell(cellIds[0],true)})}
+async function doSearch(){
+  const q=$("#q").value.trim();if(!q)return;box("Tìm: "+q,'<div class="mute">đang tìm…</div>');
+  const rs=await api("/api/cells/search?q="+encodeURIComponent(q));
+  S.res=rs;$("#askin").innerHTML=rs.map((r,i)=>`<div class="res" onclick="goto(${r.file_id},S.res[${i}].cells)"><b>${i+1}.</b> ${esc(r.text)}</div>`).join("")||'<div class="empty">Không tìm thấy.</div>';
+}
+async function doAsk(){
+  const q=$("#a").value.trim();if(!q)return;box("Hỏi: "+q,'<div class="mute">đang hỏi gpt-oss…</div>');
+  const a=await api("/api/cells/ask?q="+encodeURIComponent(q));
+  if(a.error){$("#askin").innerHTML=`<div class="bad">${esc(a.error)}</div>`;return}
+  S.ans=a;
+  const fl=a.flags.length?a.flags.map(f=>`<div class="bad">⚑ ${esc(f.kind)}: ${esc(JSON.stringify(Object.fromEntries(Object.entries(f).filter(([k])=>k!=="kind"))))}</div>`).join(""):'<div class="ok">✓ mọi số đều có ô nguồn, không có cờ</div>';
+  $("#askin").innerHTML=`<div class="ans">${esc(a.answer)}</div>
+   <div>${a.cites.map((c,i)=>`<span class="cite" onclick="S.ans.cites[${i}].file_id&&goto(S.ans.cites[${i}].file_id,[S.ans.cites[${i}].cell_id])">${esc(c.file)} · ${esc(c.addr)} = ${esc(c.raw)}</span>`).join("")||'<span class="mute">không trích ô nào</span>'}</div>
+   ${(a.calcs||[]).map(c=>`<div class="mute">phép tính: ${esc(c.expr)} = ${esc(c.result)}</div>`).join("")}
+   <div style="margin-top:6px">${fl}</div>
+   <div class="mute" style="margin-top:6px">các bước: ${a.trace.map(t=>esc(t.action)+(t.query?" «"+esc(t.query)+"»":"")+(t.region?" R"+t.region:"")).join(" → ")} · ${a.seconds} giây</div>`;
+}
+function box(h,html){$("#askbox").style.display="block";$("#askh").textContent=h;$("#askin").innerHTML=html}
+init();
+</script>
+</body>
+</html>

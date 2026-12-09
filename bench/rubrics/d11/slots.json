@@ -1,0 +1,157 @@
+{
+ "seed": 20261209,
+ "procedure": "random.Random(seed); types list (10 lookup, 5 lookup_variant, 5 attribute, 5 list_compare, 5 rule) shuffled; files list shuffled and paired with first 12 types (each file >=1); remaining 18 slots get rng.choice(files). Written before any question was drafted.",
+ "created": "2026-12-09",
+ "slots": [
+  {
+   "id": "h01",
+   "file": "wholesale_ja/03_customer_master_and_contract_prices.xlsx",
+   "type": "rule"
+  },
+  {
+   "id": "h02",
+   "file": "rental_ja/レンタル規約・見積ルール.xlsx",
+   "type": "lookup"
+  },
+  {
+   "id": "h03",
+   "file": "rental_ja/機材料金表.xlsx",
+   "type": "lookup_variant"
+  },
+  {
+   "id": "h04",
+   "file": "wholesale_ja/04_terms_and_delivery_rules.xlsx",
+   "type": "rule"
+  },
+  {
+   "id": "h05",
+   "file": "rental_ja/取引先マスタ.xlsx",
+   "type": "list_compare"
+  },
+  {
+   "id": "h06",
+   "file": "rental_ja/配送・スタッフ料金.xlsx",
+   "type": "attribute"
+  },
+  {
+   "id": "h07",
+   "file": "wholesale_ja/02_price_list_v2_2025-04.xlsx",
+   "type": "lookup"
+  },
+  {
+   "id": "h08",
+   "file": "rental_ja/見積_2025-オオタ建設.xlsx",
+   "type": "attribute"
+  },
+  {
+   "id": "h09",
+   "file": "wholesale_ja/05_quote_C-1002_2026-03-20.xlsx",
+   "type": "attribute"
+  },
+  {
+   "id": "h10",
+   "file": "wholesale_ja/06_quote_C-1003_2026-08-05.xlsx",
+   "type": "lookup"
+  },
+  {
+   "id": "h11",
+   "file": "rental_ja/見積_2025-ミナトプランニング.xlsx",
+   "type": "lookup"
+  },
+  {
+   "id": "h12",
+   "file": "wholesale_ja/01_price_list_latest_v3_2026-04.xlsx",
+   "type": "lookup_variant"
+  },
+  {
+   "id": "h13",
+   "file": "rental_ja/取引先マスタ.xlsx",
+   "type": "rule"
+  },
+  {
+   "id": "h14",
+   "file": "rental_ja/見積_2025-オオタ建設.xlsx",
+   "type": "lookup"
+  },
+  {
+   "id": "h15",
+   "file": "wholesale_ja/01_price_list_latest_v3_2026-04.xlsx",
+   "type": "rule"
+  },
+  {
+   "id": "h16",
+   "file": "rental_ja/見積_2025-ミナトプランニング.xlsx",
+   "type": "lookup"
+  },
+  {
+   "id": "h17",
+   "file": "rental_ja/レンタル規約・見積ルール.xlsx",
+   "type": "lookup"
+  },
+  {
+   "id": "h18",
+   "file": "rental_ja/レンタル規約・見積ルール.xlsx",
+   "type": "lookup"
+  },
+  {
+   "id": "h19",
+   "file": "wholesale_ja/04_terms_and_delivery_rules.xlsx",
+   "type": "lookup_variant"
+  },
+  {
+   "id": "h20",
+   "file": "rental_ja/機材料金表.xlsx",
+   "type": "attribute"
+  },
+  {
+   "id": "h21",
+   "file": "rental_ja/レンタル規約・見積ルール.xlsx",
+   "type": "list_compare"
+  },
+  {
+   "id": "h22",
+   "file": "wholesale_ja/03_customer_master_and_contract_prices.xlsx",
+   "type": "list_compare"
+  },
+  {
+   "id": "h23",
+   "file": "rental_ja/取引先マスタ.xlsx",
+   "type": "lookup"
+  },
+  {
+   "id": "h24",
+   "file": "wholesale_ja/04_terms_and_delivery_rules.xlsx",
+   "type": "attribute"
+  },
+  {
+   "id": "h25",
+   "file": "wholesale_ja/06_quote_C-1003_2026-08-05.xlsx",
+   "type": "lookup_variant"
+  },
+  {
+   "id": "h26",
+   "file": "rental_ja/見積_2025-オオタ建設.xlsx",
+   "type": "lookup_variant"
+  },
+  {
+   "id": "h27",
+   "file": "wholesale_ja/03_customer_master_and_contract_prices.xlsx",
+   "type": "list_compare"
+  },
+  {
+   "id": "h28",
+   "file": "rental_ja/配送・スタッフ料金.xlsx",
+   "type": "rule"
+  },
+  {
+   "id": "h29",
+   "file": "wholesale_ja/03_customer_master_and_contract_prices.xlsx",
+   "type": "list_compare"
+  },
+  {
+   "id": "h30",
+   "file": "rental_ja/見積_2025-オオタ建設.xlsx",
+   "type": "lookup"
+  }
+ ]
+}

@@ -51,6 +51,7 @@ XLSX_TOOLS = ROOT / "out" / "ui" / "xlsx_tools"
 XLSX_EVAL = ROOT / "out" / "d3_excel_readers" / "result.json"  # bench.eval_xlsx_readers: openpyxl / pandas / calamine scored
 DAYS_PAGE = Path(__file__).with_name("days.html")
 DB_PAGE = Path(__file__).with_name("db.html")  # /db: the D10 store in SQLite as it is kept (ui.db_view)
+CELLS_PAGE = Path(__file__).with_name("cells.html")  # /cells: the cell store, search and questions (ui.cells_view)
 D2_DOC_KS = ROOT / "out" / "d2_docling_ks" / "result.json"  # bench.eval_d2_docling_ks
 XLSX_VIEW = ROOT / "out" / "d3_view"  # bench.build_d3_view: each D3 workbook's cells and what the tools drew as tables
 DAYS_FILE = ROOT / "reports" / "days" / "days.json"  # the daily research log: edited on /days, kept in git
@@ -623,8 +624,37 @@ class Handler(BaseHTTPRequestHandler):
             return self.json({"error": str(e)}, 400)
         return self.send(404, b"not found", "text/plain")
 
+    def cells_api(self, path: str) -> None:
+        from ui import cells_view as cv
+        q = urllib.parse.parse_qs(urllib.parse.urlsplit(self.path).query)
+        store = q.get("store", ["d10"])[0]
+        if store not in cv.STORES:
+            return self.json({"error": f"no store {store}"}, 400)
+        try:
+            if path == "/api/cells/stores":
+                return self.json(cv.stores())
+            if path == "/api/cells/files":
+                return self.json(cv.files(store))
+            if m := re.fullmatch(r"/api/cells/file/(\d+)", path):
+                return self.json(cv.file(store, int(m[1])))
+            if path == "/api/cells/search" and q.get("q"):
+                return self.json(cv.search(store, q["q"][0]))
+            if path == "/api/cells/ask" and q.get("q"):
+                return self.json(cv.ask(store, q["q"][0]))
+            if m := re.fullmatch(r"/api/cells/page/(\d+)/(\d+)\.png", path):
+                png = cv.page_png(store, int(m[1]), int(m[2]))
+                if png:
+                    return self.send(200, png, "image/png")
+        except (ValueError, TypeError, OSError) as e:
+            return self.json({"error": str(e)}, 400)
+        return self.send(404, b"not found", "text/plain")
+
     def do_GET(self) -> None:
         path = self.path.split("?")[0]
+        if path == "/cells":
+            return self.send(200, CELLS_PAGE.read_bytes(), "text/html; charset=utf-8")
+        if path.startswith("/api/cells/"):
+            return self.cells_api(path)
         if path == "/":
             return self.send(200, PAGE.read_bytes(), "text/html; charset=utf-8")
         if path == "/pdf":
