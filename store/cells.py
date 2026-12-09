@@ -83,6 +83,9 @@ RRF_K = 60  # the usual constant of reciprocal rank fusion (Cormack et al. 2009)
 HEAD_CHARS = 200
 NUMBER = re.compile(r"[¥￥]?\s*([+-]?[\d,]*\d(?:\.\d+)?)\s*円?")
 MARK = {"struck": "取消線", "hidden": "非表示"}  # how a held-back cell reads in a unit (what the file shows, in words)
+# Flags the readers draw from their own guess of a table's header and data rows (ingest.flags: no header row found,
+# blocks touching, a text row in a column of numbers). This store makes no such guess, so they are not kept.
+SHAPE_FLAGS = {"layout_ambiguous", "type_odd"}
 
 
 def number(v) -> tuple[str, str | None]:
@@ -128,6 +131,7 @@ def read_excel(path: Path) -> dict:
     s = o["store"]
     formulas = {(c["sheet"], c["cell"]): c["formula"] for c in o["layers"]["cells"]}
     comments = {(sh["name"], n["cell"]): n["text"] for sh in s["sheets"] for n in sh["notes"] if n.get("mark") == "comment"}
+    s["flags"] = [f for f in s["flags"] if f["kind"] not in SHAPE_FLAGS]
     flags = _flags(s["flags"])
     hidden_sheets = {sh["name"] for sh in s["sheets"] if sh["state"] != "visible"}
     sheets = {sh["name"]: {"regions": [], "cells": {}} for sh in s["sheets"]}
@@ -164,6 +168,7 @@ def read_pages(paths: list[Path]) -> dict:
     for p in paths:
         o = json.loads(p.read_text(encoding="utf-8"))
         md5s.append(o["md5"])
+        o["flags"] = [f for f in o["flags"] if f["kind"] not in SHAPE_FLAGS]
         fl = _flags(o["flags"])
         readers = {(f["sheet"], c): f["detail"] for f in o["flags"] if f["kind"] == "two_readers" for c in f["cells"]}
         for pg in o["pages"]:
