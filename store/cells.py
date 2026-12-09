@@ -138,8 +138,13 @@ def read_excel(path: Path) -> dict:
         fl = list(flags.get((sheet, addr), [])) + (["hidden"] if sheet in hidden_sheets else [])
         sheets.setdefault(sheet, {"regions": [], "cells": {}})["cells"][addr] = {
             "v": v, "formula": formulas.get((sheet, addr)), "comment": comments.get((sheet, addr)), "flags": fl}
-    for c in o["layers"]["cells"]:  # a formula the file holds no result for: LibreOffice's result, flagged uncached
-        if o["values"].get(f"{c['sheet']}!{c['cell']}") in (None, "") and c.get("recalculated") not in (None, ""):
+    for c in o["layers"]["cells"]:
+        # the flags of the recalculation (stale, error, volatile, circular...) on the cells the file holds
+        cell = sheets.get(c["sheet"], {}).get("cells", {}).get(c["cell"])
+        if cell is not None:
+            cell["flags"] = list(dict.fromkeys(cell["flags"] + c.get("flags", [])))
+        # a formula the file holds no result for: LibreOffice's result, flagged uncached
+        elif c.get("recalculated") not in (None, ""):
             fl = list(dict.fromkeys(flags.get((c["sheet"], c["cell"]), []) + c.get("flags", []) + ["uncached"]))
             sheets.setdefault(c["sheet"], {"regions": [], "cells": {}})["cells"][c["cell"]] = {
                 "v": c["recalculated"], "formula": c["formula"], "comment": comments.get((c["sheet"], c["cell"])),
