@@ -1,0 +1,4668 @@
+{
+ "source_xlsx": "data/excel_fake/d4_formula/D3_販管費_予算実績ダッシュボード_Q1.xlsx",
+ "source_expected": "data/excel_fake/d4_formula/D3_販管費_予算実績ダッシュボード_Q1.json",
+ "pdf": "data/excel_fake/pdf/d4_formula/D3_販管費_予算実績ダッシュボード_Q1.scan_light.pdf",
+ "group": "Mixed",
+ "level": 3,
+ "title": "販管費 予算実績ダッシュボード（第1四半期）",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 7,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "費目マスタ",
+  "仕訳明細",
+  "4月",
+  "5月",
+  "6月",
+  "四半期集計",
+  "ダッシュボード"
+ ],
+ "present": [
+  {
+   "sheet": "費目マスタ",
+   "addr": "A1",
+   "text": "費目コード",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "費目マスタ",
+   "addr": "B1",
+   "text": "費目名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "費目マスタ",
+   "addr": "C1",
+   "text": "区分",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "費目マスタ",
+   "addr": "A2",
+   "text": "610",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "費目マスタ",
+   "addr": "B2",
+   "text": "旅費交通費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "費目マスタ",
+   "addr": "C2",
+   "text": "販管費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3,
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "sheet": "費目マスタ",
+   "addr": "A3",
+   "text": "620",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "費目マスタ",
+   "addr": "B3",
+   "text": "広告宣伝費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "費目マスタ",
+   "addr": "C3",
+   "text": "販管費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3,
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "sheet": "費目マスタ",
+   "addr": "A4",
+   "text": "630",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "費目マスタ",
+   "addr": "B4",
+   "text": "通信費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "費目マスタ",
+   "addr": "C4",
+   "text": "販管費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3,
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "sheet": "費目マスタ",
+   "addr": "A5",
+   "text": "640",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "費目マスタ",
+   "addr": "B5",
+   "text": "消耗品費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "費目マスタ",
+   "addr": "C5",
+   "text": "販管費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3,
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A1",
+   "text": "日付",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B1",
+   "text": "月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C1",
+   "text": "費目コード",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D1",
+   "text": "費目名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E1",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F1",
+   "text": "摘要",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A2",
+   "text": "2026/04/03",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B2",
+   "text": "4月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C2",
+   "text": "610",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D2",
+   "text": "旅費交通費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E2",
+   "text": "84,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F2",
+   "text": "大阪出張",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A3",
+   "text": "2026/04/10",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B3",
+   "text": "4月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C3",
+   "text": "620",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D3",
+   "text": "広告宣伝費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E3",
+   "text": "350,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F3",
+   "text": "新聞広告",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A4",
+   "text": "2026/04/18",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B4",
+   "text": "4月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C4",
+   "text": "630",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D4",
+   "text": "通信費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E4",
+   "text": "46,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F4",
+   "text": "回線費4月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A5",
+   "text": "2026/04/25",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B5",
+   "text": "4月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C5",
+   "text": "640",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D5",
+   "text": "消耗品費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E5",
+   "text": "27,350",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F5",
+   "text": "事務用品",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A6",
+   "text": "2026/04/28",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B6",
+   "text": "4月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C6",
+   "text": "610",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D6",
+   "text": "旅費交通費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E6",
+   "text": "15,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F6",
+   "text": "近隣交通費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A7",
+   "text": "2026/05/09",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B7",
+   "text": "5月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C7",
+   "text": "620",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D7",
+   "text": "広告宣伝費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E7",
+   "text": "1,280,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F7",
+   "text": "展示会出展",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A8",
+   "text": "2026/05/14",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B8",
+   "text": "5月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C8",
+   "text": "610",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D8",
+   "text": "旅費交通費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E8",
+   "text": "126,400",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F8",
+   "text": "福岡出張",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A9",
+   "text": "2026/05/18",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B9",
+   "text": "5月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C9",
+   "text": "630",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D9",
+   "text": "通信費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E9",
+   "text": "46,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F9",
+   "text": "回線費5月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A10",
+   "text": "2026/05/22",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B10",
+   "text": "5月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C10",
+   "text": "640",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D10",
+   "text": "消耗品費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E10",
+   "text": "61,900",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F10",
+   "text": "トナー一括",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A11",
+   "text": "2026/05/30",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B11",
+   "text": "5月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C11",
+   "text": "620",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D11",
+   "text": "広告宣伝費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E11",
+   "text": "98,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F11",
+   "text": "Web広告",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A12",
+   "text": "2026/06/04",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B12",
+   "text": "6月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C12",
+   "text": "610",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D12",
+   "text": "旅費交通費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E12",
+   "text": "52,300",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F12",
+   "text": "名古屋出張",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A13",
+   "text": "2026/06/11",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B13",
+   "text": "6月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C13",
+   "text": "630",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D13",
+   "text": "通信費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E13",
+   "text": "46,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F13",
+   "text": "回線費6月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A14",
+   "text": "2026/06/16",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B14",
+   "text": "6月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C14",
+   "text": "640",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D14",
+   "text": "消耗品費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E14",
+   "text": "18,450",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F14",
+   "text": "事務用品",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A15",
+   "text": "2026/06/20",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B15",
+   "text": "6月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C15",
+   "text": "620",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D15",
+   "text": "広告宣伝費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E15",
+   "text": "240,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F15",
+   "text": "雑誌広告",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "A16",
+   "text": "2026/06/27",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "B16",
+   "text": "6月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "C16",
+   "text": "610",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "D16",
+   "text": "旅費交通費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "E16",
+   "text": "9,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "仕訳明細",
+   "addr": "F16",
+   "text": "近隣交通費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A1",
+   "text": "4月 販管費 予算実績",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A3",
+   "text": "費目コード",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B3",
+   "text": "費目名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "E3",
+   "text": "差異",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A4",
+   "text": "610",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B4",
+   "text": "旅費交通費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C4",
+   "text": "120,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D4",
+   "text": "99,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "E4",
+   "text": "20,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A5",
+   "text": "620",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B5",
+   "text": "広告宣伝費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C5",
+   "text": "400,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D5",
+   "text": "350,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "E5",
+   "text": "50,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A6",
+   "text": "630",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B6",
+   "text": "通信費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C6",
+   "text": "50,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D6",
+   "text": "46,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "E6",
+   "text": "3,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A7",
+   "text": "640",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B7",
+   "text": "消耗品費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C7",
+   "text": "40,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D7",
+   "text": "27,350",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "E7",
+   "text": "12,650",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A8",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C8",
+   "text": "610,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D8",
+   "text": "523,950",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3,
+    6
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "E8",
+   "text": "86,050",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A1",
+   "text": "5月 販管費 予算実績",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A3",
+   "text": "費目コード",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B3",
+   "text": "費目名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "E3",
+   "text": "差異",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A4",
+   "text": "610",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B4",
+   "text": "旅費交通費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C4",
+   "text": "150,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D4",
+   "text": "126,400",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "E4",
+   "text": "23,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A5",
+   "text": "620",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B5",
+   "text": "広告宣伝費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C5",
+   "text": "1,000,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D5",
+   "text": "1,378,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "E5",
+   "text": "-378,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A6",
+   "text": "630",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B6",
+   "text": "通信費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C6",
+   "text": "50,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D6",
+   "text": "46,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "E6",
+   "text": "3,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A7",
+   "text": "640",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B7",
+   "text": "消耗品費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C7",
+   "text": "40,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D7",
+   "text": "61,900",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "E7",
+   "text": "-21,900",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A8",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C8",
+   "text": "1,240,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D8",
+   "text": "1,613,100",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "E8",
+   "text": "-373,100",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A1",
+   "text": "6月 販管費 予算実績",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A3",
+   "text": "費目コード",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B3",
+   "text": "費目名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "E3",
+   "text": "差異",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A4",
+   "text": "610",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B4",
+   "text": "旅費交通費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C4",
+   "text": "120,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D4",
+   "text": "62,100",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "E4",
+   "text": "57,900",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A5",
+   "text": "620",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B5",
+   "text": "広告宣伝費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C5",
+   "text": "300,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D5",
+   "text": "240,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "E5",
+   "text": "60,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A6",
+   "text": "630",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B6",
+   "text": "通信費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C6",
+   "text": "50,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D6",
+   "text": "46,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "E6",
+   "text": "3,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A7",
+   "text": "640",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B7",
+   "text": "消耗品費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C7",
+   "text": "40,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D7",
+   "text": "18,450",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "E7",
+   "text": "21,550",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A8",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C8",
+   "text": "510,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D8",
+   "text": "367,350",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "E8",
+   "text": "142,650",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "A1",
+   "text": "第1四半期 集計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "A3",
+   "text": "費目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "B3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "C3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "D3",
+   "text": "差異",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "A4",
+   "text": "旅費交通費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "B4",
+   "text": "390,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "C4",
+   "text": "288,300",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "D4",
+   "text": "101,700",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "A5",
+   "text": "広告宣伝費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "B5",
+   "text": "1,700,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "C5",
+   "text": "1,968,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "D5",
+   "text": "-268,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "A6",
+   "text": "通信費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "B6",
+   "text": "150,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "C6",
+   "text": "140,400",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "D6",
+   "text": "9,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "A7",
+   "text": "消耗品費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "B7",
+   "text": "120,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "C7",
+   "text": "107,700",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "D7",
+   "text": "12,300",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "A8",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "B8",
+   "text": "2,360,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "C8",
+   "text": "2,504,400",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "D8",
+   "text": "-144,400",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "A10",
+   "text": "月別推移",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "B10",
+   "text": "4月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "C10",
+   "text": "5月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "D10",
+   "text": "6月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "A11",
+   "text": "実績合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "B11",
+   "text": "523,950",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3,
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "C11",
+   "text": "1,613,100",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "四半期集計",
+   "addr": "D11",
+   "text": "367,350",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "ダッシュボード",
+   "addr": "A1",
+   "text": "販管費ダッシュボード（第1四半期）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "ダッシュボード",
+   "addr": "A3",
+   "text": "四半期 実績合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "ダッシュボード",
+   "addr": "B3",
+   "text": "2,504,400",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "ダッシュボード",
+   "addr": "A4",
+   "text": "予算消化率",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "ダッシュボード",
+   "addr": "B4",
+   "text": "106.1%",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "ダッシュボード",
+   "addr": "A5",
+   "text": "最新月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "ダッシュボード",
+   "addr": "B5",
+   "text": "6月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "ダッシュボード",
+   "addr": "A6",
+   "text": "最新月の実績",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "ダッシュボード",
+   "addr": "B6",
+   "text": "367,350",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "ダッシュボード",
+   "addr": "A8",
+   "text": "コメント：広告宣伝費は5月の展示会出展により月次予算を超過しましたが、四半期では予算内に収まっています。旅費交通費は出張増加により予算をやや上回りました。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "仕訳明細",
+    "addr": "B2",
+    "text": "=MONTH(A2)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D2",
+    "text": "=VLOOKUP(C2,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "B3",
+    "text": "=MONTH(A3)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D3",
+    "text": "=VLOOKUP(C3,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "B4",
+    "text": "=MONTH(A4)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D4",
+    "text": "=VLOOKUP(C4,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "B5",
+    "text": "=MONTH(A5)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D5",
+    "text": "=VLOOKUP(C5,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "B6",
+    "text": "=MONTH(A6)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D6",
+    "text": "=VLOOKUP(C6,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "B7",
+    "text": "=MONTH(A7)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D7",
+    "text": "=VLOOKUP(C7,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "B8",
+    "text": "=MONTH(A8)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D8",
+    "text": "=VLOOKUP(C8,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "B9",
+    "text": "=MONTH(A9)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D9",
+    "text": "=VLOOKUP(C9,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "B10",
+    "text": "=MONTH(A10)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D10",
+    "text": "=VLOOKUP(C10,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "B11",
+    "text": "=MONTH(A11)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D11",
+    "text": "=VLOOKUP(C11,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "B12",
+    "text": "=MONTH(A12)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D12",
+    "text": "=VLOOKUP(C12,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "B13",
+    "text": "=MONTH(A13)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D13",
+    "text": "=VLOOKUP(C13,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "B14",
+    "text": "=MONTH(A14)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D14",
+    "text": "=VLOOKUP(C14,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "B15",
+    "text": "=MONTH(A15)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D15",
+    "text": "=VLOOKUP(C15,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "B16",
+    "text": "=MONTH(A16)&\"月\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": "D16",
+    "text": "=VLOOKUP(C16,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "B4",
+    "text": "=VLOOKUP($A4,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "D4",
+    "text": "=SUMIFS(仕訳明細!$E$2:$E$16,仕訳明細!$B$2:$B$16,\"4月\",仕訳明細!$C$2:$C$16,$A4)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "E4",
+    "text": "=C4-D4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "B5",
+    "text": "=VLOOKUP($A5,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "D5",
+    "text": "=SUMIFS(仕訳明細!$E$2:$E$16,仕訳明細!$B$2:$B$16,\"4月\",仕訳明細!$C$2:$C$16,$A5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "E5",
+    "text": "=C5-D5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "B6",
+    "text": "=VLOOKUP($A6,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "D6",
+    "text": "=SUMIFS(仕訳明細!$E$2:$E$16,仕訳明細!$B$2:$B$16,\"4月\",仕訳明細!$C$2:$C$16,$A6)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "E6",
+    "text": "=C6-D6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "B7",
+    "text": "=VLOOKUP($A7,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "D7",
+    "text": "=SUMIFS(仕訳明細!$E$2:$E$16,仕訳明細!$B$2:$B$16,\"4月\",仕訳明細!$C$2:$C$16,$A7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "E7",
+    "text": "=C7-D7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "C8",
+    "text": "=SUM(C4:C7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "D8",
+    "text": "=SUM(D4:D7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "E8",
+    "text": "=SUM(E4:E7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "B4",
+    "text": "=VLOOKUP($A4,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "D4",
+    "text": "=SUMIFS(仕訳明細!$E$2:$E$16,仕訳明細!$B$2:$B$16,\"5月\",仕訳明細!$C$2:$C$16,$A4)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "E4",
+    "text": "=C4-D4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "B5",
+    "text": "=VLOOKUP($A5,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "D5",
+    "text": "=SUMIFS(仕訳明細!$E$2:$E$16,仕訳明細!$B$2:$B$16,\"5月\",仕訳明細!$C$2:$C$16,$A5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "E5",
+    "text": "=C5-D5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "B6",
+    "text": "=VLOOKUP($A6,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "D6",
+    "text": "=SUMIFS(仕訳明細!$E$2:$E$16,仕訳明細!$B$2:$B$16,\"5月\",仕訳明細!$C$2:$C$16,$A6)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "E6",
+    "text": "=C6-D6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "B7",
+    "text": "=VLOOKUP($A7,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "D7",
+    "text": "=SUMIFS(仕訳明細!$E$2:$E$16,仕訳明細!$B$2:$B$16,\"5月\",仕訳明細!$C$2:$C$16,$A7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "E7",
+    "text": "=C7-D7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "C8",
+    "text": "=SUM(C4:C7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "D8",
+    "text": "=SUM(D4:D7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "E8",
+    "text": "=SUM(E4:E7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "B4",
+    "text": "=VLOOKUP($A4,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "D4",
+    "text": "=SUMIFS(仕訳明細!$E$2:$E$16,仕訳明細!$B$2:$B$16,\"6月\",仕訳明細!$C$2:$C$16,$A4)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "E4",
+    "text": "=C4-D4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "B5",
+    "text": "=VLOOKUP($A5,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "D5",
+    "text": "=SUMIFS(仕訳明細!$E$2:$E$16,仕訳明細!$B$2:$B$16,\"6月\",仕訳明細!$C$2:$C$16,$A5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "E5",
+    "text": "=C5-D5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "B6",
+    "text": "=VLOOKUP($A6,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "D6",
+    "text": "=SUMIFS(仕訳明細!$E$2:$E$16,仕訳明細!$B$2:$B$16,\"6月\",仕訳明細!$C$2:$C$16,$A6)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "E6",
+    "text": "=C6-D6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "B7",
+    "text": "=VLOOKUP($A7,費目マスタ!$A$2:$B$5,2,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "D7",
+    "text": "=SUMIFS(仕訳明細!$E$2:$E$16,仕訳明細!$B$2:$B$16,\"6月\",仕訳明細!$C$2:$C$16,$A7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "E7",
+    "text": "=C7-D7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "C8",
+    "text": "=SUM(C4:C7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "D8",
+    "text": "=SUM(D4:D7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "E8",
+    "text": "=SUM(E4:E7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "A4",
+    "text": "=費目マスタ!B2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "B4",
+    "text": "=SUM('4月:6月'!C4)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "C4",
+    "text": "=SUM('4月:6月'!D4)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "D4",
+    "text": "=B4-C4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "A5",
+    "text": "=費目マスタ!B3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "B5",
+    "text": "=SUM('4月:6月'!C5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "C5",
+    "text": "=SUM('4月:6月'!D5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "D5",
+    "text": "=B5-C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "A6",
+    "text": "=費目マスタ!B4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "B6",
+    "text": "=SUM('4月:6月'!C6)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "C6",
+    "text": "=SUM('4月:6月'!D6)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "D6",
+    "text": "=B6-C6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "A7",
+    "text": "=費目マスタ!B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "B7",
+    "text": "=SUM('4月:6月'!C7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "C7",
+    "text": "=SUM('4月:6月'!D7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "D7",
+    "text": "=B7-C7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "B8",
+    "text": "=SUM(B4:B7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "C8",
+    "text": "=SUM(C4:C7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "D8",
+    "text": "=SUM(D4:D7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "B11",
+    "text": "='4月'!D8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "C11",
+    "text": "='5月'!D8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": "D11",
+    "text": "='6月'!D8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ダッシュボード",
+    "addr": "B3",
+    "text": "=四半期集計!C8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ダッシュボード",
+    "addr": "B4",
+    "text": "=四半期集計!C8/四半期集計!B8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ダッシュボード",
+    "addr": "B5",
+    "text": "=OFFSET(四半期集計!$A$10,0,COUNT(四半期集計!$B$11:$D$11))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ダッシュボード",
+    "addr": "B6",
+    "text": "=OFFSET(四半期集計!$A$11,0,COUNT(四半期集計!$B$11:$D$11))",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "費目マスタ",
+    "addr": null,
+    "text": "費目マスタ",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕訳明細",
+    "addr": null,
+    "text": "仕訳明細",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": null,
+    "text": "4月",
+    "checkable": false
+   },
+   {
+    "sheet": "5月",
+    "addr": null,
+    "text": "5月",
+    "checkable": false
+   },
+   {
+    "sheet": "6月",
+    "addr": null,
+    "text": "6月",
+    "checkable": false
+   },
+   {
+    "sheet": "四半期集計",
+    "addr": null,
+    "text": "四半期集計",
+    "checkable": false
+   },
+   {
+    "sheet": "ダッシュボード",
+    "addr": null,
+    "text": "ダッシュボード",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d4_formula/D3_販管費_予算実績ダッシュボード_Q1.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "light",
+  "seed": [
+   20261119,
+   3310351439,
+   0
+  ],
+  "params": {
+   "dpi": 300,
+   "color": false,
+   "skew_deg": [
+    0.1,
+    0.5
+   ],
+   "shift_px": 6,
+   "contrast": 0.95,
+   "paper": 248,
+   "blur": 0.3,
+   "noise": 3.0,
+   "speckle": 0.0,
+   "lighting": 0.0,
+   "fold": 0.0,
+   "jpeg_q": 85,
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": 0.333,
+    "shift_px": [
+     0,
+     5
+    ]
+   },
+   {
+    "page": 2,
+    "skew_deg": -0.229,
+    "shift_px": [
+     4,
+     6
+    ]
+   },
+   {
+    "page": 3,
+    "skew_deg": -0.15,
+    "shift_px": [
+     6,
+     0
+    ]
+   },
+   {
+    "page": 4,
+    "skew_deg": 0.351,
+    "shift_px": [
+     5,
+     6
+    ]
+   },
+   {
+    "page": 5,
+    "skew_deg": -0.233,
+    "shift_px": [
+     2,
+     1
+    ]
+   },
+   {
+    "page": 6,
+    "skew_deg": -0.368,
+    "shift_px": [
+     4,
+     -6
+    ]
+   },
+   {
+    "page": 7,
+    "skew_deg": -0.365,
+    "shift_px": [
+     -5,
+     -6
+    ]
+   }
+  ]
+ }
+}

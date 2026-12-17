@@ -1,0 +1,86 @@
+{
+ "file": "data/excel_fake/pdf/d9_classify/d9_13_edge_rotated.pdf",
+ "pages": 3,
+ "class": "mixed",
+ "content_class": "table_heavy",
+ "content_chars": {
+  "table": 1901,
+  "text": 65
+ },
+ "edge_cases": [
+  "native_rot90",
+  "scan_sideways"
+ ],
+ "page_labels": [
+  {
+   "source_xlsx": "data/excel_fake/core/C1_印刷簡易見積書.xlsx",
+   "source_page": 1,
+   "construction": "native_rot90",
+   "content": "table",
+   "content_chars": {
+    "table": 136,
+    "text": 0,
+    "other": 91
+   },
+   "rotation": 90,
+   "rotate_attr": 90,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "note": "trang native đặt /Rotate 90: hiển thị xoay 90° theo chiều kim đồng hồ",
+   "page": 1,
+   "has_text_layer": true,
+   "text_layer_chars": 226,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 90
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/B1_文具商品マスタ.xlsx",
+   "source_page": 1,
+   "construction": "scan_sideways",
+   "content": "table",
+   "content_chars": {
+    "table": 1560,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 90,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "light",
+   "has_text_layer_construction": false,
+   "scan_drawn": {
+    "skew_deg": -0.373,
+    "shift_px": [
+     -2,
+     4
+    ]
+   },
+   "note": "giấy đặt ngang khi quét: nội dung ảnh xoay 90° theo chiều kim đồng hồ, /Rotate 0",
+   "page": 2,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/C3_造園工事見積書.xlsx",
+   "source_page": 1,
+   "construction": "native",
+   "content": "table",
+   "content_chars": {
+    "table": 205,
+    "text": 65,
+    "other": 159
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 3,
+   "has_text_layer": true,
+   "text_layer_chars": 429,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  }
+ ]
+}

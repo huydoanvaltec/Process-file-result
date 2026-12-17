@@ -1,0 +1,149 @@
+SCHEMA DB VÀ RAG - GIẢI THÍCH TỪNG TRƯỜNG
+==========================================
+
+DB và RAG nằm chung một file SQLite.
+- DB (4 bảng: file, region, cell, flag): giữ nguyên dữ liệu như file có; mọi con số đều lấy từ đây.
+- RAG (3 bảng: unit, unit_cell, unit_fts): dùng để tìm kiếm; dựng lại được hoàn toàn từ DB.
+
+Ví dụ lấy từ DB 60 file, chủ yếu file bảng giá B3_建材卸_価格表.xlsx.
+
+Quan hệ giữa các bảng:
+
+    file ─┬─ region ─┬─ cell ◄── unit_cell ──► unit ── unit_fts
+          │          └────────────────────────► unit
+          └─ flag
+
+- Một file có nhiều vùng; một vùng có nhiều ô.
+- Một vùng được chia thành nhiều đơn vị tìm.
+- Mỗi đơn vị trỏ về các ô của nó qua unit_cell; mỗi ô nằm trong đúng 1 đơn vị.
+
+
+1. BẢNG file - mỗi file đã đọc
+------------------------------
+id      số    Khoá của file; các bảng khác trỏ về đây.                        Ví dụ: 8
+name    chữ   Tên file. Bản scan có thêm "_scan".                             Ví dụ: B3_建材卸_価格表.xlsx
+kind    chữ   Loại file: excel / pdf / scan.                                  Ví dụ: excel
+md5     chữ   Dấu vân tay nội dung file: sửa một ký tự là md5 đổi.            Ví dụ: 12592c2799180517e0fe24888a209a88
+              Với scan, mỗi trang được đọc riêng nên là md5 các trang nối bằng dấu phẩy.
+
+
+2. BẢNG region - các vùng trong file
+------------------------------------
+id        số    Khoá của vùng; LLM gọi vùng bằng số này (R33).                Ví dụ: 33
+file_id   số    Vùng thuộc file nào (-> file.id).                             Ví dụ: 8
+sheet     chữ   Tên sheet (Excel) hoặc trang p1, p2... (PDF / scan).          Ví dụ: 価格表
+page      số    Số trang (PDF / scan); Excel để trống.
+ref       chữ   Tên vùng:                                                     Ví dụ: 価格表#2
+                - Excel: sheet#số thứ tự
+                - bảng PDF / scan: p1.t3 (trang 1, bảng 3)
+                - ô Excel ngoài mọi vùng: sheet#rest
+                - chữ ngoài bảng của PDF / scan: p1#text
+range     chữ   Phạm vi vùng trên sheet (Excel); PDF / scan để trống.         Ví dụ: A4:J19
+kind      chữ   table (bảng) hoặc text (vùng chữ).                            Ví dụ: table
+tool      chữ   Công cụ tìm ra vùng: ks-xlsx-parser, camelot, ocr,            Ví dụ: ks-xlsx-parser
+                pdfplumber (chữ ngoài bảng PDF); trống với ô ngoài mọi vùng.
+
+
+3. BẢNG cell - từng ô của file (bảng chính)
+-------------------------------------------
+Ví dụ là ô G15 (giá 一般 税込 của GB-1251), trừ khi ghi khác.
+
+id          số    Khoá của ô.                                                 Ví dụ: 2371
+file_id     số    Ô thuộc file nào.                                           Ví dụ: 8
+region_id   số    Ô thuộc vùng nào; mỗi ô thuộc đúng 1 vùng.                  Ví dụ: 33
+sheet       chữ   Tên sheet hoặc trang (chép lại để tra nhanh).               Ví dụ: 価格表
+page        số    Số trang (PDF / scan).
+addr        chữ   Địa chỉ ô:                                                  Ví dụ: G15
+                  - Excel: G15
+                  - PDF / scan: p1.t3!H15 (bảng p1.t3, ô H15 trong lưới của bảng)
+                  - dòng chữ ngoài bảng: p1#text!3 (dòng thứ 3 của trang)
+row, col    số    Số dòng, số cột (A = 1); dùng để xếp ô đúng thứ tự.         Ví dụ: 15, 7
+raw         chữ   Chữ đúng như file hiện ra (số Excel viết gọn: 1298.0 -> 1298).  Ví dụ: 1298
+norm_type   chữ   decimal nếu ô là số, text nếu là chữ.                       Ví dụ: decimal
+norm        chữ   Giá trị số dạng thập phân chính xác, đã bỏ dấu phẩy và ký hiệu yên.  Ví dụ: 1298
+                  Lưu dạng chữ để không bị làm tròn; chỉ có khi norm_type = decimal.
+formula     chữ   Công thức Excel nếu có.                                     Ví dụ: =ROUNDDOWN(F15*(1+税率),0)
+comment     chữ   Comment gắn vào ô.                                          Ví dụ (ô F14): 旧価格 598円（2025年9月まで）
+alt         chữ   Cách đọc thứ hai khi hai bộ đọc PDF đọc khác nhau (Camelot khác pdfplumber); bình thường để trống.
+bbox        chữ   Toạ độ ô trên trang PDF [trái, trên, phải, dưới], đơn vị point; dùng để tô ô trên trang gốc.
+                  Excel và scan để trống.                                     Ví dụ (ô PDF): [483.93, 278.88, 538.64, 284.88]
+via_merge   chữ   Có trong schema nhưng hiện chưa ghi gì (0/102.824 ô). Chữ chép xuống từ ô gộp chỉ nằm trong
+                  unit.text, không tạo ô mới.
+flags       chữ   Danh sách cờ của ô (JSON).                                  Ví dụ: ["struck"]
+                  Các cờ hay gặp:
+                  - struck: chữ gạch ngang
+                  - hidden: dòng, cột hoặc sheet bị ẩn
+                  - uncached: công thức không lưu kết quả trong file; giá trị do LibreOffice tính lại
+                  - stale: giá trị lưu khác giá trị tính lại
+                  - error: công thức lỗi
+                  - indirect: công thức dùng INDIRECT / OFFSET
+                  - two_readers: hai bộ đọc PDF đọc khác nhau
+                  - formula_odd: công thức khác các ô cùng cột
+                  - total_sum: dòng tổng không khớp tổng các dòng trên
+
+
+4. BẢNG flag - danh sách cờ cho người kiểm tra
+----------------------------------------------
+id        số    Khoá.                                                         Ví dụ: 8
+file_id   số    File có cờ.                                                   Ví dụ: 8
+sheet     chữ   Sheet có cờ; với PDF / scan là mã bảng (p1.t3).               Ví dụ: 価格表
+cells     chữ   Các ô hoặc vùng bị cờ (JSON).                                 Ví dụ: ["A12"]
+kind      chữ   Loại cờ, cùng danh sách với cell.flags.                       Ví dụ: struck
+level     chữ   Mức do bộ đọc đặt: block (giá trị không nên dùng thẳng) hoặc warn (chỉ lưu ý).  Ví dụ: block
+reason    chữ   Lý do, tiếng Anh do bộ đọc ghi.                               Ví dụ: strikethrough
+
+Bảng flag là danh sách để người kiểm tra duyệt; cell.flags là cùng thông tin đó gắn thẳng vào từng ô,
+để lúc trả lời biết ngay ô có vấn đề.
+
+
+5. BẢNG unit - đơn vị tìm (RAG)
+-------------------------------
+id          số        Khoá.                                                   Ví dụ: 327
+file_id     số        File.                                                   Ví dụ: 8
+region_id   số        Vùng chứa đơn vị.                                       Ví dụ: 33
+kind        chữ       row: một dòng của vùng bảng; text: một đoạn của vùng chữ (tối đa 500 ký tự).  Ví dụ: row
+row         số        Dòng (với đoạn chữ là dòng đầu đoạn).                   Ví dụ: 15
+text        chữ       Chữ đưa vào tìm kiếm: dòng đầu là "tên file / sheet", sau đó các ô nối bằng " | ",
+                      kèm comment và dấu ［取消線］［非表示］.
+                      Ví dụ: B3_建材卸_価格表.xlsx / 価格表
+                             GB-1251 | 強化石膏ボード | 12.5 | 910 | 1820 | 1180 | 1298 | 920 | 1012
+vec         nhị phân  Vector bge-m3 của text: 1.024 số thực x 4 byte = 4.096 byte.
+
+
+6. BẢNG unit_cell - nối đơn vị với ô
+------------------------------------
+unit_id   số    -> unit.id
+cell_id   số    -> cell.id
+
+Mỗi ô xuất hiện đúng 1 lần ở bảng này, nên mọi ô đều tìm được qua RAG. Chữ chép xuống từ ô gộp
+không có dòng ở đây; nó trỏ về ô gộp gốc.
+
+
+7. BẢNG unit_fts - chỉ mục chữ
+------------------------------
+rowid   = unit.id
+key     unit.text sau khi chuẩn hoá:
+        - NFKC: chữ toàn khổ thành nửa khổ (ＧＢ－１２５１ -> GB-1251, ｴﾚｷ -> エレキ)
+        - chữ hoa
+        - hiragana -> katakana
+        - bỏ gạch nối, khoảng trắng cạnh chữ Latin / số (GB-1251 -> GB1251)
+
+Bảng FTS5 kiểu trigram: tìm được mọi chuỗi con dài từ 3 ký tự, nên gõ GB1251 hay ＧＢ－１２５１ đều ra.
+
+
+CÁC VIEW ĐỂ XEM (không lưu dữ liệu riêng)
+------------------------------------------
+v_cell   Từng ô kèm tên file, tên vùng, công cụ tạo vùng.
+v_grid   Mỗi vùng bày ra như trên sheet, cột A, B, C...
+v_unit   Đơn vị tìm kèm tên file, vùng, số ô.
+v_flag   Cờ kèm tên file.
+
+
+MỘT CÂU HỎI ĐI QUA SCHEMA
+--------------------------
+Câu hỏi: GB1251の工務店価格は？
+1. Tìm trong unit_fts (theo chữ) và unit.vec (theo nghĩa) -> ra đơn vị dòng GB-1251 (unit 327).
+2. Qua unit_cell biết đơn vị đó gồm các ô A15...I15.
+3. Đọc cell H15: norm = 920, kèm formula, comment, flags.
+4. Đọc region và file để biết vị trí: bảng giá B3, sheet 価格表, vùng A4:J19.
+5. Trả lời 920 yên kèm nguồn 価格表!H15; nếu ô có cờ thì báo cho người kiểm tra.

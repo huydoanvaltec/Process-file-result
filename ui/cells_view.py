@@ -12,9 +12,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 # Stores the screen can show, with the folder holding the files they were read from (<name>.xlsx, pdf/<stem>.pdf,
-# scan/<stem>_scan.pdf)
-STORES = {"d10": (ROOT / "out" / "d10_c" / "all" / "cells.sqlite", ROOT / "data" / "holdout_excel"),
-          "d11": (ROOT / "out" / "d11_c" / "all" / "cells.sqlite", ROOT / "out" / "d11" / "src")}
+# scan/<stem>_scan.pdf); out/est_src/pdf holds the PDFs the company printed from the two Estimate workbooks (links to
+# ~/Downloads/estimate10_src, whose numbering differs: Estimate_03.xlsx is Estimate_04.pdf, Estimate_05.xlsx is
+# Estimate_07.pdf)
+STORES = {"d10": (ROOT / "out" / "d10_c" / "mix" / "cells.sqlite", ROOT / "data" / "holdout_excel"),
+          "d11": (ROOT / "out" / "d11_c" / "mix" / "cells.sqlite", ROOT / "out" / "d11" / "src"),
+          "d12": (ROOT / "out" / "d12_c" / "mix" / "cells.sqlite", ROOT / "out" / "d12" / "src"),
+          "est03": (ROOT / "out" / "est03_c" / "cells.sqlite", ROOT / "out" / "est_src"),
+          "est05": (ROOT / "out" / "est05_c" / "cells.sqlite", ROOT / "out" / "est_src")}
+GUIDE = Path(__file__).with_name("chat_guide.json")  # the /chat screen's document sets, file notes, suggested questions
 PAGE_DPI = 110
 PDFIUM = threading.Lock()  # pdfium is not thread-safe
 
@@ -27,6 +33,17 @@ def _db(store: str) -> sqlite3.Connection:
 
 def stores() -> list[dict]:
     return [{"id": k, "ready": p.exists()} for k, (p, _) in STORES.items()]
+
+
+def guide() -> dict:
+    """The document sets of the /chat screen, each file with its id in its store and its page count."""
+    g = json.loads(GUIDE.read_text(encoding="utf-8"))
+    ids = {s: {f["name"]: f for f in files(s)} for s in {f["store"] for d in g["sets"] for f in d["files"]}}
+    for d in g["sets"]:
+        for f in d["files"]:
+            row = ids[f["store"]].get(f["name"])
+            f.update(id=row and row["id"], kind=row and row["kind"], pages=pages(f["store"], f["name"]))
+    return g
 
 
 def files(store: str) -> list[dict]:
@@ -69,15 +86,62 @@ def search(store: str, q: str, k: int = 5) -> list[dict]:
     return out
 
 
+def trace(store: str, q: str, top: int = 8) -> dict:
+    """Each step of the search behind a question, as agent.answer runs it: the query's words, the units found by
+    words, by vector, the merged order, the reranker's order (top units of each, with their file and text), the
+    regions kept and the evidence text the model is given."""
+    import time
+    from agent import answer
+    from store import cells
+    db = sqlite3.connect(f"file:{STORES[store][0]}?mode=ro", uri=True)
+    t0 = time.time()
+    t: dict = {}
+    res = cells.search(db, q, answer.REGIONS, group=True, head=True, trace=t)
+    took = round(time.time() - t0, 2)
+
+    def unit(u: int, score: float | None = None) -> dict:
+        r = db.execute("select u.id, u.region_id, u.row, u.text, f.id, f.name, g.ref from unit u join region g on "
+                       "g.id = u.region_id join file f on f.id = u.file_id where u.id = ?", (u,)).fetchone()
+        return {"unit": r[0], "region": r[1], "row": r[2], "text": r[3].split("\n", 1)[-1], "file_id": r[4],
+                "file": r[5], "ref": r[6], **({} if score is None else {"score": round(score, 4)})}
+    regions = []
+    for r in res:
+        fid, ref = db.execute("select file_id, ref from region where id = ?", (r["region"],)).fetchone()
+        regions.append({"region": r["region"], "file_id": fid, "file": r["file"], "ref": ref,
+                        "units": r["units"], "cells": [c["id"] for c in r["cells"]]})
+    return {"key": t.get("key"), "words": t.get("words", []), "short": t.get("short", []),
+            "n_units": db.execute("select count(*) from unit").fetchone()[0],
+            "fts_n": len(t.get("fts", [])), "fts": [unit(u) for u in t.get("fts", [])[:top]],
+            "like_n": len(t.get("like", [])), "like": [unit(u) for u in t.get("like", [])[:3]],
+            "vector": [unit(u, s) for u, s in t.get("vector", [])[:top]],
+            "merged": [unit(u, s) for u, s in t.get("merged", [])[:top]],
+            "rerank": [unit(u, s) for u, s in t.get("rerank", [])[:top]],
+            "regions": regions, "seconds": took, "evidence": answer.Session(db).search(q)}
+
+
 def ask(store: str, q: str) -> dict:
     from agent import answer
     db = sqlite3.connect(f"file:{STORES[store][0]}?mode=ro", uri=True)
     a = answer.answer(db, q)
     for c in a["cites"]:  # where each cited cell is, for the screen to open it
-        row = db.execute("select c.id, c.file_id, c.region_id from cell c join file f on f.id = c.file_id "
-                         "where f.name = ? and c.addr = ?", (c["file"], c["addr"])).fetchone()
-        c["cell_id"], c["file_id"], c["region"] = row if row else (None, None, None)
+        row = db.execute("select c.id, c.file_id, c.region_id, r.page, c.bbox from cell c join file f on "
+                         "f.id = c.file_id join region r on r.id = c.region_id where f.name = ? and c.addr = ?",
+                         (c["file"], c["addr"])).fetchone()
+        c["cell_id"], c["file_id"], c["region"], c["page"], c["bbox"] = row if row else (None,) * 5
     return a
+
+
+TRANSLATE = {"type": "object", "properties": {"vi": {"type": "string"}}, "required": ["vi"]}
+
+
+def translate(text: str) -> str:
+    """A Japanese answer put into Vietnamese for a reader who does not read Japanese (same model as the answers)."""
+    from agent import answer
+    out, _ = answer.chat([{"role": "system", "content": "Translate the user's text into Vietnamese. Keep every "
+                                                        "number, code, name and cell id exactly as written. Reply "
+                                                        "with JSON {\"vi\": ...}."},
+                          {"role": "user", "content": text}], "low", TRANSLATE)
+    return out["vi"]
 
 
 def _original(store: str, name: str) -> Path | None:

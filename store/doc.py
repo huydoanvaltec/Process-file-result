@@ -47,12 +47,10 @@ def file_id(db: sqlite3.Connection, file: str | int) -> int:
     return row[0]
 
 
-def _shown(raw, norm_type, norm, status, flags=None, recalculated=None) -> str:
-    """A value with what the agent must know about it: its status, a stale result's recalculation (the file was not
-    recalculated: neither number is to be used without asking), outside the print area."""
+def _shown(raw, norm_type, norm, status, flags=None) -> str:
+    """A value with what the agent must know about it: its status, outside the print area."""
     flags = flags or ""
     return (norm if norm_type == "date" and norm else raw or "") + MARK.get(status, "") + \
-        (f" [kết quả cũ; tính lại ra {recalculated}]" if "stale" in flags and recalculated else "") + \
         (" [ngoài vùng in]" if "not_printed" in flags else "")
 
 
@@ -98,10 +96,9 @@ def document(db: sqlite3.Connection, file: str | int) -> str:
             caps = [t for (t,) in db.execute("select text from text where file_id = ? and kind = 'caption' and "
                                              "block_ref = ? order by id", (fid, ref))]
             part += _table(db, chain, rng if len(chain) == 1 else f"{len(chain)} trang", kind, caps)
-        for (cell, formula, recalc, text) in db.execute(
-                "select cell, formula, recalculated, text from text where sheet_id = ? and formula is not null",
-                (sid,)):
-            part.append(f"{cell} = {formula} → {text}" + (f" (tính lại: {recalc})" if recalc != text else ""))
+        for (cell, formula, text) in db.execute(
+                "select cell, formula, text from text where sheet_id = ? and formula is not null", (sid,)):
+            part.append(f"{cell} = {formula} → {text}")
         for (cell, kind_t, text) in db.execute("select cell, kind, text from text where sheet_id = ? and kind in "
                                                "('note', 'comment') order by id", (sid,)):
             if kind_t == "comment":  # a cell comment belongs to its cell
@@ -160,12 +157,12 @@ def _table(db: sqlite3.Connection, chain: list[int], where: str, kind: str, capt
 
 def _row(db: sqlite3.Connection, rid: int, heads: dict, kind: str) -> str:
     # a merged cell's value is repeated on every row it covers: shown once, on its first row
-    vals = db.execute("select id, col_id, raw, norm_type, norm, status, recalculated, flags, comment from v_value "
+    vals = db.execute("select id, col_id, raw, norm_type, norm, status, flags, comment from v_value "
                       "where record_id = ? and raw is not null and raw != '' and not (via_merge and at != cell) "
                       "order by id", (rid,)).fetchall()
     # a value carrying a note's mark keeps it as printed (2kg※); the note itself is under Ghi chú
-    shown = {i: _shown(raw, nt, norm, None if kind == "scan" and st == "inferred" else st, fl, rc) +
-             (f" (comment: {cm})" if cm else "") for i, _, raw, nt, norm, st, rc, fl, cm in vals}
+    shown = {i: _shown(raw, nt, norm, None if kind == "scan" and st == "inferred" else st, fl) +
+             (f" (comment: {cm})" if cm else "") for i, _, raw, nt, norm, st, fl, cm in vals}
     pairs = {lab: (v, to) for lab, v, to in db.execute("select label_id, value_id, value_to_id from field "
                                                        "where record_id = ?", (rid,))}
     used = {x for lab, (v, to) in pairs.items() for x in (lab, v, to)}
@@ -232,20 +229,20 @@ def read(db: sqlite3.Connection, file: str | int, sheet: str, cells: str) -> lis
         return bool(m) and c1 <= column_index_from_string(m[1]) <= c2 and r1 <= int(m[2]) <= r2
 
     out = []
-    for at, block, raw, nt, norm, st, formula, recalc, header, flags, notes, comment, page, bbox in db.execute(
-            "select at, block, raw, norm_type, norm, status, formula, recalculated, header, flags, mark_notes, "
+    for at, block, raw, nt, norm, st, formula, header, flags, notes, comment, page, bbox in db.execute(
+            "select at, block, raw, norm_type, norm, status, formula, header, flags, mark_notes, "
             "comment, page, bbox from v_value where file_id = ? and sheet = ?", (fid, sheet)):
         if inside(at):
             out.append({k: v for k, v in dict(cell=at, block=block, header=header, raw=raw, norm=norm, status=st,
-                                              formula=formula, recalculated=recalc, flags=flags, notes=notes,
+                                              formula=formula, flags=flags, notes=notes,
                                               comment=comment, page=page, bbox=bbox).items() if v is not None})
-    for cell, text, formula, recalc in db.execute("select t.cell, t.text, t.formula, t.recalculated from text t "
-                                                  "join sheet s on s.id = t.sheet_id where t.file_id = ? and "
-                                                  "s.name = ? and t.cell is not null and t.kind != 'comment'",
-                                                  (fid, sheet)):
+    for cell, text, formula in db.execute("select t.cell, t.text, t.formula from text t "
+                                          "join sheet s on s.id = t.sheet_id where t.file_id = ? and "
+                                          "s.name = ? and t.cell is not null and t.kind != 'comment'",
+                                          (fid, sheet)):
         if inside(cell):
-            out.append({k: v for k, v in dict(cell=cell, raw=text, formula=formula, recalculated=recalc,
-                                              status="text").items() if v is not None})
+            out.append({k: v for k, v in dict(cell=cell, raw=text, formula=formula, status="text").items()
+                        if v is not None})
     for block, header, hcells, hf in db.execute(
             "select b.ref, c.header, c.header_cells, c.header_formulas from col c join block b on b.id = c.block_id "
             "join sheet s on s.id = b.sheet_id where b.file_id = ? and s.name = ?", (fid, sheet)):

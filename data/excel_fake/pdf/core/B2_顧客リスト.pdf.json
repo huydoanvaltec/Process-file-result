@@ -1,0 +1,1789 @@
+{
+ "source_xlsx": "data/excel_fake/core/B2_顧客リスト.xlsx",
+ "source_expected": "data/excel_fake/core/B2_顧客リスト.json",
+ "pdf": "data/excel_fake/pdf/core/B2_顧客リスト.pdf",
+ "group": "Structured",
+ "level": 2,
+ "title": "顧客リスト（工具販売）",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 2,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "顧客一覧"
+ ],
+ "present": [
+  {
+   "sheet": "顧客一覧",
+   "addr": "A1",
+   "text": "顧客一覧（2025年11月末時点）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "A2",
+   "text": "作成: 営業部",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "A4",
+   "text": "顧客番号",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "B4",
+   "text": "会社名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "C4",
+   "text": "郵便番号",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "D4",
+   "text": "電話番号",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "E4",
+   "text": "取引開始日",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "F4",
+   "text": "最終取引日",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "G4",
+   "text": "割引率",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "H4",
+   "text": "取引中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "I4",
+   "text": "担当",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "A5",
+   "text": "00101",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "B5",
+   "text": "株式会社北斗建設",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "C5",
+   "text": "640-9516",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "D5",
+   "text": "058-718-8766",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "E5",
+   "text": "令和6年08月19日",
+   "excel_display": "令和6年8月19日",
+   "note": "định dạng ngày 58: LibreOffice thêm số 0 vào tháng/ngày, Excel (ja-JP) thì không",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "F5",
+   "text": "令和7年11月5日",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "G5",
+   "text": "0%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "H5",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "I5",
+   "text": "佐藤",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "A6",
+   "text": "00108",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "B6",
+   "text": "株式会社みなと設備",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "C6",
+   "text": "734-7704",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "D6",
+   "text": "081-339-4141",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "E6",
+   "text": "令和7年05月01日",
+   "excel_display": "令和7年5月1日",
+   "note": "định dạng ngày 58: LibreOffice thêm số 0 vào tháng/ngày, Excel (ja-JP) thì không",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "F6",
+   "text": "令和7年10月9日",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "G6",
+   "text": "10%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "H6",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "I6",
+   "text": "鈴木",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "A7",
+   "text": "00115",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "B7",
+   "text": "株式会社青葉工務店",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "C7",
+   "text": "399-0248",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "D7",
+   "text": "092-255-9571",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "E7",
+   "text": "令和7年04月21日",
+   "excel_display": "令和7年4月21日",
+   "note": "định dạng ngày 58: LibreOffice thêm số 0 vào tháng/ngày, Excel (ja-JP) thì không",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "F7",
+   "text": "令和7年8月8日",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "G7",
+   "text": "0%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "H7",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "I7",
+   "text": "高橋",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "A8",
+   "text": "00122",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "B8",
+   "text": "株式会社白樺電工",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "C8",
+   "text": "843-4414",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "D8",
+   "text": "049-898-1508",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "E8",
+   "text": "令和3年07月25日",
+   "excel_display": "令和3年7月25日",
+   "note": "định dạng ngày 58: LibreOffice thêm số 0 vào tháng/ngày, Excel (ja-JP) thì không",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "F8",
+   "text": "令和7年11月2日",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "G8",
+   "text": "10%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "H8",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "A9",
+   "text": "00129",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "B9",
+   "text": "株式会社東和プラント",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "C9",
+   "text": "807-6994",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "D9",
+   "text": "0120-123-456",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "E9",
+   "text": "令和7年05月24日",
+   "excel_display": "令和7年5月24日",
+   "note": "định dạng ngày 58: LibreOffice thêm số 0 vào tháng/ngày, Excel (ja-JP) thì không",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "F9",
+   "text": "令和7年10月23日",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "G9",
+   "text": "10%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "H9",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "I9",
+   "text": "佐藤",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "A10",
+   "text": "00136",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "B10",
+   "text": "株式会社さくら住設",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "C10",
+   "text": "099-0587",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "D10",
+   "text": "028-999-6988",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "E10",
+   "text": "令和7年06月26日",
+   "excel_display": "令和7年6月26日",
+   "note": "định dạng ngày 58: LibreOffice thêm số 0 vào tháng/ngày, Excel (ja-JP) thì không",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "F10",
+   "text": "令和7年11月15日",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "G10",
+   "text": "3%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "H10",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "I10",
+   "text": "鈴木",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "A11",
+   "text": "00143",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "B11",
+   "text": "株式会社大地土木",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "C11",
+   "text": "431-8310",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "D11",
+   "text": "066-897-5932",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "E11",
+   "text": "令和4年12月07日",
+   "excel_display": "令和4年12月7日",
+   "note": "định dạng ngày 58: LibreOffice thêm số 0 vào tháng/ngày, Excel (ja-JP) thì không",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "F11",
+   "text": "令和7年9月22日",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "G11",
+   "text": "10%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "H11",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "I11",
+   "text": "高橋",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "A12",
+   "text": "00150",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "B12",
+   "text": "株式会社丸山製作所",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "C12",
+   "text": "925-5517",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "D12",
+   "text": "063-698-4807",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "E12",
+   "text": "令和7年05月12日",
+   "excel_display": "令和7年5月12日",
+   "note": "định dạng ngày 58: LibreOffice thêm số 0 vào tháng/ngày, Excel (ja-JP) thì không",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "F12",
+   "text": "令和7年11月19日",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "G12",
+   "text": "0%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "H12",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "A13",
+   "text": "00157",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "B13",
+   "text": "株式会社光陽メンテナンス",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "C13",
+   "text": "730-3459",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "D13",
+   "text": "052-654-2705",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "E13",
+   "text": "令和7年03月20日",
+   "excel_display": "令和7年3月20日",
+   "note": "định dạng ngày 58: LibreOffice thêm số 0 vào tháng/ngày, Excel (ja-JP) thì không",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "F13",
+   "text": "令和7年8月23日",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "G13",
+   "text": "5%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "H13",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "I13",
+   "text": "佐藤",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "A14",
+   "text": "00164",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "B14",
+   "text": "株式会社旭テック",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "C14",
+   "text": "352-1091",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "D14",
+   "text": "092-595-2450",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "E14",
+   "text": "令和5年09月04日",
+   "excel_display": "令和5年9月4日",
+   "note": "định dạng ngày 58: LibreOffice thêm số 0 vào tháng/ngày, Excel (ja-JP) thì không",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "F14",
+   "text": "令和7年7月16日",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "G14",
+   "text": "10%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "H14",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "I14",
+   "text": "鈴木",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "A15",
+   "text": "00171",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "B15",
+   "text": "株式会社富士見リフォーム",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "C15",
+   "text": "045-9912",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "D15",
+   "text": "064-993-2948",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "E15",
+   "text": "令和7年02月01日",
+   "excel_display": "令和7年2月1日",
+   "note": "định dạng ngày 58: LibreOffice thêm số 0 vào tháng/ngày, Excel (ja-JP) thì không",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "F15",
+   "text": "令和7年9月14日",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "G15",
+   "text": "0%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "H15",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "I15",
+   "text": "高橋",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "A16",
+   "text": "00178",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "B16",
+   "text": "株式会社清流工業",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "C16",
+   "text": "241-0590",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "D16",
+   "text": "081-385-9280",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "E16",
+   "text": "令和7年04月23日",
+   "excel_display": "令和7年4月23日",
+   "note": "định dạng ngày 58: LibreOffice thêm số 0 vào tháng/ngày, Excel (ja-JP) thì không",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "F16",
+   "text": "令和7年11月11日",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "G16",
+   "text": "5%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "顧客一覧",
+   "addr": "H16",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [],
+  "hidden_sheet": [
+   {
+    "sheet": "取引停止",
+    "addr": "A1",
+    "text": "顧客番号",
+    "checkable": false
+   },
+   {
+    "sheet": "取引停止",
+    "addr": "B1",
+    "text": "会社名",
+    "checkable": false
+   },
+   {
+    "sheet": "取引停止",
+    "addr": "C1",
+    "text": "停止日",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "取引停止",
+    "addr": "D1",
+    "text": "理由",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "取引停止",
+    "addr": "A2",
+    "text": "00087",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "取引停止",
+    "addr": "B2",
+    "text": "株式会社旧川商事",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "取引停止",
+    "addr": "C2",
+    "text": "2025/03/31",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "取引停止",
+    "addr": "D2",
+    "text": "廃業",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "取引停止",
+    "addr": "A3",
+    "text": "00095",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "取引停止",
+    "addr": "B3",
+    "text": "有限会社山辺工機",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "取引停止",
+    "addr": "C3",
+    "text": "2025/07/15",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "取引停止",
+    "addr": "D3",
+    "text": "与信超過",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_row_col": [
+   {
+    "sheet": "顧客一覧",
+    "addr": "J4",
+    "text": "内部メモ",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "顧客一覧",
+    "addr": "J11",
+    "text": "支払遅延あり",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "顧客一覧",
+    "addr": null,
+    "text": "顧客一覧",
+    "checkable": false
+   },
+   {
+    "sheet": "取引停止",
+    "addr": null,
+    "text": "取引停止",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "verification": {
+  "present_total": 116,
+  "present_found": {
+   "exact": 116
+  },
+  "missing": [],
+  "truncated": [],
+  "hashes": {
+   "hash_runs_in_pdf": 0,
+   "numeric_cells_not_found": 0,
+   "pages": []
+  },
+  "absent": {
+   "formula": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_sheet": {
+    "total": 12,
+    "checked": 10,
+    "not_checkable": 2,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_row_col": {
+    "total": 2,
+    "checked": 2,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "outside_print_area": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "comment": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "validation": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hyperlink_target": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "named_range": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "sheet_name": {
+    "total": 2,
+    "checked": 1,
+    "not_checkable": 1,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "cell_image_not_rendered": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "libreoffice_blank": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "covered_by_merge": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   }
+  },
+  "absent_found_in_pdf": [],
+  "unexplained_text": []
+ }
+}

@@ -1,0 +1,98 @@
+---
+title: Luồng đưa Excel, PDF, scan vào DB và RAG
+config:
+  flowchart:
+    curve: step
+    nodeSpacing: 22
+    rankSpacing: 48
+    padding: 10
+    wrappingWidth: 260
+  themeVariables:
+    fontSize: 14px
+---
+flowchart LR
+    subgraph C1["Đầu vào"]
+        direction TB
+        XL["<b>Excel</b><br/>.xlsx"]
+        PDF["<b>PDF</b><br/>có lớp chữ"]
+        SCAN["<b>Scan</b><br/>PDF ảnh"]
+    end
+
+    subgraph C2["Chuẩn bị"]
+        direction TB
+        CLS["<b>Phân loại trang</b><br/>không dùng model<br/>có chữ → lớp chữ<br/>chỉ có ảnh → OCR<br/>trang trắng → bỏ"]
+    end
+
+    subgraph C3["Công cụ đọc"]
+        direction TB
+        CAL["<b>python-calamine</b><br/>giá trị đã lưu của mọi ô"]
+        OPX["<b>openpyxl</b><br/>công thức, lỗi Excel,<br/>ô gộp, comment, gạch ngang,<br/>dòng / sheet ẩn"]
+        KS["<b>ks-xlsx-parser</b><br/>ranh giới vùng bảng<br/>/ vùng chữ"]
+        LO["<b>LibreOffice</b><br/>tính lại mọi công thức"]
+        CAM["<b>Camelot</b><br/>bảng → lưới ô, ô gộp,<br/>toạ độ ô"]
+        PLB["<b>pdfplumber</b><br/>chữ ngoài bảng (có toạ độ),<br/>đọc lại từng ô"]
+        OCR["<b>OvisOCR3 (LocalAI)</b><br/>ảnh trang 200 dpi<br/>→ bảng HTML, chữ"]
+    end
+
+    subgraph C4["Ghép"]
+        direction TB
+        J1["<b>Ghép theo sheet!A1</b><br/>giá trị: calamine<br/>công thức: openpyxl<br/>giá trị tính lại: LibreOffice<br/>so lưu / tính lại → cờ<br/>mỗi ô → vùng của ks"]
+        J2["<b>Ghép bảng PDF</b><br/>lưới ô của Camelot<br/>+ chữ ngoài bảng<br/>ô hai bộ đọc lệch → cờ"]
+        J3["<b>Dựng lưới ô</b><br/>bảng HTML → lưới ô<br/>chỉ biết trang,<br/>không toạ độ"]
+    end
+
+    subgraph C5["Đầu ra"]
+        direction TB
+        JSON["<b>JSON mỗi file</b><br/>ô + vị trí<br/>vùng, chữ ngoài bảng<br/>công thức, comment<br/>cờ"]
+    end
+
+    subgraph C6["Lưu"]
+        direction TB
+        S1["<b>1. Lưu ô và vùng</b><br/>vùng: vùng ks-xlsx-parser (Excel),<br/>ô ngoài mọi vùng → 1 vùng / sheet,<br/>mỗi bảng PDF / scan,<br/>chữ ngoài bảng → 1 vùng / trang<br/>ô: chữ như file hiện, số Decimal,<br/>công thức, comment, cách đọc thứ hai,<br/>toạ độ, cờ<br/>công thức không lưu kết quả<br/>→ giá trị LibreOffice + cờ"]
+        S2["<b>2. Chia đơn vị tìm</b><br/>mỗi dòng bảng → 1 đơn vị,<br/>ô theo thứ tự cột, nối bằng ' | '<br/>ô gộp: chép chữ xuống các dòng<br/>kèm comment, dấu gạch / ẩn<br/>vùng chữ → đoạn ≤ 500 ký tự<br/>ghi mỗi ô thuộc đơn vị nào"]
+        S3["<b>3. Đánh chỉ mục</b><br/>chuẩn hoá chữ: NFKC, chữ hoa,<br/>hiragana → katakana,<br/>bỏ gạch nối (GB-1251 → GB1251)<br/>→ chỉ mục FTS5 trigram<br/>vector bge-m3, 1024 chiều"]
+        S4["<b>4. Kiểm</b><br/>số ô đã lưu<br/>= số ô bộ đọc đưa ra<br/>mỗi ô đúng 1 đơn vị tìm"]
+    end
+
+    subgraph C7["DB và RAG"]
+        direction TB
+        DB["<b>DB (SQLite)</b><br/>file: tên, loại, md5<br/>region: vùng, sheet / trang,<br/>công cụ tạo<br/>cell: chữ, số Decimal, công thức,<br/>comment, vị trí, cờ<br/>flag: loại cờ, chỗ, lý do"]
+        RAG["<b>RAG (cùng file SQLite)</b><br/>unit: chữ của 1 dòng bảng<br/>/ 1 đoạn chữ + vector<br/>unit_cell: đơn vị ↔ các ô<br/>unit_fts: chỉ mục chữ<br/>ví dụ 1 đơn vị:<br/>GB-1251 | 強化石膏ボード |<br/>12.5 | … | 920 | 1012"]
+        NOTE["60 file: 102.824 ô, 875 vùng,<br/>614 cờ, 14.777 đơn vị tìm"]
+    end
+
+    XL --> CAL & OPX & KS & LO
+    PDF --> CLS
+    SCAN --> CLS
+    CLS --> CAM & PLB
+    CLS --> OCR
+    CAL & OPX & KS & LO --> J1
+    CAM & PLB --> J2
+    OCR --> J3
+    J1 & J2 & J3 --> JSON
+    JSON --> S1 & S2 & S3 & S4
+    S1 --> DB
+    S2 & S3 --> RAG
+    RAG ~~~ NOTE
+
+    classDef excel fill:#e8f1ed,stroke:#157347,stroke-width:2px,color:#1f2633
+    classDef pdf fill:#f8e8e8,stroke:#b91c1c,stroke-width:2px,color:#1f2633
+    classDef scan fill:#f2eefd,stroke:#7c3aed,stroke-width:2px,color:#1f2633
+    classDef json fill:#edeef0,stroke:#4b5563,stroke-width:2px,color:#1f2633
+    classDef db fill:#e9eef9,stroke:#2457c5,stroke-width:2px,color:#1f2633
+    classDef rag fill:#e8f2ec,stroke:#15803d,stroke-width:2px,color:#1f2633
+    classDef note fill:#ffffff,stroke:#ffffff,color:#6b7280
+    class XL,CAL,OPX,KS,LO,J1 excel
+    class PDF,CLS,CAM,PLB,J2 pdf
+    class SCAN,OCR,J3 scan
+    class JSON,S4 json
+    class S1,DB db
+    class S2,S3,RAG rag
+    class NOTE note
+    style C1 fill:#ffffff,stroke:#ffffff,color:#6b7280
+    style C2 fill:#ffffff,stroke:#ffffff,color:#6b7280
+    style C3 fill:#ffffff,stroke:#ffffff,color:#6b7280
+    style C4 fill:#ffffff,stroke:#ffffff,color:#6b7280
+    style C5 fill:#ffffff,stroke:#ffffff,color:#6b7280
+    style C6 fill:#ffffff,stroke:#ffffff,color:#6b7280
+    style C7 fill:#ffffff,stroke:#ffffff,color:#6b7280

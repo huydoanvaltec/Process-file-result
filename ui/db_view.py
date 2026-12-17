@@ -198,10 +198,8 @@ KIND_CHUNK = {"card": "thẻ bảng", "row": "hàng thành đoạn chữ", "note
 
 
 def _source_book(family: str) -> Path | None:
-    for ext in (".xlsx", ".xls"):
-        if (SRC / f"{family}{ext}").exists():
-            return SRC / f"{family}{ext}"
-    return None
+    path = SRC / f"{family}.xlsx"  # an .xls is not read
+    return path if path.exists() else None
 
 
 _BOOKS: dict = {}
@@ -211,12 +209,7 @@ def _book(family: str):
     """The original workbook with its saved results (what Excel shows), opened once."""
     import openpyxl
     if family not in _BOOKS:
-        path = _source_book(family)
-        if path.suffix == ".xls":
-            import tempfile
-            from bench.d8_arms import as_xlsx
-            path = as_xlsx(path, Path(tempfile.mkdtemp()))
-        _BOOKS[family] = openpyxl.load_workbook(path, data_only=True)
+        _BOOKS[family] = openpyxl.load_workbook(_source_book(family), data_only=True)
     return _BOOKS[family]
 
 

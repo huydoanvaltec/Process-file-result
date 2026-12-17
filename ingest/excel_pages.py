@@ -1,10 +1,9 @@
 """Read an Excel file into the same page_blocks result as a PDF (ingest.pdf_pages), without OCR: the cells hold
 the text already, so the blocks are built from them and the numbers are the file's own.
 
-  shown text   LibreOffice opens the file and writes every sheet's cells as they are shown (number formats,
-               dates, rounding), in Japanese locale; openpyxl's raw value stands in when LibreOffice is absent
+  text         the value the file saved (openpyxl), not formatted as Excel shows it; a bench may give the cells
+               as shown (`shown`, bench.lo_tools). The reader runs no LibreOffice (decided 2026-12-17)
   layout       openpyxl: merged ranges, borders, print area, hidden rows and columns; text boxes from the drawings
-  page images  LibreOffice prints the file to PDF and the pages are drawn for the screen (only looked at)
 
 Blocks of one sheet, in reading order (top to bottom, then left to right), as a person sees the printed sheet:
   table      a region of cells joined by their borders, with at least two rows and two columns of text. Its
@@ -25,14 +24,9 @@ the blocks as they are.
 
 from __future__ import annotations
 
-import csv
 import json
-import os
 import re
-import shutil
-import subprocess
 import sys
-import tempfile
 import time
 from pathlib import Path
 
@@ -40,55 +34,12 @@ import openpyxl
 from openpyxl.utils import range_boundaries
 
 from ingest.excel import _text_boxes
-from ingest.pdf_pages import render
 from ingest.vlm_pdf import FORMAT, check_reads
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCE = "Ô Excel (chữ như hiển thị: LibreOffice)"
+SOURCE = "Ô Excel (giá trị đã lưu)"
 COLONS = (":", "：")
 NUMBER = re.compile(r"^[¥￥\\$€]?\s*[-−△▲]?\s*[\d,]+(\.\d+)?\s*%?$")
-JA = "1041"  # LibreOffice language id for Japanese: dates and number formats shown as Japanese Excel shows them
-
-
-def soffice() -> str | None:
-    """LibreOffice: $SOFFICE, the PATH, or the build unpacked under out/xlsx_tools_pkgs (bench.xlsx_tools)."""
-    if os.environ.get("SOFFICE"):
-        return os.environ["SOFFICE"]
-    found = shutil.which("soffice") or shutil.which("libreoffice")
-    if found:
-        return found
-    unpacked = sorted((ROOT / "out" / "xlsx_tools_pkgs").glob("libreoffice/opt/*/program/soffice"))
-    return str(unpacked[-1]) if unpacked else None
-
-
-def libreoffice(xlsx: Path, tmp: Path) -> tuple[dict[str, dict[tuple[int, int], str]], Path | None]:
-    """Every sheet's cells as shown (sheet name -> (row, col) -> text), and the file printed to PDF."""
-    so = soffice()
-    if not so:
-        return {}, None
-    # C.UTF-8, as bench/make_excel_fake.py: where ja_JP is not installed, LANG=ja_JP.UTF-8 leaves LibreOffice unable
-    # to load a path with Japanese characters or to write a CSV named after a Japanese sheet, without an error. The
-    # CSV filter itself is set to Japanese (JA)
-    env = {**os.environ, "LANG": "C.UTF-8", "LC_ALL": "C.UTF-8"}
-    common = [so, "--headless", f"-env:UserInstallation=file://{tmp}/profile"]
-    out = ["--outdir", str(tmp), str(xlsx)]  # --outdir must follow --convert-to directly
-    # CSV filter: comma, quote, UTF-8, from row 1, language Japanese, ..., save as shown, ..., every sheet (-1)
-    subprocess.run(common + ["--convert-to", f"csv:Text - txt - csv (StarCalc):44,34,76,1,,{JA},false,true,true,false,false,-1"] + out,
-                   env=env, capture_output=True, timeout=300, check=True)
-    # each sheet on one page (LibreOffice's own option), so page N of the images is sheet N of the result
-    subprocess.run(common + ["--convert-to", 'pdf:calc_pdf_Export:{"SinglePageSheets":{"type":"boolean","value":"true"}}'] + out,
-                   env=env, capture_output=True, timeout=300, check=True)
-    shown = {}
-    for f in tmp.glob(f"{xlsx.stem}-*.csv"):
-        cells = {}
-        with f.open(encoding="utf-8") as fh:
-            for r, row in enumerate(csv.reader(fh), 1):
-                for c, v in enumerate(row, 1):
-                    if v.strip():
-                        cells[(r, c)] = v
-        shown[f.stem[len(xlsx.stem) + 1:]] = cells
-    pdf = tmp / f"{xlsx.stem}.pdf"
-    return shown, pdf if pdf.exists() else None
 
 
 def _rect_cells(r1, c1, r2, c2):
@@ -280,16 +231,11 @@ def sheet_blocks(ws, shown: dict[tuple[int, int], str] | None, boxes: list[dict]
     return [b for _, b in sorted(blocks, key=lambda x: x[0])]
 
 
-def read_xlsx(xlsx: Path, out: Path, domain: str | None = "sales") -> dict:
+def read_xlsx(xlsx: Path, out: Path, domain: str | None = "sales", shown: dict | None = None) -> dict:
     out.mkdir(parents=True, exist_ok=True)
     res = {"format": FORMAT, "reader": "excel_pages", "file": xlsx.name, "runs_asked": 1, "started": time.time(),
-           "model": "không OCR: ô Excel (openpyxl) + chữ như hiển thị và ảnh trang từ LibreOffice"}
+           "model": "không OCR: ô Excel (openpyxl)", "pages_images": 0}
     try:
-        with tempfile.TemporaryDirectory() as tmp:
-            shown, pdf = libreoffice(xlsx, Path(tmp))
-            res["pages_images"] = render(pdf, out / "pages") if pdf else 0
-        if not shown:
-            res["note"] = "Không có LibreOffice: chữ là giá trị gốc của ô, chưa theo định dạng hiển thị."
         wb = openpyxl.load_workbook(xlsx, data_only=True)
         boxes = _text_boxes(xlsx)
         sheets = [ws for ws in wb.worksheets if ws.sheet_state == "visible"]
@@ -301,10 +247,7 @@ def read_xlsx(xlsx: Path, out: Path, domain: str | None = "sales") -> dict:
             pg["runs"][0]["source"] = SOURCE
             pg["sheet"] = ws.title
             reads.append(pg)
-        res["pages"] = max(len(sheets), res["pages_images"])
-        if res["pages_images"] and res["pages_images"] != len(sheets):
-            res["note"] = (f"{len(sheets)} sheet in ra {res['pages_images']} trang: mỗi sheet là một trang kết quả, "
-                           "ảnh trang có thể không khớp từng trang.")
+        res["pages"] = len(sheets)
         res["page_reads"] = reads
         res["flagged"] = any(pg["checks"] or pg["diffs"] for pg in reads)
         res["status"] = "done"

@@ -1,0 +1,1789 @@
+{
+ "source_xlsx": "data/excel_fake/d4_formula/B4_保険契約台帳_集計.xlsx",
+ "source_expected": "data/excel_fake/d4_formula/B4_保険契約台帳_集計.json",
+ "pdf": "data/excel_fake/pdf/d4_formula/B4_保険契約台帳_集計.scan_medium.pdf",
+ "group": "Structured",
+ "level": 4,
+ "title": "損害保険 契約台帳と集計",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 3,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "契約一覧",
+  "集計"
+ ],
+ "present": [
+  {
+   "sheet": "契約一覧",
+   "addr": "A1",
+   "text": "証券番号",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "B1",
+   "text": "契約者",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "C1",
+   "text": "種目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "D1",
+   "text": "年間保険料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "E1",
+   "text": "始期日",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "F1",
+   "text": "状態",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "A2",
+   "text": "K-26001",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "B2",
+   "text": "（架空）朝霧食品株式会社",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "C2",
+   "text": "火災",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "D2",
+   "text": "186,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "E2",
+   "text": "2026/04/01",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "F2",
+   "text": "有効",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "A3",
+   "text": "K-26002",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "B3",
+   "text": "（架空）川端運輸有限会社",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "C3",
+   "text": "自動車",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "D3",
+   "text": "412,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "E3",
+   "text": "2026/04/01",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "F3",
+   "text": "有効",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "A4",
+   "text": "K-26003",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "B4",
+   "text": "（架空）北原歯科医院",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "C4",
+   "text": "賠償責任",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "D4",
+   "text": "58,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "E4",
+   "text": "2026/04/10",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "F4",
+   "text": "有効",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "A5",
+   "text": "K-26004",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "B5",
+   "text": "（架空）東雲工業株式会社",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "C5",
+   "text": "火災",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "D5",
+   "text": "275,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "E5",
+   "text": "2026/04/15",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "F5",
+   "text": "解約",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "A6",
+   "text": "K-26005",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "B6",
+   "text": "（架空）南風ホテル株式会社",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "C6",
+   "text": "賠償責任",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "D6",
+   "text": "132,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "E6",
+   "text": "2026/04/20",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "F6",
+   "text": "有効",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "A7",
+   "text": "K-26006",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "B7",
+   "text": "（架空）白樺建設株式会社",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "C7",
+   "text": "傷害",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "D7",
+   "text": "182,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "E7",
+   "text": "2026/05/01",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "F7",
+   "text": "有効",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "A8",
+   "text": "K-26007",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "B8",
+   "text": "（架空）若葉保育園",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "C8",
+   "text": "傷害",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "D8",
+   "text": "74,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "E8",
+   "text": "2026/05/01",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "F8",
+   "text": "有効",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "A9",
+   "text": "K-26008",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "B9",
+   "text": "（架空）青山精機株式会社",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "C9",
+   "text": "火災",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "D9",
+   "text": "221,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "E9",
+   "text": "2026/05/08",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "F9",
+   "text": "有効",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "A10",
+   "text": "K-26009",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "B10",
+   "text": "（架空）星野商店",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "C10",
+   "text": "自動車",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "D10",
+   "text": "96,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "E10",
+   "text": "2026/05/12",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "F10",
+   "text": "解約",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "A11",
+   "text": "K-26010",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "B11",
+   "text": "（架空）緑川農園",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "C11",
+   "text": "火災",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "D11",
+   "text": "64,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "E11",
+   "text": "2026/05/15",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "F11",
+   "text": "有効",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "A12",
+   "text": "K-26011",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "B12",
+   "text": "（架空）鈴蘭介護サービス",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "C12",
+   "text": "賠償責任",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "D12",
+   "text": "88,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "E12",
+   "text": "2026/05/20",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "F12",
+   "text": "有効",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "A13",
+   "text": "K-26012",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "B13",
+   "text": "（架空）大和田モータース",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "C13",
+   "text": "自動車",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "D13",
+   "text": "305,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "E13",
+   "text": "2026/05/25",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "契約一覧",
+   "addr": "F13",
+   "text": "有効",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "A1",
+   "text": "契約集計（2026年5月末）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "A3",
+   "text": "契約件数",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "B3",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "A4",
+   "text": "保険料合計（有効）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "B4",
+   "text": "1,722,000",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "A5",
+   "text": "平均保険料（有効）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "B5",
+   "text": "172,200",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "A7",
+   "text": "種目",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "B7",
+   "text": "保険料（有効）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "D7",
+   "text": "解約契約",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "I7",
+   "text": "有効契約の保険料（高い順）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ],
+   "split_by_page_break": true,
+   "note": "ô (gộp) nằm vắt qua ranh giới trang: lớp chữ có cả chuỗi ở trang đầu, một phần lặp lại ở trang 2; hình in ở mỗi trang chỉ hiện phần nằm trong trang nên bản quét có thể thiếu chữ"
+  },
+  {
+   "sheet": "集計",
+   "addr": "A8",
+   "text": "火災",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "B8",
+   "text": "471,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "D8",
+   "text": "K-26004",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "E8",
+   "text": "（架空）東雲工業株式会社",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "F8",
+   "text": "火災",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "G8",
+   "text": "275,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "I8",
+   "text": "412,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "A9",
+   "text": "自動車",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "B9",
+   "text": "717,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "D9",
+   "text": "K-26009",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "E9",
+   "text": "（架空）星野商店",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "F9",
+   "text": "自動車",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "G9",
+   "text": "96,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "I9",
+   "text": "305,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "A10",
+   "text": "賠償責任",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "B10",
+   "text": "278,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "I10",
+   "text": "221,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "A11",
+   "text": "傷害",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "B11",
+   "text": "256,000",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "I11",
+   "text": "186,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "I12",
+   "text": "182,000",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "I13",
+   "text": "132,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "I14",
+   "text": "88,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "I15",
+   "text": "74,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "I16",
+   "text": "64,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "集計",
+   "addr": "I17",
+   "text": "58,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "集計",
+    "addr": "B3",
+    "text": "=COUNTA(証券範囲)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "集計",
+    "addr": "B4",
+    "text": "=SUMIF(契約一覧!$F$2:$F$13,\"有効\",契約一覧!$D$2:$D$13)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "集計",
+    "addr": "B5",
+    "text": "=_xlfn.LET(_xlpm.total,SUMIF(契約一覧!$F$2:$F$13,\"有効\",契約一覧!$D$2:$D$13),_xlpm.n,COUNTIF(契約一覧!$F$2:$F$13,\"有効\"),ROUND(_xlpm.total/_xlpm.n,0))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "集計",
+    "addr": "A8",
+    "text": "=_xlfn.UNIQUE(契約一覧!C2:C13)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "集計",
+    "addr": "B8",
+    "text": "=SUMIFS(契約一覧!$D$2:$D$13,契約一覧!$C$2:$C$13,A8,契約一覧!$F$2:$F$13,\"有効\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "集計",
+    "addr": "D8",
+    "text": "=_xlfn._xlws.FILTER(契約一覧!A2:D13,契約一覧!F2:F13=\"解約\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "集計",
+    "addr": "I8",
+    "text": "=_xlfn._xlws.SORT(_xlfn._xlws.FILTER(契約一覧!$D$2:$D$13,契約一覧!$F$2:$F$13=\"有効\"),1,-1)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "集計",
+    "addr": "B9",
+    "text": "=SUMIFS(契約一覧!$D$2:$D$13,契約一覧!$C$2:$C$13,A9,契約一覧!$F$2:$F$13,\"有効\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "集計",
+    "addr": "B10",
+    "text": "=SUMIFS(契約一覧!$D$2:$D$13,契約一覧!$C$2:$C$13,A10,契約一覧!$F$2:$F$13,\"有効\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "集計",
+    "addr": "B11",
+    "text": "=SUMIFS(契約一覧!$D$2:$D$13,契約一覧!$C$2:$C$13,A11,契約一覧!$F$2:$F$13,\"有効\")",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [
+   {
+    "sheet": "契約一覧",
+    "addr": "D7",
+    "text": "5/28 保険料訂正 168,000→182,000（再計算前に保存）",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [
+   {
+    "sheet": null,
+    "addr": null,
+    "text": "証券範囲",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "sheet_name": [
+   {
+    "sheet": "契約一覧",
+    "addr": null,
+    "text": "契約一覧",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "集計",
+    "addr": null,
+    "text": "集計",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d4_formula/B4_保険契約台帳_集計.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "medium",
+  "seed": [
+   20261119,
+   3513452970,
+   1
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    0.8,
+    1.2
+   ],
+   "shift_px": 10,
+   "contrast": 0.85,
+   "paper": 238,
+   "blur": 0.8,
+   "noise": 8.0,
+   "speckle": 0.0005,
+   "lighting": 0.08,
+   "fold": 0.0,
+   "jpeg_q": 60,
+   "tint": [
+    1.0,
+    0.985,
+    0.95
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": -0.994,
+    "shift_px": [
+     6,
+     4
+    ],
+    "lighting_dir_rad": 1.089
+   },
+   {
+    "page": 2,
+    "skew_deg": -0.83,
+    "shift_px": [
+     9,
+     3
+    ],
+    "lighting_dir_rad": 0.125
+   },
+   {
+    "page": 3,
+    "skew_deg": -0.849,
+    "shift_px": [
+     1,
+     2
+    ],
+    "lighting_dir_rad": 4.984
+   }
+  ]
+ }
+}

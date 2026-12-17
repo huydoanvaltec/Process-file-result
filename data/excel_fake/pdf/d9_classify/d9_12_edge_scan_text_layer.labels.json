@@ -1,0 +1,78 @@
+{
+ "file": "data/excel_fake/pdf/d9_classify/d9_12_edge_scan_text_layer.pdf",
+ "pages": 3,
+ "class": "scanned",
+ "content_class": "mixed_content",
+ "content_chars": {
+  "table": 450,
+  "text": 473
+ },
+ "edge_cases": [
+  "sandwich"
+ ],
+ "page_labels": [
+  {
+   "source_xlsx": "data/excel_fake/core/C4_空調保守見積書_方眼紙.xlsx",
+   "source_page": 1,
+   "construction": "sandwich",
+   "content": "table",
+   "content_chars": {
+    "table": 225,
+    "text": 99,
+    "other": 179
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned_with_text_layer",
+   "has_text_layer_construction": true,
+   "note": "ảnh quét nhẹ (không nghiêng) phủ kín trang, bên dưới là lớp chữ gốc của PDF native (chữ đúng 100%, khác lớp OCR thật vốn có lỗi)",
+   "page": 1,
+   "has_text_layer": true,
+   "text_layer_chars": 503,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/C4_空調保守見積書_方眼紙.xlsx",
+   "source_page": 1,
+   "construction": "scan:light",
+   "content": "table",
+   "content_chars": {
+    "table": 225,
+    "text": 99,
+    "other": 179
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "light",
+   "has_text_layer_construction": false,
+   "page": 2,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/A3_コーヒーマシンお手入れガイド.xlsx",
+   "source_page": 1,
+   "construction": "sandwich",
+   "content": "text",
+   "content_chars": {
+    "table": 0,
+    "text": 275,
+    "other": 43
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned_with_text_layer",
+   "has_text_layer_construction": true,
+   "note": "ảnh quét nhẹ (không nghiêng) phủ kín trang, bên dưới là lớp chữ gốc của PDF native (chữ đúng 100%, khác lớp OCR thật vốn có lỗi)",
+   "page": 3,
+   "has_text_layer": true,
+   "text_layer_chars": 325,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  }
+ ]
+}

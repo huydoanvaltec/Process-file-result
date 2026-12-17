@@ -1,0 +1,97 @@
+{
+ "file": "data/excel_fake/pdf/d9_classify/d9_08_scan_mixed_medium.pdf",
+ "pages": 4,
+ "class": "scanned",
+ "content_class": "table_heavy",
+ "content_chars": {
+  "table": 492,
+  "text": 122
+ },
+ "edge_cases": [],
+ "page_labels": [
+  {
+   "source_xlsx": "data/excel_fake/core/D1_写真スタジオ料金表.xlsx",
+   "source_page": 1,
+   "construction": "scan:medium",
+   "content": "mixed",
+   "content_chars": {
+    "table": 172,
+    "text": 122,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "medium",
+   "has_text_layer_construction": false,
+   "page": 1,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/D2_配送料ルール.xlsx",
+   "source_page": 1,
+   "construction": "scan:medium",
+   "content": "table",
+   "content_chars": {
+    "table": 111,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "medium",
+   "has_text_layer_construction": false,
+   "page": 2,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/D2_配送料ルール.xlsx",
+   "source_page": 2,
+   "construction": "scan:medium",
+   "content": "table",
+   "content_chars": {
+    "table": 128,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "medium",
+   "has_text_layer_construction": false,
+   "page": 3,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/D2_配送料ルール.xlsx",
+   "source_page": 3,
+   "construction": "scan:medium",
+   "content": "table",
+   "content_chars": {
+    "table": 81,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "medium",
+   "has_text_layer_construction": false,
+   "page": 4,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  }
+ ]
+}

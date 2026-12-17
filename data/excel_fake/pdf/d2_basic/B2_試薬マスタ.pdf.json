@@ -1,0 +1,1911 @@
+{
+ "source_xlsx": "data/excel_fake/d2_basic/B2_試薬マスタ.xlsx",
+ "source_expected": "data/excel_fake/d2_basic/B2_試薬マスタ.json",
+ "pdf": "data/excel_fake/pdf/d2_basic/B2_試薬マスタ.pdf",
+ "group": "Structured",
+ "level": 2,
+ "title": "研究棟 試薬マスタ",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 3,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "試薬一覧",
+  "調製記録"
+ ],
+ "present": [
+  {
+   "sheet": "試薬一覧",
+   "addr": "B1",
+   "text": "試薬マスタ（研究棟B・架空）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "B2",
+   "text": "最終更新：2025/10/31　担当：試薬管理係",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "B4",
+   "text": "管理ID",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "C4",
+   "text": "管理ID(数値)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "D4",
+   "text": "JANコード",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "E4",
+   "text": "品名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "F4",
+   "text": "濃度(mol/L)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "G4",
+   "text": "純度",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "H4",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "I4",
+   "text": "在庫数",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "J4",
+   "text": "在庫金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "K4",
+   "text": "未入力",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "L4",
+   "text": "備考",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "B5",
+   "text": "2025110100000017",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "C5",
+   "text": "2025110100000010",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "D5",
+   "text": "4512345000011",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "E5",
+   "text": "ｴﾀﾉｰﾙ(99.5)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "F5",
+   "text": "1.00E-03",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "G5",
+   "text": "99.50%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "H5",
+   "text": "1,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "I5",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "J5",
+   "text": "21,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "K5",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "B6",
+   "text": "2025110100000025",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "C6",
+   "text": "2025110100000020",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "D6",
+   "text": "4512345000028",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "E6",
+   "text": " 塩化ナトリウム",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "F6",
+   "text": "5.00E-02",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "G6",
+   "text": "99.99%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "H6",
+   "text": "950",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "I6",
+   "text": "30",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "J6",
+   "text": "28,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "K6",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "B7",
+   "text": "2025110100000033",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "C7",
+   "text": "2025110100000030",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "D7",
+   "text": "4512345000035",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "E7",
+   "text": "炭酸水素ナトリウム ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "F7",
+   "text": "2.50E-04",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "G7",
+   "text": "98.00%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "H7",
+   "text": "720",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "K7",
+   "text": "TRUE",
+   "excel_display": "FALSE",
+   "note": "LibreOffice hiển thị khác Excel (định dạng hoặc hàm LibreOffice không hỗ trợ)",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "L7",
+   "text": "棚卸中（在庫数は空文字）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "B8",
+   "text": "2025110100000041",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "C8",
+   "text": "2025110100000040",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "D8",
+   "text": "4512345000042",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "E8",
+   "text": "ｱｾﾄﾝ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "F8",
+   "text": "1.20E+00",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "G8",
+   "text": "99.50%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "H8",
+   "text": "2,400",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "K8",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "L8",
+   "text": "在庫数は未入力（空セル）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "B9",
+   "text": "2025110100000058",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "C9",
+   "text": "2025110100000050",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "D9",
+   "text": "4512345000059",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "E9",
+   "text": "グルコース　",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "F9",
+   "text": "1.00E-04",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "G9",
+   "text": "99.95%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "H9",
+   "text": "3,100",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "I9",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "J9",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "K9",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "L9",
+   "text": "在庫なし",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "B10",
+   "text": "2025110100000066",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "C10",
+   "text": "2025110100000060",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "D10",
+   "text": "4512345000066",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "E10",
+   "text": "ﾘﾝ酸緩衝液 pH7.4",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "F10",
+   "text": "6.00E-06",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "G10",
+   "text": "90.00%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "H10",
+   "text": "5,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "I10",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "J10",
+   "text": "22,400",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "K10",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "L10",
+   "text": "JANは文字で入力",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "B11",
+   "text": "2025110100000074",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "C11",
+   "text": "2025110100000070",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "D11",
+   "text": "4512345000073",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "E11",
+   "text": "クエン酸",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "F11",
+   "text": "1.00E-01",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "G11",
+   "text": "99.50%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "H11",
+   "text": "1,300",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "I11",
+   "text": "7",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "J11",
+   "text": "9,100",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "試薬一覧",
+   "addr": "K11",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "A1",
+   "text": "記録No",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "B1",
+   "text": "試薬A(L)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "C1",
+   "text": "試薬B(L)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "D1",
+   "text": "合計(L)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "E1",
+   "text": "規定量(L)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "F1",
+   "text": "規定量と一致",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "G1",
+   "text": "3等分(L)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "A2",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "B2",
+   "text": "0.1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "C2",
+   "text": "0.2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "D2",
+   "text": "0.3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "E2",
+   "text": "0.3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "F2",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "G2",
+   "text": "0.100",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "A3",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "B3",
+   "text": "0.25",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "C3",
+   "text": "0.5",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "D3",
+   "text": "0.75",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "E3",
+   "text": "0.75",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "F3",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "G3",
+   "text": "0.250",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "A4",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "B4",
+   "text": "1.1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "C4",
+   "text": "2.2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "D4",
+   "text": "3.3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "E4",
+   "text": "3.3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "F4",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "G4",
+   "text": "1.100",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "A5",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "B5",
+   "text": "0.7",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "C5",
+   "text": "0.1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "D5",
+   "text": "0.8",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "E5",
+   "text": "0.8",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "F5",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "調製記録",
+   "addr": "G5",
+   "text": "0.267",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "試薬一覧",
+    "addr": "J5",
+    "text": "=IF(I5=\"\",\"\",H5*I5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "試薬一覧",
+    "addr": "K5",
+    "text": "=ISBLANK(I5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "試薬一覧",
+    "addr": "J6",
+    "text": "=IF(I6=\"\",\"\",H6*I6)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "試薬一覧",
+    "addr": "K6",
+    "text": "=ISBLANK(I6)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "試薬一覧",
+    "addr": "J7",
+    "text": "=IF(I7=\"\",\"\",H7*I7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "試薬一覧",
+    "addr": "K7",
+    "text": "=ISBLANK(I7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "試薬一覧",
+    "addr": "J8",
+    "text": "=IF(I8=\"\",\"\",H8*I8)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "試薬一覧",
+    "addr": "K8",
+    "text": "=ISBLANK(I8)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "試薬一覧",
+    "addr": "J9",
+    "text": "=IF(I9=\"\",\"\",H9*I9)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "試薬一覧",
+    "addr": "K9",
+    "text": "=ISBLANK(I9)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "試薬一覧",
+    "addr": "J10",
+    "text": "=IF(I10=\"\",\"\",H10*I10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "試薬一覧",
+    "addr": "K10",
+    "text": "=ISBLANK(I10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "試薬一覧",
+    "addr": "J11",
+    "text": "=IF(I11=\"\",\"\",H11*I11)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "試薬一覧",
+    "addr": "K11",
+    "text": "=ISBLANK(I11)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "調製記録",
+    "addr": "D2",
+    "text": "=B2+C2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "調製記録",
+    "addr": "F2",
+    "text": "=D2=E2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "調製記録",
+    "addr": "G2",
+    "text": "=D2/3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "調製記録",
+    "addr": "D3",
+    "text": "=B3+C3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "調製記録",
+    "addr": "F3",
+    "text": "=D3=E3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "調製記録",
+    "addr": "G3",
+    "text": "=D3/3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "調製記録",
+    "addr": "D4",
+    "text": "=B4+C4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "調製記録",
+    "addr": "F4",
+    "text": "=D4=E4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "調製記録",
+    "addr": "G4",
+    "text": "=D4/3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "調製記録",
+    "addr": "D5",
+    "text": "=B5+C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "調製記録",
+    "addr": "F5",
+    "text": "=D5=E5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "調製記録",
+    "addr": "G5",
+    "text": "=D5/3",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "試薬一覧",
+    "addr": null,
+    "text": "試薬一覧",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "調製記録",
+    "addr": null,
+    "text": "調製記録",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "verification": {
+  "present_total": 118,
+  "present_found": {
+   "exact": 118
+  },
+  "missing": [],
+  "truncated": [],
+  "hashes": {
+   "hash_runs_in_pdf": 0,
+   "numeric_cells_not_found": 0,
+   "pages": []
+  },
+  "absent": {
+   "formula": {
+    "total": 26,
+    "checked": 26,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_sheet": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_row_col": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "outside_print_area": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "comment": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "validation": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hyperlink_target": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "named_range": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "sheet_name": {
+    "total": 2,
+    "checked": 2,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "cell_image_not_rendered": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "libreoffice_blank": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "covered_by_merge": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   }
+  },
+  "absent_found_in_pdf": [],
+  "unexplained_text": []
+ }
+}

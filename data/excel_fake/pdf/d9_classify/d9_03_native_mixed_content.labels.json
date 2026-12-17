@@ -1,0 +1,93 @@
+{
+ "file": "data/excel_fake/pdf/d9_classify/d9_03_native_mixed_content.pdf",
+ "pages": 4,
+ "class": "native",
+ "content_class": "mixed_content",
+ "content_chars": {
+  "table": 401,
+  "text": 215
+ },
+ "edge_cases": [],
+ "page_labels": [
+  {
+   "source_xlsx": "data/excel_fake/core/D3_学習塾料金と割引.xlsx",
+   "source_page": 1,
+   "construction": "native",
+   "content": "table",
+   "content_chars": {
+    "table": 149,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 1,
+   "has_text_layer": true,
+   "text_layer_chars": 201,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/D3_学習塾料金と割引.xlsx",
+   "source_page": 2,
+   "construction": "native",
+   "content": "mixed",
+   "content_chars": {
+    "table": 63,
+    "text": 75,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 2,
+   "has_text_layer": true,
+   "text_layer_chars": 146,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/D3_学習塾料金と割引.xlsx",
+   "source_page": 3,
+   "construction": "native",
+   "content": "table",
+   "content_chars": {
+    "table": 64,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 3,
+   "has_text_layer": true,
+   "text_layer_chars": 148,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/D4_家具製作見積ルールブック.xlsx",
+   "source_page": 1,
+   "construction": "native",
+   "content": "mixed",
+   "content_chars": {
+    "table": 125,
+    "text": 140,
+    "other": 116
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 4,
+   "has_text_layer": true,
+   "text_layer_chars": 381,
+   "image_coverage": 0.074,
+   "rotate_attr_measured": 0
+  }
+ ]
+}

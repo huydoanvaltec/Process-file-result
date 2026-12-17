@@ -1,0 +1,1262 @@
+{
+ "source_xlsx": "data/excel_fake/core/D2_配送料ルール.xlsx",
+ "source_expected": "data/excel_fake/core/D2_配送料ルール.json",
+ "pdf": "data/excel_fake/pdf/core/D2_配送料ルール.scan_heavy.pdf",
+ "group": "Mixed",
+ "level": 2,
+ "title": "配送料ルール",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 3,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "送料表",
+  "ルール",
+  "計算例"
+ ],
+ "present": [
+  {
+   "sheet": "送料表",
+   "addr": "A1",
+   "text": "地域＼重量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "B1",
+   "text": "〜2kg",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "C1",
+   "text": "〜5kg",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "D1",
+   "text": "〜10kg",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "E1",
+   "text": "〜20kg",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "A3",
+   "text": "北海道",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "B3",
+   "text": "1,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "C3",
+   "text": "1,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "D3",
+   "text": "1,900",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "E3",
+   "text": "2,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "A4",
+   "text": "東北",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "B4",
+   "text": "900",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "C4",
+   "text": "1,100",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "D4",
+   "text": "1,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "E4",
+   "text": "2,100",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "A5",
+   "text": "関東",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "B5",
+   "text": "700",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "C5",
+   "text": "900",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "D5",
+   "text": "1,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "E5",
+   "text": "1,700",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "A6",
+   "text": "中部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "B6",
+   "text": "750",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "C6",
+   "text": "950",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "D6",
+   "text": "1,250",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "E6",
+   "text": "1,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "A7",
+   "text": "近畿",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "B7",
+   "text": "800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "C7",
+   "text": "1,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "D7",
+   "text": "1,350",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "E7",
+   "text": "1,900",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "A8",
+   "text": "九州",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "B8",
+   "text": "1,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "C8",
+   "text": "1,250",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "D8",
+   "text": "1,650",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "送料表",
+   "addr": "E8",
+   "text": "2,300",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルール",
+   "addr": "A1",
+   "text": "No",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "ルール",
+   "addr": "B1",
+   "text": "ルール",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "ルール",
+   "addr": "A2",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "ルール",
+   "addr": "B2",
+   "text": "送料は「送料表」の地域と重量（上限以下の最初の欄）で決まる。",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "ルール",
+   "addr": "A3",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "ルール",
+   "addr": "B3",
+   "text": "商品金額が10,000円以上の場合、送料は無料とする。",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "ルール",
+   "addr": "A4",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "ルール",
+   "addr": "B4",
+   "text": "離島への配送は、送料無料の場合も含めて1,000円を加算する。",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "ルール",
+   "addr": "A5",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "ルール",
+   "addr": "B5",
+   "text": "クール便は300円を加算する。",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "ルール",
+   "addr": "A6",
+   "text": "5",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "ルール",
+   "addr": "B6",
+   "text": "20kgを超える荷物は個別見積りとする。",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "A1",
+   "text": "地域",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "B1",
+   "text": "重量(kg)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "C1",
+   "text": "商品金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "D1",
+   "text": "クール便",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "E1",
+   "text": "離島",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "F1",
+   "text": "送料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "A2",
+   "text": "関東",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "B2",
+   "text": "3.5",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "C2",
+   "text": "6,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "D2",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "E2",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "F2",
+   "text": "900",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "A3",
+   "text": "北海道",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "B3",
+   "text": "1.2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "C3",
+   "text": "12,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "D3",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "E3",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "F3",
+   "text": "300",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "A4",
+   "text": "九州",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "B4",
+   "text": "8.0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "C4",
+   "text": "4,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "D4",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "E4",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "F4",
+   "text": "2,950",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "A5",
+   "text": "近畿",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "B5",
+   "text": "2.0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "C5",
+   "text": "9,999",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "D5",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "E5",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算例",
+   "addr": "F5",
+   "text": "800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "計算例",
+    "addr": "F2",
+    "text": "=IF(C2>=10000,0,INDEX(送料_本体,MATCH(A2,送料_地域,0),COUNTIF(送料_上限,\"<\"&B2)+1))+IF(D2,300,0)+IF(E2,1000,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "計算例",
+    "addr": "F3",
+    "text": "=IF(C3>=10000,0,INDEX(送料_本体,MATCH(A3,送料_地域,0),COUNTIF(送料_上限,\"<\"&B3)+1))+IF(D3,300,0)+IF(E3,1000,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "計算例",
+    "addr": "F4",
+    "text": "=IF(C4>=10000,0,INDEX(送料_本体,MATCH(A4,送料_地域,0),COUNTIF(送料_上限,\"<\"&B4)+1))+IF(D4,300,0)+IF(E4,1000,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "計算例",
+    "addr": "F5",
+    "text": "=IF(C5>=10000,0,INDEX(送料_本体,MATCH(A5,送料_地域,0),COUNTIF(送料_上限,\"<\"&B5)+1))+IF(D5,300,0)+IF(E5,1000,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [
+   {
+    "sheet": "送料表",
+    "addr": "A2",
+    "text": "上限(kg)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "送料表",
+    "addr": "B2",
+    "text": "2",
+    "checkable": false
+   },
+   {
+    "sheet": "送料表",
+    "addr": "C2",
+    "text": "5",
+    "checkable": false
+   },
+   {
+    "sheet": "送料表",
+    "addr": "D2",
+    "text": "10",
+    "checkable": false
+   },
+   {
+    "sheet": "送料表",
+    "addr": "E2",
+    "text": "20",
+    "checkable": false
+   }
+  ],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [
+   {
+    "sheet": null,
+    "addr": null,
+    "text": "送料_本体",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": null,
+    "addr": null,
+    "text": "送料_地域",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": null,
+    "addr": null,
+    "text": "送料_上限",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "sheet_name": [
+   {
+    "sheet": "送料表",
+    "addr": null,
+    "text": "送料表",
+    "checkable": false
+   },
+   {
+    "sheet": "ルール",
+    "addr": null,
+    "text": "ルール",
+    "checkable": false
+   },
+   {
+    "sheet": "計算例",
+    "addr": null,
+    "text": "計算例",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/core/D2_配送料ルール.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "heavy",
+  "seed": [
+   20261119,
+   1473502375,
+   2
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    1.5,
+    2.5
+   ],
+   "shift_px": 16,
+   "contrast": 0.72,
+   "paper": 228,
+   "blur": 1.3,
+   "noise": 14.0,
+   "speckle": 0.002,
+   "lighting": 0.25,
+   "fold": 0.35,
+   "jpeg_q": 35,
+   "tint": [
+    1.0,
+    0.97,
+    0.9
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": 1.83,
+    "shift_px": [
+     14,
+     -15
+    ],
+    "lighting_dir_rad": 4.02,
+    "fold": {
+     "vertical": false,
+     "pos": 0.493
+    }
+   },
+   {
+    "page": 2,
+    "skew_deg": -2.026,
+    "shift_px": [
+     14,
+     12
+    ],
+    "lighting_dir_rad": 2.163,
+    "fold": {
+     "vertical": false,
+     "pos": 0.407
+    }
+   },
+   {
+    "page": 3,
+    "skew_deg": -1.779,
+    "shift_px": [
+     -10,
+     11
+    ],
+    "lighting_dir_rad": 3.439,
+    "fold": {
+     "vertical": false,
+     "pos": 0.595
+    }
+   }
+  ]
+ }
+}

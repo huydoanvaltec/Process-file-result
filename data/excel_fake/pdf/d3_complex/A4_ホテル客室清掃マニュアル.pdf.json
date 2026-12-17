@@ -1,0 +1,731 @@
+{
+ "source_xlsx": "data/excel_fake/d3_complex/A4_ホテル客室清掃マニュアル.xlsx",
+ "source_expected": "data/excel_fake/d3_complex/A4_ホテル客室清掃マニュアル.json",
+ "pdf": "data/excel_fake/pdf/d3_complex/A4_ホテル客室清掃マニュアル.pdf",
+ "group": "Knowledge/Text",
+ "level": 4,
+ "title": "ホテル客室清掃マニュアル",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 2,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "客室清掃"
+ ],
+ "present": [
+  {
+   "sheet": "客室清掃",
+   "addr": "A1",
+   "text": "客室清掃マニュアル（スタンダードルーム）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "A2",
+   "text": "作業の流れ",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "B8",
+   "text": "手順",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "C8",
+   "text": "作業",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "D8",
+   "text": "基準",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "F8",
+   "text": "目安(分)",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "G8",
+   "text": "見本",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "B9",
+   "text": "1",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "C9",
+   "text": "入室・換気",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "D9",
+   "text": "窓を開け5分換気する",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "F9",
+   "text": "5",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "B12",
+   "text": "2",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "C12",
+   "text": "ベッドメイク",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "D12",
+   "text": "シーツは毎回交換する",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "F12",
+   "text": "15",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "G12",
+   "text": "#VALUE!",
+   "excel_display": "",
+   "note": "LibreOffice hiển thị khác Excel (định dạng hoặc hàm LibreOffice không hỗ trợ)",
+   "source": "cell",
+   "type": "image_in_cell",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "B16",
+   "text": "3",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "C16",
+   "text": "浴室清掃",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "D16",
+   "text": "髪の毛・水滴を残さない",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "F16",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "B19",
+   "text": "4",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "C19",
+   "text": "アメニティ補充",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "D19",
+   "text": "客室タイプ別の数量表どおり",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "F19",
+   "text": "5",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "B20",
+   "text": "5",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "C20",
+   "text": "最終点検",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "D20",
+   "text": "照明・空調・テレビの動作確認",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "F20",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "C21",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "F21",
+   "text": "40",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "B3",
+   "text": "入室・換気",
+   "source": "shape",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "C3",
+   "text": "ベッドメイク",
+   "source": "shape",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "D3",
+   "text": "浴室清掃",
+   "source": "shape",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "E3",
+   "text": "最終点検",
+   "source": "shape",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "B5",
+   "text": "開始: チェックアウト後30分以内",
+   "source": "shape",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "客室清掃",
+   "addr": "D5",
+   "text": "連泊の客室はベッドメイクのみ",
+   "source": "shape",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ],
+   "split_by_page_break": true,
+   "note": "ô (gộp) nằm vắt qua ranh giới trang: lớp chữ có cả chuỗi ở trang đầu, một phần lặp lại ở trang 2; hình in ở mỗi trang chỉ hiện phần nằm trong trang nên bản quét có thể thiếu chữ"
+  }
+ ],
+ "printed_as_image": [
+  {
+   "sheet": "客室清掃",
+   "anchor": "G16",
+   "content": "浴室のタオル配置: バスタオル2枚（棚の上段）・フェイスタオル2枚（洗面台横）・バスマット1枚（浴室出口）"
+  }
+ ],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "客室清掃",
+    "addr": "F21",
+    "text": "=SUM(F9:F20)",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [
+   {
+    "sheet": "客室清掃",
+    "addr": "C10",
+    "text": "・ノック2回と声かけで在室を確認",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "客室清掃",
+    "addr": "C11",
+    "text": "・忘れ物は遺失物台帳に記録",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "客室清掃",
+    "addr": "C13",
+    "text": "・シーツは角を三角に折り込む",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "客室清掃",
+    "addr": "C14",
+    "text": "・枕カバーの口は窓と反対側",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "客室清掃",
+    "addr": "C15",
+    "text": "・デュベのしわを伸ばす",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "客室清掃",
+    "addr": "C17",
+    "text": "・鏡は乾いたクロスで仕上げる",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "客室清掃",
+    "addr": "C18",
+    "text": "・排水口の髪の毛を除去",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "客室清掃",
+    "addr": null,
+    "text": "客室清掃",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [
+   {
+    "sheet": "客室清掃",
+    "addr": "G12",
+    "text": "ベッド見本: 枕2・デュベ1・ベッドスロー1（足元）",
+    "note": "ảnh nằm trong ô (IMAGE / Place in cell): LibreOffice 26.2 không vẽ, PDF in giá trị lưu của ô",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "libreoffice_blank": [],
+  "covered_by_merge": [
+   {
+    "sheet": "客室清掃",
+    "addr": "E12",
+    "text": "連泊時は3日ごとに交換（旧基準）",
+    "merged": "D12:E12",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "客室清掃",
+    "addr": "F1",
+    "text": "ロゴ: サンプルホテル",
+    "note": "ảnh",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ]
+ },
+ "verification": {
+  "present_total": 36,
+  "present_found": {
+   "exact": 36
+  },
+  "missing": [],
+  "truncated": [],
+  "hashes": {
+   "hash_runs_in_pdf": 0,
+   "numeric_cells_not_found": 0,
+   "pages": []
+  },
+  "absent": {
+   "formula": {
+    "total": 1,
+    "checked": 1,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_sheet": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_row_col": {
+    "total": 7,
+    "checked": 7,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "outside_print_area": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "comment": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "validation": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hyperlink_target": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "named_range": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "sheet_name": {
+    "total": 1,
+    "checked": 0,
+    "not_checkable": 1,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "cell_image_not_rendered": {
+    "total": 1,
+    "checked": 1,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "libreoffice_blank": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "covered_by_merge": {
+    "total": 2,
+    "checked": 2,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   }
+  },
+  "absent_found_in_pdf": [],
+  "unexplained_text": [
+   {
+    "page": 2,
+    "chars": 5,
+    "sample": "メイクのみ",
+    "explained_by": [
+     {
+      "sheet": "客室清掃",
+      "addr": "D5"
+     }
+    ]
+   }
+  ]
+ }
+}

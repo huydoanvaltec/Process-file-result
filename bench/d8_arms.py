@@ -2,10 +2,9 @@
 (bench/run_d8.py runs them under /usr/bin/time). Nothing here is new reading code: each arm calls the pipeline its
 day chose.
 
-    excel <book.xlsx|.xls> <out.json>          D2–D5: python-calamine values, openpyxl formulas / merges / headers
-                                                (ingest.excel → store.load), LibreOffice recalculation, ks-xlsx-parser
-                                                blocks (ingest.relations --all). An .xls is first saved as .xlsx by
-                                                LibreOffice (preparing the file, not reading it)
+    excel <book.xlsx> <out.json>               D2–D5: python-calamine values, openpyxl formulas / merges / headers
+                                                (ingest.excel → store.load), ks-xlsx-parser blocks (ingest.relations
+                                                --all); nothing is recalculated. An .xls is not read
     pdf <file.pdf> <out.json>                  D6: ingest.pdf_store (Camelot + pdfplumber), without the workbook
     scan <out.json> <page>=<final.txt> ...     D7: the text LocalAI keeps for each OCR'd page, shaped by
                                                 ingest.scan_store
@@ -15,10 +14,7 @@ from __future__ import annotations
 
 import hashlib
 import json
-import shutil
-import subprocess
 import sys
-import tempfile
 from pathlib import Path
 
 DOMAIN = "sales"  # the pipelines' default domain, the same for the three arms
@@ -28,20 +24,6 @@ def _json(o):
     return str(o)
 
 
-def as_xlsx(path: Path, tmp: Path) -> Path:
-    if path.suffix.lower() != ".xls":
-        return path
-    from ingest.formula_layers import soffice
-    shutil.copy(path, tmp / "book.xls")
-    prof = tmp / "profile"
-    subprocess.run([soffice(), "--headless", f"-env:UserInstallation=file://{prof}", "--convert-to", "xlsx",
-                    "--outdir", str(tmp / "o"), str(tmp / "book.xls")], capture_output=True, timeout=300)
-    out = tmp / "o" / "book.xlsx"
-    if not out.exists():
-        raise RuntimeError("LibreOffice did not save the .xls as .xlsx")
-    return out
-
-
 def excel(src: Path, dst: Path) -> None:
     from catalog import total_labels
     from ingest.excel import parse_xlsx
@@ -49,16 +31,14 @@ def excel(src: Path, dst: Path) -> None:
     from ingest.relations import workbook_all
     from store.load import build
 
-    with tempfile.TemporaryDirectory() as t:
-        path = as_xlsx(src, Path(t))
-        allr = workbook_all(path)
-        wb = parse_xlsx(path, total_labels(DOMAIN))
-        store = build(wb, hashlib.md5(src.read_bytes()).hexdigest())
-        values = read_values(path)
-    recalc = {f"{c['sheet']}!{c['cell']}": c.get("recalculated") for c in allr["layers"]["cells"]}
+    if src.suffix.lower() == ".xls":
+        raise ValueError(f"{src.name}: .xls is not read (save it as .xlsx)")
+    allr = workbook_all(src)
+    wb = parse_xlsx(src, total_labels(DOMAIN))
+    store = build(wb, hashlib.md5(src.read_bytes()).hexdigest())
+    values = read_values(src)
     out = {"source": src.name, "kind": "excel",
            "values": {f"{s}!{a}": v for (s, a), v in values.items()},
-           "recalculated": recalc,
            "merged": {s.name: s.merged for s in wb.sheets},
            "store": store, "blocks": allr["blocks"], "layers": allr["layers"], "relations": allr["relations"]}
     dst.write_text(json.dumps(out, ensure_ascii=False, default=_json), encoding="utf-8")

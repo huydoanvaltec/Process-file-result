@@ -1,0 +1,91 @@
+{
+ "file": "data/excel_fake/pdf/d9_classify/d9_14_edge_blank.pdf",
+ "pages": 4,
+ "class": "native",
+ "content_class": "text_heavy",
+ "content_chars": {
+  "table": 0,
+  "text": 695
+ },
+ "edge_cases": [
+  "blank",
+  "blank_scan"
+ ],
+ "page_labels": [
+  {
+   "source_xlsx": "data/excel_fake/core/A1_社内FAQ.xlsx",
+   "source_page": 1,
+   "construction": "native",
+   "content": "text",
+   "content_chars": {
+    "table": 0,
+    "text": 171,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 1,
+   "has_text_layer": true,
+   "text_layer_chars": 196,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": null,
+   "source_page": null,
+   "construction": "blank",
+   "content": "blank",
+   "content_chars": {},
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "blank",
+   "has_text_layer_construction": false,
+   "note": "trang trống không có nội dung",
+   "page": 2,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/A1_社内FAQ.xlsx",
+   "source_page": 2,
+   "construction": "native",
+   "content": "text",
+   "content_chars": {
+    "table": 0,
+    "text": 524,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 3,
+   "has_text_layer": true,
+   "text_layer_chars": 524,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": null,
+   "source_page": null,
+   "construction": "blank_scan",
+   "content": "blank",
+   "content_chars": {},
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "blank_scanned",
+   "severity": "medium",
+   "has_text_layer_construction": false,
+   "note": "ảnh quét một tờ giấy trắng (nhiễu, ánh sáng không đều): ảnh phủ kín nhưng không có nội dung",
+   "page": 4,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  }
+ ]
+}

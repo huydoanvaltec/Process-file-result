@@ -14,13 +14,13 @@ the JSON (store.load.build, with the flags of ingest.flags). What a PDF cell giv
              (a header over two columns, a label over two rows). The text of the range sits in its top-left cell
 
 Each value then gets `raw` = the printed text and `source` = page, box (PDF points, origin top left) and, when the
-workbook is given, its Excel cell (ingest.pdf_excel). Flags beside those of ingest.flags: two_readers (pdfplumber
+workbook's cells as shown are given (a bench: bench.lo_tools.shown_cells), its Excel cell (ingest.pdf_excel). Flags beside those of ingest.flags: two_readers (pdfplumber
 reads the cell otherwise, ingest.pdf_pages.cell_diffs), not_in_excel (no cell of the sheet shows this text) and
 the arithmetic checks of ingest.page_checks. The first two make the value uncertain, and on a header cell they make
 the column names of the whole table uncertain (header_status): Camelot may have put several header cells into one,
 which shifts the names of the columns beside it. Nothing is corrected.
 
-    .venv/bin/python -m ingest.pdf_store <file.pdf> [workbook.xlsx] [--domain sales]  ->  JSON on stdout
+    .venv/bin/python -m ingest.pdf_store <file.pdf> [--domain sales]  ->  JSON on stdout
 """
 
 from __future__ import annotations
@@ -162,15 +162,15 @@ def table_sheet(name: str, block: dict, page) -> tuple[Sheet, dict[str, dict], d
                  blocks=[], notes=[]), where, anchor_of, span_of
 
 
-def build_pdf(pdf: Path, xlsx: Path | None = None, domain: str | None = "sales") -> dict:
+def build_pdf(pdf: Path, shown: dict | None = None, domain: str | None = "sales") -> dict:
     import pdfplumber
 
-    from ingest.pdf_excel import map_pages, shown_cells
+    from ingest.pdf_excel import map_pages
     from ingest.pdf_classify import text_pages
     from ingest.pdf_pages import read_text_pages
 
     pages = read_text_pages(pdf, text_pages(pdf))
-    excel = map_pages(pages, shown_cells(xlsx)) if xlsx else {}
+    excel = map_pages(pages, shown) if shown else {}
     totals = total_words(total_labels(domain) if domain else ())
     words = _label_words(domain)
 
@@ -274,7 +274,7 @@ def main(args: list[str]) -> int:
         i = args.index("--domain")
         domain = args[i + 1] or None
         args = args[:i] + args[i + 2:]
-    out = build_pdf(Path(args[0]), Path(args[1]) if len(args) > 1 else None, domain)
+    out = build_pdf(Path(args[0]), None, domain)
     print(json.dumps(out, ensure_ascii=False, indent=1))
     return 0
 

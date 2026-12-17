@@ -1,0 +1,10432 @@
+{
+ "source_xlsx": "data/excel_fake/d2_basic/B3_ベーカリー月次損益.xlsx",
+ "source_expected": "data/excel_fake/d2_basic/B3_ベーカリー月次損益.json",
+ "pdf": "data/excel_fake/pdf/d2_basic/B3_ベーカリー月次損益.scan_medium.pdf",
+ "group": "Structured",
+ "level": 3,
+ "title": "ベーカリー 月次損益（12か月）",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 13,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "4月",
+  "5月",
+  "6月",
+  "7月",
+  "8月",
+  "9月",
+  "10月",
+  "11月",
+  "12月",
+  "1月",
+  "2月",
+  "3月",
+  "年間"
+ ],
+ "present": [
+  {
+   "sheet": "4月",
+   "addr": "A1",
+   "text": "月次損益計算書　2025年4月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A2",
+   "text": "単位：円",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A3",
+   "text": "科目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D3",
+   "text": "差異(実績−予算)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A4",
+   "text": "売上高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B4",
+   "text": "2,931,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C4",
+   "text": "3,148,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D4",
+   "text": "217,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    12
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A5",
+   "text": "売上原価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B5",
+   "text": "937,920",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C5",
+   "text": "975,880",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D5",
+   "text": "37,960",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A6",
+   "text": "売上総利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B6",
+   "text": "1,993,080",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C6",
+   "text": "2,172,120",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D6",
+   "text": "179,040",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A7",
+   "text": "人件費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B7",
+   "text": "1,102,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C7",
+   "text": "1,087,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D7",
+   "text": "▲15,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A8",
+   "text": "家賃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D8",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A9",
+   "text": "水道光熱費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B9",
+   "text": "132,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C9",
+   "text": "134,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D9",
+   "text": "2,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A10",
+   "text": "販促費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B10",
+   "text": "104,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    5
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C10",
+   "text": "549,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D10",
+   "text": "445,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A11",
+   "text": "営業利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B11",
+   "text": "205,080",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C11",
+   "text": "(47,880)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "D11",
+   "text": "▲252,960",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A1",
+   "text": "月次損益計算書　2025年5月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A2",
+   "text": "単位：円",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A3",
+   "text": "科目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D3",
+   "text": "差異(実績−予算)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A4",
+   "text": "売上高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B4",
+   "text": "2,819,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C4",
+   "text": "2,671,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D4",
+   "text": "▲148,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A5",
+   "text": "売上原価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B5",
+   "text": "845,700",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C5",
+   "text": "881,430",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D5",
+   "text": "35,730",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A6",
+   "text": "売上総利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B6",
+   "text": "1,973,300",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C6",
+   "text": "1,789,570",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D6",
+   "text": "▲183,730",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A7",
+   "text": "人件費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B7",
+   "text": "944,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C7",
+   "text": "946,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D7",
+   "text": "2,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A8",
+   "text": "家賃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D8",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A9",
+   "text": "水道光熱費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B9",
+   "text": "231,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C9",
+   "text": "228,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D9",
+   "text": "▲3,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A10",
+   "text": "販促費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B10",
+   "text": "458,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C10",
+   "text": "90,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    10,
+    11
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D10",
+   "text": "▲368,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A11",
+   "text": "営業利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B11",
+   "text": "(109,700)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C11",
+   "text": "75,570",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "D11",
+   "text": "185,270",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A1",
+   "text": "月次損益計算書　2025年6月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A2",
+   "text": "単位：円",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A3",
+   "text": "科目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D3",
+   "text": "差異(実績−予算)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A4",
+   "text": "売上高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B4",
+   "text": "3,179,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C4",
+   "text": "2,650,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D4",
+   "text": "▲529,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A5",
+   "text": "売上原価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B5",
+   "text": "985,490",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C5",
+   "text": "874,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D5",
+   "text": "▲110,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A6",
+   "text": "売上総利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B6",
+   "text": "2,193,510",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C6",
+   "text": "1,775,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D6",
+   "text": "▲418,010",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A7",
+   "text": "人件費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B7",
+   "text": "1,014,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C7",
+   "text": "923,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D7",
+   "text": "▲91,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A8",
+   "text": "家賃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D8",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A9",
+   "text": "水道光熱費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B9",
+   "text": "135,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C9",
+   "text": "154,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    8
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D9",
+   "text": "19,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A10",
+   "text": "販促費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B10",
+   "text": "436,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C10",
+   "text": "326,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D10",
+   "text": "▲110,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A11",
+   "text": "営業利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B11",
+   "text": "158,510",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C11",
+   "text": "(77,500)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "D11",
+   "text": "▲236,010",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A1",
+   "text": "月次損益計算書　2025年7月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A2",
+   "text": "単位：円",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A3",
+   "text": "科目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "B3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "C3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "D3",
+   "text": "差異(実績−予算)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A4",
+   "text": "売上高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "B4",
+   "text": "3,029,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "C4",
+   "text": "3,173,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "D4",
+   "text": "144,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A5",
+   "text": "売上原価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "B5",
+   "text": "969,280",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "C5",
+   "text": "1,015,360",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "D5",
+   "text": "46,080",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A6",
+   "text": "売上総利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "B6",
+   "text": "2,059,720",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "C6",
+   "text": "2,157,640",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "D6",
+   "text": "97,920",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A7",
+   "text": "人件費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "B7",
+   "text": "1,176,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "C7",
+   "text": "952,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "D7",
+   "text": "▲224,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A8",
+   "text": "家賃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "B8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "C8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "D8",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A9",
+   "text": "水道光熱費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "B9",
+   "text": "150,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4,
+    7
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "C9",
+   "text": "168,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "D9",
+   "text": "18,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4,
+    10
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A10",
+   "text": "販促費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "B10",
+   "text": "345,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "C10",
+   "text": "411,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "D10",
+   "text": "66,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4,
+    6,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A11",
+   "text": "営業利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "B11",
+   "text": "(61,280)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "C11",
+   "text": "176,640",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "D11",
+   "text": "237,920",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A1",
+   "text": "月次損益計算書　2025年8月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A2",
+   "text": "単位：円",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A3",
+   "text": "科目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "B3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "C3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "D3",
+   "text": "差異(実績−予算)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A4",
+   "text": "売上高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "B4",
+   "text": "2,699,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "C4",
+   "text": "3,108,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "D4",
+   "text": "409,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A5",
+   "text": "売上原価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "B5",
+   "text": "836,690",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "C5",
+   "text": "1,118,880",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "D5",
+   "text": "282,190",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A6",
+   "text": "売上総利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "B6",
+   "text": "1,862,310",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "C6",
+   "text": "1,989,120",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "D6",
+   "text": "126,810",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A7",
+   "text": "人件費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "B7",
+   "text": "1,188,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "C7",
+   "text": "1,060,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "D7",
+   "text": "▲128,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A8",
+   "text": "家賃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "B8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "C8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "D8",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A9",
+   "text": "水道光熱費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "B9",
+   "text": "135,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "C9",
+   "text": "239,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "D9",
+   "text": "104,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A10",
+   "text": "販促費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "B10",
+   "text": "240,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "C10",
+   "text": "494,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "D10",
+   "text": "254,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A11",
+   "text": "営業利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "B11",
+   "text": "(150,690)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "C11",
+   "text": "(253,880)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "D11",
+   "text": "▲103,190",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A1",
+   "text": "月次損益計算書　2025年9月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A2",
+   "text": "単位：円",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A3",
+   "text": "科目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "B3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "C3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "D3",
+   "text": "差異(実績−予算)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A4",
+   "text": "売上高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "B4",
+   "text": "2,970,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "C4",
+   "text": "2,683,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "D4",
+   "text": "▲287,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A5",
+   "text": "売上原価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "B5",
+   "text": "1,009,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "C5",
+   "text": "912,220",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "D5",
+   "text": "▲97,580",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A6",
+   "text": "売上総利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "B6",
+   "text": "1,960,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "C6",
+   "text": "1,770,780",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "D6",
+   "text": "▲189,420",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A7",
+   "text": "人件費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "B7",
+   "text": "1,027,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "C7",
+   "text": "1,168,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "D7",
+   "text": "141,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A8",
+   "text": "家賃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "B8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "C8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "D8",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A9",
+   "text": "水道光熱費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "B9",
+   "text": "166,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "C9",
+   "text": "246,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6,
+    10
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "D9",
+   "text": "80,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A10",
+   "text": "販促費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "B10",
+   "text": "279,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "C10",
+   "text": "381,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "D10",
+   "text": "102,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A11",
+   "text": "営業利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "B11",
+   "text": "38,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "C11",
+   "text": "(474,220)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "D11",
+   "text": "▲512,420",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "A1",
+   "text": "月次損益計算書　2025年10月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "A2",
+   "text": "単位：円",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "A3",
+   "text": "科目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "B3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "C3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "D3",
+   "text": "差異(実績−予算)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "A4",
+   "text": "売上高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "B4",
+   "text": "3,346,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "C4",
+   "text": "3,124,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "D4",
+   "text": "▲222,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "A5",
+   "text": "売上原価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "B5",
+   "text": "1,238,020",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "C5",
+   "text": "1,124,640",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "D5",
+   "text": "▲113,380",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "A6",
+   "text": "売上総利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "B6",
+   "text": "2,107,980",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "C6",
+   "text": "1,999,360",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "D6",
+   "text": "▲108,620",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "A7",
+   "text": "人件費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "B7",
+   "text": "1,047,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "C7",
+   "text": "984,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "D7",
+   "text": "▲63,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "A8",
+   "text": "家賃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "B8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "C8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "D8",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "A9",
+   "text": "水道光熱費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "B9",
+   "text": "138,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "C9",
+   "text": "207,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "D9",
+   "text": "69,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "A10",
+   "text": "販促費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "B10",
+   "text": "150,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4,
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "C10",
+   "text": "185,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "D10",
+   "text": "35,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5,
+    7,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "A11",
+   "text": "営業利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "B11",
+   "text": "322,980",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "C11",
+   "text": "173,360",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "10月",
+   "addr": "D11",
+   "text": "▲149,620",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "A1",
+   "text": "月次損益計算書　2025年11月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "A2",
+   "text": "単位：円",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "A3",
+   "text": "科目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "B3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "C3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "D3",
+   "text": "差異(実績−予算)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "A4",
+   "text": "売上高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "B4",
+   "text": "3,100,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "C4",
+   "text": "2,948,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "D4",
+   "text": "▲152,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "A5",
+   "text": "売上原価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "B5",
+   "text": "1,116,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "C5",
+   "text": "1,031,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "D5",
+   "text": "▲84,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "A6",
+   "text": "売上総利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "B6",
+   "text": "1,984,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "C6",
+   "text": "1,916,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "D6",
+   "text": "▲67,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "A7",
+   "text": "人件費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "B7",
+   "text": "920,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "C7",
+   "text": "1,154,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "D7",
+   "text": "234,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "A8",
+   "text": "家賃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "B8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "C8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "D8",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "A9",
+   "text": "水道光熱費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "B9",
+   "text": "139,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "C9",
+   "text": "236,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "D9",
+   "text": "97,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "A10",
+   "text": "販促費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "B10",
+   "text": "351,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "C10",
+   "text": "100,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "D10",
+   "text": "▲251,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "A11",
+   "text": "営業利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "B11",
+   "text": "124,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "C11",
+   "text": "(23,800)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "11月",
+   "addr": "D11",
+   "text": "▲147,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "A1",
+   "text": "月次損益計算書　2025年12月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "A2",
+   "text": "単位：円",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "A3",
+   "text": "科目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "B3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "C3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "D3",
+   "text": "差異(実績−予算)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "A4",
+   "text": "売上高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "B4",
+   "text": "2,695,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "C4",
+   "text": "3,348,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "D4",
+   "text": "653,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "A5",
+   "text": "売上原価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "B5",
+   "text": "916,300",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "C5",
+   "text": "1,138,320",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "D5",
+   "text": "222,020",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "A6",
+   "text": "売上総利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "B6",
+   "text": "1,778,700",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "C6",
+   "text": "2,209,680",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "D6",
+   "text": "430,980",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "A7",
+   "text": "人件費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "B7",
+   "text": "1,142,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "C7",
+   "text": "1,195,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "D7",
+   "text": "53,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "A8",
+   "text": "家賃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "B8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "C8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "D8",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "A9",
+   "text": "水道光熱費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "B9",
+   "text": "136,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "C9",
+   "text": "234,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8,
+    9,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "D9",
+   "text": "98,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "A10",
+   "text": "販促費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "B10",
+   "text": "92,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "C10",
+   "text": "321,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "D10",
+   "text": "229,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "A11",
+   "text": "営業利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "B11",
+   "text": "(41,300)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "C11",
+   "text": "9,680",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "12月",
+   "addr": "D11",
+   "text": "50,980",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "A1",
+   "text": "月次損益計算書　2026年1月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "A2",
+   "text": "単位：円",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "A3",
+   "text": "科目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "B3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "C3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "D3",
+   "text": "差異(実績−予算)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "A4",
+   "text": "売上高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "B4",
+   "text": "3,333,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "C4",
+   "text": "2,963,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "D4",
+   "text": "▲370,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "A5",
+   "text": "売上原価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "B5",
+   "text": "1,199,880",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "C5",
+   "text": "948,160",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "D5",
+   "text": "▲251,720",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "A6",
+   "text": "売上総利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "B6",
+   "text": "2,133,120",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "C6",
+   "text": "2,014,840",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "D6",
+   "text": "▲118,280",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "A7",
+   "text": "人件費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "B7",
+   "text": "1,077,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "C7",
+   "text": "959,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "D7",
+   "text": "▲118,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "A8",
+   "text": "家賃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "B8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "C8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "D8",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "A9",
+   "text": "水道光熱費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "B9",
+   "text": "125,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "C9",
+   "text": "246,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6,
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "D9",
+   "text": "121,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "A10",
+   "text": "販促費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "B10",
+   "text": "502,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "C10",
+   "text": "90,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    10,
+    11
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "D10",
+   "text": "▲412,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "A11",
+   "text": "営業利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "B11",
+   "text": "(20,880)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "C11",
+   "text": "269,840",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "1月",
+   "addr": "D11",
+   "text": "290,720",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "A1",
+   "text": "月次損益計算書　2026年2月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "A2",
+   "text": "単位：円",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "A3",
+   "text": "科目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "B3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "C3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "D3",
+   "text": "差異(実績−予算)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "A4",
+   "text": "売上高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "B4",
+   "text": "2,823,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "C4",
+   "text": "3,000,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "D4",
+   "text": "177,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "A5",
+   "text": "売上原価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "B5",
+   "text": "959,820",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "C5",
+   "text": "1,110,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "D5",
+   "text": "150,180",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "A6",
+   "text": "売上総利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "B6",
+   "text": "1,863,180",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "C6",
+   "text": "1,890,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "D6",
+   "text": "26,820",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "A7",
+   "text": "人件費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "B7",
+   "text": "966,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "C7",
+   "text": "941,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "D7",
+   "text": "▲25,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "A8",
+   "text": "家賃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "B8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "C8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "D8",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "A9",
+   "text": "水道光熱費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "B9",
+   "text": "183,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "C9",
+   "text": "162,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "D9",
+   "text": "▲21,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "A10",
+   "text": "販促費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "B10",
+   "text": "437,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "C10",
+   "text": "489,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "D10",
+   "text": "52,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4,
+    8,
+    11,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "A11",
+   "text": "営業利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "B11",
+   "text": "(172,820)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "C11",
+   "text": "(152,000)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "2月",
+   "addr": "D11",
+   "text": "20,820",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    11
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "A1",
+   "text": "月次損益計算書　2026年3月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "A2",
+   "text": "単位：円",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "A3",
+   "text": "科目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "B3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "C3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "D3",
+   "text": "差異(実績−予算)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "A4",
+   "text": "売上高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "B4",
+   "text": "3,011,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "C4",
+   "text": "2,885,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "D4",
+   "text": "▲126,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "A5",
+   "text": "売上原価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "B5",
+   "text": "1,023,740",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "C5",
+   "text": "1,038,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "D5",
+   "text": "14,860",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "A6",
+   "text": "売上総利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "B6",
+   "text": "1,987,260",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "C6",
+   "text": "1,846,400",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "D6",
+   "text": "▲140,860",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "A7",
+   "text": "人件費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "B7",
+   "text": "970,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6,
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "C7",
+   "text": "1,083,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "D7",
+   "text": "113,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "A8",
+   "text": "家賃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "B8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "C8",
+   "text": "450,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "D8",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "A9",
+   "text": "水道光熱費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "B9",
+   "text": "230,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "C9",
+   "text": "217,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "D9",
+   "text": "▲13,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "A10",
+   "text": "販促費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "B10",
+   "text": "593,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "C10",
+   "text": "266,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "D10",
+   "text": "▲327,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "A11",
+   "text": "営業利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "B11",
+   "text": "(255,740)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "C11",
+   "text": "(169,600)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "3月",
+   "addr": "D11",
+   "text": "86,140",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "A1",
+   "text": "年間損益計算書　2025年度",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "A2",
+   "text": "単位：円",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "A3",
+   "text": "科目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "B3",
+   "text": "予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "C3",
+   "text": "実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "D3",
+   "text": "差異(実績−予算)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "A4",
+   "text": "売上高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "B4",
+   "text": "35,935,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "C4",
+   "text": "35,701,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "D4",
+   "text": "▲234,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "A5",
+   "text": "売上原価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "B5",
+   "text": "12,038,640",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "C5",
+   "text": "12,169,790",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "D5",
+   "text": "131,150",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "A6",
+   "text": "売上総利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "B6",
+   "text": "23,896,360",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "C6",
+   "text": "23,531,210",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "D6",
+   "text": "▲365,150",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "A7",
+   "text": "人件費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "B7",
+   "text": "12,573,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "C7",
+   "text": "12,452,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "D7",
+   "text": "▲121,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "A8",
+   "text": "家賃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "B8",
+   "text": "5,400,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "C8",
+   "text": "5,400,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "D8",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "A9",
+   "text": "水道光熱費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "B9",
+   "text": "1,900,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "C9",
+   "text": "2,471,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "D9",
+   "text": "571,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "A10",
+   "text": "販促費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "B10",
+   "text": "3,987,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "C10",
+   "text": "3,702,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "D10",
+   "text": "▲285,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "A11",
+   "text": "営業利益",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "B11",
+   "text": "36,360",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "C11",
+   "text": "(493,790)",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  },
+  {
+   "sheet": "年間",
+   "addr": "D11",
+   "text": "▲530,150",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    13
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "4月",
+    "addr": "D4",
+    "text": "=C4-B4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "D5",
+    "text": "=C5-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "B6",
+    "text": "=B4-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "C6",
+    "text": "=C4-C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "D6",
+    "text": "=C6-B6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "D7",
+    "text": "=C7-B7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "D8",
+    "text": "=C8-B8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "D9",
+    "text": "=C9-B9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "D10",
+    "text": "=C10-B10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "B11",
+    "text": "=B6-SUM(B7:B10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "C11",
+    "text": "=C6-SUM(C7:C10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "D11",
+    "text": "=C11-B11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "D4",
+    "text": "=C4-B4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "D5",
+    "text": "=C5-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "B6",
+    "text": "=B4-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "C6",
+    "text": "=C4-C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "D6",
+    "text": "=C6-B6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "D7",
+    "text": "=C7-B7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "D8",
+    "text": "=C8-B8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "D9",
+    "text": "=C9-B9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "D10",
+    "text": "=C10-B10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "B11",
+    "text": "=B6-SUM(B7:B10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "C11",
+    "text": "=C6-SUM(C7:C10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "D11",
+    "text": "=C11-B11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "D4",
+    "text": "=C4-B4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "D5",
+    "text": "=C5-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "B6",
+    "text": "=B4-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "C6",
+    "text": "=C4-C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "D6",
+    "text": "=C6-B6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "D7",
+    "text": "=C7-B7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "D8",
+    "text": "=C8-B8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "D9",
+    "text": "=C9-B9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "D10",
+    "text": "=C10-B10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "B11",
+    "text": "=B6-SUM(B7:B10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "C11",
+    "text": "=C6-SUM(C7:C10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "D11",
+    "text": "=C11-B11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "D4",
+    "text": "=C4-B4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "D5",
+    "text": "=C5-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "B6",
+    "text": "=B4-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "C6",
+    "text": "=C4-C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "D6",
+    "text": "=C6-B6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "D7",
+    "text": "=C7-B7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "D8",
+    "text": "=C8-B8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "D9",
+    "text": "=C9-B9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "D10",
+    "text": "=C10-B10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "B11",
+    "text": "=B6-SUM(B7:B10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "C11",
+    "text": "=C6-SUM(C7:C10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "D11",
+    "text": "=C11-B11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "D4",
+    "text": "=C4-B4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "D5",
+    "text": "=C5-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "B6",
+    "text": "=B4-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "C6",
+    "text": "=C4-C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "D6",
+    "text": "=C6-B6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "D7",
+    "text": "=C7-B7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "D8",
+    "text": "=C8-B8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "D9",
+    "text": "=C9-B9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "D10",
+    "text": "=C10-B10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "B11",
+    "text": "=B6-SUM(B7:B10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "C11",
+    "text": "=C6-SUM(C7:C10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "D11",
+    "text": "=C11-B11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "D4",
+    "text": "=C4-B4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "D5",
+    "text": "=C5-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "B6",
+    "text": "=B4-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "C6",
+    "text": "=C4-C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "D6",
+    "text": "=C6-B6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "D7",
+    "text": "=C7-B7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "D8",
+    "text": "=C8-B8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "D9",
+    "text": "=C9-B9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "D10",
+    "text": "=C10-B10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "B11",
+    "text": "=B6-SUM(B7:B10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "C11",
+    "text": "=C6-SUM(C7:C10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "D11",
+    "text": "=C11-B11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "10月",
+    "addr": "D4",
+    "text": "=C4-B4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "10月",
+    "addr": "D5",
+    "text": "=C5-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "10月",
+    "addr": "B6",
+    "text": "=B4-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "10月",
+    "addr": "C6",
+    "text": "=C4-C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "10月",
+    "addr": "D6",
+    "text": "=C6-B6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "10月",
+    "addr": "D7",
+    "text": "=C7-B7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "10月",
+    "addr": "D8",
+    "text": "=C8-B8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "10月",
+    "addr": "D9",
+    "text": "=C9-B9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "10月",
+    "addr": "D10",
+    "text": "=C10-B10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "10月",
+    "addr": "B11",
+    "text": "=B6-SUM(B7:B10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "10月",
+    "addr": "C11",
+    "text": "=C6-SUM(C7:C10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "10月",
+    "addr": "D11",
+    "text": "=C11-B11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "11月",
+    "addr": "D4",
+    "text": "=C4-B4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "11月",
+    "addr": "D5",
+    "text": "=C5-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "11月",
+    "addr": "B6",
+    "text": "=B4-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "11月",
+    "addr": "C6",
+    "text": "=C4-C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "11月",
+    "addr": "D6",
+    "text": "=C6-B6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "11月",
+    "addr": "D7",
+    "text": "=C7-B7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "11月",
+    "addr": "D8",
+    "text": "=C8-B8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "11月",
+    "addr": "D9",
+    "text": "=C9-B9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "11月",
+    "addr": "D10",
+    "text": "=C10-B10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "11月",
+    "addr": "B11",
+    "text": "=B6-SUM(B7:B10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "11月",
+    "addr": "C11",
+    "text": "=C6-SUM(C7:C10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "11月",
+    "addr": "D11",
+    "text": "=C11-B11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "12月",
+    "addr": "D4",
+    "text": "=C4-B4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "12月",
+    "addr": "D5",
+    "text": "=C5-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "12月",
+    "addr": "B6",
+    "text": "=B4-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "12月",
+    "addr": "C6",
+    "text": "=C4-C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "12月",
+    "addr": "D6",
+    "text": "=C6-B6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "12月",
+    "addr": "D7",
+    "text": "=C7-B7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "12月",
+    "addr": "D8",
+    "text": "=C8-B8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "12月",
+    "addr": "D9",
+    "text": "=C9-B9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "12月",
+    "addr": "D10",
+    "text": "=C10-B10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "12月",
+    "addr": "B11",
+    "text": "=B6-SUM(B7:B10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "12月",
+    "addr": "C11",
+    "text": "=C6-SUM(C7:C10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "12月",
+    "addr": "D11",
+    "text": "=C11-B11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "1月",
+    "addr": "D4",
+    "text": "=C4-B4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "1月",
+    "addr": "D5",
+    "text": "=C5-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "1月",
+    "addr": "B6",
+    "text": "=B4-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "1月",
+    "addr": "C6",
+    "text": "=C4-C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "1月",
+    "addr": "D6",
+    "text": "=C6-B6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "1月",
+    "addr": "D7",
+    "text": "=C7-B7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "1月",
+    "addr": "D8",
+    "text": "=C8-B8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "1月",
+    "addr": "D9",
+    "text": "=C9-B9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "1月",
+    "addr": "D10",
+    "text": "=C10-B10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "1月",
+    "addr": "B11",
+    "text": "=B6-SUM(B7:B10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "1月",
+    "addr": "C11",
+    "text": "=C6-SUM(C7:C10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "1月",
+    "addr": "D11",
+    "text": "=C11-B11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "2月",
+    "addr": "D4",
+    "text": "=C4-B4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "2月",
+    "addr": "D5",
+    "text": "=C5-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "2月",
+    "addr": "B6",
+    "text": "=B4-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "2月",
+    "addr": "C6",
+    "text": "=C4-C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "2月",
+    "addr": "D6",
+    "text": "=C6-B6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "2月",
+    "addr": "D7",
+    "text": "=C7-B7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "2月",
+    "addr": "D8",
+    "text": "=C8-B8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "2月",
+    "addr": "D9",
+    "text": "=C9-B9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "2月",
+    "addr": "D10",
+    "text": "=C10-B10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "2月",
+    "addr": "B11",
+    "text": "=B6-SUM(B7:B10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "2月",
+    "addr": "C11",
+    "text": "=C6-SUM(C7:C10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "2月",
+    "addr": "D11",
+    "text": "=C11-B11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "3月",
+    "addr": "D4",
+    "text": "=C4-B4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "3月",
+    "addr": "D5",
+    "text": "=C5-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "3月",
+    "addr": "B6",
+    "text": "=B4-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "3月",
+    "addr": "C6",
+    "text": "=C4-C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "3月",
+    "addr": "D6",
+    "text": "=C6-B6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "3月",
+    "addr": "D7",
+    "text": "=C7-B7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "3月",
+    "addr": "D8",
+    "text": "=C8-B8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "3月",
+    "addr": "D9",
+    "text": "=C9-B9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "3月",
+    "addr": "D10",
+    "text": "=C10-B10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "3月",
+    "addr": "B11",
+    "text": "=B6-SUM(B7:B10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "3月",
+    "addr": "C11",
+    "text": "=C6-SUM(C7:C10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "3月",
+    "addr": "D11",
+    "text": "=C11-B11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "B4",
+    "text": "=SUM('4月:3月'!B4)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "C4",
+    "text": "=SUM('4月:3月'!C4)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "D4",
+    "text": "=C4-B4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "B5",
+    "text": "=SUM('4月:3月'!B5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "C5",
+    "text": "=SUM('4月:3月'!C5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "D5",
+    "text": "=C5-B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "B6",
+    "text": "=SUM('4月:3月'!B6)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "C6",
+    "text": "=SUM('4月:3月'!C6)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "D6",
+    "text": "=C6-B6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "B7",
+    "text": "=SUM('4月:3月'!B7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "C7",
+    "text": "=SUM('4月:3月'!C7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "D7",
+    "text": "=C7-B7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "B8",
+    "text": "=SUM('4月:3月'!B8)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "C8",
+    "text": "=SUM('4月:3月'!C8)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "D8",
+    "text": "=C8-B8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "B9",
+    "text": "=SUM('4月:3月'!B9)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "C9",
+    "text": "=SUM('4月:3月'!C9)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "D9",
+    "text": "=C9-B9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "B10",
+    "text": "=SUM('4月:3月'!B10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "C10",
+    "text": "=SUM('4月:3月'!C10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "D10",
+    "text": "=C10-B10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "B11",
+    "text": "=SUM('4月:3月'!B11)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "C11",
+    "text": "=SUM('4月:3月'!C11)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間",
+    "addr": "D11",
+    "text": "=C11-B11",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "4月",
+    "addr": null,
+    "text": "4月",
+    "checkable": false
+   },
+   {
+    "sheet": "5月",
+    "addr": null,
+    "text": "5月",
+    "checkable": false
+   },
+   {
+    "sheet": "6月",
+    "addr": null,
+    "text": "6月",
+    "checkable": false
+   },
+   {
+    "sheet": "7月",
+    "addr": null,
+    "text": "7月",
+    "checkable": false
+   },
+   {
+    "sheet": "8月",
+    "addr": null,
+    "text": "8月",
+    "checkable": false
+   },
+   {
+    "sheet": "9月",
+    "addr": null,
+    "text": "9月",
+    "checkable": false
+   },
+   {
+    "sheet": "10月",
+    "addr": null,
+    "text": "10月",
+    "checkable": false
+   },
+   {
+    "sheet": "11月",
+    "addr": null,
+    "text": "11月",
+    "checkable": false
+   },
+   {
+    "sheet": "12月",
+    "addr": null,
+    "text": "12月",
+    "checkable": false
+   },
+   {
+    "sheet": "1月",
+    "addr": null,
+    "text": "1月",
+    "checkable": false
+   },
+   {
+    "sheet": "2月",
+    "addr": null,
+    "text": "2月",
+    "checkable": false
+   },
+   {
+    "sheet": "3月",
+    "addr": null,
+    "text": "3月",
+    "checkable": false
+   },
+   {
+    "sheet": "年間",
+    "addr": null,
+    "text": "年間",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d2_basic/B3_ベーカリー月次損益.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "medium",
+  "seed": [
+   20261119,
+   1945868461,
+   1
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    0.8,
+    1.2
+   ],
+   "shift_px": 10,
+   "contrast": 0.85,
+   "paper": 238,
+   "blur": 0.8,
+   "noise": 8.0,
+   "speckle": 0.0005,
+   "lighting": 0.08,
+   "fold": 0.0,
+   "jpeg_q": 60,
+   "tint": [
+    1.0,
+    0.985,
+    0.95
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": -0.994,
+    "shift_px": [
+     5,
+     1
+    ],
+    "lighting_dir_rad": 0.69
+   },
+   {
+    "page": 2,
+    "skew_deg": -1.173,
+    "shift_px": [
+     10,
+     -1
+    ],
+    "lighting_dir_rad": 1.056
+   },
+   {
+    "page": 3,
+    "skew_deg": -1.117,
+    "shift_px": [
+     10,
+     -2
+    ],
+    "lighting_dir_rad": 3.792
+   },
+   {
+    "page": 4,
+    "skew_deg": -1.071,
+    "shift_px": [
+     -3,
+     -2
+    ],
+    "lighting_dir_rad": 0.726
+   },
+   {
+    "page": 5,
+    "skew_deg": -0.877,
+    "shift_px": [
+     6,
+     -6
+    ],
+    "lighting_dir_rad": 3.224
+   },
+   {
+    "page": 6,
+    "skew_deg": -0.9,
+    "shift_px": [
+     -3,
+     -6
+    ],
+    "lighting_dir_rad": 3.122
+   },
+   {
+    "page": 7,
+    "skew_deg": 0.892,
+    "shift_px": [
+     -2,
+     -9
+    ],
+    "lighting_dir_rad": 2.168
+   },
+   {
+    "page": 8,
+    "skew_deg": 0.843,
+    "shift_px": [
+     1,
+     7
+    ],
+    "lighting_dir_rad": 0.475
+   },
+   {
+    "page": 9,
+    "skew_deg": -0.994,
+    "shift_px": [
+     -10,
+     -4
+    ],
+    "lighting_dir_rad": 2.852
+   },
+   {
+    "page": 10,
+    "skew_deg": 0.9,
+    "shift_px": [
+     9,
+     -9
+    ],
+    "lighting_dir_rad": 0.123
+   },
+   {
+    "page": 11,
+    "skew_deg": 0.981,
+    "shift_px": [
+     3,
+     -2
+    ],
+    "lighting_dir_rad": 4.243
+   },
+   {
+    "page": 12,
+    "skew_deg": 0.801,
+    "shift_px": [
+     2,
+     -2
+    ],
+    "lighting_dir_rad": 4.369
+   },
+   {
+    "page": 13,
+    "skew_deg": 0.926,
+    "shift_px": [
+     9,
+     -7
+    ],
+    "lighting_dir_rad": 6.11
+   }
+  ]
+ }
+}

@@ -4,7 +4,8 @@ here: no header rows, no column names, no row kinds. A wrong guess about a table
     file    one per workbook, PDF or scan
     cell    every cell the readers gave: its text as shown, its number (Decimal, as text), formula, comment, place
             (Excel sheet!A1, a PDF / scan page and the table's grid address, a PDF bbox) and the flags on it; a
-            formula the workbook holds no result for gets LibreOffice's result, flagged uncached
+            formula the workbook holds no result for keeps its formula with no value, flagged uncached (nothing is
+            recalculated: the values are the ones the file saved)
     region  the areas the tools found: Excel blocks (ks-xlsx-parser), PDF tables (Camelot), scan tables (OCR); the
             Excel cells outside every block are one more region per sheet, a page's text lines one per page
     unit    what search returns: one row of a table region, or the text of a text region cut at line ends; every
@@ -143,16 +144,15 @@ def read_excel(path: Path) -> dict:
         sheets.setdefault(sheet, {"regions": [], "cells": {}})["cells"][addr] = {
             "v": v, "formula": formulas.get((sheet, addr)), "comment": comments.get((sheet, addr)), "flags": fl}
     for c in o["layers"]["cells"]:
-        # the flags of the recalculation (stale, error, volatile, circular...) on the cells the file holds
+        # the flags of the formula cells (error, volatile, circular...) on the cells the file holds
         cell = sheets.get(c["sheet"], {}).get("cells", {}).get(c["cell"])
         if cell is not None:
             cell["flags"] = list(dict.fromkeys(cell["flags"] + c.get("flags", [])))
-        # a formula the file holds no result for: LibreOffice's result, flagged uncached
-        elif c.get("recalculated") not in (None, ""):
+        # a formula the file holds no result for: the formula alone, flagged uncached
+        else:
             fl = list(dict.fromkeys(flags.get((c["sheet"], c["cell"]), []) + c.get("flags", []) + ["uncached"]))
             sheets.setdefault(c["sheet"], {"regions": [], "cells": {}})["cells"][c["cell"]] = {
-                "v": c["recalculated"], "formula": c["formula"], "comment": comments.get((c["sheet"], c["cell"])),
-                "flags": fl}
+                "v": "", "formula": c["formula"], "comment": comments.get((c["sheet"], c["cell"])), "flags": fl}
     for (sheet, addr), text in comments.items():  # a comment on an empty cell is still what the file says there
         sheets[sheet]["cells"].setdefault(addr, {"v": "", "formula": None, "comment": text, "flags": []})
     for i, b in enumerate(o["blocks"]):
@@ -258,7 +258,9 @@ def load(db: sqlite3.Connection, kind: str, doc: dict) -> None:
                     (fid, rid, sheet, page, a, row, column_index_from_string(col), shown(c["v"]), nt, norm,
                      c.get("formula"), c.get("comment"), c.get("alt"), json.dumps(c.get("bbox")) if c.get("bbox")
                      else None, json.dumps(c["flags"]) if c["flags"] else None)).lastrowid
-                rows[row].append({"id": cid, "col": column_index_from_string(col), "raw": shown(c["v"]),
+                # a formula with no saved result reads as its formula: the row says what the cell computes
+                raw = shown(c["v"]) or (c["formula"] if "uncached" in c["flags"] else "")
+                rows[row].append({"id": cid, "col": column_index_from_string(col), "raw": raw,
                                   "addr": a, **{k: c.get(k) for k in ("comment", "alt", "flags")}})
             _merge_copies(doc["merged"].get(sheet if kind == "excel" else (sheet, ref), []), rows)
             _units(db, fid, rid, sheet, rkind, rows, doc["name"])
@@ -361,10 +363,13 @@ def _head(db: sqlite3.Connection, uid: int) -> str:
     return "\n".join(out)
 
 
-def search(db: sqlite3.Connection, query: str, k: int = 10, group: bool = False, head: bool = False) -> list[dict]:
+def search(db: sqlite3.Connection, query: str, k: int = 10, group: bool = False, head: bool = False,
+           trace: dict | None = None) -> list[dict]:
     """Units by their words in key() form (trigram index) and by vector, merged by reciprocal rank, the first POOL
     ordered by the reranker. group: one result per region, carrying its matched rows while they fit in CHUNK_CHARS;
-    head: the reranker reads each row under its region's first rows (_head)."""
+    head: the reranker reads each row under its region's first rows (_head). trace: a dict that receives each step's
+    ranked units (words, fts, like, vector, merged, rerank) for a screen to show; the result is the same."""
+    trace = {} if trace is None else trace
     q = unicodedata.normalize("NFKC", query)
     score = defaultdict(float)
     ids, mat = [], []
@@ -375,21 +380,26 @@ def search(db: sqlite3.Connection, query: str, k: int = 10, group: bool = False,
         sims = np.vstack(mat) @ encode([q])[0]
         for rank, j in enumerate(np.argsort(-sims)[:POOL]):
             score[ids[j]] += 1 / (RRF_K + rank)
+            trace.setdefault("vector", []).append((ids[j], float(sims[j])))
     except OSError as e:  # the embedding service is down: words still find units
         print("vector search skipped:", e, file=sys.stderr)
     words, short = key_terms(query)
+    trace.update(key=key(query), words=words, short=short)
     if words:
         for rank, (uid,) in enumerate(db.execute("select rowid from unit_fts where unit_fts match ? order by rank "
                                                  f"limit {POOL}", (_fts(words),))):
             score[uid] += 1 / (RRF_K + rank)
+            trace.setdefault("fts", []).append(uid)
     short = [w for w in short if _word(w)]
     if short:
         like = " or ".join(["key like ?"] * len(short))
         for rank, (uid,) in enumerate(db.execute(f"select rowid from unit_fts where {like} limit {POOL}",
                                                  [f"%{w}%" for w in short])):
             score[uid] += 1 / (RRF_K + rank)
+            trace.setdefault("like", []).append(uid)
     order = sorted(score, key=score.get, reverse=True)
     pool = order[:POOL]
+    trace["merged"] = [(u, score[u]) for u in pool]
     if pool:
         text = dict(db.execute(f"select id, text from unit where id in ({','.join('?' * len(pool))})", pool))
         try:
@@ -398,6 +408,7 @@ def search(db: sqlite3.Connection, query: str, k: int = 10, group: bool = False,
                         else t for u, t in text.items()}
             got = rerank(q, [text[u][:2000] for u in pool])
             order = [u for _, u in sorted(zip(got, pool), key=lambda t: -t[0])] + order[POOL:]
+            trace["rerank"] = sorted(((u, float(g)) for g, u in zip(got, pool)), key=lambda t: -t[1])
         except OSError as e:  # the reranker is down: the merged order stands
             print("rerank skipped:", e, file=sys.stderr)
     if not group:

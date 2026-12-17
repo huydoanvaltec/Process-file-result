@@ -1,0 +1,1087 @@
+{
+ "source_xlsx": "data/excel_fake/core/D4_家具製作見積ルールブック.xlsx",
+ "source_expected": "data/excel_fake/core/D4_家具製作見積ルールブック.json",
+ "pdf": "data/excel_fake/pdf/core/D4_家具製作見積ルールブック.scan_heavy.pdf",
+ "group": "Mixed",
+ "level": 4,
+ "title": "家具製作 見積ルールブック",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 1,
+ "page_sizes": [
+  [
+   612.0,
+   792.0
+  ]
+ ],
+ "printed_sheets": [
+  "ルールブック"
+ ],
+ "present": [
+  {
+   "sheet": "ルールブック",
+   "addr": "A1",
+   "text": "家具製作 見積ルールブック（2025年版）",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "A2",
+   "text": "このシートは、オーダー家具の見積を作成する際の単価と計算方法をまとめたものです。単価は板1㎡あたり（税抜）で、数量による掛率を乗じて算出します。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B6",
+   "text": "部材",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "C6",
+   "text": "単価（円／㎡）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "H6",
+   "text": "数量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "I6",
+   "text": "掛率",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "C7",
+   "text": "オーク",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "D7",
+   "text": "ウォールナット",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "E7",
+   "text": "パイン",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "H7",
+   "text": "1〜4台",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "I7",
+   "text": "100%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B8",
+   "text": "天板",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "C8",
+   "text": "18,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "D8",
+   "text": "26,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "E8",
+   "text": "9,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "H8",
+   "text": "5〜9台",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "I8",
+   "text": "95%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B9",
+   "text": "棚板",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "C9",
+   "text": "12,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "D9",
+   "text": "17,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "E9",
+   "text": "6,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "H9",
+   "text": "10台以上",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "I9",
+   "text": "90%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B10",
+   "text": "扉",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "C10",
+   "text": "15,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "D10",
+   "text": "22,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "E10",
+   "text": "7,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B11",
+   "text": "側板",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "C11",
+   "text": "13,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "D11",
+   "text": "19,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "E11",
+   "text": "6,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "A18",
+   "text": "計算例",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B20",
+   "text": "顧客",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "C20",
+   "text": "サンプル書店",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B21",
+   "text": "台数",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "C21",
+   "text": "6",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B22",
+   "text": "材質",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "C22",
+   "text": "ウォールナット",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B23",
+   "text": "部材",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "C23",
+   "text": "面積(㎡)",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "D23",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "E23",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B24",
+   "text": "天板",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "C24",
+   "text": "0.6",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "D24",
+   "text": "26,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "E24",
+   "text": "15,600",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B25",
+   "text": "棚板",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "C25",
+   "text": "1.8",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "D25",
+   "text": "17,500",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "E25",
+   "text": "31,500",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B26",
+   "text": "側板",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "C26",
+   "text": "1.2",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "D26",
+   "text": "19,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "E26",
+   "text": "22,800",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B28",
+   "text": "1台あたり",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "E28",
+   "text": "69,900",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B29",
+   "text": "掛率",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "E29",
+   "text": "95%",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "B30",
+   "text": "合計（税抜）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "E30",
+   "text": "¥398,430",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ルールブック",
+   "addr": "A32",
+   "text": "【例外】幅2,400mmを超える特注サイズは個別見積とし、上記計算額に20%の特注加算を行う。",
+   "source": "textbox",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "printed_as_image": [
+  {
+   "sheet": "ルールブック",
+   "anchor": "A36",
+   "content": "標準リードタイム: 受注 → 設計 3営業日 → 製作 10営業日 → 納品 2営業日"
+  }
+ ],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "ルールブック",
+    "addr": "D24",
+    "text": "=INDEX($C$8:$E$11,MATCH(B24,$B$8:$B$11,0),MATCH($C$22,$C$7:$E$7,0))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "E24",
+    "text": "=C24*D24",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "D25",
+    "text": "=INDEX($C$8:$E$11,MATCH(B25,$B$8:$B$11,0),MATCH($C$22,$C$7:$E$7,0))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "E25",
+    "text": "=C25*D25",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "D26",
+    "text": "=INDEX($C$8:$E$11,MATCH(B26,$B$8:$B$11,0),MATCH($C$22,$C$7:$E$7,0))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "E26",
+    "text": "=C26*D26",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "E28",
+    "text": "{=SUM(C24:C26*D24:D26)}",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "E29",
+    "text": "=IF(C21>=10,I9,IF(C21>=5,I8,I7))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "E30",
+    "text": "=ROUNDDOWN(SUMPRODUCT(C24:C26,D24:D26)*C21*E29,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [
+   {
+    "sheet": "ルールブック",
+    "addr": "B12",
+    "text": "（2024年版・参考）",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "B13",
+    "text": "天板",
+    "checkable": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "C13",
+    "text": "16,500",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "D13",
+    "text": "24,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "E13",
+    "text": "8,500",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "B14",
+    "text": "棚板",
+    "checkable": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "C14",
+    "text": "11,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "D14",
+    "text": "16,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "E14",
+    "text": "5,500",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "B15",
+    "text": "扉",
+    "checkable": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "C15",
+    "text": "14,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "D15",
+    "text": "20,500",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "E15",
+    "text": "7,000",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "outside_print_area": [
+   {
+    "sheet": "ルールブック",
+    "addr": "K6",
+    "text": "【社内】目標粗利率",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "K7",
+    "text": "32%",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "K8",
+    "text": "ウォールナットは仕入値上がりのため要確認",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "comment": [],
+  "validation": [
+   {
+    "sheet": "ルールブック",
+    "addr": "C22",
+    "text": "オーク",
+    "checkable": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "C22",
+    "text": "ウォールナット",
+    "checkable": false
+   },
+   {
+    "sheet": "ルールブック",
+    "addr": "C22",
+    "text": "パイン",
+    "checkable": false
+   }
+  ],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "ルールブック",
+    "addr": null,
+    "text": "ルールブック",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/core/D4_家具製作見積ルールブック.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "heavy",
+  "seed": [
+   20261119,
+   2009944356,
+   2
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    1.5,
+    2.5
+   ],
+   "shift_px": 16,
+   "contrast": 0.72,
+   "paper": 228,
+   "blur": 1.3,
+   "noise": 14.0,
+   "speckle": 0.002,
+   "lighting": 0.25,
+   "fold": 0.35,
+   "jpeg_q": 35,
+   "tint": [
+    1.0,
+    0.97,
+    0.9
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": -2.042,
+    "shift_px": [
+     -1,
+     -8
+    ],
+    "lighting_dir_rad": 1.252,
+    "fold": {
+     "vertical": false,
+     "pos": 0.596
+    }
+   }
+  ]
+ }
+}

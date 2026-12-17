@@ -1,0 +1,1952 @@
+{
+ "source_xlsx": "data/excel_fake/d4_formula/D4_製品原価計算ブック.xlsx",
+ "source_expected": "data/excel_fake/d4_formula/D4_製品原価計算ブック.json",
+ "pdf": "data/excel_fake/pdf/d4_formula/D4_製品原価計算ブック.pdf",
+ "group": "Mixed",
+ "level": 4,
+ "title": "製品原価計算ブック",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 4,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "部品単価",
+  "BOM",
+  "原価計算",
+  "計算ルール"
+ ],
+ "present": [
+  {
+   "sheet": "部品単価",
+   "addr": "A1",
+   "text": "部品コード",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "B1",
+   "text": "部品名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "C1",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "A2",
+   "text": "PT-01",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "B2",
+   "text": "アルミフレーム",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "C2",
+   "text": "1,850",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "A3",
+   "text": "PT-02",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "B3",
+   "text": "駆動モーター",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "C3",
+   "text": "6,400",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "A4",
+   "text": "PT-03",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "B4",
+   "text": "制御ユニット",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "C4",
+   "text": "9,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "A5",
+   "text": "PT-04",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "B5",
+   "text": "樹脂カバー",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "C5",
+   "text": "720",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "A6",
+   "text": "PT-05",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "B6",
+   "text": "ベアリング",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "C6",
+   "text": "340",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "A7",
+   "text": "PT-06",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "B7",
+   "text": "配線キット",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "C7",
+   "text": "480",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "A8",
+   "text": "PT-07",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "B8",
+   "text": "センサー",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "C8",
+   "text": "2,650",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "A9",
+   "text": "PT-08",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "B9",
+   "text": "固定金具",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "部品単価",
+   "addr": "C9",
+   "text": "95",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "A1",
+   "text": "製品",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "B1",
+   "text": "部品コード",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "C1",
+   "text": "員数",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "A2",
+   "text": "P-100",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "B2",
+   "text": "PT-01",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "C2",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "A3",
+   "text": "P-100",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "B3",
+   "text": "PT-02",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "C3",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "A4",
+   "text": "P-100",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "B4",
+   "text": "PT-05",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "C4",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "A5",
+   "text": "P-100",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "B5",
+   "text": "PT-06",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "C5",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "A6",
+   "text": "P-100",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "B6",
+   "text": "PT-08",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "C6",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "A7",
+   "text": "P-200",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "B7",
+   "text": "PT-01",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "C7",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "A8",
+   "text": "P-200",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "B8",
+   "text": "PT-03",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "C8",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "A9",
+   "text": "P-200",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "B9",
+   "text": "PT-04",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "C9",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "A10",
+   "text": "P-200",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "B10",
+   "text": "PT-07",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "BOM",
+   "addr": "C10",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "A1",
+   "text": "製品原価計算",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "A3",
+   "text": "製品",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "B3",
+   "text": "P-100",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "A5",
+   "text": "部品コード",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "B5",
+   "text": "員数",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "C5",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "D5",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "F5",
+   "text": "部品（単価の高い順）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "A6",
+   "text": "PT-01",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "B6",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "C6",
+   "text": "1,850",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "D6",
+   "text": "3,700",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "F6",
+   "text": "制御ユニット",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "G6",
+   "text": "9,200",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "A7",
+   "text": "PT-02",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "B7",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "C7",
+   "text": "6,400",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "D7",
+   "text": "6,400",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "F7",
+   "text": "駆動モーター",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "G7",
+   "text": "6,400",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "A8",
+   "text": "PT-05",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "B8",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "C8",
+   "text": "340",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "D8",
+   "text": "1,360",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "F8",
+   "text": "センサー",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "G8",
+   "text": "2,650",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "A9",
+   "text": "PT-06",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "B9",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "C9",
+   "text": "480",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "D9",
+   "text": "480",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "F9",
+   "text": "アルミフレーム",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "G9",
+   "text": "1,850",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "A10",
+   "text": "PT-08",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "B10",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "C10",
+   "text": "95",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "D10",
+   "text": "1,140",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "F10",
+   "text": "樹脂カバー",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "G10",
+   "text": "720",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "F11",
+   "text": "配線キット",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "G11",
+   "text": "480",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "C12",
+   "text": "材料費",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "D12",
+   "text": "13,080",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "F12",
+   "text": "ベアリング",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "G12",
+   "text": "340",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "C13",
+   "text": "加工費",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "D13",
+   "text": "4,578",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "F13",
+   "text": "固定金具",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "G13",
+   "text": "95",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "C14",
+   "text": "製造原価",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "D14",
+   "text": "17,658",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "C15",
+   "text": "販売価格の目安",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ],
+   "split_by_page_break": true,
+   "note": "ô (gộp) nằm vắt qua ranh giới trang: lớp chữ có cả chuỗi ở trang đầu, một phần lặp lại ở trang 3; hình in ở mỗi trang chỉ hiện phần nằm trong trang nên bản quét có thể thiếu chữ"
+  },
+  {
+   "sheet": "原価計算",
+   "addr": "D15",
+   "text": "Err:509",
+   "excel_display": "24,800",
+   "note": "LibreOffice hiển thị khác Excel (định dạng hoặc hàm LibreOffice không hỗ trợ); ghi chú của đáp án: LibreOffice 26.2 không hỗ trợ LAMBDA: tính lại ra Err:509; Excel 365 ra giá trị lưu",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "計算ルール",
+   "addr": "A1",
+   "text": "1. 材料費は、BOMの員数×部品単価の合計とします。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "計算ルール",
+   "addr": "A2",
+   "text": "2. 加工費は、材料費の35%とします（1円未満四捨五入）。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "計算ルール",
+   "addr": "A3",
+   "text": "3. 製造原価＝材料費＋加工費。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "計算ルール",
+   "addr": "A4",
+   "text": "4. 販売価格の目安は、製造原価×1.4を百円単位に切り上げた額とします。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ],
+   "split_by_page_break": true,
+   "note": "ô (gộp) nằm vắt qua ranh giới trang: lớp chữ có cả chuỗi ở trang đầu, một phần lặp lại ở trang 3; hình in ở mỗi trang chỉ hiện phần nằm trong trang nên bản quét có thể thiếu chữ"
+  },
+  {
+   "sheet": "計算ルール",
+   "addr": "A5",
+   "text": "5. 部品単価は購買部が四半期ごとに見直します。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "原価計算",
+    "addr": "A6",
+    "text": "=_xlfn._xlws.FILTER(BOM!B2:C10,BOM!A2:A10=B3)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "C6",
+    "text": "=IFERROR(VLOOKUP(A6,部品単価!$A$2:$C$9,3,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "D6",
+    "text": "=B6*C6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "F6",
+    "text": "=_xlfn._xlws.SORT(部品単価!B2:C9,2,-1)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "C7",
+    "text": "=IFERROR(VLOOKUP(A7,部品単価!$A$2:$C$9,3,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "D7",
+    "text": "=B7*C7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "C8",
+    "text": "=IFERROR(VLOOKUP(A8,部品単価!$A$2:$C$9,3,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "D8",
+    "text": "=B8*C8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "C9",
+    "text": "=IFERROR(VLOOKUP(A9,部品単価!$A$2:$C$9,3,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "D9",
+    "text": "=B9*C9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "C10",
+    "text": "=IFERROR(VLOOKUP(A10,部品単価!$A$2:$C$9,3,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "D10",
+    "text": "=B10*C10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "D12",
+    "text": "=SUM(D6:D10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "D13",
+    "text": "=_xlfn.LET(_xlpm.mat,D12,_xlpm.rate,0.35,ROUND(_xlpm.mat*_xlpm.rate,0))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "D14",
+    "text": "=D12+D13",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "D15",
+    "text": "=_xlfn.LAMBDA(_xlpm.x,ROUNDUP(_xlpm.x*1.4,-2))(D14)",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [
+   {
+    "sheet": "原価計算",
+    "addr": "B3",
+    "text": "P-100",
+    "checkable": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": "B3",
+    "text": "P-200",
+    "checkable": false
+   }
+  ],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "部品単価",
+    "addr": null,
+    "text": "部品単価",
+    "checkable": false
+   },
+   {
+    "sheet": "BOM",
+    "addr": null,
+    "text": "BOM",
+    "checkable": false
+   },
+   {
+    "sheet": "原価計算",
+    "addr": null,
+    "text": "原価計算",
+    "checkable": false
+   },
+   {
+    "sheet": "計算ルール",
+    "addr": null,
+    "text": "計算ルール",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "verification": {
+  "present_total": 114,
+  "present_found": {
+   "exact": 114
+  },
+  "missing": [],
+  "truncated": [],
+  "hashes": {
+   "hash_runs_in_pdf": 0,
+   "numeric_cells_not_found": 0,
+   "pages": []
+  },
+  "absent": {
+   "formula": {
+    "total": 16,
+    "checked": 16,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_sheet": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_row_col": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "outside_print_area": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "comment": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "validation": {
+    "total": 2,
+    "checked": 0,
+    "not_checkable": 2,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hyperlink_target": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "named_range": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "sheet_name": {
+    "total": 4,
+    "checked": 1,
+    "not_checkable": 3,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "cell_image_not_rendered": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "libreoffice_blank": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "covered_by_merge": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   }
+  },
+  "absent_found_in_pdf": [],
+  "unexplained_text": [
+   {
+    "page": 3,
+    "chars": 6,
+    "sample": "販売価格の目",
+    "explained_by": [
+     {
+      "sheet": "原価計算",
+      "addr": "C15"
+     },
+     {
+      "sheet": "計算ルール",
+      "addr": "A4"
+     }
+    ]
+   }
+  ]
+ }
+}

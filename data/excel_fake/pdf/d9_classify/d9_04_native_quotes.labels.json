@@ -1,0 +1,73 @@
+{
+ "file": "data/excel_fake/pdf/d9_classify/d9_04_native_quotes.pdf",
+ "pages": 3,
+ "class": "native",
+ "content_class": "table_heavy",
+ "content_chars": {
+  "table": 566,
+  "text": 164
+ },
+ "edge_cases": [],
+ "page_labels": [
+  {
+   "source_xlsx": "data/excel_fake/core/C1_印刷簡易見積書.xlsx",
+   "source_page": 1,
+   "construction": "native",
+   "content": "table",
+   "content_chars": {
+    "table": 136,
+    "text": 0,
+    "other": 91
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 1,
+   "has_text_layer": true,
+   "text_layer_chars": 226,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/C3_造園工事見積書.xlsx",
+   "source_page": 1,
+   "construction": "native",
+   "content": "table",
+   "content_chars": {
+    "table": 205,
+    "text": 65,
+    "other": 159
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 2,
+   "has_text_layer": true,
+   "text_layer_chars": 429,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/C4_空調保守見積書_方眼紙.xlsx",
+   "source_page": 1,
+   "construction": "native",
+   "content": "table",
+   "content_chars": {
+    "table": 225,
+    "text": 99,
+    "other": 179
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 3,
+   "has_text_layer": true,
+   "text_layer_chars": 503,
+   "image_coverage": 0.003,
+   "rotate_attr_measured": 0
+  }
+ ]
+}

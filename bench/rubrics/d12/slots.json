@@ -1,0 +1,201 @@
+{
+ "seed": 20261210,
+ "method": "random.Random(seed); each file 5 slots; shuffle file list and type list, pair by position; redraw while any (file,type) exceeds the capacity table",
+ "draws": 12,
+ "capacity": {
+  "労務単価・諸経費.xlsx": {
+   "direct": 3,
+   "variant": 2,
+   "attribute": 3,
+   "list": 2,
+   "rule": 3
+  },
+  "材料単価表_2025.xlsx": {
+   "direct": 3,
+   "variant": 2,
+   "attribute": 2,
+   "list": 2,
+   "rule": 1
+  },
+  "材料単価表_2026改定.xlsx": {
+   "direct": 3,
+   "variant": 3,
+   "attribute": 3,
+   "list": 2,
+   "rule": 2
+  },
+  "見積作成基準.xlsx": {
+   "direct": 2,
+   "variant": 1,
+   "attribute": 2,
+   "list": 2,
+   "rule": 5
+  },
+  "見積書_過去_2025-11.xlsx": {
+   "direct": 3,
+   "variant": 2,
+   "attribute": 3,
+   "list": 2,
+   "rule": 2
+  },
+  "顧客・過去案件一覧.xlsx": {
+   "direct": 3,
+   "variant": 2,
+   "attribute": 3,
+   "list": 2,
+   "rule": 0
+  }
+ },
+ "slots": [
+  {
+   "id": "r01",
+   "file": "見積書_過去_2025-11.xlsx",
+   "type": "direct"
+  },
+  {
+   "id": "r02",
+   "file": "顧客・過去案件一覧.xlsx",
+   "type": "direct"
+  },
+  {
+   "id": "r03",
+   "file": "材料単価表_2026改定.xlsx",
+   "type": "list"
+  },
+  {
+   "id": "r04",
+   "file": "材料単価表_2025.xlsx",
+   "type": "direct"
+  },
+  {
+   "id": "r05",
+   "file": "見積作成基準.xlsx",
+   "type": "attribute"
+  },
+  {
+   "id": "r06",
+   "file": "材料単価表_2026改定.xlsx",
+   "type": "rule"
+  },
+  {
+   "id": "r07",
+   "file": "見積作成基準.xlsx",
+   "type": "rule"
+  },
+  {
+   "id": "r08",
+   "file": "見積書_過去_2025-11.xlsx",
+   "type": "variant"
+  },
+  {
+   "id": "r09",
+   "file": "見積作成基準.xlsx",
+   "type": "direct"
+  },
+  {
+   "id": "r10",
+   "file": "材料単価表_2025.xlsx",
+   "type": "direct"
+  },
+  {
+   "id": "r11",
+   "file": "材料単価表_2025.xlsx",
+   "type": "attribute"
+  },
+  {
+   "id": "r12",
+   "file": "見積書_過去_2025-11.xlsx",
+   "type": "direct"
+  },
+  {
+   "id": "r13",
+   "file": "顧客・過去案件一覧.xlsx",
+   "type": "list"
+  },
+  {
+   "id": "r14",
+   "file": "労務単価・諸経費.xlsx",
+   "type": "attribute"
+  },
+  {
+   "id": "r15",
+   "file": "材料単価表_2025.xlsx",
+   "type": "rule"
+  },
+  {
+   "id": "r16",
+   "file": "労務単価・諸経費.xlsx",
+   "type": "rule"
+  },
+  {
+   "id": "r17",
+   "file": "顧客・過去案件一覧.xlsx",
+   "type": "variant"
+  },
+  {
+   "id": "r18",
+   "file": "顧客・過去案件一覧.xlsx",
+   "type": "attribute"
+  },
+  {
+   "id": "r19",
+   "file": "材料単価表_2025.xlsx",
+   "type": "variant"
+  },
+  {
+   "id": "r20",
+   "file": "見積書_過去_2025-11.xlsx",
+   "type": "direct"
+  },
+  {
+   "id": "r21",
+   "file": "労務単価・諸経費.xlsx",
+   "type": "direct"
+  },
+  {
+   "id": "r22",
+   "file": "労務単価・諸経費.xlsx",
+   "type": "variant"
+  },
+  {
+   "id": "r23",
+   "file": "材料単価表_2026改定.xlsx",
+   "type": "list"
+  },
+  {
+   "id": "r24",
+   "file": "見積書_過去_2025-11.xlsx",
+   "type": "list"
+  },
+  {
+   "id": "r25",
+   "file": "材料単価表_2026改定.xlsx",
+   "type": "direct"
+  },
+  {
+   "id": "r26",
+   "file": "材料単価表_2026改定.xlsx",
+   "type": "variant"
+  },
+  {
+   "id": "r27",
+   "file": "見積作成基準.xlsx",
+   "type": "direct"
+  },
+  {
+   "id": "r28",
+   "file": "顧客・過去案件一覧.xlsx",
+   "type": "attribute"
+  },
+  {
+   "id": "r29",
+   "file": "労務単価・諸経費.xlsx",
+   "type": "list"
+  },
+  {
+   "id": "r30",
+   "file": "見積作成基準.xlsx",
+   "type": "rule"
+  }
+ ]
+}

@@ -1,0 +1,1025 @@
+{
+ "source_xlsx": "data/excel_fake/d2_basic/A2_ホテル館内案内.xlsx",
+ "source_expected": "data/excel_fake/d2_basic/A2_ホテル館内案内.json",
+ "pdf": "data/excel_fake/pdf/d2_basic/A2_ホテル館内案内.scan_heavy.pdf",
+ "group": "Knowledge/Text",
+ "level": 2,
+ "title": "ホテル 館内案内とお知らせ",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 4,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "館内施設",
+  "お知らせ"
+ ],
+ "present": [
+  {
+   "sheet": "館内施設",
+   "addr": "A1",
+   "text": "館内施設のご案内",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "A2",
+   "text": "※営業時間は季節により変更になる場合があります。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "A4",
+   "text": "施設",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "B4",
+   "text": "場所",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "C4",
+   "text": "開始",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "D4",
+   "text": "終了",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "E4",
+   "text": "備考",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "A5",
+   "text": "大浴場",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "B5",
+   "text": "1F",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "C5",
+   "text": "15:00",
+   "source": "cell",
+   "type": "time",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "D5",
+   "text": "1:00",
+   "source": "cell",
+   "type": "time",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "E5",
+   "text": "終了時刻は翌日です。朝は6:00～9:00も営業",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "A6",
+   "text": "朝食会場",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "B6",
+   "text": " 2F レストラン",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "C6",
+   "text": "06:30",
+   "source": "cell",
+   "type": "time",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "D6",
+   "text": "09:30",
+   "source": "cell",
+   "type": "time",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "E6",
+   "text": "和洋ビュッフェ",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "A7",
+   "text": "ラウンジ",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "B7",
+   "text": "最上階 ",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "C7",
+   "text": "10:00",
+   "source": "cell",
+   "type": "time",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "D7",
+   "text": "22:00",
+   "source": "cell",
+   "type": "time",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "E7",
+   "text": "ラストオーダー 21:30",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "A8",
+   "text": "売店",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "B8",
+   "text": "1F",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "C8",
+   "text": "7:00",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "D8",
+   "text": "23:00",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "E8",
+   "text": "年中無休",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "A9",
+   "text": "コインランドリー",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "B9",
+   "text": "3F",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "C9",
+   "text": "24時間",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "E9",
+   "text": "洗剤はフロントで販売",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "A10",
+   "text": "フィットネス",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "B10",
+   "text": "　B1F",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "C10",
+   "text": "6:00",
+   "source": "cell",
+   "type": "time",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "D10",
+   "text": "23:00",
+   "source": "cell",
+   "type": "time",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "E10",
+   "text": "宿泊者のみ・無料",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "A11",
+   "text": "チェックイン",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "B11",
+   "text": "フロント",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "C11",
+   "text": "15:00",
+   "source": "cell",
+   "type": "time",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "E11",
+   "text": "アーリーチェックインは要予約",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "A12",
+   "text": "チェックアウト",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "B12",
+   "text": "フロント",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "D12",
+   "text": "11:00",
+   "source": "cell",
+   "type": "time",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "館内施設",
+   "addr": "E12",
+   "text": "レイトチェックアウトは1時間1,000円",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "A1",
+   "text": "お知らせ一覧",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "A3",
+   "text": "掲載日",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "B3",
+   "text": "件名",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "C3",
+   "text": "内容",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "A4",
+   "text": "2025/11/12",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "B4",
+   "text": "大浴場メンテナンス",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "C4",
+   "text": "11月18日（火）は15:00～18:00の間、大浴場をご利用いただけません。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "A5",
+   "text": "令和7年11月5日",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "B5",
+   "text": "朝食メニュー変更",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "C5",
+   "text": "１１月より朝食に郷土料理コーナーを追加しました。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "A6",
+   "text": "R7.10.28",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "B6",
+   "text": "駐車場の工事",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "C6",
+   "text": "立体駐車場は１０月３１日まで工事のため、提携駐車場をご案内します。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "A7",
+   "text": "2025年10月20日",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "B7",
+   "text": "ラウンジ営業時間",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "C7",
+   "text": "ラウンジの営業開始を10:00に変更しました。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "A8",
+   "text": "2025/10/01",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "B8",
+   "text": "Wi-Fi更新",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "C8",
+   "text": "館内Wi-Fiのパスワードを客室の案内カードに記載しています。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "A9",
+   "text": "2025/9/15",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "B9",
+   "text": "連泊プラン",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "お知らせ",
+   "addr": "C9",
+   "text": "３泊以上で１泊あたり５００円引き（素泊まりを除く）。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "館内施設",
+    "addr": null,
+    "text": "館内施設",
+    "checkable": false
+   },
+   {
+    "sheet": "お知らせ",
+    "addr": null,
+    "text": "お知らせ",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d2_basic/A2_ホテル館内案内.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "heavy",
+  "seed": [
+   20261119,
+   1666460730,
+   2
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    1.5,
+    2.5
+   ],
+   "shift_px": 16,
+   "contrast": 0.72,
+   "paper": 228,
+   "blur": 1.3,
+   "noise": 14.0,
+   "speckle": 0.002,
+   "lighting": 0.25,
+   "fold": 0.35,
+   "jpeg_q": 35,
+   "tint": [
+    1.0,
+    0.97,
+    0.9
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": 2.061,
+    "shift_px": [
+     9,
+     -11
+    ],
+    "lighting_dir_rad": 4.059,
+    "fold": {
+     "vertical": false,
+     "pos": 0.588
+    }
+   },
+   {
+    "page": 2,
+    "skew_deg": -2.219,
+    "shift_px": [
+     2,
+     -7
+    ],
+    "lighting_dir_rad": 4.771,
+    "fold": {
+     "vertical": true,
+     "pos": 0.424
+    }
+   },
+   {
+    "page": 3,
+    "skew_deg": 2.12,
+    "shift_px": [
+     15,
+     -14
+    ],
+    "lighting_dir_rad": 1.578,
+    "fold": {
+     "vertical": true,
+     "pos": 0.526
+    }
+   },
+   {
+    "page": 4,
+    "skew_deg": 1.994,
+    "shift_px": [
+     -4,
+     11
+    ],
+    "lighting_dir_rad": 1.694,
+    "fold": {
+     "vertical": true,
+     "pos": 0.427
+    }
+   }
+  ]
+ }
+}

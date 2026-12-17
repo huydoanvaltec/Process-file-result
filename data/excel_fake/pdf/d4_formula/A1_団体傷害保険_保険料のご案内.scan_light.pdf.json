@@ -1,0 +1,717 @@
+{
+ "source_xlsx": "data/excel_fake/d4_formula/A1_団体傷害保険_保険料のご案内.xlsx",
+ "source_expected": "data/excel_fake/d4_formula/A1_団体傷害保険_保険料のご案内.json",
+ "pdf": "data/excel_fake/pdf/d4_formula/A1_団体傷害保険_保険料のご案内.scan_light.pdf",
+ "group": "Knowledge/Text",
+ "level": 2,
+ "title": "団体傷害保険 保険料のご案内",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 1,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "ご案内"
+ ],
+ "present": [
+  {
+   "sheet": "ご案内",
+   "addr": "A1",
+   "text": "団体傷害保険　保険料のご案内（2026年度）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "A3",
+   "text": "1. 保険料の計算方法",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "A4",
+   "text": "保険料は、加入者1名あたりの基本保険料3,600円に、職種区分の係数と加入人数を掛けて計算します。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "A5",
+   "text": "職種区分は4区分あり、係数は1.00〜2.20です。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "A6",
+   "text": "事務手数料として、保険料に2%を加算します（1円未満四捨五入）。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "A7",
+   "text": "区分表にない職種は個別審査となり、計算例では「要確認」と表示されます。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "A9",
+   "text": "2. 計算例",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "A10",
+   "text": "職種区分",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "B10",
+   "text": "加入人数",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "C10",
+   "text": "年間保険料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "D10",
+   "text": "50万円超",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "E10",
+   "text": "備考",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "A11",
+   "text": "A",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "B11",
+   "text": "120",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "C11",
+   "text": "440,640",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "D11",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "A12",
+   "text": "B",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "B12",
+   "text": "45",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "C12",
+   "text": "206,550",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "D12",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "A13",
+   "text": "D",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "B13",
+   "text": "80",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "C13",
+   "text": "646,272",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "D13",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "A14",
+   "text": "E",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "B14",
+   "text": "5",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "C14",
+   "text": "要確認",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "D14",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "E14",
+   "text": "区分表にない職種",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "ご案内",
+   "addr": "A16",
+   "text": "計算例の保険料合計は1,293,462円です（要確認分を除く）。",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "ご案内",
+    "addr": "A4",
+    "text": "=\"保険料は、加入者1名あたりの基本保険料\"&TEXT(基本保険料,\"#,##0\")&\"円に、職種区分の係数と加入人数を掛けて計算します。\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ご案内",
+    "addr": "A5",
+    "text": "=\"職種区分は\"&COUNTA(料率!A6:A9)&\"区分あり、係数は\"&TEXT(MIN(料率!C6:C9),\"0.00\")&\"〜\"&TEXT(MAX(料率!C6:C9),\"0.00\")&\"です。\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ご案内",
+    "addr": "A6",
+    "text": "=\"事務手数料として、保険料に\"&TEXT(事務手数料率,\"0%\")&\"を加算します（1円未満四捨五入）。\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ご案内",
+    "addr": "C11",
+    "text": "=IFERROR(ROUND(基本保険料*VLOOKUP(A11,料率!$A$6:$C$9,3,FALSE)*B11*(1+事務手数料率),0),\"要確認\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ご案内",
+    "addr": "D11",
+    "text": "=C11>500000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ご案内",
+    "addr": "C12",
+    "text": "=IFERROR(ROUND(基本保険料*VLOOKUP(A12,料率!$A$6:$C$9,3,FALSE)*B12*(1+事務手数料率),0),\"要確認\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ご案内",
+    "addr": "D12",
+    "text": "=C12>500000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ご案内",
+    "addr": "C13",
+    "text": "=IFERROR(ROUND(基本保険料*VLOOKUP(A13,料率!$A$6:$C$9,3,FALSE)*B13*(1+事務手数料率),0),\"要確認\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ご案内",
+    "addr": "D13",
+    "text": "=C13>500000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ご案内",
+    "addr": "C14",
+    "text": "=IFERROR(ROUND(基本保険料*VLOOKUP(A14,料率!$A$6:$C$9,3,FALSE)*B14*(1+事務手数料率),0),\"要確認\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ご案内",
+    "addr": "D14",
+    "text": "=C14>500000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "ご案内",
+    "addr": "A16",
+    "text": "=\"計算例の保険料合計は\"&TEXT(SUM(C11:C14),\"#,##0\")&\"円です（要確認分を除く）。\"",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [
+   {
+    "sheet": "料率",
+    "addr": "A1",
+    "text": "項目",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "B1",
+    "text": "値",
+    "checkable": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "A2",
+    "text": "基本保険料（1名・年額）",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "B2",
+    "text": "3,600",
+    "checkable": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "A4",
+    "text": "職種区分表",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "A5",
+    "text": "区分",
+    "checkable": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "B5",
+    "text": "内容",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "C5",
+    "text": "係数",
+    "checkable": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "A6",
+    "text": "A",
+    "checkable": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "B6",
+    "text": "事務・管理",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "C6",
+    "text": "1.00",
+    "checkable": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "A7",
+    "text": "B",
+    "checkable": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "B7",
+    "text": "営業・外回り",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "C7",
+    "text": "1.25",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "A8",
+    "text": "C",
+    "checkable": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "B8",
+    "text": "軽作業",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "C8",
+    "text": "1.60",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "A9",
+    "text": "D",
+    "checkable": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "B9",
+    "text": "建設・高所作業",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料率",
+    "addr": "C9",
+    "text": "2.20",
+    "checkable": false
+   }
+  ],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [
+   {
+    "sheet": null,
+    "addr": null,
+    "text": "基本保険料",
+    "checkable": false
+   },
+   {
+    "sheet": null,
+    "addr": null,
+    "text": "事務手数料率",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "sheet_name": [
+   {
+    "sheet": "ご案内",
+    "addr": null,
+    "text": "ご案内",
+    "checkable": false
+   },
+   {
+    "sheet": "料率",
+    "addr": null,
+    "text": "料率",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d4_formula/A1_団体傷害保険_保険料のご案内.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "light",
+  "seed": [
+   20261119,
+   2885742782,
+   0
+  ],
+  "params": {
+   "dpi": 300,
+   "color": false,
+   "skew_deg": [
+    0.1,
+    0.5
+   ],
+   "shift_px": 6,
+   "contrast": 0.95,
+   "paper": 248,
+   "blur": 0.3,
+   "noise": 3.0,
+   "speckle": 0.0,
+   "lighting": 0.0,
+   "fold": 0.0,
+   "jpeg_q": 85,
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": -0.279,
+    "shift_px": [
+     -6,
+     4
+    ]
+   }
+  ]
+ }
+}

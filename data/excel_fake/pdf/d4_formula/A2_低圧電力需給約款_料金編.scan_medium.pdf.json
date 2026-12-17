@@ -1,0 +1,495 @@
+{
+ "source_xlsx": "data/excel_fake/d4_formula/A2_低圧電力需給約款_料金編.xlsx",
+ "source_expected": "data/excel_fake/d4_formula/A2_低圧電力需給約款_料金編.json",
+ "pdf": "data/excel_fake/pdf/d4_formula/A2_低圧電力需給約款_料金編.scan_medium.pdf",
+ "group": "Knowledge/Text",
+ "level": 4,
+ "title": "低圧電力需給約款 料金編（抜粋）",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 2,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "料金編"
+ ],
+ "present": [
+  {
+   "sheet": "料金編",
+   "addr": "A1",
+   "text": "低圧電力需給約款　料金編（抜粋）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "A2",
+   "text": "確認日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "B2",
+   "text": "2026/11/19",
+   "excel_display": "2026/03/15",
+   "note": "công thức phụ thuộc ngày / giờ (TODAY, NOW): PDF in giá trị tại lúc xuất PDF (`built_at`), khác giá trị Excel đã lưu",
+   "volatile": true,
+   "source": "cell",
+   "type": "date",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "A3",
+   "text": "適用料金",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "B3",
+   "text": "2026年4月改定料金",
+   "excel_display": "2025年度料金",
+   "note": "công thức phụ thuộc ngày / giờ (TODAY, NOW): PDF in giá trị tại lúc xuất PDF (`built_at`), khác giá trị Excel đã lưu",
+   "volatile": true,
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "A4",
+   "text": "最終更新",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "B4",
+   "text": "2026/11/19 16:09",
+   "excel_display": "2026/03/15 17:42",
+   "note": "công thức phụ thuộc ngày / giờ (TODAY, NOW): PDF in giá trị tại lúc xuất PDF (`built_at`), khác giá trị Excel đã lưu",
+   "volatile": true,
+   "source": "cell",
+   "type": "date",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "A6",
+   "text": "第1条（適用）　この料金編は、低圧で電気の供給を受けるお客さまの料金に適用します。料金の単価は別ファイル「電力料金単価マスタ」に定めます。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ],
+   "split_by_page_break": true,
+   "note": "ô (gộp) nằm vắt qua ranh giới trang: lớp chữ có cả chuỗi ở trang đầu, một phần lặp lại ở trang 2; hình in ở mỗi trang chỉ hiện phần nằm trong trang nên bản quét có thể thiếu chữ"
+  },
+  {
+   "sheet": "料金編",
+   "addr": "A8",
+   "text": "第2条（基本料金）　基本料金は、契約電力1キロワットにつき1,210円とします。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ],
+   "split_by_page_break": true,
+   "note": "ô (gộp) nằm vắt qua ranh giới trang: lớp chữ có cả chuỗi ở trang đầu, một phần lặp lại ở trang 2; hình in ở mỗi trang chỉ hiện phần nằm trong trang nên bản quét có thể thiếu chữ"
+  },
+  {
+   "sheet": "料金編",
+   "addr": "A10",
+   "text": "第3条（電力量料金）　電力量料金単価は、1キロワット時につき夏季28.45円、その他季26.10円とします。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ],
+   "split_by_page_break": true,
+   "note": "ô (gộp) nằm vắt qua ranh giới trang: lớp chữ có cả chuỗi ở trang đầu, một phần lặp lại ở trang 2; hình in ở mỗi trang chỉ hiện phần nằm trong trang nên bản quét có thể thiếu chữ"
+  },
+  {
+   "sheet": "料金編",
+   "addr": "A12",
+   "text": "第4条（燃料費調整）　燃料費調整単価は-1.52円／kWhとし、毎月見直します。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ],
+   "split_by_page_break": true,
+   "note": "ô (gộp) nằm vắt qua ranh giới trang: lớp chữ có cả chuỗi ở trang đầu, một phần lặp lại ở trang 2; hình in ở mỗi trang chỉ hiện phần nằm trong trang nên bản quét có thể thiếu chữ"
+  },
+  {
+   "sheet": "料金編",
+   "addr": "A14",
+   "text": "第5条（支払期日）　料金は、検針日の翌日から起算して30日以内にお支払いいただきます。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "A17",
+   "text": "計算例（夏季・契約電力50kW・使用量12,000kWh）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "A18",
+   "text": "基本料金",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "D18",
+   "text": "60,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "A19",
+   "text": "電力量料金",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "D19",
+   "text": "341,400",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "A20",
+   "text": "燃料費調整額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "D20",
+   "text": "-18,240",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "A21",
+   "text": "合計（税抜）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金編",
+   "addr": "D21",
+   "text": "383,660",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "料金編",
+    "addr": "B2",
+    "text": "=TODAY()",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金編",
+    "addr": "B3",
+    "text": "=IF(TODAY()>=改定日,\"2026年4月改定料金\",\"2025年度料金\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金編",
+    "addr": "B4",
+    "text": "=NOW()",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金編",
+    "addr": "A8",
+    "text": "=\"第2条（基本料金）　基本料金は、契約電力1キロワットにつき\"&TEXT('[1]単価'!C2,\"#,##0\")&\"円とします。\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金編",
+    "addr": "A10",
+    "text": "=\"第3条（電力量料金）　電力量料金単価は、1キロワット時につき夏季\"&TEXT('[1]単価'!C3,\"0.00\")&\"円、その他季\"&TEXT('[1]単価'!C4,\"0.00\")&\"円とします。\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金編",
+    "addr": "A12",
+    "text": "=\"第4条（燃料費調整）　燃料費調整単価は\"&TEXT('[1]単価'!C5,\"0.00\")&\"円／kWhとし、毎月見直します。\"",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金編",
+    "addr": "D18",
+    "text": "=50*'[1]単価'!C2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金編",
+    "addr": "D19",
+    "text": "=12000*'[1]単価'!C3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金編",
+    "addr": "D20",
+    "text": "=12000*'[1]単価'!C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金編",
+    "addr": "D21",
+    "text": "=SUM(D18:D20)",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [
+   {
+    "sheet": "設定",
+    "addr": "A1",
+    "text": "改定日",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "設定",
+    "addr": "B1",
+    "text": "2026/04/01",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [
+   {
+    "sheet": null,
+    "addr": null,
+    "text": "改定日",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "sheet_name": [
+   {
+    "sheet": "料金編",
+    "addr": null,
+    "text": "料金編",
+    "checkable": false
+   },
+   {
+    "sheet": "設定",
+    "addr": null,
+    "text": "設定",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d4_formula/A2_低圧電力需給約款_料金編.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "medium",
+  "seed": [
+   20261119,
+   275352234,
+   1
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    0.8,
+    1.2
+   ],
+   "shift_px": 10,
+   "contrast": 0.85,
+   "paper": 238,
+   "blur": 0.8,
+   "noise": 8.0,
+   "speckle": 0.0005,
+   "lighting": 0.08,
+   "fold": 0.0,
+   "jpeg_q": 60,
+   "tint": [
+    1.0,
+    0.985,
+    0.95
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": -1.191,
+    "shift_px": [
+     6,
+     9
+    ],
+    "lighting_dir_rad": 0.981
+   },
+   {
+    "page": 2,
+    "skew_deg": 1.002,
+    "shift_px": [
+     -7,
+     -9
+    ],
+    "lighting_dir_rad": 5.404
+   }
+  ]
+ }
+}

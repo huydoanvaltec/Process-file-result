@@ -1,0 +1,804 @@
+{
+ "source_xlsx": "data/excel_fake/core/C1_印刷簡易見積書.xlsx",
+ "source_expected": "data/excel_fake/core/C1_印刷簡易見積書.json",
+ "pdf": "data/excel_fake/pdf/core/C1_印刷簡易見積書.scan_heavy.pdf",
+ "group": "Semi-structured",
+ "level": 1,
+ "title": "印刷 簡易見積書",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 1,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "見積書"
+ ],
+ "present": [
+  {
+   "sheet": "見積書",
+   "addr": "A1",
+   "text": "御見積書",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "A3",
+   "text": "株式会社サンプル商事　御中",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "E3",
+   "text": "見積番号",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "F3",
+   "text": "P-25-0412",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "E4",
+   "text": "発行日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "F4",
+   "text": "2025/11/12",
+   "source": "cell",
+   "type": "date",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "A6",
+   "text": "件名",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "B6",
+   "text": "会社案内パンフレット印刷",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "A8",
+   "text": "No",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "B8",
+   "text": "品名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "C8",
+   "text": "数量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "D8",
+   "text": "単位",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "E8",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "F8",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "A9",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "B9",
+   "text": "A4 中綴じ 16ページ フルカラー",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "C9",
+   "text": "500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "D9",
+   "text": "部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "E9",
+   "text": "¥320",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "F9",
+   "text": "¥160,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "A10",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "B10",
+   "text": "デザイン修正（2回まで）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "C10",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "D10",
+   "text": "式",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "E10",
+   "text": "¥30,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "F10",
+   "text": "¥30,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "A11",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "B11",
+   "text": "表紙 PP加工",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "C11",
+   "text": "500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "D11",
+   "text": "部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "E11",
+   "text": "¥25",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "F11",
+   "text": "¥12,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "A12",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "B12",
+   "text": "色校正",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "C12",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "D12",
+   "text": "回",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "E12",
+   "text": "¥8,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "F12",
+   "text": "¥8,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "A13",
+   "text": "5",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "B13",
+   "text": "配送（都内1か所）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "C13",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "D13",
+   "text": "式",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "E13",
+   "text": "¥3,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "F13",
+   "text": "¥3,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "E14",
+   "text": "小計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "F14",
+   "text": "¥214,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "E15",
+   "text": "消費税（10%）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "truncated",
+   "pages": [
+    1
+   ],
+   "visible_text": "消費税(10%",
+   "note": "PDF chỉ in một phần chữ: ô (hoặc vùng gộp) hẹp hơn chữ và không được tràn sang ô bên"
+  },
+  {
+   "sheet": "見積書",
+   "addr": "F15",
+   "text": "¥21,400",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "E16",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積書",
+   "addr": "F16",
+   "text": "¥235,400",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "見積書",
+    "addr": "F9",
+    "text": "=C9*E9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積書",
+    "addr": "F10",
+    "text": "=C10*E10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積書",
+    "addr": "F11",
+    "text": "=C11*E11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積書",
+    "addr": "F12",
+    "text": "=C12*E12",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積書",
+    "addr": "F13",
+    "text": "=C13*E13",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積書",
+    "addr": "F14",
+    "text": "=SUM(F9:F13)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積書",
+    "addr": "F15",
+    "text": "=ROUNDDOWN(F14*10%,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積書",
+    "addr": "F16",
+    "text": "=F14+F15",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "見積書",
+    "addr": null,
+    "text": "見積書",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/core/C1_印刷簡易見積書.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "heavy",
+  "seed": [
+   20261119,
+   673743314,
+   2
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    1.5,
+    2.5
+   ],
+   "shift_px": 16,
+   "contrast": 0.72,
+   "paper": 228,
+   "blur": 1.3,
+   "noise": 14.0,
+   "speckle": 0.002,
+   "lighting": 0.25,
+   "fold": 0.35,
+   "jpeg_q": 35,
+   "tint": [
+    1.0,
+    0.97,
+    0.9
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": 2.18,
+    "shift_px": [
+     1,
+     10
+    ],
+    "lighting_dir_rad": 2.386,
+    "fold": {
+     "vertical": false,
+     "pos": 0.545
+    }
+   }
+  ]
+ }
+}

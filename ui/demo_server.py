@@ -34,7 +34,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PY = str(ROOT / ".venv" / "bin" / "python")
 PAGE = Path(__file__).with_name("demo.html")
 JOBS = ROOT / "out" / "demo" / "jobs"
-SUPPORTED = [".xlsx", ".xlsm", ".xls", ".pdf", ".png", ".jpg", ".tif", ".bmp", ".webp"]
+SUPPORTED = [".xlsx", ".xlsm", ".pdf", ".png", ".jpg", ".tif", ".bmp", ".webp"]
 MAX_MB = 40
 JOB_SECONDS = 30 * 60  # one job may not hold the queue longer than this
 KEEP_DAYS = 7
@@ -58,9 +58,9 @@ def ole_entry(name: str) -> bytes:
 
 def sniff(body: bytes) -> tuple[str | None, str]:
     """What a file is, from its bytes, not its name: (type, extension the readers expect), or (None, reason).
-    type: excel | pdf | image. An xlsx / xlsm is a zip holding xl/workbook.xml; an xls is an OLE file holding a
-    Workbook stream (a Word .doc is OLE too, and an Excel file saved with a password is OLE holding
-    EncryptedPackage); images by their signature."""
+    type: excel | pdf | image. An xlsx / xlsm is a zip holding xl/workbook.xml; an .xls (an OLE file holding a
+    Workbook stream) is not read, an Excel file saved with a password is OLE holding EncryptedPackage; images by
+    their signature."""
     head = body[:16]
     if b"%PDF-" in body[:1024]:
         return "pdf", ".pdf"
@@ -75,9 +75,7 @@ def sniff(body: bytes) -> tuple[str | None, str]:
     if head.startswith(b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"):
         if ole_entry("EncryptedPackage") in body:
             return None, "encrypted"
-        if ole_entry("Workbook") in body:
-            return "excel", ".xls"
-        return None, "type"
+        return None, "type"  # an .xls (OLE holding a Workbook stream) is not read
     for sig, ext in ((b"\x89PNG", ".png"), (b"\xff\xd8\xff", ".jpg"), (b"II*\x00", ".tif"), (b"MM\x00*", ".tif"), (b"BM", ".bmp")):
         if head.startswith(sig):
             return "image", ext

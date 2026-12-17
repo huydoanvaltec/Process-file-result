@@ -1,0 +1,1189 @@
+{
+ "sets": [
+  {
+   "id": "estimate",
+   "name": "Báo giá viễn thông (file thật)",
+   "desc": "Hai báo giá thật của một công ty tổng đài điện thoại, có phí ban đầu và phí hàng tháng. Mỗi câu hỏi chỉ tìm trong file đang mở.",
+   "store": "est03",
+   "per_file": true,
+   "files": [
+    {
+     "store": "est03",
+     "name": "Estimate_03.xlsx",
+     "title_vi": "Báo giá TEST-0003 (dịch vụ viễn thông và phiên dịch AI)",
+     "desc_vi": "Báo giá ngày 2025-12-08 gửi 株式会社テスト商事C gồm phí dùng hàng tháng (tổng đài, gateway, phiên dịch AI, VPS) và chi phí ban đầu (thiết bị, lắp đặt, cài đặt).",
+     "questions": [
+      {
+       "ja": "月額利用料、合計で毎月いくら？",
+       "vi": "Phí dùng hàng tháng tổng cộng mỗi tháng là bao nhiêu?",
+       "answer": "¥30,780 / tháng (chưa thuế)",
+       "where": "trang 1, bảng 月額利用料, dòng 合計",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "ブラウザフォンアダプタの設置・設定って初期でいくらかかる？",
+       "vi": "Lắp đặt, cài đặt bộ chuyển đổi Browser Phone tốn chi phí ban đầu bao nhiêu?",
+       "answer": "¥87,000 (một lần, chưa thuế); khác với phí hàng tháng ¥3,500 của cùng thiết bị",
+       "where": "trang 1, bảng 工事・設定代金 内訳, nhóm B：本社, dòng テストコール用ブラウザフォンアダプタ 設置・設定",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "初期費用の税込金額は？",
+       "vi": "Chi phí ban đầu có thuế là bao nhiêu?",
+       "answer": "¥510,180 (chưa thuế ¥463,800 + thuế ¥46,380)",
+       "where": "trang 1, dòng ◎初期費用 合計, ô 税込金額",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "初期費用と最初の1か月分の月額を足すと、税抜でいくら？",
+       "vi": "Chi phí ban đầu cộng phí tháng đầu tiên, chưa thuế là bao nhiêu?",
+       "answer": "¥494,580 chưa thuế (463,800 + 30,780)",
+       "where": "trang 1, ô 御見積金額 (初期費用) và dòng 合計 của bảng 月額利用料",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "est05",
+     "name": "Estimate_05.xlsx",
+     "title_vi": "Báo giá TEST-0005 (tổng đài đám mây và hệ thống lễ tân)",
+     "desc_vi": "Báo giá ngày 2025-11-12 gửi テスト商事E株式会社 gồm phí dùng hàng tháng (tổng đài, ghi âm cuộc gọi) và chi phí ban đầu (liên kết TEST-ABJ, SI, hệ thống lễ tân, lắp đặt).",
+     "questions": [
+      {
+       "ja": "月額利用料の合計っていくら？",
+       "vi": "Tổng phí dùng hàng tháng là bao nhiêu?",
+       "answer": "¥10,180 / tháng (chưa thuế)",
+       "where": "trang 1, bảng 月額利用料, dòng 合計",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "TEST-ABJ連携オプションの初期費用は？",
+       "vi": "Chi phí ban đầu của tùy chọn liên kết TEST-ABJ là bao nhiêu?",
+       "answer": "¥42,000 (gói スタンダード, một lần, chưa thuế)",
+       "where": "trang 1, bảng 工事・設定代金 内訳, nhóm ■弊社DC側, dòng TEST-ABJ 連携オプション 初期費用",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "お客様宅内側の工事・設定で、いちばん高い項目は？",
+       "vi": "Trong phần lắp đặt, cài đặt tại nhà khách hàng, hạng mục nào đắt nhất?",
+       "answer": "基本工事派遣費C【1人工】: ¥49,000",
+       "where": "trang 1, bảng 工事・設定代金 内訳, nhóm ■お客様宅内（回線引き込み場所）",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "通話録音のオプション2つ、月額で合わせていくら？",
+       "vi": "Hai tùy chọn ghi âm cuộc gọi cộng lại mỗi tháng là bao nhiêu?",
+       "answer": "¥4,200 / tháng chưa thuế (¥3,200 + ¥1,000)",
+       "where": "trang 1, bảng 月額利用料, dòng 通話録音オプション và 通話録音ステレオ対応オプション",
+       "kind": "tính toán"
+      }
+     ]
+    }
+   ],
+   "set_questions": []
+  },
+  {
+   "id": "wholesale",
+   "name": "Bán buôn thực phẩm",
+   "desc": "6 tài liệu của một công ty bán buôn thực phẩm: bảng giá cũ và mới, khách hàng và giá hợp đồng, điều kiện giao hàng, báo giá.",
+   "store": "d11",
+   "per_file": false,
+   "files": [
+    {
+     "store": "d11",
+     "name": "01_price_list_latest_v3_2026-04.xlsx",
+     "title_vi": "Bảng giá sản phẩm mới nhất (v3, 4/2026)",
+     "desc_vi": "Giá theo thùng cho 3 hạng khách A/B/C, giá lẻ, giá A cũ bị gạch, và bảng hàng theo mùa/khuyến mãi, áp dụng từ 1/4/2026.",
+     "questions": [
+      {
+       "ja": "醤油 濃口（FD-1010）のBランクのケース単価っていくら？",
+       "vi": "Giá thùng hạng B của nước tương đậm (FD-1010) là bao nhiêu?",
+       "answer": "2,780 yên/thùng (chưa thuế)",
+       "where": "trang 1, bảng giá, dòng FD-1010 醤油 濃口, cột B",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "特売の栗あん（SE-0901）って、特売単価と販売期間はどうなってる？",
+       "vi": "Nhân đậu hạt dẻ khuyến mãi (SE-0901) có giá khuyến mãi bao nhiêu và bán trong thời gian nào?",
+       "answer": "3,100 yên/thùng; bán từ 2026/9/1 đến 2026/10/15",
+       "where": "trang 2, bảng 季節品・特売, dòng SE-0901 (giá); trang 3, cột 販売期間, dòng 1 (thời gian)",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "精白米 国産うるち（FD-1001）のA単価、今回の改定でいくら上がった？",
+       "vi": "Giá hạng A của gạo trắng (FD-1001) tăng bao nhiêu sau lần điều chỉnh này?",
+       "answer": "Tăng 300 yên (từ 6,500 lên 6,800 yên/thùng)",
+       "where": "trang 1, dòng FD-1001, cột A (6,800); trang 2, cột 前回A単価 bị gạch, dòng 1 (6,500)",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d11",
+     "name": "02_price_list_v2_2025-04.pdf",
+     "title_vi": "Bảng giá cũ (v2, 2025)",
+     "desc_vi": "Bảng giá thùng hạng A/B/C và giá lẻ áp dụng từ 1/4/2025 đến 31/3/2026.",
+     "questions": [
+      {
+       "ja": "旧価格表で、使い捨て手袋（NF-5020）のケースCはいくらだった？",
+       "vi": "Trong bảng giá cũ, giá thùng hạng C của găng tay dùng một lần (NF-5020) là bao nhiêu?",
+       "answer": "1,320 yên/thùng",
+       "where": "trang 1, dòng NF-5020, cột ケースC",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "旧版でバラ単価がいちばん高い商品はどれ？",
+       "vi": "Trong bảng giá cũ, mặt hàng nào có giá lẻ cao nhất?",
+       "answer": "FD-1001 精白米 国産うるち (gạo trắng), giá lẻ 1,750 yên",
+       "where": "trang 1, cột バラ単価, dòng FD-1001",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "業務用容器 角丸（NF-5001）、旧版でケースAとケースCの差っていくら？",
+       "vi": "Hộp đựng góc tròn (NF-5001) trong bảng giá cũ: giá thùng hạng A và hạng C chênh nhau bao nhiêu?",
+       "answer": "150 yên (C 1,550 − A 1,400)",
+       "where": "trang 1, dòng NF-5001, cột ケースA và ケースC",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d11",
+     "name": "03_customer_master_and_contract_prices_scan.pdf",
+     "title_vi": "Danh sách khách hàng và giá hợp đồng riêng (bản scan)",
+     "desc_vi": "Mã khách, hạng giá, khu vực, ngày chốt sổ, người phụ trách, và bảng giá hợp đồng riêng theo khách kèm thời hạn áp dụng.",
+     "questions": [
+      {
+       "ja": "C-1003の締日っていつ？",
+       "vi": "Khách C-1003 chốt sổ vào ngày nào?",
+       "answer": "Ngày 15 hằng tháng (15日)",
+       "where": "trang 1, bảng 得意先マスタ, dòng C-1003, cột 締日",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "C-1002さんのFD-1001、2026年5月に出すなら契約単価いくら？",
+       "vi": "Nếu giao FD-1001 cho khách C-1002 vào tháng 5/2026 thì giá hợp đồng là bao nhiêu?",
+       "answer": "6,500 yên/thùng (chưa thuế), hiệu lực 2026/4/1–2027/3/31",
+       "where": "trang 2, bảng 個別契約単価, dòng 2 (C-1002, FD-1001, 6,500)",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "鈴木さんが担当してる得意先って何社ある？",
+       "vi": "Anh/chị Suzuki phụ trách bao nhiêu khách hàng?",
+       "answer": "2 khách: C-1002 và C-1004",
+       "where": "trang 1, bảng 得意先マスタ, cột 担当, dòng C-1002 và C-1004",
+       "kind": "điều kiện"
+      }
+     ]
+    },
+    {
+     "store": "d11",
+     "name": "04_terms_and_delivery_rules.xlsx",
+     "title_vi": "Điều kiện giao dịch và phí giao hàng",
+     "desc_vi": "Quy tắc thuế, thứ tự tính, giá theo hạng, hiệu lực báo giá, bậc chiết khấu theo số lượng, phí giao hàng theo khu vực và mức đặt hàng tối thiểu.",
+     "questions": [
+      {
+       "ja": "見積の有効期限って何日？",
+       "vi": "Báo giá có hiệu lực bao nhiêu ngày?",
+       "answer": "30 ngày kể từ ngày báo giá",
+       "where": "trang 1, bảng 取引条件, dòng 見積有効期限",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "Z2エリアの配送料っていくら？",
+       "vi": "Phí giao hàng cho khu vực Z2 là bao nhiêu?",
+       "answer": "1,500 yên (chưa thuế; áp dụng khi đơn dưới mức tối thiểu)",
+       "where": "trang 3, bảng 配送料 地域表, dòng Z2",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "税抜の商品合計が8万円だったら、数量割引はいくら引かれる？",
+       "vi": "Nếu tổng tiền hàng chưa thuế là 80.000 yên thì được chiết khấu số lượng bao nhiêu?",
+       "answer": "1,600 yên (mức 2% cho 50,000–99,999 yên)",
+       "where": "trang 1, bảng 数量割引, dòng 50,000–99,999; trang 2, cột 割引率 (2%)",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d11",
+     "name": "05_quote_C-1002_2026-03-20.pdf",
+     "title_vi": "Báo giá cho Hotel Aoba Restaurant (20/3/2026)",
+     "desc_vi": "Báo giá số Q-2026-0312 gồm 3 mặt hàng, tách tiền chịu thuế 8% và 10%, phí giao hàng và tổng tiền đã gồm thuế.",
+     "questions": [
+      {
+       "ja": "見積Q-2026-0312の税込合計っていくら？",
+       "vi": "Báo giá Q-2026-0312 tổng tiền đã gồm thuế là bao nhiêu?",
+       "answer": "43,674 yên (đã gồm thuế)",
+       "where": "trang 1, phần tổng, dòng 合計（税込）",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "見積Q-2026-0312で税率10%の品目ってどれ？金額は？",
+       "vi": "Trong báo giá Q-2026-0312, mặt hàng nào chịu thuế 10%? Thành tiền bao nhiêu?",
+       "answer": "NF-5010 業務用食器用洗剤 (nước rửa chén), 3 thùng × 2,500 = 7,500 yên (chưa thuế)",
+       "where": "trang 1, bảng chi tiết, dòng 3; trang 2, cột 税区分 dòng 3 (標準10%)",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "見積Q-2026-0312の消費税、8%と10%合わせて全部でいくら？",
+       "vi": "Báo giá Q-2026-0312: thuế tiêu dùng 8% và 10% cộng lại là bao nhiêu?",
+       "answer": "3,374 yên (2,624 + 750)",
+       "where": "trang 1, phần tổng, dòng 消費税 8% và 消費税 10%",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d11",
+     "name": "06_quote_C-1003_2026-08-05_scan.pdf",
+     "title_vi": "Báo giá cho quán Izakaya Tonbo (5/8/2026, bản scan)",
+     "desc_vi": "Báo giá số Q-2026-0871 gồm 4 mặt hàng (có 1 dòng bán lẻ), phí giao hàng, thuế 8% và 10%, tổng tiền đã gồm thuế.",
+     "questions": [
+      {
+       "ja": "見積Q-2026-0871、送料はいくらかかってる？",
+       "vi": "Báo giá Q-2026-0871 tính phí giao hàng bao nhiêu?",
+       "answer": "1,000 yên (chưa thuế, thuế 10%)",
+       "where": "trang 1, phần tổng, dòng 送料（税抜・標準10%）",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "見積Q-2026-0871でバラで出してる商品はどれ？単価と金額は？",
+       "vi": "Trong báo giá Q-2026-0871, mặt hàng nào bán lẻ? Đơn giá và thành tiền?",
+       "answer": "FD-1001 精白米 国産うるち (gạo trắng): 4 バラ × 1,800 = 7,200 yên",
+       "where": "trang 1, bảng chi tiết, dòng 2",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "見積Q-2026-0871の醤油と冷凍むきえびの金額、足すといくら？",
+       "vi": "Báo giá Q-2026-0871: tiền nước tương và tôm bóc vỏ đông lạnh cộng lại là bao nhiêu?",
+       "answer": "18,200 yên (5,800 + 12,400, chưa thuế)",
+       "where": "trang 1, bảng chi tiết, dòng 1 (FD-1010) và dòng 4 (FR-1100)",
+       "kind": "tính toán"
+      }
+     ]
+    }
+   ],
+   "set_questions": [
+    {
+     "ja": "ごま油 業務用のAランク単価、去年の価格表と比べてどれくらい上がった？",
+     "vi": "Giá hạng A của dầu mè loại dùng cho nhà hàng tăng bao nhiêu so với bảng giá năm ngoái?",
+     "answer": "Tăng 200 yên: từ 4,000 (bảng 2025) lên 4,200 yên/thùng (bảng 4/2026)",
+     "where": "Bảng giá v3: trang 1, dòng FD-1002, cột A; bảng giá v2: trang 1, dòng FD-1002, cột ケースA",
+     "kind": "tính toán",
+     "files": [
+      "01_price_list_latest_v3_2026-04.xlsx",
+      "02_price_list_v2_2025-04.pdf"
+     ]
+    },
+    {
+     "ja": "ホテル青葉さん（C-1002）に今、精白米 国産うるちを出すならケース単価いくら？",
+     "vi": "Hiện nay giao gạo trắng (FD-1001) cho Hotel Aoba (C-1002) thì giá mỗi thùng là bao nhiêu?",
+     "answer": "6,500 yên/thùng (chưa thuế): giá hợp đồng riêng 2026/4/1–2027/3/31, được ưu tiên hơn giá hạng B (7,000 yên)",
+     "where": "Danh sách khách: trang 2, bảng 個別契約単価, dòng 2; trang 1 dòng C-1002 (hạng B); bảng giá v3: trang 1, dòng FD-1001, cột B",
+     "kind": "điều kiện",
+     "files": [
+      "03_customer_master_and_contract_prices_scan.pdf",
+      "01_price_list_latest_v3_2026-04.xlsx"
+     ]
+    },
+    {
+     "ja": "居酒屋 とんぼ（C-1003）が最低発注金額に届かなかったら、配送料いくらになる？",
+     "vi": "Nếu quán Izakaya Tonbo (C-1003) đặt dưới mức tối thiểu thì phí giao hàng là bao nhiêu?",
+     "answer": "1,000 yên (chưa thuế): khách thuộc khu vực Z1 東京都区部",
+     "where": "Danh sách khách: trang 1, dòng C-1003, cột 地域区分 (Z1); điều kiện giao dịch: trang 3, bảng 配送料 地域表, dòng Z1",
+     "kind": "điều kiện",
+     "files": [
+      "03_customer_master_and_contract_prices_scan.pdf",
+      "04_terms_and_delivery_rules.xlsx"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rental",
+   "name": "Cho thuê thiết bị sự kiện",
+   "desc": "6 tài liệu của một công ty cho thuê thiết bị sự kiện: bảng giá thiết bị, phí giao hàng và nhân viên, quy định, khách hàng, báo giá.",
+   "store": "d11",
+   "per_file": false,
+   "files": [
+    {
+     "store": "d11",
+     "name": "レンタル規約・見積ルール.xlsx",
+     "title_vi": "Quy định thuê và quy tắc báo giá năm 2026",
+     "desc_vi": "Các quy định dùng khi lập báo giá: hệ số theo số ngày thuê, phụ thu mùa cao điểm, phí bồi thường, tiền đặt cọc, phí huỷ, chọn xe tải và thứ tự tính tiền.",
+     "questions": [
+      {
+       "ja": "4日間借りる場合って、日数倍率いくつになる？",
+       "vi": "Thuê 4 ngày thì hệ số theo số ngày là bao nhiêu?",
+       "answer": "2.5 (mức 4〜7日)",
+       "where": "trang 1, bảng 【1. 日数倍率】, dòng 4〜7日",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "開始日の5日前にキャンセルが来たら、キャンセル料って何％？",
+       "vi": "Nếu khách huỷ trước ngày bắt đầu 5 ngày thì phí huỷ là bao nhiêu %?",
+       "answer": "50% (mức 3〜6日前, tính trên tiền thuê thiết bị)",
+       "where": "trang 1, bảng 【5. キャンセル料】, dòng 3〜6日前",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "新規の取引先で税込総額が22万円の場合、預り金はいくらもらえばいい？",
+       "vi": "Khách hàng mới, tổng tiền đã gồm thuế là 220.000 yên thì phải thu tiền đặt cọc bao nhiêu?",
+       "answer": "66,000円 (30% của tổng đã gồm thuế 220,000円)",
+       "where": "trang 1, bảng 【4. 預り金（デポジット）】, dòng 預り金 (30%, 税込総額の30%)",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d11",
+     "name": "取引先マスタ.pdf",
+     "title_vi": "Danh mục khách hàng",
+     "desc_vi": "Danh sách khách hàng (tính đến 30/09/2026) với mã, tỷ lệ chiết khấu thiết bị, khu vực giao hàng, loại khách và ghi chú.",
+     "questions": [
+      {
+       "ja": "オオタ建設の機材掛率割引って何％？",
+       "vi": "Tỷ lệ chiết khấu thiết bị của Ota Kensetsu là bao nhiêu %?",
+       "answer": "5% (mã OTA-0007)",
+       "where": "trang 1, bảng 取引先, dòng OTA-0007, cột 機材掛率割引",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "学校・団体の取引先って、コード何番？",
+       "vi": "Khách hàng thuộc nhóm trường học / đoàn thể có mã là gì?",
+       "answer": "SCH-0002 (市立緑ヶ丘中学校, 区分: 団体)",
+       "where": "trang 1, mục 【学校・団体】, dòng SCH-0002",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "ミナトプランニングとオオタ建設、機材の掛率って何ポイント違う？",
+       "vi": "Tỷ lệ chiết khấu thiết bị của Minato Planning và Ota Kensetsu chênh nhau bao nhiêu điểm %?",
+       "answer": "10 điểm % (MNT-0031: 15%, OTA-0007: 5%)",
+       "where": "trang 1, bảng 取引先, dòng MNT-0031 và OTA-0007, cột 機材掛率割引",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d11",
+     "name": "機材料金表_scan.pdf",
+     "title_vi": "Bảng giá thuê thiết bị năm 2026",
+     "desc_vi": "Bảng giá thuê một ngày (chưa thuế) và số lượng tồn kho của thiết bị âm thanh, ánh sáng, lều, ghế, bàn, kèm giá cũ để tham khảo và giá bộ thiết bị.",
+     "questions": [
+      {
+       "ja": "SPK-02の1日料金っていくら？",
+       "vi": "Giá thuê 1 ngày của SPK-02 là bao nhiêu?",
+       "answer": "5,500円 / 1 台 / 1 ngày (chưa thuế)",
+       "where": "trang 1, mục 【音響】, dòng SPK-02 (15インチ), cột 1日料金",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "業務用テントの3x6mのほうは1日いくら？",
+       "vi": "Lều chuyên dụng loại 3x6m thì thuê 1 ngày bao nhiêu?",
+       "answer": "7,000円 / 1 張 / 1 ngày (chưa thuế)",
+       "where": "trang 1, mục 【テント・椅子】, dòng TNT-01 cỡ 3x6m, cột 1日料金",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "パイプ椅子って、今の1日料金は旧料金より1脚いくら安くなってる？",
+       "vi": "Ghế xếp ống thép hiện nay rẻ hơn giá cũ bao nhiêu mỗi ghế một ngày?",
+       "answer": "30円 (hiện tại 150円, giá cũ 180円)",
+       "where": "trang 1, mục 【テント・椅子】, dòng CHR-01, cột 1日料金 và 旧1日料金 (số gạch ngang)",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d11",
+     "name": "見積_2025-オオタ建設.xlsx",
+     "title_vi": "Báo giá Q-2025-0877 cho Ota Kensetsu",
+     "desc_vi": "Báo giá thuê ghế, bàn và đèn LED 2 ngày cho buổi giới thiệu công trường của Ota Kensetsu, có chiết khấu 5% và thuế 10%.",
+     "questions": [
+      {
+       "ja": "オオタ建設の見積で、パイプ椅子は何脚になってる？",
+       "vi": "Trong báo giá cho Ota Kensetsu, ghế xếp ống thép là bao nhiêu cái?",
+       "answer": "100脚 (CHR-01, 2 ngày, đơn giá 180円)",
+       "where": "trang 1, bảng chi tiết, dòng CHR-01, cột 数量",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "Q-2025-0877の明細で、単価が一番高いのはどの品目？",
+       "vi": "Trong các dòng của báo giá Q-2025-0877, mặt hàng nào có đơn giá cao nhất?",
+       "answer": "LED-01 LEDパー (小), đơn giá 1,500円",
+       "where": "trang 1, bảng chi tiết, dòng LED-01, cột 単価",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "オオタ建設の見積、明細の金額を全部足すといくら？",
+       "vi": "Cộng tất cả số tiền các dòng chi tiết trong báo giá Ota Kensetsu thì được bao nhiêu?",
+       "answer": "43,500円 (9,000 + 7,500 + 27,000). Lưu ý: dòng 小計 in trên trang là 43,000円, lệch 500円 so với tổng các dòng",
+       "where": "trang 1, bảng chi tiết, cột 金額 dòng LED-01, TBL-01, CHR-01; so với dòng 小計",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d11",
+     "name": "見積_2025-ミナトプランニング.pdf",
+     "title_vi": "Báo giá Q-2025-0412 cho Minato Planning",
+     "desc_vi": "Báo giá thuê âm thanh, lều, ghế và bàn 1 ngày cho sự kiện nội bộ của Minato Planning, có chiết khấu 15% và thuế 10%.",
+     "questions": [
+      {
+       "ja": "ミナトプランニングの見積、合計っていくら？",
+       "vi": "Tổng cộng của báo giá cho Minato Planning là bao nhiêu?",
+       "answer": "67,881円 (đã gồm thuế tiêu dùng 10%)",
+       "where": "trang 1, cuối bảng, dòng 合計",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "Q-2025-0412で数量が一番多い品目って何？",
+       "vi": "Trong báo giá Q-2025-0412, mặt hàng nào có số lượng nhiều nhất?",
+       "answer": "CHR-01 パイプ椅子 (標準), 200 cái, thành tiền 36,000円",
+       "where": "trang 1, bảng chi tiết, dòng CHR-01, cột 数量",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "ミナトプランニングの見積、値引き後で税抜だといくらになる？",
+       "vi": "Báo giá cho Minato Planning sau chiết khấu, chưa thuế là bao nhiêu?",
+       "answer": "61,710円 (小計 72,600円 − 値引 10,890円)",
+       "where": "trang 1, cuối bảng, dòng 小計 và 値引（掛率15%）",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d11",
+     "name": "配送・スタッフ料金_scan.pdf",
+     "title_vi": "Bảng phí giao hàng, lắp đặt và nhân sự",
+     "desc_vi": "Phí giao hàng và lắp đặt theo khu vực và loại xe tải, điều kiện miễn phí giao hàng, cùng đơn giá nhân sự theo ngày và theo giờ làm thêm.",
+     "questions": [
+      {
+       "ja": "照明技術者の残業って1時間いくら？",
+       "vi": "Kỹ thuật viên ánh sáng làm thêm giờ thì 1 giờ bao nhiêu?",
+       "answer": "3,000円 / 1 người / 1 giờ (chưa thuế)",
+       "where": "trang 2, bảng スタッフ（人員）料金表, dòng 照明技術者, cột 残業",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "B区分で4tトラックだと、配送・設営料いくら？",
+       "vi": "Khu vực B, dùng xe tải 4t thì phí giao hàng và lắp đặt là bao nhiêu?",
+       "answer": "35,000円 (chưa thuế, 1 sự kiện 1 lần)",
+       "where": "trang 1, bảng 配送・設営料金表, dòng B区分, cột 4t",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "オペレーター2名を1日、それぞれ残業3時間で頼んだら、スタッフ料いくら？",
+       "vi": "Thuê 2 nhân viên vận hành trong 1 ngày, mỗi người làm thêm 3 giờ thì phí nhân sự là bao nhiêu?",
+       "answer": "51,000円 (chưa thuế): 2 × 18,000 + 2 × 3 × 2,500",
+       "where": "trang 2, bảng スタッフ（人員）料金表, dòng オペレーター, cột 基本料金 và 残業",
+       "kind": "tính toán"
+      }
+     ]
+    }
+   ],
+   "set_questions": [
+    {
+     "ja": "見積書の有効期間って、発行日から何日だっけ？",
+     "vi": "Báo giá có hiệu lực bao nhiêu ngày kể từ ngày phát hành?",
+     "answer": "30日 (30 ngày kể từ ngày phát hành)",
+     "where": "Quy định thuê và quy tắc báo giá, trang 2, ghi chú cuối ※ 見積書の有効期間",
+     "kind": "tra cứu",
+     "files": [
+      "レンタル規約・見積ルール.xlsx"
+     ]
+    },
+    {
+     "ja": "ミナトプランニングに2tトラックで配送すると、配送・設営料いくら？",
+     "vi": "Giao hàng cho Minato Planning bằng xe tải 2t thì phí giao hàng và lắp đặt là bao nhiêu?",
+     "answer": "25,000円 (chưa thuế): Minato Planning (MNT-0031) thuộc khu vực B, khu vực B xe 2t là 25,000円",
+     "where": "Danh mục khách hàng, trang 1, dòng MNT-0031, cột 配送区分; Bảng phí giao hàng, trang 1, dòng B区分, cột 2t",
+     "kind": "điều kiện",
+     "files": [
+      "取引先マスタ.pdf",
+      "配送・スタッフ料金_scan.pdf"
+     ]
+    },
+    {
+     "ja": "オオタ建設にSPK-02を1台1日貸すと、掛率を引いた後いくら？",
+     "vi": "Cho Ota Kensetsu thuê 1 cái SPK-02 trong 1 ngày thì sau chiết khấu là bao nhiêu?",
+     "answer": "5,225円 (chưa thuế): 5,500円 × (1 − 5%)",
+     "where": "Danh mục khách hàng, trang 1, dòng OTA-0007, cột 機材掛率割引 (5%); Bảng giá thiết bị, trang 1, dòng SPK-02, cột 1日料金 (5,500)",
+     "kind": "tính toán",
+     "files": [
+      "取引先マスタ.pdf",
+      "機材料金表_scan.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "renovation",
+   "name": "Thi công nội thất",
+   "desc": "6 tài liệu của một công ty thi công nội thất: đơn giá vật liệu 2025 và 2026, đơn giá nhân công, quy tắc lập báo giá, báo giá cũ, khách hàng.",
+   "store": "d12",
+   "per_file": false,
+   "files": [
+    {
+     "store": "d12",
+     "name": "労務単価・諸経費.xlsx",
+     "title_vi": "Bảng đơn giá nhân công và tỷ lệ chi phí chung",
+     "desc_vi": "Đơn giá một công thợ theo khung giờ (thường, đêm, ngày nghỉ), các tỷ lệ chi phí quản lý, thuế, mức tối thiểu và phụ phí công trình ở xa, áp dụng từ 2026-04-01.",
+     "questions": [
+      {
+       "ja": "電気の夜間の人工単価っていくら？",
+       "vi": "Đơn giá một công thợ điện làm ca đêm là bao nhiêu?",
+       "answer": "37,500 yên / công (chưa thuế)",
+       "where": "trang 1, bảng 【1】人工単価, dòng 電気, cột 夜間(+25%)",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "本社から200kmくらいの現場だと、遠方割増って何％になる？",
+       "vi": "Công trình cách trụ sở khoảng 200 km thì phụ phí công trình ở xa là bao nhiêu %?",
+       "answer": "6% (khoảng cách 150超〜300 km)",
+       "where": "trang 2, bảng 【3】遠方割増, dòng 150超〜300",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "大工さんを休日に3人工入れたら、労務費はいくらになる？",
+       "vi": "Nếu dùng thợ mộc 3 công vào ngày nghỉ thì chi phí nhân công là bao nhiêu?",
+       "answer": "113,400 yên chưa thuế (37,800 × 3)",
+       "where": "trang 1, bảng 【1】人工単価, dòng 大工, cột 休日(+35%)",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d12",
+     "name": "材料単価表_2025.pdf",
+     "title_vi": "Bảng đơn giá vật tư năm tài chính 2025",
+     "desc_vi": "Đơn giá vật tư theo mã hàng và cấp (tiêu chuẩn/cao cấp), áp dụng 2025-04-01 đến 2026-03-31.",
+     "questions": [
+      {
+       "ja": "2025年度の材料単価表で、M-201のビニルクロスの上位っていくら？",
+       "vi": "Trong bảng đơn giá vật tư năm 2025, giấy dán tường vinyl M-201 loại cao cấp giá bao nhiêu?",
+       "answer": "1,950 yên / m² (chưa thuế)",
+       "where": "trang 1, bảng đơn giá, dòng M-201 ビニルクロス 上位",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "2025年度の材料単価表で、単位がmの材料でいちばん安いのはどれ？",
+       "vi": "Trong bảng đơn giá vật tư năm 2025, vật tư tính theo mét nào rẻ nhất?",
+       "answer": "M-401 幅木(塩ビ) loại 標準, 600 yên / m",
+       "where": "trang 1, bảng đơn giá, các dòng đơn vị m (M-401, M-402)",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "2025年度の材料単価表で、複合フローリングの標準と上位はm²あたりいくら違う？",
+       "vi": "Trong bảng đơn giá vật tư năm 2025, sàn gỗ composite loại tiêu chuẩn và cao cấp chênh nhau bao nhiêu mỗi m²?",
+       "answer": "3,400 yên / m² (10,500 − 7,100)",
+       "where": "trang 1, bảng đơn giá, 2 dòng M-102 複合フローリング",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d12",
+     "name": "材料単価表_2026改定_scan.pdf",
+     "title_vi": "Bảng đơn giá vật tư sửa đổi năm 2026 (bản scan)",
+     "desc_vi": "Đơn giá vật tư hiện hành từ 2026-04-01, có cột giá cũ 2025 bị gạch ngang, và trang 2 ghi cách tính số lượng cho từng mã.",
+     "questions": [
+      {
+       "ja": "幅木って数量どうやって数えるんだっけ？",
+       "vi": "Phào chân tường (幅木) thì tính số lượng như thế nào?",
+       "answer": "Theo chiều dài (m), trừ phần cửa ra vào (長さ(m)。出入口分を除く)",
+       "where": "trang 2, bảng 数量の数え方, dòng M-401",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "EP塗装の上位、今の単価っていくら？",
+       "vi": "Sơn EP loại cao cấp (上位) hiện nay đơn giá bao nhiêu?",
+       "answer": "2,600 yên / m² (giá hiện hành từ 2026-04; 2,500 là giá cũ đã gạch)",
+       "where": "trang 1, bảng đơn giá, nhóm 【内装】, dòng M-202 EP塗装 上位, cột 2026-04〜(現行)",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "LEDダウンライト(埋込)の標準を10箇所つけると、材料費いくら？",
+       "vi": "Lắp 10 chỗ đèn LED âm trần (LEDダウンライト) loại tiêu chuẩn thì tiền vật tư là bao nhiêu?",
+       "answer": "95,000 yên chưa thuế (9,500 × 10)",
+       "where": "trang 1, bảng đơn giá, nhóm 【電気】, dòng M-301 標準, cột 2026-04〜(現行)",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d12",
+     "name": "見積作成基準.xlsx",
+     "title_vi": "Quy tắc lập báo giá năm 2026",
+     "desc_vi": "Danh sách quy tắc lập báo giá (đơn giá, nhân công, chi phí chung, làm tròn, thuế, đơn nhỏ, công trình xa, giảm giá) kèm điều kiện áp dụng và trạng thái.",
+     "questions": [
+      {
+       "ja": "夜間作業って何時から何時までのこと？",
+       "vi": "Làm ca đêm (夜間) là làm từ mấy giờ đến mấy giờ?",
+       "answer": "Từ 18:00 đến 5:00 sáng hôm sau",
+       "where": "trang 1, bảng quy tắc, dòng R-04",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "夜間と休日が重なったら、割増はどう計算する？",
+       "vi": "Nếu ca đêm trùng ngày nghỉ thì tính phụ phí thế nào?",
+       "answer": "Chỉ tính phụ phí ngày nghỉ (đơn giá thường × 1.35), không cộng dồn phụ phí đêm",
+       "where": "trang 1 dòng R-05 (cột ルール) và trang 2 cột 適用条件・備考 cùng dòng",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "税抜合計が1,234,567円だったら、税込でいくらで出す？",
+       "vi": "Nếu tổng chưa thuế là 1,234,567 yên thì giá có thuế đưa ra là bao nhiêu?",
+       "answer": "1,357,400 yên (cắt phần dưới 1,000 yên còn 1,234,000; thuế 10% = 123,400)",
+       "where": "trang 1, dòng R-08 và R-09; trang 2 cột 適用条件・備考 dòng R-08",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d12",
+     "name": "見積書_過去_2025-11.pdf",
+     "title_vi": "Báo giá cũ tháng 11/2025 (cửa hàng Shibuya)",
+     "desc_vi": "Báo giá cải tạo nội thất cửa hàng Shibuya gửi Hoshino Food Service ngày 2025-11-12, chi tiết theo hạng mục, chi phí quản lý, giảm giá và tổng có thuế.",
+     "questions": [
+      {
+       "ja": "ホシノフードサービスさんの渋谷店の見積、税込でいくらだった？",
+       "vi": "Báo giá cửa hàng Shibuya cho Hoshino Food Service tổng có thuế là bao nhiêu?",
+       "answer": "904,560 yên (có thuế)",
+       "where": "trang 2, cột 金額, dòng 税込合計 (nhãn dòng ở trang 1)",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "ホシノフードサービス渋谷店の見積で、労務の金額がいちばん大きい職種はどれ？",
+       "vi": "Trong báo giá cửa hàng Shibuya của Hoshino Food Service, hạng mục nhân công nào có thành tiền lớn nhất?",
+       "answer": "Thợ mộc (大工 人工(通常)): 5 công × 27,000 = 135,000 yên",
+       "where": "trang 1–2, nhóm 【労務】, dòng L-大工",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "ホシノフードサービス渋谷店の見積、現場管理費と諸経費を合わせていくら乗ってる？",
+       "vi": "Báo giá cửa hàng Shibuya của Hoshino Food Service: phí quản lý công trường và chi phí chung cộng lại là bao nhiêu?",
+       "answer": "106,628 yên chưa thuế (30,628 + 76,000)",
+       "where": "trang 2, cột 金額, dòng 現場管理費(4%) và 諸経費(10%)",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d12",
+     "name": "顧客・過去案件一覧_scan.pdf",
+     "title_vi": "Danh sách khách hàng và dự án cũ (bản scan)",
+     "desc_vi": "Danh sách khách hàng (mã, tên, ngành, người phụ trách, ngày giao dịch gần nhất) và danh sách dự án cũ kèm file báo giá, tính đến 2026-10-01.",
+     "questions": [
+      {
+       "ja": "やまぶき歯科クリニックの担当って誰？",
+       "vi": "Ai phụ trách phòng khám nha khoa Yamabuki?",
+       "answer": "高橋 (Takahashi)",
+       "where": "trang 1, bảng khách hàng, dòng C-033",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "案件P-2026-012って、どこのお客さんの何の工事？",
+       "vi": "Dự án P-2026-012 là công trình gì của khách hàng nào?",
+       "answer": "C-047 株式会社青葉ベーカリー, công trình 本店 厨房周り(電気); báo giá chưa nộp (未提出)",
+       "where": "trang 2, bảng dự án, dòng P-2026-012; tên khách ở trang 1, dòng C-047",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "中村さんが担当してる顧客って何社ある？",
+       "vi": "Anh Nakamura phụ trách bao nhiêu khách hàng?",
+       "answer": "2 công ty: C-021 ホシノフードサービス株式会社 và C-047 株式会社青葉ベーカリー",
+       "where": "trang 1, bảng khách hàng, cột 担当",
+       "kind": "tính toán"
+      }
+     ]
+    }
+   ],
+   "set_questions": [
+    {
+     "ja": "複合フローリングの上位、去年度から今年度でいくら上がった？",
+     "vi": "Sàn gỗ composite loại cao cấp tăng giá bao nhiêu so với năm trước?",
+     "answer": "Tăng 500 yên / m²: 10,500 (2025) → 11,000 (2026, hiện hành)",
+     "where": "Bảng giá 2025 trang 1 dòng M-102 上位; bảng giá 2026 trang 1 dòng M-102 上位",
+     "kind": "tính toán",
+     "files": [
+      "材料単価表_2025.pdf",
+      "材料単価表_2026改定_scan.pdf"
+     ]
+    },
+    {
+     "ja": "渋谷店の前の見積で大工の人工単価いくらで出してた？今の通常単価と比べていくら違う？",
+     "vi": "Báo giá cũ cửa hàng Shibuya tính đơn giá thợ mộc bao nhiêu một công? So với đơn giá thường hiện nay chênh bao nhiêu?",
+     "answer": "Báo giá cũ 27,000 yên/công; hiện nay 28,000 yên/công (ngày thường), chênh 1,000 yên/công",
+     "where": "Báo giá cũ trang 1–2 dòng L-大工; bảng nhân công trang 1 dòng 大工, cột 通常(平日日中)",
+     "kind": "tính toán",
+     "files": [
+      "見積書_過去_2025-11.pdf",
+      "労務単価・諸経費.xlsx"
+     ]
+    },
+    {
+     "ja": "現場管理費って直接工事費の何％で見ればいい？",
+     "vi": "Chi phí quản lý công trường tính bằng bao nhiêu % chi phí trực tiếp?",
+     "answer": "5% (quy định hiện hành; mức 4% trong báo giá cũ 2025-11 không còn dùng)",
+     "where": "Bảng nhân công trang 1 bảng 【2】 dòng 現場管理費; Quy tắc lập báo giá trang 1 dòng R-07",
+     "kind": "điều kiện",
+     "files": [
+      "労務単価・諸経費.xlsx",
+      "見積作成基準.xlsx"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "many",
+   "name": "20 doanh nghiệp, 20 ngành",
+   "desc": "Mỗi file của một doanh nghiệp khác nhau (nha khoa, kho rượu, vật liệu xây dựng, giặt ủi…). Có file Excel, PDF và bản scan.",
+   "store": "d10",
+   "per_file": false,
+   "files": [
+    {
+     "store": "d10",
+     "name": "A1_歯科医院_受付FAQ.xlsx",
+     "title_vi": "FAQ quầy lễ tân phòng khám nha khoa",
+     "desc_vi": "Một bảng 16 câu hỏi thường gặp (phân loại, câu hỏi, câu trả lời, ngày cập nhật), in thành 3 trang: trang 1 câu hỏi, trang 2 câu trả lời, trang 3 ngày cập nhật.",
+     "questions": [
+      {
+       "ja": "訪問歯科って、どのくらいの範囲まで来てもらえるの？",
+       "vi": "Khám nha khoa tại nhà thì phòng khám đến được trong phạm vi bao xa?",
+       "answer": "Trong bán kính 16km tính từ phòng khám (nhà riêng hoặc cơ sở chăm sóc).",
+       "where": "Trang 1 câu No.15 (訪問歯科診療はしていますか), câu trả lời ở trang 2, dòng thứ 15.",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "保険証を忘れた患者さん、いつまでに持ってきてもらえば差額を返金できる？",
+       "vi": "Bệnh nhân quên thẻ bảo hiểm thì phải mang thẻ đến trước khi nào để được hoàn lại tiền chênh lệch?",
+       "answer": "Trong cùng tháng (同じ月内); sang tháng khác thì không hoàn tiền. Hôm đó bệnh nhân tạm trả theo giá tự chi trả.",
+       "where": "Trang 1 câu No.4 (保険証を忘れた場合), câu trả lời ở trang 2, dòng thứ 4.",
+       "kind": "điều kiện"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "A2_訪問介護_業務手順書.pdf",
+     "title_vi": "Sổ quy trình công việc chăm sóc tại nhà",
+     "desc_vi": "Trang 1 là bìa (tên cơ sở, phiên bản, số quy trình), trang 2 trống, trang 3 là bảng danh sách 16 quy trình còn hiệu lực (thời gian bắt đầu, thời lượng, chứng chỉ, cần 2 người hay không, ghi chú).",
+     "questions": [
+      {
+       "ja": "2人で対応しないといけない作業ってどれ？",
+       "vi": "Những công việc nào bắt buộc phải làm 2 người?",
+       "answer": "3 việc: 004 入浴介助（一般浴）, 006 移乗介助, 017 緊急時対応 (cột 2名対応 = TRUE).",
+       "where": "Trang 3, bảng 手順一覧, cột 2名対応.",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "生活援助の作業、所要時間を全部足すと何分になる？",
+       "vi": "Cộng thời gian của tất cả công việc thuộc nhóm 生活援助 (hỗ trợ sinh hoạt) thì được bao nhiêu phút?",
+       "answer": "120 phút (2 giờ): 掃除 0:30 + 洗濯 0:20 + 調理 0:40 + 買い物代行 0:30. Quy trình 布団干し đã bãi bỏ, bị ẩn, không tính.",
+       "where": "Trang 3, bảng 手順一覧, các dòng 011–014 (区分 = 生活援助), cột 所要時間.",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "A3_食品工場_衛生管理規程_scan.pdf",
+     "title_vi": "Quy định quản lý vệ sinh nhà máy thực phẩm (bản scan)",
+     "desc_vi": "Bản scan 8 trang gồm 3 bảng (điều khoản quy định, tần suất vệ sinh, tiêu chuẩn nhiệt độ) và bảng thuật ngữ; mỗi bảng bị cắt sang nhiều trang theo cột.",
+     "questions": [
+      {
+       "ja": "冷凍庫が何度を超えたら、製品の廃棄を検討するんだっけ？",
+       "vi": "Tủ đông vượt quá bao nhiêu độ thì phải xem xét huỷ sản phẩm?",
+       "answer": "Khi vượt quá -15℃ (ghi nhận 1 ngày 2 lần). Mức quản lý bình thường của tủ đông là -25℃ đến -18℃.",
+       "where": "Bảng 表3 温度管理基準: dòng 冷凍庫 ở trang 1; cột 記録頻度・逸脱時の措置 ở trang 3, dòng thứ 2.",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "加熱工程の中心温度って、上限と下限で何度の幅がある？",
+       "vi": "Nhiệt độ tâm ở công đoạn gia nhiệt, giới hạn trên và dưới chênh nhau bao nhiêu độ?",
+       "answer": "20℃ (giới hạn dưới 75℃, giới hạn trên 95℃).",
+       "where": "Trang 1, bảng 表3 温度管理基準, dòng 加熱工程（中心温度）.",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "A4_賃貸マンション_入居のしおり.xlsx",
+     "title_vi": "Sổ tay hướng dẫn cư dân chung cư cho thuê",
+     "desc_vi": "Trang 1 gồm các mục quy định (rác, khu vực chung, bãi xe, thủ tục chuyển đi) kèm bảng lịch thu rác và bảng số liên lạc khẩn cấp; trang 2 là bảng thiết bị dùng chung.",
+     "questions": [
+      {
+       "ja": "ペットボトルのゴミって何曜日に出せばいい？",
+       "vi": "Rác chai nhựa PET thì đổ vào thứ mấy?",
+       "answer": "Thứ Tư tuần thứ 1 và thứ 3 của tháng (第1・3水曜), trước 8:30.",
+       "where": "Trang 1, bảng ゴミ収集日, dòng ペットボトル.",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "管理会社の受付時間外に連絡したいときは、どの番号にかければいい？",
+       "vi": "Ngoài giờ làm việc của công ty quản lý thì gọi số nào?",
+       "answer": "Gọi 夜間・休日窓口 (quầy đêm/ngày nghỉ): 000-111-9999, nhận 24 giờ. Công ty quản lý chỉ nhận 9:00〜18:00.",
+       "where": "Trang 1, bảng 緊急連絡先, dòng 管理会社 và 夜間・休日窓口.",
+       "kind": "điều kiện"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "A5_Inn_Housekeeping_SOP.pdf",
+     "title_vi": "Quy trình dọn phòng khách sạn (tiếng Anh)",
+     "desc_vi": "Tài liệu tiếng Anh 3 trang: trang 1 thông tin chung (giờ trả phòng, giờ phòng sẵn sàng), trang 2–3 là bảng checklist 11 bước dọn phòng bị cắt đôi theo cột (công việc / tiêu chuẩn, số phút, bắt buộc).",
+     "questions": [
+      {
+       "ja": "客室清掃のチェックリストで、必須じゃない作業はどれ？",
+       "vi": "Trong checklist dọn phòng, những bước nào không bắt buộc?",
+       "answer": "2 bước: Step 8 Restock minibar và Step 11 Report lost and found (cột Required = FALSE).",
+       "where": "Tên bước ở trang 2 (dòng 8 và 11); cột Required ở trang 3.",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "バスルームの作業、合計で何分見ておけばいい？",
+       "vi": "Các bước ở phòng tắm (Bathroom) tổng cộng mất bao nhiêu phút?",
+       "answer": "11 phút: Clean toilet 3 + Clean shower and sink 6 + Replace towels and amenities 2.",
+       "where": "Trang 2 các dòng Step 5–7 (Area = Bathroom); số phút ở trang 3, cột Minutes.",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "B1_自動車部品_品番マスタ_scan.pdf",
+     "title_vi": "Danh mục mã hàng phụ tùng ô tô (bản scan)",
+     "desc_vi": "Bản scan 4 trang của một bảng 60 mã phụ tùng; trang 1–2 là mã, tên, dòng xe phù hợp, trang 3–4 là mã JAN, đơn vị, đơn giá chuẩn, mã nhà cung cấp, ngày đăng ký.",
+     "questions": [
+      {
+       "ja": "セダン用のフロントのショックアブソーバー、品番と単価は？",
+       "vi": "Giảm xóc trước (ショックアブソーバー フロント) cho xe sedan thì mã hàng và đơn giá là bao nhiêu?",
+       "answer": "Mã SUS-4316, đơn giá chuẩn ¥21,060/個.",
+       "where": "Trang 1, dòng SUS-4316 (適合車種 セダン 2016-2023); đơn giá ở trang 3 cùng dòng, cột 標準単価.",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "バッテリー80D26RのBAT-6943とBAT-9331、単価はいくら違う？",
+       "vi": "Hai mã ắc quy 80D26R là BAT-6943 và BAT-9331 chênh nhau bao nhiêu tiền?",
+       "answer": "¥6,930 (BAT-6943 ¥26,730 − BAT-9331 ¥19,800).",
+       "where": "BAT-6943: trang 1 và trang 3 (dòng thứ 14); BAT-9331: trang 2 và trang 4 (dòng thứ 8), cột 標準単価.",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "B2_酒類卸_取引先一覧.xls",
+     "title_vi": "Danh sách khách hàng của công ty bán sỉ rượu",
+     "desc_vi": "Bảng 80 khách hàng (nhà hàng, quán bar, khách sạn, siêu thị...) in thành 9 trang do cắt theo cột, trang 10 là bảng tổng hợp theo loại hình kinh doanh.",
+     "questions": [
+      {
+       "ja": "澪楓亭の掛率っていくつ？担当は誰？",
+       "vi": "Nhà hàng 澪楓亭 được áp tỷ lệ giá (掛率) bao nhiêu? Ai phụ trách?",
+       "answer": "掛率 75.0%; người phụ trách 平松 健 (mã 0048).",
+       "where": "Mã 001211: tên ở trang 1; 掛率 và 担当者名 ở trang 4, cùng dòng (địa chỉ 白鷺市港南7-28-5).",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "ホテルの与信限度額、1件あたり平均するといくら？",
+       "vi": "Hạn mức tín dụng của nhóm khách sạn, tính trung bình mỗi khách là bao nhiêu?",
+       "answer": "1,231,250 (tổng 19,700,000 ÷ 16 khách).",
+       "where": "Trang 10, bảng 業態別 集計, dòng ホテル (件数 16, 与信限度額計 19,700,000).",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "B3_建材卸_価格表.pdf",
+     "title_vi": "Bảng giá vật liệu xây dựng",
+     "desc_vi": "Một trang gồm 2 bảng giá (ván ép/tấm thạch cao 12 mã, vật liệu cách nhiệt 7 mã) với giá thường và giá cho nhà thầu, mỗi loại có trước thuế và sau thuế; mã ngừng bán bị gạch ngang.",
+     "questions": [
+      {
+       "ja": "強化石膏ボード、工務店向けだと税込でいくら？",
+       "vi": "Tấm thạch cao cường lực (強化石膏ボード) giá cho nhà thầu đã gồm thuế là bao nhiêu?",
+       "answer": "1,012 yên/tấm (GB-1251, giá 工務店 税込). Trước thuế là 920 yên.",
+       "where": "Trang 1, bảng 合板・ボード類, dòng GB-1251, cột 工務店 税込.",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "構造用合板の12mmを一般価格で20枚頼むと、税抜でいくらになる？",
+       "vi": "Đặt 20 tấm ván ép kết cấu dày 12mm theo giá thường thì tổng chưa thuế là bao nhiêu?",
+       "answer": "34,400 yên chưa thuế (PW-1212: 1,720 × 20).",
+       "where": "Trang 1, bảng 合板・ボード類, dòng PW-1212, cột 一般 税抜.",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "B4_農業資材_出荷実績_scan.pdf",
+     "title_vi": "Nhật ký xuất hàng vật tư nông nghiệp (bản scan)",
+     "desc_vi": "Bản scan 12 trang đầu (trong tổng 143 trang) của bảng chi tiết xuất hàng: mã xuất, ngày giờ, khách hàng, mặt hàng, số lượng, đơn giá, thành tiền; khoảng 440 dòng từ 1/4/2025.",
+     "questions": [
+      {
+       "ja": "SH25-000013の出荷って、何をいくつ、いくらで出した？",
+       "vi": "Lô xuất SH25-000013 xuất mặt hàng gì, bao nhiêu, thành tiền bao nhiêu?",
+       "answer": "防虫ネット 1.8m×100m, số lượng 10, đơn giá 12,800, thành tiền 128,000 (khách 北原アグリ, 2025/4/2 8:30).",
+       "where": "Trang 1, dòng SH25-000013.",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "4月1日の丘の上農園向けの出荷、金額を全部足すといくら？",
+       "vi": "Cộng tất cả các lô xuất cho 丘の上農園 ngày 1/4 thì tổng tiền là bao nhiêu?",
+       "answer": "226,515 (5 lô: 000002 64,500 + 000003 165 + 000004 84,000 + 000009 69,600 + 000011 8,250).",
+       "where": "Trang 1, các dòng SH25-000002, 000003, 000004, 000009, 000011, cột 金額.",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "B5_楽器店_商品マスタ.xlsx",
+     "title_vi": "Danh mục sản phẩm cửa hàng nhạc cụ",
+     "desc_vi": "7 trang: trang 1 bảng số lượng mã theo nhóm, sau đó 3 bảng sản phẩm (đàn guitar, nhạc cụ hơi, phụ kiện), mỗi bảng cắt thành 2 trang theo cột (mã/tên – giá niêm yết, % giảm, giá bán, tồn kho, ngày nhập).",
+     "questions": [
+      {
+       "ja": "管楽器で、今在庫があるのはどれ？",
+       "vi": "Trong nhóm nhạc cụ hơi (管楽器), những sản phẩm nào đang còn hàng?",
+       "answer": "3 sản phẩm: アルトサックス AS-500, トランペット TR-200, トロンボーン TB-260 (cột 在庫あり = TRUE).",
+       "where": "Bảng 商品マスタ（管楽器）: tên ở trang 4, cột 在庫あり ở trang 5.",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "トランペットTR-200って、定価から販売価格でいくら安くなってる？",
+       "vi": "Kèn trumpet TR-200 giá bán rẻ hơn giá niêm yết bao nhiêu?",
+       "answer": "19,600 yên (定価 98,000 − 販売価格 78,400; giảm 20%, giá đã gồm thuế).",
+       "where": "Bảng 商品マスタ（管楽器）: tên ở trang 4 dòng 0200002; giá ở trang 5 dòng thứ 2.",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "C1_ビル清掃_請求明細.pdf",
+     "title_vi": "Chi tiết hoá đơn vệ sinh toà nhà tháng 10",
+     "desc_vi": "2 trang: một bảng 12 dòng công việc vệ sinh trong tháng 10/2025 (ngày, nội dung, số lượng, đơn giá), cột thành tiền và ô 小計/消費税/合計 nằm ở trang 2.",
+     "questions": [
+      {
+       "ja": "ブラインド清掃の単価っていくら？",
+       "vi": "Đơn giá vệ sinh rèm lá (ブラインド清掃) là bao nhiêu?",
+       "answer": "1,800 yên / 台 (14 台, thành tiền 25,200 yên)",
+       "where": "trang 1, bảng chi tiết, dòng 2025/10/11 ブラインド清掃 (cột 単価); thành tiền ở trang 2",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "10月25日にやった作業、合計でいくらになる？",
+       "vi": "Các công việc làm ngày 25/10 cộng lại là bao nhiêu tiền?",
+       "answer": "31,400 yên chưa thuế (エアコンフィルター清掃 14,400 + 粗大ゴミ搬出 17,000)",
+       "where": "trang 1, 2 dòng ngày 2025/10/25; cột 金額 ở trang 2 (dòng 9 và 10)",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "C2_精密板金_注文書_scan.pdf",
+     "title_vi": "Đơn đặt hàng gia công kim loại tấm",
+     "desc_vi": "Bản scan 4 trang: trang 1 thông tin đơn PO-2025-0418 và nửa trái bảng 9 mặt hàng (bản vẽ, tên, vật liệu, độ dày, số lượng), trang 2 nửa phải (đơn giá, thành tiền, hạn giao, ghi chú) và tổng tiền, trang 3–4 điều kiện giao dịch.",
+     "questions": [
+      {
+       "ja": "図番0102-Aのサイドパネル、単価いくらで発注してる？",
+       "vi": "Tấm bên (サイドパネル) mã bản vẽ 0102-A đặt với đơn giá bao nhiêu?",
+       "answer": "3,650 yên (40 cái, thành tiền 146,000 yên; hạn giao 別途協議)",
+       "where": "trang 1 dòng No.5 0102-A サイドパネル; đơn giá ở trang 2, dòng thứ 5 của bảng",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "納期が2025/10/31の品目って、金額合計いくら？",
+       "vi": "Các mặt hàng có hạn giao 2025/10/31, tổng thành tiền là bao nhiêu?",
+       "answer": "233,200 yên chưa thuế (ベースプレート 59,600 + 放熱カバー 112,800 + ダクトカバー 60,800)",
+       "where": "trang 2, cột 納期 và 金額 (dòng 4, 6, 9 của bảng); tên hàng ở trang 1 dòng No.4, 7, 10",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "C3_食品卸_請求書.xlsx",
+     "title_vi": "Hoá đơn bán sỉ thực phẩm tháng 10",
+     "desc_vi": "1 trang: hoá đơn INV-2510-0087 gửi nhà hàng, bảng 18 dòng hàng theo ngày và số phiếu, thuế suất 8%/10% từng dòng, và bảng tổng tách theo thuế suất.",
+     "questions": [
+      {
+       "ja": "請求書INV-2510-0087の8%対象の消費税額っていくら？",
+       "vi": "Hoá đơn INV-2510-0087: tiền thuế tiêu dùng phần chịu thuế 8% là bao nhiêu?",
+       "answer": "11,142 yên (trên 8%対象 小計 139,280 yên)",
+       "where": "trang 1, bảng tổng phía dưới, dòng 8% 消費税",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "請求書INV-2510-0087で、鶏もも肉 2kgは合計いくら分買ってる？",
+       "vi": "Trong hoá đơn INV-2510-0087, đùi gà 2kg mua tổng cộng bao nhiêu tiền?",
+       "answer": "33,320 yên (10/2: 6 túi 14,280 + 10/14: 8 túi 19,040; tổng 14 túi)",
+       "where": "trang 1, bảng chi tiết, dòng 10/2 D-4411 và 10/14 D-4498 鶏もも肉 2kg※",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "C4_リフォーム_見積書.pdf",
+     "title_vi": "Báo giá cải tạo nhà (3 hạng mục)",
+     "desc_vi": "3 trang, mỗi trang một báo giá: cải tạo phòng tắm (khách 朝倉), thay bếp (khách 二宮), sơn tường ngoài (有限会社 ひばり荘); mỗi trang có bảng hạng mục, tổng tiền và ghi chú.",
+     "questions": [
+      {
+       "ja": "朝倉様の浴室改修の見積、税込でいくら？",
+       "vi": "Báo giá cải tạo phòng tắm cho khách 朝倉, tổng gồm thuế là bao nhiêu?",
+       "answer": "1,178,540 yên (gồm thuế; 小計 1,071,400 + thuế 107,140)",
+       "where": "trang 1, ô 御見積金額 và dòng 合計",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "外壁塗装の見積で、シーリング打ち替えっていくらになる？",
+       "vi": "Trong báo giá sơn tường ngoài, hạng mục thay keo trám (シーリング打ち替え) thành bao nhiêu tiền?",
+       "answer": "231,000 yên chưa thuế (210 m × 1,100 yên)",
+       "where": "trang 3, bảng hạng mục, dòng 4 シーリング打ち替え",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "C5_イベント機材_レンタル見積_scan.pdf",
+     "title_vi": "Báo giá cho thuê thiết bị sự kiện",
+     "desc_vi": "Bản scan 12 trang: trang 1–2 bảng tổng hợp 12 báo giá năm 2025 (khách, tiền chưa thuế, tổng), trang 3–12 là báo giá chi tiết EV-25-001 đến EV-25-005, mỗi báo giá chia 2 trang.",
+     "questions": [
+      {
+       "ja": "そよかぜ保育園の見積、税抜合計いくらだっけ？",
+       "vi": "Báo giá cho nhà trẻ そよかぜ保育園, tổng chưa thuế là bao nhiêu?",
+       "answer": "133,110 yên (EV-25-010; tổng gồm thuế 146,421 yên ở trang 2)",
+       "where": "trang 1, bảng 集計, dòng No.010 そよかぜ保育園 様, cột 税抜合計",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "白鷺市観光協会の港まつりで、テントのレンタル代っていくら？",
+       "vi": "Ở lễ hội cảng của 白鷺市観光協会, tiền thuê lều là bao nhiêu?",
+       "answer": "112,000 yên (テント 2間×3間: 2 cái × 14,000 yên/ngày × 4 ngày, 設営込み), trước khi trừ giảm giá thuê dài ngày",
+       "where": "trang 5 (EV-25-002) dòng テント 2間×3間; thành tiền ở trang 6, dòng 3",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "D1_ペットホテル_料金表.xlsx",
+     "title_vi": "Bảng giá khách sạn thú cưng",
+     "desc_vi": "2 trang: trang 1 bảng giá lưu trú theo loài và cỡ (1 đêm, gửi trong ngày, thêm giờ) cùng dịch vụ thêm và phụ thu mùa cao điểm, trang 2 cột ghi chú.",
+     "questions": [
+      {
+       "ja": "12kgくらいの犬を1泊預けたらいくら？",
+       "vi": "Gửi một con chó khoảng 12kg ở 1 đêm thì giá bao nhiêu?",
+       "answer": "5,500 yên (cỡ 中型, 8〜18kg)",
+       "where": "trang 1, bảng 料金表, dòng 犬 中型, cột 1泊料金",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "大型犬をお盆に2泊預けると、宿泊料はいくらになる？",
+       "vi": "Gửi chó cỡ lớn 2 đêm vào dịp お盆 thì tiền lưu trú là bao nhiêu?",
+       "answer": "16,400 yên ((7,200 + phụ thu mùa cao điểm 1,000) × 2 đêm)",
+       "where": "trang 1 dòng 犬 大型 (1泊料金 7,200) và dòng 繁忙期 加算 (1,000/1泊); điều kiện GW・お盆・年末年始 ở trang 2 cột 備考",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "D2_クリーニング店_料金と規定.pdf",
+     "title_vi": "Bảng giá và quy định tiệm giặt",
+     "desc_vi": "4 trang: trang 1–2 bảng giá giặt theo mã món (giá thường, giá hoả tốc, giá hội viên, chống thấm, số ngày xong), trang 3–4 quy định nhận và trả đồ (giờ chốt, giờ mở cửa, thời hạn giữ đồ).",
+     "questions": [
+      {
+       "ja": "品目コード0110のスーツ上下、会員価格だといくら？",
+       "vi": "Bộ vest (スーツ上下) mã 0110, giá hội viên là bao nhiêu?",
+       "answer": "1,485 yên (gồm thuế; giá thường 1,650 yên)",
+       "where": "trang 1, bảng クリーニング料金表, dòng 0110 スーツ上下, cột 会員価格",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "ジャケット1着とスラックス1本を特急で出したら、合計いくら？",
+       "vi": "Gửi 1 áo jacket và 1 quần âu theo dịch vụ hoả tốc thì tổng bao nhiêu?",
+       "answer": "2,480 yên gồm thuế (ジャケット 1,490 + スラックス 990)",
+       "where": "trang 1, bảng クリーニング料金表, dòng 0111 ジャケット và 0112 スラックス, cột 特急料金",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "D3_産廃処理_料金と見積計算_scan.pdf",
+     "title_vi": "Bảng giá xử lý chất thải công nghiệp và bảng tính báo giá",
+     "desc_vi": "Bản scan 5 trang: trang 1 bảng giá xử lý theo loại chất thải (tự mang tới / có thu gom vận chuyển, phí tối thiểu), trang 2–3 bảng tính báo giá 4 dòng và tổng, trang 4–5 lưu ý khi đặt.",
+     "questions": [
+      {
+       "ja": "廃アルカリを収集運搬込みで頼むと、1kgあたりいくら？",
+       "vi": "Chất thải kiềm (廃アルカリ) nếu đặt gói có thu gom vận chuyển thì bao nhiêu 1kg?",
+       "answer": "68 yên/kg chưa thuế (phí tối thiểu 8,000 yên)",
+       "where": "trang 1, bảng 処理料金表, dòng 廃アルカリ, cột 収集運搬込",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "見積計算の廃プラスチック類40kg持込、金額いくらになってる？",
+       "vi": "Trong bảng tính báo giá, dòng nhựa phế thải 40kg tự mang tới thành bao nhiêu tiền?",
+       "answer": "3,000 yên chưa thuế (40kg × 42 = 1,680 yên, thấp hơn phí tối thiểu nên tính 3,000 yên)",
+       "where": "trang 2, bảng 見積計算, dòng No.2 廃プラスチック類; cột 金額 ở trang 3",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "D4_電気工事_積算書.xlsx",
+     "title_vi": "Bảng dự toán công trình điện",
+     "desc_vi": "4 trang: trang 1 dự toán cải tạo điện cửa hàng (vật tư, định mức công, bảng tổng hợp), trang 2 chi phí nhân công, ghi chú và biểu đồ, trang 3 bảng đơn giá vật tư, trang 4 đơn giá nhân công.",
+     "questions": [
+      {
+       "ja": "電工見習の夜間単価っていくら？",
+       "vi": "Đơn giá ca đêm của thợ điện học việc (電工見習) là bao nhiêu?",
+       "answer": "22,000 yên / 人工 (đơn giá cơ bản 17,600 yên)",
+       "where": "trang 4, bảng 労務単価, dòng 電工見習, cột 夜間単価",
+       "kind": "tra cứu"
+      },
+      {
+       "ja": "埋込コンセント18個だと材料費いくら？",
+       "vi": "18 ổ cắm âm tường (埋込コンセント) thì tiền vật tư là bao nhiêu?",
+       "answer": "11,520 yên (18 cái × 640 yên, mã EM-3001)",
+       "where": "trang 1, bảng ■ 材料費, dòng EM-3001 埋込コンセント; đơn giá cũng ở trang 3",
+       "kind": "tính toán"
+      }
+     ]
+    },
+    {
+     "store": "d10",
+     "name": "D5_Bakery_Wholesale_Terms.pdf",
+     "title_vi": "Bảng giá bán sỉ và điều khoản của tiệm bánh",
+     "desc_vi": "Tài liệu tiếng Anh 4 trang: trang 1–2 bảng giá sỉ 8 loại bánh (SKU, quy cách, đơn giá, có hạt, giờ chốt đơn, giá ở mức giảm 5%), trang 3–4 điều khoản giao dịch (giờ giao, đơn tối thiểu, chiết khấu theo doanh số).",
+     "questions": [
+      {
+       "ja": "SKU 000418のライ麦サワードウ、5%割引ランクだといくら？",
+       "vi": "Bánh mì lúa mạch đen Rye sourdough SKU 000418, ở mức giảm 5% thì giá bao nhiêu?",
+       "answer": "532 yên chưa thuế (giá gốc 560 yên/ổ)",
+       "where": "trang 1 dòng 000418 Rye sourdough; giá ở trang 2, cột Price at 5% tier, dòng 2",
+       "kind": "điều kiện"
+      },
+      {
+       "ja": "バタークロワッサン3パックとバゲット5本頼んだら、合計いくら？",
+       "vi": "Đặt 3 gói croissant bơ và 5 ổ baguette thì tổng bao nhiêu?",
+       "answer": "6,450 yên chưa thuế (Butter croissant 1,650 × 3 = 4,950 + Baguette 300 × 5 = 1,500)",
+       "where": "trang 1, bảng Wholesale Price List, dòng 000502 Butter croissant và 000801 Baguette, cột Unit price",
+       "kind": "tính toán"
+      }
+     ]
+    }
+   ],
+   "set_questions": []
+  }
+ ]
+}

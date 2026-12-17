@@ -1,0 +1,1292 @@
+{
+ "source_xlsx": "data/excel_fake/d2_basic/D4_マンション管理費按分.xlsx",
+ "source_expected": "data/excel_fake/d2_basic/D4_マンション管理費按分.json",
+ "pdf": "data/excel_fake/pdf/d2_basic/D4_マンション管理費按分.scan_medium.pdf",
+ "group": "Mixed",
+ "level": 4,
+ "title": "マンション管理費 按分ルールと計算",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 2,
+ "page_sizes": [
+  [
+   612.0,
+   792.0
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "按分計算",
+  "説明"
+ ],
+ "present": [
+  {
+   "sheet": "按分計算",
+   "addr": "A1",
+   "text": "管理費按分計算（2025年度・架空）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "A3",
+   "text": "費目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "B3",
+   "text": "年額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "C3",
+   "text": "按分方法",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "E3",
+   "text": "住戸",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "F3",
+   "text": "面積(㎡)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "G3",
+   "text": "持分割合",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "H3",
+   "text": "月額管理費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "I3",
+   "text": "備考",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "A4",
+   "text": "管理委託費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "B4",
+   "text": "2,400,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "C4",
+   "text": "面積比",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "E4",
+   "text": "101",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "F4",
+   "text": "62.40",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "G4",
+   "text": "18.91%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "H4",
+   "text": "92,087",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "A5",
+   "text": "清掃費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "B5",
+   "text": "2,184,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "C5",
+   "text": "面積比",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "E5",
+   "text": "102",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "F5",
+   "text": "71.85",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "G5",
+   "text": "21.77%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "H5",
+   "text": "106,033",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "A6",
+   "text": "共用部電気代",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "B6",
+   "text": "960,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "C6",
+   "text": "面積比",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "E6",
+   "text": "201",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "F6",
+   "text": "62.40",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "G6",
+   "text": "18.91%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "H6",
+   "text": "92,087",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "A7",
+   "text": "保険料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "B7",
+   "text": "300,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "C7",
+   "text": "面積比",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "E7",
+   "text": "202",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "F7",
+   "text": "88.10",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "G7",
+   "text": "26.70%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "H7",
+   "text": "130,014",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "A8",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "B8",
+   "text": "5,844,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "E8",
+   "text": "301",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "F8",
+   "text": "45.25",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "G8",
+   "text": "13.71%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "H8",
+   "text": "66,778",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "I8",
+   "text": "小規模住戸",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "E9",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "F9",
+   "text": "330.00",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "G9",
+   "text": "100.00%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "A11",
+   "text": "共用灯（3棟按分）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "A12",
+   "text": "区分",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "B12",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "A13",
+   "text": "年額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "B13",
+   "text": "10,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "A14",
+   "text": "A棟",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "B14",
+   "text": "3,333",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "A15",
+   "text": "B棟",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "B15",
+   "text": "3,333",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "A16",
+   "text": "C棟",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "B16",
+   "text": "3,333",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "A17",
+   "text": "3棟合計",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "B17",
+   "text": "10,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "A19",
+   "text": "管理会社手数料率",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "按分計算",
+   "addr": "B19",
+   "text": "8.50%",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "説明",
+   "addr": "A1",
+   "text": "No",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "説明",
+   "addr": "B1",
+   "text": "按分ルール",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "説明",
+   "addr": "A2",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "説明",
+   "addr": "B2",
+   "text": "管理費は費目の年額合計を各住戸の専有面積比（持分割合）で按分し、12で割って円未満を四捨五入する。",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "説明",
+   "addr": "A3",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "説明",
+   "addr": "B3",
+   "text": "専有面積が50㎡未満の住戸は「小規模住戸」として備考に表示する（金額は変わらない）。",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "説明",
+   "addr": "A4",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "説明",
+   "addr": "B4",
+   "text": "共用灯の電気代は3棟で均等に按分する。端数は表示上切り捨てられるが、合計は年額と一致させる。",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "説明",
+   "addr": "A5",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "説明",
+   "addr": "B5",
+   "text": "持分割合は小数点以下2桁のパーセントで表示する。",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "按分計算",
+    "addr": "G4",
+    "text": "=F4/SUM($F$4:$F$8)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "H4",
+    "text": "=ROUND($B$8*G4/12,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "I4",
+    "text": "=IF(F4<50,\"小規模住戸\",\"\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "B5",
+    "text": "=原価!B3*12",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "G5",
+    "text": "=F5/SUM($F$4:$F$8)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "H5",
+    "text": "=ROUND($B$8*G5/12,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "I5",
+    "text": "=IF(F5<50,\"小規模住戸\",\"\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "G6",
+    "text": "=F6/SUM($F$4:$F$8)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "H6",
+    "text": "=ROUND($B$8*G6/12,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "I6",
+    "text": "=IF(F6<50,\"小規模住戸\",\"\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "G7",
+    "text": "=F7/SUM($F$4:$F$8)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "H7",
+    "text": "=ROUND($B$8*G7/12,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "I7",
+    "text": "=IF(F7<50,\"小規模住戸\",\"\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "B8",
+    "text": "=SUM(B4:B7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "G8",
+    "text": "=F8/SUM($F$4:$F$8)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "H8",
+    "text": "=ROUND($B$8*G8/12,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "I8",
+    "text": "=IF(F8<50,\"小規模住戸\",\"\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "F9",
+    "text": "=SUM(F4:F8)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "G9",
+    "text": "=SUM(G4:G8)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "B14",
+    "text": "=$B$13/3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "B15",
+    "text": "=$B$13/3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "B16",
+    "text": "=$B$13/3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "B17",
+    "text": "=SUM(B14:B16)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "按分計算",
+    "addr": "B19",
+    "text": "=原価!B2",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [
+   {
+    "sheet": "原価",
+    "addr": "A1",
+    "text": "項目",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価",
+    "addr": "B1",
+    "text": "単価",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価",
+    "addr": "A2",
+    "text": "管理会社手数料率",
+    "checkable": false
+   },
+   {
+    "sheet": "原価",
+    "addr": "B2",
+    "text": "0.085",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価",
+    "addr": "A3",
+    "text": "清掃単価(円/月)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価",
+    "addr": "B3",
+    "text": "182,000",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_row_col": [],
+  "outside_print_area": [
+   {
+    "sheet": "按分計算",
+    "addr": "K3",
+    "text": "社内メモ：清掃単価は原価シートで管理。来期は5%値上げ交渉中。",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "按分計算",
+    "addr": null,
+    "text": "按分計算",
+    "checkable": false
+   },
+   {
+    "sheet": "説明",
+    "addr": null,
+    "text": "説明",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価",
+    "addr": null,
+    "text": "原価",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d2_basic/D4_マンション管理費按分.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "medium",
+  "seed": [
+   20261119,
+   2557833351,
+   1
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    0.8,
+    1.2
+   ],
+   "shift_px": 10,
+   "contrast": 0.85,
+   "paper": 238,
+   "blur": 0.8,
+   "noise": 8.0,
+   "speckle": 0.0005,
+   "lighting": 0.08,
+   "fold": 0.0,
+   "jpeg_q": 60,
+   "tint": [
+    1.0,
+    0.985,
+    0.95
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": 1.136,
+    "shift_px": [
+     4,
+     -5
+    ],
+    "lighting_dir_rad": 2.005
+   },
+   {
+    "page": 2,
+    "skew_deg": 1.132,
+    "shift_px": [
+     -4,
+     -2
+    ],
+    "lighting_dir_rad": 2.979
+   }
+  ]
+ }
+}

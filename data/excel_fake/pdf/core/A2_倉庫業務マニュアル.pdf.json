@@ -1,0 +1,1427 @@
+{
+ "source_xlsx": "data/excel_fake/core/A2_倉庫業務マニュアル.xlsx",
+ "source_expected": "data/excel_fake/core/A2_倉庫業務マニュアル.json",
+ "pdf": "data/excel_fake/pdf/core/A2_倉庫業務マニュアル.pdf",
+ "group": "Knowledge/Text",
+ "level": 2,
+ "title": "倉庫業務マニュアル",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 6,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "目次",
+  "入荷手順",
+  "出荷手順",
+  "用語集"
+ ],
+ "present": [
+  {
+   "sheet": "目次",
+   "addr": "A1",
+   "text": "倉庫業務マニュアル",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "目次",
+   "addr": "A2",
+   "text": "第3版　最終更新",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "目次",
+   "addr": "C2",
+   "text": "2025/09/01",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "目次",
+   "addr": "A4",
+   "text": "章",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "目次",
+   "addr": "B4",
+   "text": "シート",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "目次",
+   "addr": "C4",
+   "text": "内容",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "目次",
+   "addr": "A5",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "目次",
+   "addr": "B5",
+   "text": "入荷手順",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "目次",
+   "addr": "C5",
+   "text": "トラック到着から棚入れまで",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "目次",
+   "addr": "A6",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "目次",
+   "addr": "B6",
+   "text": "出荷手順",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "目次",
+   "addr": "C6",
+   "text": "ピッキングから出荷検品まで",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "目次",
+   "addr": "A7",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "目次",
+   "addr": "B7",
+   "text": "用語集",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "目次",
+   "addr": "C7",
+   "text": "倉庫で使う用語",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "A1",
+   "text": "入荷手順",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "A2",
+   "text": "更新日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "B2",
+   "text": "2025/09/01",
+   "source": "cell",
+   "type": "date",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "A3",
+   "text": "手順No",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "B3",
+   "text": "作業",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "C3",
+   "text": "注意点",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "D3",
+   "text": "担当",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "A4",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "B4",
+   "text": "車両の受付",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "C4",
+   "text": "入館証を発行し、到着時刻を記録する。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "D4",
+   "text": "受付",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "A5",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "B5",
+   "text": "荷降ろし",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "C5",
+   "text": "フォークリフト作業は有資格者のみ。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "D5",
+   "text": "作業員",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "A6",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "B6",
+   "text": "検品",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "C6",
+   "text": "伝票と数量を照合し、破損があれば写真を撮る。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "D6",
+   "text": "検品担当",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "A7",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "B7",
+   "text": "ラベル貼付",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "C7",
+   "text": "ロケーションラベルを外箱の右上に貼る。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "D7",
+   "text": "作業員",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "A8",
+   "text": "5",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "B8",
+   "text": "棚入れ",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "C8",
+   "text": "重い物は下段、先入れ先出しを守る。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "入荷手順",
+   "addr": "D8",
+   "text": "作業員",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "A1",
+   "text": "出荷手順",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "A2",
+   "text": "更新日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "B2",
+   "text": "2025/09/01",
+   "source": "cell",
+   "type": "date",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "A3",
+   "text": "手順No",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "B3",
+   "text": "作業",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "C3",
+   "text": "注意点",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "D3",
+   "text": "担当",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "A4",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "B4",
+   "text": "出荷指示の確認",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "C4",
+   "text": "当日15時までの指示を当日出荷とする。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "D4",
+   "text": "事務",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "A5",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "B5",
+   "text": "ピッキング",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "C5",
+   "text": "ハンディ端末でスキャンしながら取り出す。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "D5",
+   "text": "作業員",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "A6",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "B6",
+   "text": "検品",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "C6",
+   "text": "数量と品番をダブルチェックする。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "D6",
+   "text": "検品担当",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "A8",
+   "text": "5",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "B8",
+   "text": "梱包",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "C8",
+   "text": "緩衝材は箱の隙間がなくなるまで入れる。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "D8",
+   "text": "作業員",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    5
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "A9",
+   "text": "6",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "B9",
+   "text": "積込み",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "C9",
+   "text": "配送ルート順に積み込む。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "出荷手順",
+   "addr": "D9",
+   "text": "ドライバー",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "用語集",
+   "addr": "A1",
+   "text": "用語",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    6
+   ]
+  },
+  {
+   "sheet": "用語集",
+   "addr": "B1",
+   "text": "意味",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "用語集",
+   "addr": "A2",
+   "text": "ロケーション",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    6
+   ]
+  },
+  {
+   "sheet": "用語集",
+   "addr": "B2",
+   "text": "棚の住所。例: A-03-2 は A列3番棚の2段目。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "用語集",
+   "addr": "A3",
+   "text": "先入れ先出し",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    6
+   ]
+  },
+  {
+   "sheet": "用語集",
+   "addr": "B3",
+   "text": "先に入荷した物から出荷すること（FIFO）。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "用語集",
+   "addr": "A4",
+   "text": "ピッキング",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "用語集",
+   "addr": "B4",
+   "text": "出荷する商品を棚から取り出す作業。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "用語集",
+   "addr": "A5",
+   "text": "検品",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "sheet": "用語集",
+   "addr": "B5",
+   "text": "数量・品番・状態を確認する作業。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [],
+  "hidden_sheet": [
+   {
+    "sheet": "旧版_入荷手順",
+    "addr": "A1",
+    "text": "入荷手順（第2版・廃止）",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "旧版_入荷手順",
+    "addr": "A2",
+    "text": "手順No",
+    "checkable": false
+   },
+   {
+    "sheet": "旧版_入荷手順",
+    "addr": "B2",
+    "text": "作業",
+    "checkable": false
+   },
+   {
+    "sheet": "旧版_入荷手順",
+    "addr": "C2",
+    "text": "注意点",
+    "checkable": false
+   },
+   {
+    "sheet": "旧版_入荷手順",
+    "addr": "A3",
+    "text": "1",
+    "checkable": false
+   },
+   {
+    "sheet": "旧版_入荷手順",
+    "addr": "B3",
+    "text": "車両の受付",
+    "checkable": false
+   },
+   {
+    "sheet": "旧版_入荷手順",
+    "addr": "C3",
+    "text": "到着時刻は紙の台帳に記入する。",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "旧版_入荷手順",
+    "addr": "A4",
+    "text": "2",
+    "checkable": false
+   },
+   {
+    "sheet": "旧版_入荷手順",
+    "addr": "B4",
+    "text": "検品",
+    "checkable": false
+   },
+   {
+    "sheet": "旧版_入荷手順",
+    "addr": "C4",
+    "text": "数量のみ確認する。",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_row_col": [
+   {
+    "sheet": "出荷手順",
+    "addr": "A7",
+    "text": "4",
+    "checkable": false
+   },
+   {
+    "sheet": "出荷手順",
+    "addr": "B7",
+    "text": "手書き伝票の作成",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "出荷手順",
+    "addr": "C7",
+    "text": "（廃止）システム伝票に移行済み。",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "出荷手順",
+    "addr": "D7",
+    "text": "事務",
+    "checkable": false
+   }
+  ],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [
+   {
+    "sheet": "目次",
+    "addr": "B5",
+    "text": "internal:'入荷手順'!A1",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "目次",
+    "addr": "B6",
+    "text": "internal:'出荷手順'!A1",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "目次",
+    "addr": "B7",
+    "text": "internal:'用語集'!A1",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "目次",
+    "addr": null,
+    "text": "目次",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "入荷手順",
+    "addr": null,
+    "text": "入荷手順",
+    "checkable": false
+   },
+   {
+    "sheet": "出荷手順",
+    "addr": null,
+    "text": "出荷手順",
+    "checkable": false
+   },
+   {
+    "sheet": "用語集",
+    "addr": null,
+    "text": "用語集",
+    "checkable": false
+   },
+   {
+    "sheet": "旧版_入荷手順",
+    "addr": null,
+    "text": "旧版_入荷手順",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "verification": {
+  "present_total": 79,
+  "present_found": {
+   "exact": 79
+  },
+  "missing": [],
+  "truncated": [],
+  "hashes": {
+   "hash_runs_in_pdf": 0,
+   "numeric_cells_not_found": 0,
+   "pages": []
+  },
+  "absent": {
+   "formula": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_sheet": {
+    "total": 10,
+    "checked": 3,
+    "not_checkable": 7,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_row_col": {
+    "total": 4,
+    "checked": 2,
+    "not_checkable": 2,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "outside_print_area": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "comment": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "validation": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hyperlink_target": {
+    "total": 3,
+    "checked": 3,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "named_range": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "sheet_name": {
+    "total": 5,
+    "checked": 2,
+    "not_checkable": 3,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "cell_image_not_rendered": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "libreoffice_blank": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "covered_by_merge": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   }
+  },
+  "absent_found_in_pdf": [],
+  "unexplained_text": []
+ }
+}

@@ -168,7 +168,7 @@ const FLAG={type_odd:"Ô khác kiểu với cả cột",layout_ambiguous:"Bố c
   struck:"Chữ bị gạch ngang",hidden:"Dòng, cột hoặc sheet bị ẩn",uncached:"Công thức không có kết quả đã lưu",total_sum:"Dòng tổng không khớp tổng các dòng",
   percent_mixed:"Cột lẫn % và số thường",formula_odd:"Công thức khác các ô cùng cột",mark_unpaired:"Ký hiệu ※ không tìm thấy cặp",
   not_in_table_shape:"Ô có chữ bị che dưới ô gộp, không nằm trong bảng nào",
-  stale:"Kết quả công thức đã lưu khác kết quả tính lại (file chưa tính lại sau khi sửa)",formula_error:"Công thức ra lỗi",
+  formula_error:"Công thức ra lỗi",
   indirect:"Công thức đọc ô chọn lúc chạy (INDIRECT/OFFSET)",not_printed:"Ô nằm ngoài vùng in của sheet"};
 const RULEK={formula:"Công thức trong Excel",note:"Ghi chú",comment:"Comment trong ô"};
 let FILES=[], cur=null, T=[];
@@ -259,7 +259,7 @@ function cellClick(e){
   const v=r.values.find(x=>x.col_id===col.id);
   const src=cur.kind==="excel"?`sheet ${b.sheet}, ô ${v.cell}`:cur.kind==="pdf"?`trang ${v.page}, vùng khoanh trên ảnh bên trái`:`trang ${v.page} (scan không có toạ độ)`;
   const rows=[["Cột",col.header||col.letter],["Chữ trên file",v.raw],["Giá trị để tính",v.norm==null?"—":v.norm],["Kiểu",TYPE[v.norm_type]||v.norm_type],
-    v.formula&&["Công thức",v.formula],v.recalculated&&["Tính lại được",v.recalculated],v.unit&&["Đơn vị",v.unit],
+    v.formula&&["Công thức",v.formula],v.unit&&["Đơn vị",v.unit],
     v.via_merge&&["Ô gộp",`dòng này là ô ${v.at}, nằm trong vùng gộp bắt đầu ở ${v.cell}${mergeOf(v)?` (${mergeOf(v)})`:""}; giá trị lặp lại từ ô ${v.cell}`],
     ["Độ tin",STATUS[v.status]||v.status],["Nguồn",src],["Loại dòng",{data:"dòng dữ liệu",total:"dòng tổng",section:"dòng tên nhóm",note:"ghi chú"}[r.kind]||r.kind]].filter(Boolean);
   $("#cellin").innerHTML=`<h4>Ô này được lưu như sau</h4><dl>${rows.map(([k,x])=>`<dt>${k}</dt><dd>${esc(x)}</dd>`).join("")}</dl>`;
@@ -390,7 +390,7 @@ function techText(R){
    <div class="down">▼ khi lưu, dữ liệu của vùng này đi vào</div>
    <div class="lanes"><div class="lane db"><h4>DB (SQLite)<small>giữ nguyên câu chữ và vị trí để trỏ nguồn</small></h4><div class="steps">
      ${step("file",`#${R.file.id}`,esc(R.file.name))}${step("sheet",`#${R.sheet.id}`,place(R))}
-     ${step("text",`#${t.id} · ${esc(TKIND[t.kind]||t.kind)}`,`<pre style="background:#f5f7fb">${esc(t.text)}</pre>${t.formula?`<div class="n">công thức ${esc(t.formula)} → ${esc(t.recalculated??"")}</div>`:""}${t.bbox?`<div class="n">toạ độ trên trang: ${esc(t.bbox)}</div>`:""}`)}
+     ${step("text",`#${t.id} · ${esc(TKIND[t.kind]||t.kind)}`,`<pre style="background:#f5f7fb">${esc(t.text)}</pre>${t.formula?`<div class="n">công thức ${esc(t.formula)}</div>`:""}${t.bbox?`<div class="n">toạ độ trên trang: ${esc(t.bbox)}</div>`:""}`)}
    </div></div>${ragLane(R)}</div>${revLane(R)}
    <div class="use"><b>Khi có câu hỏi:</b> câu chữ ngoài bảng (tiêu đề, ghi chú, điều kiện) chủ yếu được tìm qua RAG; bảng <code>text</code> giữ bản gốc để trích dẫn đúng chỗ.</div></div>`;
 }

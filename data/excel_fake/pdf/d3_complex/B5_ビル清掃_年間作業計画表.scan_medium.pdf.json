@@ -1,0 +1,2459 @@
+{
+ "source_xlsx": "data/excel_fake/d3_complex/B5_ビル清掃_年間作業計画表.xlsx",
+ "source_expected": "data/excel_fake/d3_complex/B5_ビル清掃_年間作業計画表.json",
+ "pdf": "data/excel_fake/pdf/d3_complex/B5_ビル清掃_年間作業計画表.scan_medium.pdf",
+ "group": "Structured",
+ "level": 3,
+ "title": "ビル清掃 年間作業計画表",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 1,
+ "page_sizes": [
+  [
+   612.0,
+   792.0
+  ]
+ ],
+ "printed_sheets": [
+  "年間計画"
+ ],
+ "present": [
+  {
+   "sheet": "年間計画",
+   "addr": "A1",
+   "text": "2026年度　ビル清掃 年間作業計画表（サンプルビル）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "A2",
+   "text": "凡例：○＝実施　◎＝実施（管理会社立会い）",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "A4",
+   "text": "大分類",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "B4",
+   "text": "中分類",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "C4",
+   "text": "作業内容",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D4",
+   "text": "頻度",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "E4",
+   "text": "上期",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "K4",
+   "text": "下期",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q4",
+   "text": "年間回数",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "E5",
+   "text": "4月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "F5",
+   "text": "5月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "G5",
+   "text": "6月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "H5",
+   "text": "7月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "I5",
+   "text": "8月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "J5",
+   "text": "9月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "K5",
+   "text": "10月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "L5",
+   "text": "11月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "M5",
+   "text": "12月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "N5",
+   "text": "1月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "O5",
+   "text": "2月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "P5",
+   "text": "3月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "A6",
+   "text": "定期清掃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "B6",
+   "text": "床",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "C6",
+   "text": "床面洗浄・ワックス",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D6",
+   "text": "隔月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "E6",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "G6",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "I6",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "K6",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "M6",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "O6",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q6",
+   "text": "6",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "C7",
+   "text": "カーペット洗浄",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D7",
+   "text": "年2回",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "F7",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "L7",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q7",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "B8",
+   "text": "窓",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "C8",
+   "text": "外窓ガラス清掃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D8",
+   "text": "年4回",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "E8",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "H8",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "K8",
+   "text": "◎",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "N8",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q8",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "C9",
+   "text": "ブラインド清掃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D9",
+   "text": "年1回",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "M9",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q9",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "A10",
+   "text": "設備清掃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "B10",
+   "text": "空調",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "C10",
+   "text": "空調フィルター清掃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D10",
+   "text": "四半期",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "G10",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "J10",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "M10",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "P10",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q10",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "C11",
+   "text": "ドレンパン清掃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D11",
+   "text": "年2回",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "G11",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "M11",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q11",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "C12",
+   "text": "吹出口清掃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D12",
+   "text": "年1回",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "J12",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q12",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "B13",
+   "text": "給排水",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "C13",
+   "text": "貯水槽清掃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D13",
+   "text": "年1回",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "I13",
+   "text": "◎",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q13",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "C14",
+   "text": "排水管高圧洗浄",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D14",
+   "text": "年1回",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "O14",
+   "text": "◎",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q14",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "A15",
+   "text": "衛生管理",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "B15",
+   "text": "害虫",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "C15",
+   "text": "害虫防除",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D15",
+   "text": "毎月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "E15",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "F15",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "G15",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "H15",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "I15",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "J15",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "K15",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "L15",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "M15",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "N15",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "O15",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "P15",
+   "text": "○",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q15",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "A17",
+   "text": "月別 作業時間（h）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "A18",
+   "text": "大分類",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D18",
+   "text": "単位",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "E18",
+   "text": "4月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "F18",
+   "text": "5月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "G18",
+   "text": "6月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "H18",
+   "text": "7月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "I18",
+   "text": "8月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "J18",
+   "text": "9月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "K18",
+   "text": "10月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "L18",
+   "text": "11月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "M18",
+   "text": "12月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "N18",
+   "text": "1月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "O18",
+   "text": "2月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "P18",
+   "text": "3月",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q18",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "A19",
+   "text": "定期清掃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D19",
+   "text": "h",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "E19",
+   "text": "16",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "F19",
+   "text": "6",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "G19",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "H19",
+   "text": "8",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "I19",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "J19",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "K19",
+   "text": "20",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "L19",
+   "text": "6",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "M19",
+   "text": "18",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "N19",
+   "text": "8",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "O19",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "P19",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q19",
+   "text": "118",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "A20",
+   "text": "設備清掃",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D20",
+   "text": "h",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "E20",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "F20",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "G20",
+   "text": "10",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "H20",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "I20",
+   "text": "14",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "J20",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "K20",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "L20",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "M20",
+   "text": "16",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "N20",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "O20",
+   "text": "9",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "P20",
+   "text": "6",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q20",
+   "text": "67",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "A21",
+   "text": "衛生管理",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "D21",
+   "text": "h",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "E21",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "F21",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "G21",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "H21",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "I21",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "J21",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "K21",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "L21",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "M21",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "N21",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "O21",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "P21",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q21",
+   "text": "24",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "A22",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "E22",
+   "text": "18",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "F22",
+   "text": "8",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "G22",
+   "text": "24",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "H22",
+   "text": "10",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "I22",
+   "text": "28",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "J22",
+   "text": "14",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "K22",
+   "text": "22",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "L22",
+   "text": "8",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "M22",
+   "text": "36",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "N22",
+   "text": "10",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "O22",
+   "text": "23",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "P22",
+   "text": "8",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "年間計画",
+   "addr": "Q22",
+   "text": "209",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "年間計画",
+    "addr": "Q6",
+    "text": "=COUNTA(E6:P6)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "Q7",
+    "text": "=COUNTA(E7:P7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "Q8",
+    "text": "=COUNTA(E8:P8)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "Q9",
+    "text": "=COUNTA(E9:P9)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "Q10",
+    "text": "=COUNTA(E10:P10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "Q11",
+    "text": "=COUNTA(E11:P11)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "Q12",
+    "text": "=COUNTA(E12:P12)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "Q13",
+    "text": "=COUNTA(E13:P13)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "Q14",
+    "text": "=COUNTA(E14:P14)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "Q15",
+    "text": "=COUNTA(E15:P15)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "Q19",
+    "text": "=SUM(E19:P19)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "Q20",
+    "text": "=SUM(E20:P20)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "Q21",
+    "text": "=SUM(E21:P21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "E22",
+    "text": "=SUM(E19:E21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "F22",
+    "text": "=SUM(F19:F21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "G22",
+    "text": "=SUM(G19:G21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "H22",
+    "text": "=SUM(H19:H21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "I22",
+    "text": "=SUM(I19:I21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "J22",
+    "text": "=SUM(J19:J21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "K22",
+    "text": "=SUM(K19:K21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "L22",
+    "text": "=SUM(L19:L21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "M22",
+    "text": "=SUM(M19:M21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "N22",
+    "text": "=SUM(N19:N21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "O22",
+    "text": "=SUM(O19:O21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "P22",
+    "text": "=SUM(P19:P21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "年間計画",
+    "addr": "Q22",
+    "text": "=SUM(Q19:Q21)",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "年間計画",
+    "addr": null,
+    "text": "年間計画",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d3_complex/B5_ビル清掃_年間作業計画表.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "medium",
+  "seed": [
+   20261119,
+   489791914,
+   1
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    0.8,
+    1.2
+   ],
+   "shift_px": 10,
+   "contrast": 0.85,
+   "paper": 238,
+   "blur": 0.8,
+   "noise": 8.0,
+   "speckle": 0.0005,
+   "lighting": 0.08,
+   "fold": 0.0,
+   "jpeg_q": 60,
+   "tint": [
+    1.0,
+    0.985,
+    0.95
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": 1.034,
+    "shift_px": [
+     4,
+     6
+    ],
+    "lighting_dir_rad": 1.134
+   }
+  ]
+ }
+}

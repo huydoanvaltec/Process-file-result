@@ -1,0 +1,1241 @@
+{
+ "source_xlsx": "data/excel_fake/d3_complex/B4_生徒名簿_部活動.xlsx",
+ "source_expected": "data/excel_fake/d3_complex/B4_生徒名簿_部活動.json",
+ "pdf": "data/excel_fake/pdf/d3_complex/B4_生徒名簿_部活動.scan_medium.pdf",
+ "group": "Structured",
+ "level": 4,
+ "title": "2年1組 名簿・部活動一覧",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 2,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "名簿"
+ ],
+ "present": [
+  {
+   "sheet": "名簿",
+   "addr": "A1",
+   "text": "2025年度 2年1組 名簿・部活動一覧",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "A3",
+   "text": "番号",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "B3",
+   "text": "氏名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "C3",
+   "text": "性別",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "D3",
+   "text": "部活動",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "E3",
+   "text": "保護者連絡先",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "F3",
+   "text": "部活動名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "G3",
+   "text": "顧問",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "H3",
+   "text": "活動日",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "A4",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "B4",
+   "text": "青木 葵",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "C4",
+   "text": "女",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "D4",
+   "text": "吹奏楽部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "E4",
+   "text": "090-0000-1037",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "F4",
+   "text": "吹奏楽部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "G4",
+   "text": "中川 智子",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "H4",
+   "text": "月・水・金",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "A5",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "B5",
+   "text": "石井 陽斗",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "C5",
+   "text": "男",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "D5",
+   "text": "サッカー部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "E5",
+   "text": "090-0000-1074",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "F5",
+   "text": "サッカー部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "G5",
+   "text": "原田 健",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "H5",
+   "text": "火・木・土",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "A6",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "B6",
+   "text": "上野 真央",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "C6",
+   "text": "女",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "D6",
+   "text": "美術部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "E6",
+   "text": "090-0000-1111",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "F6",
+   "text": "美術部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "G6",
+   "text": "藤井 彩",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "H6",
+   "text": "水",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "A7",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "B7",
+   "text": "岡本 蒼",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "C7",
+   "text": "男",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "D7",
+   "text": "バスケットボール部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "truncated",
+   "pages": [
+    1
+   ],
+   "visible_text": "バスケットボー",
+   "note": "PDF chỉ in một phần chữ: ô (hoặc vùng gộp) hẹp hơn chữ và không được tràn sang ô bên"
+  },
+  {
+   "sheet": "名簿",
+   "addr": "E7",
+   "text": "090-0000-1148",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "F7",
+   "text": "バスケットボール部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "truncated",
+   "pages": [
+    1
+   ],
+   "visible_text": "バスケットボー",
+   "note": "PDF chỉ in một phần chữ: ô (hoặc vùng gộp) hẹp hơn chữ và không được tràn sang ô bên"
+  },
+  {
+   "sheet": "名簿",
+   "addr": "G7",
+   "text": "本田 誠",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "H7",
+   "text": "月・木",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "A8",
+   "text": "5",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "B8",
+   "text": "片山 結菜",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "C8",
+   "text": "女",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "D8",
+   "text": "吹奏楽部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "E8",
+   "text": "090-0000-1185",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "F8",
+   "text": "科学部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "G8",
+   "text": "松尾 直樹",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "H8",
+   "text": "金",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "A9",
+   "text": "6",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "B9",
+   "text": "菊地 湊",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "C9",
+   "text": "男",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "D9",
+   "text": "科学部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "E9",
+   "text": "090-0000-1222",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "F9",
+   "text": "陸上部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "G9",
+   "text": "村上 亮",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "H9",
+   "text": "火・木",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "A10",
+   "text": "7",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "B10",
+   "text": "熊谷 杏",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "C10",
+   "text": "女",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "D10",
+   "text": "バスケットボール部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "truncated",
+   "pages": [
+    1
+   ],
+   "visible_text": "バスケットボー",
+   "note": "PDF chỉ in một phần chữ: ô (hoặc vùng gộp) hẹp hơn chữ và không được tràn sang ô bên"
+  },
+  {
+   "sheet": "名簿",
+   "addr": "E10",
+   "text": "090-0000-1259",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "A11",
+   "text": "8",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "B11",
+   "text": "小松 律",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "C11",
+   "text": "男",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "D11",
+   "text": "サッカー部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "E11",
+   "text": "090-0000-1296",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "A12",
+   "text": "9",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "B12",
+   "text": "酒井 心春",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "C12",
+   "text": "女",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "D12",
+   "text": "美術部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "E12",
+   "text": "090-0000-1333",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "A13",
+   "text": "10",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "B13",
+   "text": "篠原 大和",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "C13",
+   "text": "男",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "D13",
+   "text": "陸上部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "E13",
+   "text": "090-0000-1370",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "A14",
+   "text": "11",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "B14",
+   "text": "須田 凛",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "C14",
+   "text": "女",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "D14",
+   "text": "陸上部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "E14",
+   "text": "090-0000-1407",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "A15",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "B15",
+   "text": "瀬川 悠真",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "C15",
+   "text": "男",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "D15",
+   "text": "科学部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "名簿",
+   "addr": "E15",
+   "text": "090-0000-1444",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "名簿",
+    "addr": null,
+    "text": "名簿",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d3_complex/B4_生徒名簿_部活動.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "medium",
+  "seed": [
+   20261119,
+   843670390,
+   1
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    0.8,
+    1.2
+   ],
+   "shift_px": 10,
+   "contrast": 0.85,
+   "paper": 238,
+   "blur": 0.8,
+   "noise": 8.0,
+   "speckle": 0.0005,
+   "lighting": 0.08,
+   "fold": 0.0,
+   "jpeg_q": 60,
+   "tint": [
+    1.0,
+    0.985,
+    0.95
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": 0.87,
+    "shift_px": [
+     -8,
+     0
+    ],
+    "lighting_dir_rad": 0.128
+   },
+   {
+    "page": 2,
+    "skew_deg": 1.072,
+    "shift_px": [
+     -9,
+     7
+    ],
+    "lighting_dir_rad": 1.213
+   }
+  ]
+ }
+}

@@ -310,15 +310,15 @@ const T = {
     privacy: "File được lưu trên máy chủ 7 ngày rồi tự xoá. Chỉ trình duyệt đã tải file lên mới mở được kết quả.",
     helloTitle: "Đưa một file vào, nhận lại các bảng",
     helloSub: "Hệ thống tự nhận loại file và từng trang, đọc theo cách phù hợp, rồi dựng lại bảng từ dữ liệu đọc được. Bên cạnh là JSON gốc để dùng tiếp.",
-    wExcel: "Excel", wExcelP: "Đọc giá trị, công thức và ô gộp; tính lại bằng LibreOffice để so với số đã lưu; tách các bảng nằm chung một sheet.", wExcelS: "Khoảng 1–3 giây mỗi file",
+    wExcel: "Excel", wExcelP: "Đọc giá trị đã lưu, công thức và ô gộp; tách các bảng nằm chung một sheet.", wExcelS: "Khoảng 1–3 giây mỗi file",
     wText: "PDF có lớp chữ", wTextP: "Camelot đọc bảng, pdfplumber đọc chữ ngoài bảng. Mỗi số giữ vị trí của nó trên trang.", wTextS: "Khoảng 1 giây mỗi trang",
     wScan: "PDF scan, ảnh chụp", wScanP: "OvisOCR3 đọc ảnh trang ra chữ và bảng, qua đúng luồng đọc tài liệu của LocalAI. Trang scan trong một PDF lẫn được nhận ra tự động.", wScanS: "Khoảng 5–10 giây mỗi trang",
     lgFlag: "Phép kiểm báo cần xem lại (cộng không khớp, số lưu khác số tính lại…)", lgUnc: "Hai bộ đọc ra khác nhau, có thể đọc sai", lgFx: "Ô có công thức (Excel)",
     tabTable: "Bảng", tabJson: "JSON gốc",
     usedBy: "Công cụ đã xử lý file này", ownCode: "Code của hệ thống", pagesOf: "trang {p}",
-    roles: { convert: "Chuyển .xls sang .xlsx", values: "Đọc giá trị ô", formulas: "Công thức, ô gộp, định dạng", recalc: "Tính lại công thức",
+    roles: { values: "Đọc giá trị ô", formulas: "Công thức, ô gộp, định dạng",
       blocks: "Tách khối", tables: "Dựng bảng chuẩn hoá", classify: "Phân loại trang", text: "Đọc lớp chữ", ocr: "OCR ảnh trang" },
-    lSplit: "So sánh", lOrig: "File gốc", lData: "Kết quả", showFx: "Hiện công thức", fxOutside: "Ô có công thức nằm ngoài bảng", fxCell: "Ô", fxFormula: "Công thức", fxSaved: "Giá trị đã lưu", fxRecalc: "Tính lại", openFile: "Mở file gốc", noOriginal: "Không dựng được hình sheet này.",
+    lSplit: "So sánh", lOrig: "File gốc", lData: "Kết quả", showFx: "Hiện công thức", fxOutside: "Ô có công thức nằm ngoài bảng", fxCell: "Ô", fxFormula: "Công thức", fxSaved: "Giá trị đã lưu", openFile: "Mở file gốc", noOriginal: "Không dựng được hình sheet này.",
     pages: "trang", sheets: "sheet", tables: "bảng", checks: "điểm cần kiểm", sec: "giây",
     rText: "Lớp chữ", rOcr: "OCR", rNone: "Trống", rSheet: "Sheet", rHidden: "ẩn",
     kNative: "Trang có lớp chữ: đọc bằng Camelot + pdfplumber.", kScan: "Trang scan: đọc bằng OvisOCR3 qua luồng đọc tài liệu của LocalAI.",
@@ -331,7 +331,7 @@ const T = {
     checksTitle: "{n} điểm cần kiểm",
     download: "Tải JSON", copyJson: "Sao chép JSON", collapse: "Thu gọn hết", expand: "Mở 5 tầng",
     queued: "Đang chờ", queuedN: "Đang chờ, còn {n} file trước", running: "Đang đọc", done: "Xong", error: "Lỗi",
-    stExcel: "Đang đọc Excel: giá trị, công thức, tính lại bằng LibreOffice, tách bảng",
+    stExcel: "Đang đọc Excel: giá trị, công thức, tách bảng",
     stClassify: "Đang xác định loại từng trang", stText: "Đang đọc lớp chữ bằng Camelot + pdfplumber",
     stOcr: "Đang OCR trang {a} / {n} bằng OvisOCR3 trong LocalAI", uploading: "Đang tải lên {p}%",
     workSub: "Trang này tự cập nhật. Có thể tải thêm file khác trong lúc chờ.",
@@ -354,8 +354,8 @@ const T = {
       typed_over: "Số gõ đè lên chỗ đáng lẽ là công thức", override: "Số gõ đè lên chỗ đáng lẽ là công thức",
       uncached: "Công thức chưa có số lưu", strikethrough: "Chữ gạch ngang", hidden: "Nằm ở dòng, cột hoặc sheet ẩn",
       comment: "Ô có chú thích", mark_unpaired: "Ký hiệu chú thích không tìm thấy cặp", layout_ambiguous: "Không thấy dòng tiêu đề, khó xác định cột",
-      stale: "Số lưu khác số tính lại", volatile: "Phụ thuộc ngày giờ (TODAY, NOW)", external: "Lấy số từ file khác",
-      circular: "Tham chiếu vòng", indirect: "INDIRECT / OFFSET: ô đích tính lúc chạy", recalc_failed: "LibreOffice không tính lại được",
+      volatile: "Phụ thuộc ngày giờ (TODAY, NOW)", external: "Lấy số từ file khác",
+      circular: "Tham chiếu vòng", indirect: "INDIRECT / OFFSET: ô đích tính lúc chạy",
       error: "Ô lỗi (#N/A, #REF!…)", masked_error: "Lỗi bị IFERROR che", not_in_excel: "Không thấy trong file Excel",
     },
     rowKinds: { total: "tổng", section: "mục", note: "ghi chú", data: "" },
@@ -368,15 +368,15 @@ const T = {
     privacy: "ファイルはサーバーに7日間保存された後、自動で削除されます。結果はアップロードしたブラウザからのみ開けます。",
     helloTitle: "ファイルを入れると、表になって返ってきます",
     helloSub: "ファイルの種類とページごとの状態を自動で判定し、適した方法で読み取って表を組み立て直します。元のJSONもそのまま確認できます。",
-    wExcel: "Excel", wExcelP: "値・数式・結合セルを読み取り、LibreOfficeで再計算して保存値と比較します。1つのシートにある複数の表も分けます。", wExcelS: "1ファイルあたり約1〜3秒",
+    wExcel: "Excel", wExcelP: "保存値・数式・結合セルを読み取ります。1つのシートにある複数の表も分けます。", wExcelS: "1ファイルあたり約1〜3秒",
     wText: "テキスト層のあるPDF", wTextP: "表はCamelot、表の外の文字はpdfplumberで読みます。数値ごとにページ上の位置を保持します。", wTextS: "1ページあたり約1秒",
     wScan: "スキャンPDF・画像", wScanP: "LocalAI の読み取り処理で、OvisOCR3がページ画像から文字と表を読み取ります。PDF内のスキャンページは自動で判定します。", wScanS: "1ページあたり約5〜10秒",
     lgFlag: "チェックで要確認（合計不一致、保存値と再計算値の差など）", lgUnc: "2つの読み取り結果が異なり、誤読の可能性あり", lgFx: "数式のあるセル（Excel）",
     tabTable: "表", tabJson: "元のJSON",
     usedBy: "このファイルを処理したツール", ownCode: "システム内のコード", pagesOf: "{p} ページ",
-    roles: { convert: ".xls を .xlsx に変換", values: "セル値の読み取り", formulas: "数式・結合セル・書式", recalc: "数式の再計算",
+    roles: { values: "セル値の読み取り", formulas: "数式・結合セル・書式",
       blocks: "ブロック分割", tables: "正規化した表の作成", classify: "ページ種類の判定", text: "テキスト層の読み取り", ocr: "ページ画像のOCR" },
-    lSplit: "比較", lOrig: "元のファイル", lData: "読み取り結果", showFx: "数式を表示", fxOutside: "表の外にある数式セル", fxCell: "セル", fxFormula: "数式", fxSaved: "保存値", fxRecalc: "再計算", openFile: "元のファイルを開く", noOriginal: "このシートの表示を作成できませんでした。",
+    lSplit: "比較", lOrig: "元のファイル", lData: "読み取り結果", showFx: "数式を表示", fxOutside: "表の外にある数式セル", fxCell: "セル", fxFormula: "数式", fxSaved: "保存値", openFile: "元のファイルを開く", noOriginal: "このシートの表示を作成できませんでした。",
     pages: "ページ", sheets: "シート", tables: "表", checks: "要確認", sec: "秒",
     rText: "テキスト層", rOcr: "OCR", rNone: "空白", rSheet: "シート", rHidden: "非表示",
     kNative: "テキスト層のあるページ：Camelot + pdfplumber で読み取り。", kScan: "スキャンページ：LocalAI の読み取り処理で OvisOCR3 により読み取り。",
@@ -389,7 +389,7 @@ const T = {
     checksTitle: "要確認：{n}件",
     download: "JSONをダウンロード", copyJson: "JSONをコピー", collapse: "すべて閉じる", expand: "5階層まで開く",
     queued: "待機中", queuedN: "待機中（前に{n}件）", running: "読み取り中", done: "完了", error: "エラー",
-    stExcel: "Excelを読み取り中：値、数式、LibreOfficeで再計算、表の分割",
+    stExcel: "Excelを読み取り中：値、数式、表の分割",
     stClassify: "ページごとの種類を判定中", stText: "Camelot + pdfplumber でテキスト層を読み取り中",
     stOcr: "LocalAI の OvisOCR3 でOCR中：{a} / {n} ページ", uploading: "アップロード中 {p}%",
     workSub: "この画面は自動で更新されます。待っている間に別のファイルもアップロードできます。",
@@ -412,8 +412,8 @@ const T = {
       typed_over: "数式があるべき場所に値を直接入力", override: "数式があるべき場所に値を直接入力",
       uncached: "数式の保存値がない", strikethrough: "取り消し線", hidden: "非表示の行・列・シート",
       comment: "コメント付きのセル", mark_unpaired: "注記記号の対応先がない", layout_ambiguous: "見出し行が見つからず、列を特定しにくい",
-      stale: "保存値と再計算値が異なる", volatile: "日付に依存（TODAY、NOW）", external: "他のファイルを参照",
-      circular: "循環参照", indirect: "INDIRECT / OFFSET：参照先は実行時に決まる", recalc_failed: "LibreOfficeで再計算できない",
+      volatile: "日付に依存（TODAY、NOW）", external: "他のファイルを参照",
+      circular: "循環参照", indirect: "INDIRECT / OFFSET：参照先は実行時に決まる",
       error: "エラー値（#N/A、#REF! など）", masked_error: "IFERRORで隠れたエラー", not_in_excel: "Excelファイルに見当たらない",
     },
     rowKinds: { total: "合計", section: "見出し", note: "注記", data: "" },
@@ -487,7 +487,7 @@ document.addEventListener("drop", e => { [...(e.dataTransfer?.files || [])].forE
 function upload(file) {
   const tmp = "up_" + Math.random().toString(36).slice(2);
   const ext = (file.name.split(".").pop() || "").toLowerCase();
-  const type = ext === "pdf" ? "pdf" : ["xlsx", "xlsm", "xls"].includes(ext) ? "excel" : "image";  // until the server says
+  const type = ext === "pdf" ? "pdf" : ["xlsx", "xlsm"].includes(ext) ? "excel" : "image";  // until the server says
   jobs.unshift({ id: tmp, name: file.name, type }); uploads[tmp] = 0; current = tmp; renderFiles(); renderMain();
   const xhr = new XMLHttpRequest();
   xhr.open("POST", `/api/upload?name=${encodeURIComponent(file.name)}&ocr=${$("#ocr").checked ? 1 : 0}`);
@@ -596,7 +596,7 @@ function renderHello(main) {
   main.innerHTML = `<div class="hello">
     <h2>${esc(t("helloTitle"))}</h2><p>${esc(t("helloSub"))}</p>
     <div class="ways">
-      <div class="way" style="--c:var(--xl)"><span class="ext">.xlsx .xlsm .xls</span><h3>${esc(t("wExcel"))}</h3><p>${esc(t("wExcelP"))}</p><div class="speed">${esc(t("wExcelS"))}</div></div>
+      <div class="way" style="--c:var(--xl)"><span class="ext">.xlsx .xlsm</span><h3>${esc(t("wExcel"))}</h3><p>${esc(t("wExcelP"))}</p><div class="speed">${esc(t("wExcelS"))}</div></div>
       <div class="way" style="--c:var(--ai)"><span class="ext">.pdf</span><h3>${esc(t("wText"))}</h3><p>${esc(t("wTextP"))}</p><div class="speed">${esc(t("wTextS"))}</div></div>
       <div class="way" style="--c:var(--moss)"><span class="ext">.pdf .png .jpg .tif</span><h3>${esc(t("wScan"))}</h3><p>${esc(t("wScanP"))}</p><div class="speed">${esc(t("wScanS"))}</div></div>
     </div>
@@ -630,7 +630,7 @@ function excelFlags(o) {
   const out = (o.store?.flags || []).map(f => ({ kind: f.kind, sheet: f.sheet, cells: f.cells || [], reason: detailText(f), level: f.level }));
   for (const c of o.layers?.cells || []) for (const k of c.flags || []) {
     if (out.some(f => f.kind === k && f.sheet === c.sheet && f.cells.includes(c.cell))) continue;
-    out.push({ kind: k, sheet: c.sheet, cells: [c.cell], reason: c.formula ? `${c.formula}  →  ${fmtVal(c.saved)} / ${fmtVal(c.recalculated)}` : "", level: "warn" });
+    out.push({ kind: k, sheet: c.sheet, cells: [c.cell], reason: c.formula ? `${c.formula}  →  ${fmtVal(c.saved)}` : "", level: "warn" });
   }
   return out;
 }
@@ -790,10 +790,10 @@ function renderSheet(body, res, j, part) {
   flush();
   const rest = Object.values(fx).filter(c => !shownFx.has(c.cell));
   if (rest.length) {
-    const rows = rest.map(c => [c.cell, c.formula, fmtVal(c.saved), fmtVal(c.recalculated)]);
-    const head = [t("fxCell"), t("fxFormula"), t("fxSaved"), t("fxRecalc")];
+    const rows = rest.map(c => [c.cell, c.formula, fmtVal(c.saved)]);
+    const head = [t("fxCell"), t("fxFormula"), t("fxSaved")];
     const html = `<table class="g n"><thead><tr>${head.map(h => `<th class="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${
-      rows.map((r, i) => `<tr><td data-k="${esc(sheet + "!" + rest[i].cell)}">${esc(r[0])}</td><td class="fx"><span class="fxs">${esc(r[1])}</span></td><td class="num">${esc(r[2])}</td><td class="num">${esc(r[3])}</td></tr>`).join("")}</tbody></table>`;
+      rows.map((r, i) => `<tr><td data-k="${esc(sheet + "!" + rest[i].cell)}">${esc(r[0])}</td><td class="fx"><span class="fxs">${esc(r[1])}</span></td><td class="num">${esc(r[2])}</td></tr>`).join("")}</tbody></table>`;
     wrap.append(tableCard({ title: t("fxOutside"), sub: `${rest.length}`, html, tsv: () => tsvOf([head, ...rows]) }));
   }
   wireChecks(wrap);

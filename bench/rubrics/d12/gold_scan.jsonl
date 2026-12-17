@@ -1,0 +1,30 @@
+{"id": "r01", "type": "direct", "answers": [{"file": "見積書_過去_2025-11_scan.pdf", "sheet": "", "answer": "294000"}], "expected": "294,000円（税抜。複合フローリング上位 28m²×10,500円）"}
+{"id": "r02", "type": "direct", "answers": [{"file": "顧客・過去案件一覧_scan.pdf", "sheet": "", "answer": "株式会社ハルカ設計"}], "expected": "株式会社ハルカ設計（設計事務所、担当: 山下）"}
+{"id": "r03", "type": "list", "answers": [{"file": "材料単価表_2026改定_scan.pdf", "sheet": "", "answer": "LEDベースライト"}, {"file": "材料単価表_2026改定_scan.pdf", "sheet": "", "answer": "配管化粧カバー"}], "expected": "M-302 LEDベースライト（上位は「要現地調査」）と M-402 配管化粧カバー（上位は「材工共 別途」）の2品目"}
+{"id": "r04", "type": "direct", "answers": [{"file": "材料単価表_2025_scan.pdf", "sheet": "", "answer": "1200"}], "expected": "1,200円/m²（税抜、2025年度単価）"}
+{"id": "r05", "type": "attribute", "answers": [{"file": "見積作成基準_scan.pdf", "sheet": "", "answer": "廃止"}], "expected": "使えない。大型案件割引（R-17）は廃止で、2026年度中止・適用しない"}
+{"id": "r06", "type": "rule", "answers": [{"file": "材料単価表_2026改定_scan.pdf", "sheet": "", "answer": "長さ(m)。出入口分を除く"}], "expected": "長さ(m)で数える。出入口の分は除く"}
+{"id": "r07", "type": "rule", "answers": [{"file": "見積作成基準_scan.pdf", "sheet": "", "answer": "1,000円未満を切り捨てる"}, {"file": "見積作成基準_scan.pdf", "sheet": "", "answer": "切捨て後の金額に消費税をかける"}], "expected": "四捨五入はしない。税抜の確定合計は1,000円未満を切り捨て（R-08）、切捨て後の金額に消費税をかける"}
+{"id": "r08", "type": "variant", "answers": [{"file": "見積書_過去_2025-11_scan.pdf", "sheet": "", "answer": "8"}], "expected": "8箇所（上位、単価14,000円、金額112,000円）"}
+{"id": "r09", "type": "direct", "answers": [{"file": "見積作成基準_scan.pdf", "sheet": "", "answer": "産廃処分費=撤去量(m³)×単価"}, {"file": "見積作成基準_scan.pdf", "sheet": "", "answer": "最低料金25,000円"}], "expected": "産廃処分費は撤去量(m³)×単価で計算する。最低料金は25,000円で、下回る場合は25,000円とする"}
+{"id": "r10", "type": "direct", "answers": [{"file": "材料単価表_2025_scan.pdf", "sheet": "", "answer": "11500"}], "expected": "11,500円/箇所（税抜、LEDベースライト標準、2025年度単価）"}
+{"id": "r11", "type": "attribute", "answers": [{"file": "材料単価表_2025_scan.pdf", "sheet": "", "answer": "m³"}], "expected": "m³（立方メートル）あたり。2025年度は20,000円/m³"}
+{"id": "r12", "type": "direct", "answers": [{"file": "見積書_過去_2025-11_scan.pdf", "sheet": "", "answer": "904560"}], "expected": "税込合計 904,560円（税抜合計822,328円＋消費税82,232円）"}
+{"id": "r13", "type": "list", "answers": [{"file": "顧客・過去案件一覧_scan.pdf", "sheet": "", "answer": "ホシノフードサービス株式会社"}, {"file": "顧客・過去案件一覧_scan.pdf", "sheet": "", "answer": "株式会社青葉ベーカリー"}], "expected": "ホシノフードサービス株式会社（C-021）と株式会社青葉ベーカリー（C-047）の2社"}
+{"id": "r14", "type": "attribute", "answers": [{"file": "労務単価・諸経費_scan.pdf", "sheet": "", "answer": "35100"}], "expected": "35,100円/人工（税抜、塗装の休日単価。通常26,000円×1.35）"}
+{"id": "r15", "type": "rule", "answers": [{"file": "材料単価表_2025_scan.pdf", "sheet": "", "answer": "2026-04-01以降は使用しない"}], "expected": "使えない。適用期間は2025-04-01〜2026-03-31で、2026-04-01以降は使用しない"}
+{"id": "r16", "type": "rule", "answers": [{"file": "労務単価・諸経費_scan.pdf", "sheet": "", "answer": "0.5人工単位"}], "expected": "0.5人工単位で計上する（1人工=8時間）"}
+{"id": "r17", "type": "variant", "answers": [{"file": "顧客・過去案件一覧_scan.pdf", "sheet": "", "answer": "C-021"}], "expected": "C-021（ホシノフードサービス株式会社）"}
+{"id": "r18", "type": "attribute", "answers": [{"file": "顧客・過去案件一覧_scan.pdf", "sheet": "", "answer": "設計事務所"}], "expected": "設計事務所（株式会社ハルカ設計、C-040）"}
+{"id": "r19", "type": "variant", "answers": [{"file": "材料単価表_2025_scan.pdf", "sheet": "", "answer": "6500"}], "expected": "6,500円/m²（税抜、M-101 フロアタイル(ビニル系) 上位、2025年度単価）"}
+{"id": "r20", "type": "direct", "answers": [{"file": "見積書_過去_2025-11_scan.pdf", "sheet": "", "answer": "765700"}], "expected": "765,700円（税抜、直接工事費合計）"}
+{"id": "r21", "type": "direct", "answers": [{"file": "労務単価・諸経費_scan.pdf", "sheet": "", "answer": "30000"}], "expected": "30,000円/人工（税抜、電気の通常単価）"}
+{"id": "r22", "type": "variant", "answers": [{"file": "労務単価・諸経費_scan.pdf", "sheet": "", "answer": "35000"}], "expected": "35,000円/人工（税抜、大工の夜間単価。通常28,000円×1.25）"}
+{"id": "r23", "type": "list", "answers": [{"file": "材料単価表_2026改定_scan.pdf", "sheet": "", "answer": "フロアタイル(ビニル系)"}, {"file": "材料単価表_2026改定_scan.pdf", "sheet": "", "answer": "ビニルクロス"}, {"file": "材料単価表_2026改定_scan.pdf", "sheet": "", "answer": "EP塗装"}], "expected": "M-101 フロアタイル(ビニル系) 4,200円、M-201 ビニルクロス 1,300円、M-202 EP塗装 1,800円の3品目（いずれも標準・税抜/m²）"}
+{"id": "r24", "type": "list", "answers": [{"file": "見積書_過去_2025-11_scan.pdf", "sheet": "", "answer": "複合フローリング"}, {"file": "見積書_過去_2025-11_scan.pdf", "sheet": "", "answer": "LEDダウンライト(埋込)"}], "expected": "複合フローリング（M-102）と LEDダウンライト(埋込)（M-301）の2品目"}
+{"id": "r25", "type": "direct", "answers": [{"file": "材料単価表_2026改定_scan.pdf", "sheet": "", "answer": "22000"}], "expected": "22,000円/m³（税抜、産廃処分(撤去材)、2026年度改定の現行単価）"}
+{"id": "r26", "type": "variant", "answers": [{"file": "材料単価表_2026改定_scan.pdf", "sheet": "", "answer": "2600"}], "expected": "2,600円/m²（税抜、M-202 EP塗装 上位、2026年度改定）"}
+{"id": "r27", "type": "direct", "answers": [{"file": "見積作成基準_scan.pdf", "sheet": "", "answer": "過去見積は数量・等級の参考にしてよい"}, {"file": "見積作成基準_scan.pdf", "sheet": "", "answer": "単価は必ず現行版(R-01)から引き直す"}], "expected": "過去見積は数量・等級の参考にしてよいが、合計・単価はコピーしない。単価は必ず現行版(R-01)から引き直す"}
+{"id": "r28", "type": "attribute", "answers": [{"file": "顧客・過去案件一覧_scan.pdf", "sheet": "", "answer": "2026-06-02"}], "expected": "2026-06-02"}
+{"id": "r29", "type": "list", "answers": [{"file": "労務単価・諸経費_scan.pdf", "sheet": "", "answer": "3%"}, {"file": "労務単価・諸経費_scan.pdf", "sheet": "", "answer": "6%"}, {"file": "労務単価・諸経費_scan.pdf", "sheet": "", "answer": "10%"}], "expected": "50km超〜150kmが3%、150km超〜300kmが6%、300km超が10%（要相談）。0〜50kmは割増なし（0%）"}
+{"id": "r30", "type": "rule", "answers": [{"file": "見積作成基準_scan.pdf", "sheet": "", "answer": "夜間と休日が重なる場合は休日割増のみ"}], "expected": "両方はかけない。夜間と休日が重なる場合は休日割増のみ（通常単価×1.35）で、重複させない"}

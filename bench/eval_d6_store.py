@@ -31,6 +31,7 @@ from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 from pathlib import Path
 
 from bench.eval_d6_tools import cut_by_columns
+from bench.lo_tools import shown_cells
 
 ROOT = Path(__file__).resolve().parent.parent
 PDF = ROOT / "data" / "excel_fake" / "pdf"
@@ -139,7 +140,7 @@ def main() -> None:
         cut = bool(cut_by_columns(json.loads((ROOT / t["native_expected"]).read_text(encoding="utf-8"))))
         pdf, xlsx = ROOT / t["native_pdf"], ROOT / t["xlsx"]
         t0 = time.time()
-        pd = build_pdf(pdf, xlsx)
+        pd = build_pdf(pdf, shown_cells(xlsx))
         sec = time.time() - t0
         xl = build(parse_xlsx(xlsx, total_labels("sales")), hashlib.md5(xlsx.read_bytes()).hexdigest())
         s = Counter()

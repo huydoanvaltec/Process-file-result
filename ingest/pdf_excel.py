@@ -1,8 +1,9 @@
 """The Excel cell of every table cell of a PDF read from its text layer (ingest.pdf_pages), when the workbook the PDF
 was printed from is at hand. Nothing in the PDF names a sheet or a cell, so the cells are found by their text:
 
-  shown text  LibreOffice writes every cell of every sheet as it is shown (ingest.excel_pages.libreoffice): the
-              text the PDF prints. Text is compared after NFKC with every whitespace removed
+  shown text  every cell of every sheet as it is shown, the text the PDF prints, given by the caller (a bench:
+              bench.lo_tools.shown_cells; the reader runs no LibreOffice). Text is compared after NFKC with every
+              whitespace removed
   sheet       of each page: the sheet holding the most texts of the page that are in one sheet only. None when
               no text is in one sheet only, or two sheets hold as many
   cell        a table cell whose text is in one cell of that sheet only takes that cell ("unique"). Then the
@@ -14,32 +15,19 @@ was printed from is at hand. Nothing in the PDF names a sheet or a cell, so the 
               of the sheet with none in its row and column ("ambiguous"). Nothing is corrected
 
 Text blocks outside tables: a line whose text is in one cell of the sheet only takes that cell.
-
-    .venv/bin/python -m ingest.pdf_excel <file.pdf> <workbook.xlsx>      -> JSON on stdout
 """
 
 from __future__ import annotations
 
-import json
 import re
-import sys
-import tempfile
 import unicodedata
 from collections import Counter, defaultdict
-from pathlib import Path
 
 from openpyxl.utils import get_column_letter
 
 
 def norm(s) -> str:
     return re.sub(r"\s+", "", unicodedata.normalize("NFKC", str(s or "")))
-
-
-def shown_cells(xlsx: Path) -> dict[str, dict[tuple[int, int], str]]:
-    from ingest.excel_pages import libreoffice
-    with tempfile.TemporaryDirectory() as t:
-        shown, _ = libreoffice(xlsx, Path(t))
-    return shown
 
 
 def addr(sheet: str, r: int, c: int) -> str:
@@ -125,15 +113,3 @@ def map_pages(pages: dict[int, list[dict]], shown: dict[str, dict[tuple[int, int
         out[pno] = res
     return out
 
-
-def main(args: list[str]) -> int:
-    from ingest.pdf_classify import text_pages
-    from ingest.pdf_pages import read_text_pages
-    pdf, xlsx = Path(args[0]), Path(args[1])
-    m = map_pages(read_text_pages(pdf, text_pages(pdf)), shown_cells(xlsx))
-    print(json.dumps(m, ensure_ascii=False, indent=1))
-    return 0
-
-
-if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))

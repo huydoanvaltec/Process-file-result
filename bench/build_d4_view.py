@@ -23,6 +23,7 @@ from pathlib import Path
 import openpyxl
 from openpyxl.utils import column_index_from_string, coordinate_to_tuple
 
+from bench.lo_tools import resolve_dynamic
 from ingest import relations
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -223,7 +224,7 @@ def main() -> None:
         q = ROOT / "out" / "d4_flags" / "d4_formula" / f"{stem}.json"
         flags = json.loads(q.read_text(encoding="utf-8")) if q.exists() else None
         if flags:
-            relations.annotate(flags, relations.analyse(x, resolve=True))
+            relations.annotate(flags, relations.analyse(x, resolved=resolve_dynamic(relations.Workbook(x))))
             raw["flags"] = json.dumps(flags, ensure_ascii=False, indent=1, default=str)
         entry = {"file": ans["file"], "stem": stem, "title": ans["title"], "description": ans["description"],
                  "features": ans.get("features", []), "meta": op["meta"] if op else {}, "errors": errors,

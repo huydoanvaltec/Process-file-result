@@ -1,0 +1,967 @@
+{
+ "source_xlsx": "data/excel_fake/core/A1_社内FAQ.xlsx",
+ "source_expected": "data/excel_fake/core/A1_社内FAQ.json",
+ "pdf": "data/excel_fake/pdf/core/A1_社内FAQ.scan_medium.pdf",
+ "group": "Knowledge/Text",
+ "level": 1,
+ "title": "社内FAQ（総務・IT）",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 2,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "FAQ"
+ ],
+ "present": [
+  {
+   "sheet": "FAQ",
+   "addr": "A1",
+   "text": "No",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B1",
+   "text": "カテゴリ",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C1",
+   "text": "質問",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D1",
+   "text": "回答",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E1",
+   "text": "更新日",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A2",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B2",
+   "text": "PC",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C2",
+   "text": "パスワードを忘れました。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D2",
+   "text": "社内ポータルの「パスワード再設定」から再発行してください。\n再発行後、24時間以内に変更が必要です。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E2",
+   "text": "2025/03/19",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A3",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B3",
+   "text": "PC",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C3",
+   "text": "ノートPCを社外に持ち出せますか？",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D3",
+   "text": "持ち出し申請書を提出し、上長の承認を得た場合のみ可能です。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E3",
+   "text": "2025/02/09",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A4",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B4",
+   "text": "PC",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C4",
+   "text": "プリンターが見つかりません。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D4",
+   "text": "ネットワーク設定で「3F複合機」を追加してください。\n解決しない場合は情報システム課（内線 210）へ。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E4",
+   "text": "2025/02/16",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A5",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B5",
+   "text": "勤怠",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C5",
+   "text": "打刻を忘れた場合は？",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D5",
+   "text": "勤怠システムで「打刻修正申請」を行い、理由を入力してください。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E5",
+   "text": "2025/08/16",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A6",
+   "text": "5",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B6",
+   "text": "勤怠",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C6",
+   "text": "有給休暇は何日前までに申請しますか？",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D6",
+   "text": "原則として取得日の3営業日前までです。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E6",
+   "text": "2025/07/26",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A7",
+   "text": "6",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B7",
+   "text": "勤怠",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C7",
+   "text": "在宅勤務の上限日数は？",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D7",
+   "text": "週2日までです。部署により異なる場合があります。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E7",
+   "text": "2025/04/04",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A8",
+   "text": "7",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B8",
+   "text": "経費",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C8",
+   "text": "交通費の精算期限は？",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D8",
+   "text": "利用月の翌月10日までに申請してください。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E8",
+   "text": "2025/08/01",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A9",
+   "text": "8",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B9",
+   "text": "経費",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C9",
+   "text": "領収書を紛失しました。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D9",
+   "text": "「領収書紛失届」を作成し、上長の確認印をもらってください。\n金額が5,000円を超える場合は経理課へ相談してください。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E9",
+   "text": "2025/07/14",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A10",
+   "text": "9",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B10",
+   "text": "総務",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C10",
+   "text": "名刺の発注方法は？",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D10",
+   "text": "総務ポータルの発注フォームから申し込みます。納期は約5営業日です。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E10",
+   "text": "2025/10/25",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A11",
+   "text": "10",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B11",
+   "text": "総務",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C11",
+   "text": "会議室の予約方法は？",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D11",
+   "text": "グループウェアの施設予約から登録してください。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E11",
+   "text": "2025/01/23",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A12",
+   "text": "11",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B12",
+   "text": "総務",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C12",
+   "text": "住所が変わりました。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D12",
+   "text": "「住所変更届」と新しい通勤経路を14日以内に提出してください。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E12",
+   "text": "2025/08/09",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "A13",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "B13",
+   "text": "IT",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "C13",
+   "text": "社用スマートフォンを紛失しました。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "D13",
+   "text": "直ちに情報システム課へ連絡してください。遠隔ロックを行います。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "FAQ",
+   "addr": "E13",
+   "text": "2025/04/19",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "FAQ",
+    "addr": null,
+    "text": "FAQ",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/core/A1_社内FAQ.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "medium",
+  "seed": [
+   20261119,
+   1158145858,
+   1
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    0.8,
+    1.2
+   ],
+   "shift_px": 10,
+   "contrast": 0.85,
+   "paper": 238,
+   "blur": 0.8,
+   "noise": 8.0,
+   "speckle": 0.0005,
+   "lighting": 0.08,
+   "fold": 0.0,
+   "jpeg_q": 60,
+   "tint": [
+    1.0,
+    0.985,
+    0.95
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": 0.908,
+    "shift_px": [
+     -7,
+     1
+    ],
+    "lighting_dir_rad": 4.197
+   },
+   {
+    "page": 2,
+    "skew_deg": -1.107,
+    "shift_px": [
+     10,
+     -2
+    ],
+    "lighting_dir_rad": 2.863
+   }
+  ]
+ }
+}

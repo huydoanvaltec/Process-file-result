@@ -52,6 +52,7 @@ XLSX_EVAL = ROOT / "out" / "d3_excel_readers" / "result.json"  # bench.eval_xlsx
 DAYS_PAGE = Path(__file__).with_name("days.html")
 DB_PAGE = Path(__file__).with_name("db.html")  # /db: the D10 store in SQLite as it is kept (ui.db_view)
 CELLS_PAGE = Path(__file__).with_name("cells.html")  # /cells: the cell store, search and questions (ui.cells_view)
+CHAT_PAGE = Path(__file__).with_name("chat.html")  # /chat: questions to agent.answer, each with its search steps
 D2_DOC_KS = ROOT / "out" / "d2_docling_ks" / "result.json"  # bench.eval_d2_docling_ks
 XLSX_VIEW = ROOT / "out" / "d3_view"  # bench.build_d3_view: each D3 workbook's cells and what the tools drew as tables
 DAYS_FILE = ROOT / "reports" / "days" / "days.json"  # the daily research log: edited on /days, kept in git
@@ -63,6 +64,7 @@ D1_VIEW = ROOT / "out" / "d1_view" / "summary.json"  # bench.build_d1_view: the 
 D67_VIEW = ROOT / "out" / "d67_view"  # bench.build_d67_view: D6 / D7 pages, image beside each reader's output
 D8_VIEW = ROOT / "out" / "d8_view"  # bench.build_d8_view: D8 pages, scan image beside the Excel / PDF / scan readings
 D9_VIEW = ROOT / "out" / "d9_view"  # bench.build_d9_view: D9 pages, page image beside the page kind found
+D16_VIEW = ROOT / "out" / "d16_view"  # bench.build_d16_view: sample261006 sheets beside what the tools found on them
 XLSX_D2 = ROOT / "out" / "d2_excel_readers" / "ui.json"  # bench.eval_excel_basic: every scored cell, answer next to each reader
 XLSX_TOOL_FILE = re.compile(r"[a-z_]+\.(json|md|html|png)")
 KIND_OF = {"json": "application/json; charset=utf-8", "md": "text/plain; charset=utf-8", "html": "text/html; charset=utf-8", "png": "image/png"}
@@ -633,12 +635,18 @@ class Handler(BaseHTTPRequestHandler):
         try:
             if path == "/api/cells/stores":
                 return self.json(cv.stores())
+            if path == "/api/cells/guide":
+                return self.json(cv.guide())
+            if path == "/api/cells/translate" and q.get("q"):
+                return self.json({"vi": cv.translate(q["q"][0])})
             if path == "/api/cells/files":
                 return self.json(cv.files(store))
             if m := re.fullmatch(r"/api/cells/file/(\d+)", path):
                 return self.json(cv.file(store, int(m[1])))
             if path == "/api/cells/search" and q.get("q"):
                 return self.json(cv.search(store, q["q"][0]))
+            if path == "/api/cells/trace" and q.get("q"):
+                return self.json(cv.trace(store, q["q"][0]))
             if path == "/api/cells/ask" and q.get("q"):
                 return self.json(cv.ask(store, q["q"][0]))
             if m := re.fullmatch(r"/api/cells/page/(\d+)/(\d+)\.png", path):
@@ -653,6 +661,8 @@ class Handler(BaseHTTPRequestHandler):
         path = self.path.split("?")[0]
         if path == "/cells":
             return self.send(200, CELLS_PAGE.read_bytes(), "text/html; charset=utf-8")
+        if path == "/chat":
+            return self.send(200, CHAT_PAGE.read_bytes(), "text/html; charset=utf-8")
         if path.startswith("/api/cells/"):
             return self.cells_api(path)
         if path == "/":
@@ -698,6 +708,11 @@ class Handler(BaseHTTPRequestHandler):
         if m:
             f = (D9_VIEW / urllib.parse.unquote(m[1])).resolve()
             if f.is_relative_to(D9_VIEW.resolve()) and f.is_file() and f.suffix in (".json", ".png"):
+                return self.send(200, f.read_bytes(), "image/png" if f.suffix == ".png" else "application/json; charset=utf-8")
+        m = re.fullmatch(r"/api/d16/(.+)", path)
+        if m:
+            f = (D16_VIEW / urllib.parse.unquote(m[1])).resolve()
+            if f.is_relative_to(D16_VIEW.resolve()) and f.is_file() and f.suffix in (".json", ".png"):
                 return self.send(200, f.read_bytes(), "image/png" if f.suffix == ".png" else "application/json; charset=utf-8")
         if path == "/db":
             return self.send(200, DB_PAGE.read_bytes(), "text/html; charset=utf-8")

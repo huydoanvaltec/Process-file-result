@@ -1,0 +1,1784 @@
+{
+ "source_xlsx": "data/excel_fake/d3_complex/D5_福祉用具レンタル_料金表と規約.xlsx",
+ "source_expected": "data/excel_fake/d3_complex/D5_福祉用具レンタル_料金表と規約.json",
+ "pdf": "data/excel_fake/pdf/d3_complex/D5_福祉用具レンタル_料金表と規約.scan_light.pdf",
+ "group": "Mixed",
+ "level": 4,
+ "title": "福祉用具レンタル 料金表・ご利用規約（方眼紙）",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 1,
+ "page_sizes": [
+  [
+   612.0,
+   792.0
+  ]
+ ],
+ "printed_sheets": [
+  "料金表・規約"
+ ],
+ "present": [
+  {
+   "sheet": "料金表・規約",
+   "addr": "A1",
+   "text": "福祉用具レンタル　料金表・ご利用規約",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A3",
+   "text": "サンプル福祉サービス株式会社　2026年4月改定",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A5",
+   "text": "◎月額レンタル料金表（税込）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A6",
+   "text": "品目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "G6",
+   "text": "型番",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "L6",
+   "text": "仕様",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "S6",
+   "text": "月額レンタル料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "X6",
+   "text": "利用者負担額（月額）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AM6",
+   "text": "備考",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "X7",
+   "text": "1割",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AC7",
+   "text": "2割",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AH7",
+   "text": "3割",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A8",
+   "text": "車いす",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "G8",
+   "text": "WC-S01",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "L8",
+   "text": "自走式・標準",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "S8",
+   "text": "6,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "X8",
+   "text": "600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AC8",
+   "text": "1,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AH8",
+   "text": "1,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AM8",
+   "text": "要介護2以上",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "G10",
+   "text": "WC-L02",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "L10",
+   "text": "自走式・軽量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "S10",
+   "text": "7,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "X10",
+   "text": "700",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AC10",
+   "text": "1,400",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AH10",
+   "text": "2,100",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AM10",
+   "text": "要介護2以上",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "G12",
+   "text": "WC-A03",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "L12",
+   "text": "介助式",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "S12",
+   "text": "5,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "X12",
+   "text": "500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AC12",
+   "text": "1,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AH12",
+   "text": "1,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AM12",
+   "text": "要介護2以上",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A14",
+   "text": "特殊寝台",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "G14",
+   "text": "BD-2M",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "L14",
+   "text": "2モーター",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "S14",
+   "text": "9,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "X14",
+   "text": "900",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AC14",
+   "text": "1,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AH14",
+   "text": "2,700",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AM14",
+   "text": "要介護2以上",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "G16",
+   "text": "BD-3M",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "L16",
+   "text": "3モーター",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "S16",
+   "text": "11,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "X16",
+   "text": "1,100",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AC16",
+   "text": "2,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AH16",
+   "text": "3,300",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AM16",
+   "text": "要介護2以上",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A18",
+   "text": "床ずれ防止用具",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "G18",
+   "text": "MT-AIR",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "L18",
+   "text": "エアマット",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "S18",
+   "text": "6,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "X18",
+   "text": "650",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AC18",
+   "text": "1,300",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AH18",
+   "text": "1,950",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AM18",
+   "text": "要介護2以上",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "G20",
+   "text": "MT-URE",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "L20",
+   "text": "ウレタンマット",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "S20",
+   "text": "4,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "X20",
+   "text": "400",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AC20",
+   "text": "800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AH20",
+   "text": "1,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AM20",
+   "text": "要介護2以上",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A22",
+   "text": "歩行器",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "G22",
+   "text": "WK-01",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "L22",
+   "text": "固定型",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "S22",
+   "text": "2,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "X22",
+   "text": "200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AC22",
+   "text": "400",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AH22",
+   "text": "600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A24",
+   "text": "手すり",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "G24",
+   "text": "HR-01",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "L24",
+   "text": "据置型",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "S24",
+   "text": "2,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "X24",
+   "text": "250",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AC24",
+   "text": "500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AH24",
+   "text": "750",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "G26",
+   "text": "HR-02",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "L26",
+   "text": "突っ張り型",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "S26",
+   "text": "3,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "X26",
+   "text": "300",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AC26",
+   "text": "600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AH26",
+   "text": "900",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AM26",
+   "text": "設置工事不要",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A29",
+   "text": "◎ご利用規約",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A30",
+   "text": "第1条",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "D30",
+   "text": "（契約期間）契約期間は1ヶ月単位とし、利用者から解約の申し出がない限り自動更新とします。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A33",
+   "text": "第2条",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "D33",
+   "text": "（料金）月額レンタル料は日割り計算を行いません。ただし月途中の解約は下表の解約条件によります。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A36",
+   "text": "第3条",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "D36",
+   "text": "（保守）通常使用による故障の修理・交換は無償とします。利用者の故意・過失による破損は実費をご負担いただきます。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A39",
+   "text": "第4条",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "D39",
+   "text": "（介護保険）介護保険の適用を受ける場合、利用者負担額は負担割合証に記載の割合によります。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A43",
+   "text": "◎解約条件",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A44",
+   "text": "区分",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "I44",
+   "text": "条件",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AA44",
+   "text": "解約手数料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AI44",
+   "text": "備考",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A45",
+   "text": "月途中の解約",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "I45",
+   "text": "15日以前に解約",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AA45",
+   "text": "半月分",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "I47",
+   "text": "16日以降に解約",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AA47",
+   "text": "1ヶ月分",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A49",
+   "text": "機種変更",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "I49",
+   "text": "同一品目内",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AA49",
+   "text": "無料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AI49",
+   "text": "月1回まで",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "I51",
+   "text": "品目をまたぐ変更",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AA51",
+   "text": "新規契約扱い",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "A53",
+   "text": "長期入院",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "I53",
+   "text": "連続30日以上",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AA53",
+   "text": "請求停止",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金表・規約",
+   "addr": "AI53",
+   "text": "入院証明書が必要",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "料金表・規約",
+    "addr": "X8",
+    "text": "=S8*0.1",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AC8",
+    "text": "=S8*0.2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AH8",
+    "text": "=S8*0.3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "X10",
+    "text": "=S10*0.1",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AC10",
+    "text": "=S10*0.2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AH10",
+    "text": "=S10*0.3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "X12",
+    "text": "=S12*0.1",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AC12",
+    "text": "=S12*0.2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AH12",
+    "text": "=S12*0.3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "X14",
+    "text": "=S14*0.1",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AC14",
+    "text": "=S14*0.2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AH14",
+    "text": "=S14*0.3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "X16",
+    "text": "=S16*0.1",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AC16",
+    "text": "=S16*0.2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AH16",
+    "text": "=S16*0.3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "X18",
+    "text": "=S18*0.1",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AC18",
+    "text": "=S18*0.2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AH18",
+    "text": "=S18*0.3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "X20",
+    "text": "=S20*0.1",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AC20",
+    "text": "=S20*0.2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AH20",
+    "text": "=S20*0.3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "X22",
+    "text": "=S22*0.1",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AC22",
+    "text": "=S22*0.2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AH22",
+    "text": "=S22*0.3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "X24",
+    "text": "=S24*0.1",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AC24",
+    "text": "=S24*0.2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AH24",
+    "text": "=S24*0.3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "X26",
+    "text": "=S26*0.1",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AC26",
+    "text": "=S26*0.2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "料金表・規約",
+    "addr": "AH26",
+    "text": "=S26*0.3",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "料金表・規約",
+    "addr": null,
+    "text": "料金表・規約",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d3_complex/D5_福祉用具レンタル_料金表と規約.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "light",
+  "seed": [
+   20261119,
+   641138630,
+   0
+  ],
+  "params": {
+   "dpi": 300,
+   "color": false,
+   "skew_deg": [
+    0.1,
+    0.5
+   ],
+   "shift_px": 6,
+   "contrast": 0.95,
+   "paper": 248,
+   "blur": 0.3,
+   "noise": 3.0,
+   "speckle": 0.0,
+   "lighting": 0.0,
+   "fold": 0.0,
+   "jpeg_q": 85,
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": -0.388,
+    "shift_px": [
+     -1,
+     -1
+    ]
+   }
+  ]
+ }
+}

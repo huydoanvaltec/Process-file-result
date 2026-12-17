@@ -1,0 +1,1271 @@
+{
+ "source_xlsx": "data/excel_fake/d2_basic/A3_グループホーム運営規程.xlsx",
+ "source_expected": "data/excel_fake/d2_basic/A3_グループホーム運営規程.json",
+ "pdf": "data/excel_fake/pdf/d2_basic/A3_グループホーム運営規程.scan_heavy.pdf",
+ "group": "Knowledge/Text",
+ "level": 3,
+ "title": "グループホーム 運営規程",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 4,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "規程",
+  "改定履歴"
+ ],
+ "present": [
+  {
+   "sheet": "規程",
+   "addr": "A1",
+   "text": "グループホーム こもれび荘 運営規程（架空）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A3",
+   "text": "条",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "B3",
+   "text": "見出し",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "C3",
+   "text": "本文",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A4",
+   "text": "第1条",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "B4",
+   "text": "目的",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "C4",
+   "text": "この規程は、グループホーム こもれび荘（以下「事業所」という。）の運営に関する事項を定める。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A5",
+   "text": "第2条",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "B5",
+   "text": "定員",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "C5",
+   "text": "事業所の定員は、①ユニット1：9名、②ユニット2：9名の計18名とする。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A6",
+   "text": "第3条",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "B6",
+   "text": "職員",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "C6",
+   "text": "管理者1名、計画作成担当者1名、介護職員を置く。夜間は各ユニット1名以上を配置する。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A7",
+   "text": "第4条",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "B7",
+   "text": "利用料",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "C7",
+   "text": "利用料は別表のとおりとし、①家賃、②食費、③光熱水費、④日用品費に分けて請求する。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A8",
+   "text": "第5条",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "B8",
+   "text": "面会",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "C8",
+   "text": "面会時間は9:00～19:00とする。感染症流行期は事前予約制とする。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A9",
+   "text": "第6条",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "B9",
+   "text": "非常災害対策",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "C9",
+   "text": "年2回以上、夜間を想定した避難訓練を行う。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A10",
+   "text": "附則",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "B10",
+   "text": "施行日",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "C10",
+   "text": "この規程は、令和元年5月1日から施行する。平成29年4月1日制定の規程は廃止する。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "A1",
+   "text": "改定日",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "C1",
+   "text": "版",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "D1",
+   "text": "改定内容",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "E1",
+   "text": "文書上の表記",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "F1",
+   "text": "和暦（別書式）",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "A2",
+   "text": "和暦",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "B2",
+   "text": "西暦",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "F2",
+   "text": "ggge年",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "G2",
+   "text": "ge.m.d",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "A3",
+   "text": "42826",
+   "excel_display": "平成29年4月1日",
+   "note": "LibreOffice hiển thị khác Excel (định dạng hoặc hàm LibreOffice không hỗ trợ)",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "B3",
+   "text": "2017/04/01",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "C3",
+   "text": "1.0",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "D3",
+   "text": "制定",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "E3",
+   "text": "平成29年4月1日",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "F3",
+   "text": "平成29年4月1日",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "G3",
+   "text": "H29.4.1",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "A4",
+   "text": "43556",
+   "excel_display": "平成31年4月1日",
+   "note": "LibreOffice hiển thị khác Excel (định dạng hoặc hàm LibreOffice không hỗ trợ)",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "B4",
+   "text": "2019/04/01",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "C4",
+   "text": "1.1",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "D4",
+   "text": "利用料の改定",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "E4",
+   "text": "平成31年4月1日",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "F4",
+   "text": "平成31年4月1日",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "G4",
+   "text": "H31.4.1",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "A5",
+   "text": "43585",
+   "excel_display": "平成31年4月30日",
+   "note": "LibreOffice hiển thị khác Excel (định dạng hoặc hàm LibreOffice không hỗ trợ)",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "B5",
+   "text": "2019/04/30",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "C5",
+   "text": "1.2",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "D5",
+   "text": "元号変更前の最終改定（様式の年号欄を修正）",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "E5",
+   "text": "平成31年4月30日",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "F5",
+   "text": "平成31年4月30日",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "G5",
+   "text": "H31.4.30",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "A6",
+   "text": "43586",
+   "excel_display": "令和元年5月1日",
+   "note": "LibreOffice hiển thị khác Excel (định dạng hoặc hàm LibreOffice không hỗ trợ)",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "B6",
+   "text": "2019/05/01",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "C6",
+   "text": "2.0",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "D6",
+   "text": "元号変更に伴う全面改定",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "E6",
+   "text": "令和元年5月1日",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "F6",
+   "text": "令和1年5月1日",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "G6",
+   "text": "R1.5.1",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "A7",
+   "text": "43739",
+   "excel_display": "令和元年10月1日",
+   "note": "LibreOffice hiển thị khác Excel (định dạng hoặc hàm LibreOffice không hỗ trợ)",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "B7",
+   "text": "2019/10/01",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "C7",
+   "text": "2.1",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "D7",
+   "text": "消費税率変更に伴う利用料の改定",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "E7",
+   "text": "令和元年10月1日",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "F7",
+   "text": "令和1年10月1日",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "G7",
+   "text": "R1.10.1",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "A8",
+   "text": "43836",
+   "excel_display": "令和2年1月6日",
+   "note": "LibreOffice hiển thị khác Excel (định dạng hoặc hàm LibreOffice không hỗ trợ)",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "B8",
+   "text": "2020/01/06",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "C8",
+   "text": "2.2",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "D8",
+   "text": "面会時間の変更",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "E8",
+   "text": "R2.1.6",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "F8",
+   "text": "令和2年1月6日",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "G8",
+   "text": "R2.1.6",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "A9",
+   "text": "45748",
+   "excel_display": "令和7年4月1日",
+   "note": "LibreOffice hiển thị khác Excel (định dạng hoặc hàm LibreOffice không hỗ trợ)",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "B9",
+   "text": "2025/04/01",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "C9",
+   "text": "3.0",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "D9",
+   "text": "定員・職員配置の見直し",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "E9",
+   "text": "令和7年4月1日",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "F9",
+   "text": "令和7年4月1日",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "改定履歴",
+   "addr": "G9",
+   "text": "R7.4.1",
+   "source": "cell",
+   "type": "date",
+   "content": "text",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [
+   {
+    "sheet": "改定履歴",
+    "addr": "A5",
+    "text": "改元前日の改定。様式の元号欄は「平成」のまま。",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "規程",
+    "addr": null,
+    "text": "規程",
+    "checkable": false
+   },
+   {
+    "sheet": "改定履歴",
+    "addr": null,
+    "text": "改定履歴",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d2_basic/A3_グループホーム運営規程.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "heavy",
+  "seed": [
+   20261119,
+   1743552465,
+   2
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    1.5,
+    2.5
+   ],
+   "shift_px": 16,
+   "contrast": 0.72,
+   "paper": 228,
+   "blur": 1.3,
+   "noise": 14.0,
+   "speckle": 0.002,
+   "lighting": 0.25,
+   "fold": 0.35,
+   "jpeg_q": 35,
+   "tint": [
+    1.0,
+    0.97,
+    0.9
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": 2.441,
+    "shift_px": [
+     13,
+     8
+    ],
+    "lighting_dir_rad": 0.599,
+    "fold": {
+     "vertical": false,
+     "pos": 0.396
+    }
+   },
+   {
+    "page": 2,
+    "skew_deg": -2.331,
+    "shift_px": [
+     -14,
+     10
+    ],
+    "lighting_dir_rad": 4.983,
+    "fold": {
+     "vertical": false,
+     "pos": 0.387
+    }
+   },
+   {
+    "page": 3,
+    "skew_deg": -1.756,
+    "shift_px": [
+     -2,
+     -9
+    ],
+    "lighting_dir_rad": 0.466,
+    "fold": {
+     "vertical": true,
+     "pos": 0.477
+    }
+   },
+   {
+    "page": 4,
+    "skew_deg": 2.301,
+    "shift_px": [
+     15,
+     -16
+    ],
+    "lighting_dir_rad": 0.024,
+    "fold": {
+     "vertical": false,
+     "pos": 0.397
+    }
+   }
+  ]
+ }
+}

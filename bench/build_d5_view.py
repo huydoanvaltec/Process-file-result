@@ -26,7 +26,7 @@ from openpyxl.utils import get_column_letter
 
 from bench.build_d4_view import sheet_of
 from bench.d5_expected import DATA, OUT as EXP, SETS, parse_key
-from ingest.formula_layers import soffice
+from bench.lo_tools import soffice
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "out" / "d5_view"

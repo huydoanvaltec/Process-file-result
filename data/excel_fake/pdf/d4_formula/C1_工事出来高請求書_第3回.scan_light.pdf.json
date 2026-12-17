@@ -1,0 +1,1059 @@
+{
+ "source_xlsx": "data/excel_fake/d4_formula/C1_工事出来高請求書_第3回.xlsx",
+ "source_expected": "data/excel_fake/d4_formula/C1_工事出来高請求書_第3回.json",
+ "pdf": "data/excel_fake/pdf/d4_formula/C1_工事出来高請求書_第3回.scan_light.pdf",
+ "group": "Semi-structured",
+ "level": 1,
+ "title": "出来高請求書（第3回）",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 2,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "出来高請求書"
+ ],
+ "present": [
+  {
+   "sheet": "出来高請求書",
+   "addr": "A1",
+   "text": "出来高請求書（第3回）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "A3",
+   "text": "請求先",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "B3",
+   "text": "（架空）北山開発株式会社",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "A4",
+   "text": "工事名",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "B4",
+   "text": "（架空）緑ヶ丘集合住宅新築工事",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "A5",
+   "text": "請求日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "B5",
+   "text": "2026/06/30",
+   "source": "cell",
+   "type": "date",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "A6",
+   "text": "今回ご請求額（税込）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "B6",
+   "text": "29,159,460",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "A8",
+   "text": "区分",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "B8",
+   "text": "工種",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "C8",
+   "text": "契約金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "D8",
+   "text": "前回までの出来高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "E8",
+   "text": "今回出来高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "F8",
+   "text": "累計出来高",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "A9",
+   "text": "建築",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "B9",
+   "text": "仮設工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "C9",
+   "text": "8,400,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "D9",
+   "text": "5,880,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "E9",
+   "text": "1,260,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "F9",
+   "text": "7,140,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "A10",
+   "text": "建築",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "B10",
+   "text": "基礎工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "C10",
+   "text": "21,600,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "D10",
+   "text": "21,600,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "E10",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "F10",
+   "text": "21,600,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "A11",
+   "text": "建築",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "B11",
+   "text": "躯体工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "C11",
+   "text": "64,800,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "D11",
+   "text": "25,920,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "E11",
+   "text": "15,552,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "F11",
+   "text": "41,472,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "A12",
+   "text": "設備",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "B12",
+   "text": "電気設備工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "C12",
+   "text": "18,900,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "D12",
+   "text": "2,835,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "E12",
+   "text": "3,780,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "F12",
+   "text": "6,615,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "A13",
+   "text": "設備",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "B13",
+   "text": "給排水衛生設備工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "C13",
+   "text": "15,200,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "D13",
+   "text": "1,520,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "E13",
+   "text": "3,040,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "F13",
+   "text": "4,560,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "A14",
+   "text": "設備",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "B14",
+   "text": "昇降機設備工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "C14",
+   "text": "9,600,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "D14",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "E14",
+   "text": "2,880,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "F14",
+   "text": "2,880,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "D16",
+   "text": "建築工事 小計（今回）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "E16",
+   "text": "16,812,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "D17",
+   "text": "設備工事 小計（今回）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "E17",
+   "text": "9,700,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "D18",
+   "text": "端数調整",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "E18",
+   "text": "-3,400",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "D19",
+   "text": "今回請求額（税抜）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "E19",
+   "text": "26,508,600",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "D20",
+   "text": "消費税（10%）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "E20",
+   "text": "2,650,860",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "D21",
+   "text": "今回請求額（税込）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "E21",
+   "text": "29,159,460",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "A23",
+   "text": "お振込金額",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "B23",
+   "text": "29,159,460",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "出来高請求書",
+   "addr": "A24",
+   "text": "振込先：（架空）みなと銀行 本店営業部 普通 1234567",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "出来高請求書",
+    "addr": "B6",
+    "text": "=E21",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "出来高請求書",
+    "addr": "F9",
+    "text": "=D9+E9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "出来高請求書",
+    "addr": "F10",
+    "text": "=D10+E10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "出来高請求書",
+    "addr": "F11",
+    "text": "=D11+E11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "出来高請求書",
+    "addr": "F12",
+    "text": "=D12+E12",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "出来高請求書",
+    "addr": "F13",
+    "text": "=D13+E13",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "出来高請求書",
+    "addr": "F14",
+    "text": "=D14+E14",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "出来高請求書",
+    "addr": "E16",
+    "text": "=SUMIF(A9:A14,\"建築\",E9:E14)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "出来高請求書",
+    "addr": "E17",
+    "text": "=SUMIF(A9:A14,\"設備\",E9:E14)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "出来高請求書",
+    "addr": "E19",
+    "text": "=E16+E17+E18",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "出来高請求書",
+    "addr": "E20",
+    "text": "=ROUNDDOWN(E19*0.1,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "出来高請求書",
+    "addr": "E21",
+    "text": "=E19+E20",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "出来高請求書",
+    "addr": "B23",
+    "text": "=E21",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "出来高請求書",
+    "addr": null,
+    "text": "出来高請求書",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d4_formula/C1_工事出来高請求書_第3回.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "light",
+  "seed": [
+   20261119,
+   1219319571,
+   0
+  ],
+  "params": {
+   "dpi": 300,
+   "color": false,
+   "skew_deg": [
+    0.1,
+    0.5
+   ],
+   "shift_px": 6,
+   "contrast": 0.95,
+   "paper": 248,
+   "blur": 0.3,
+   "noise": 3.0,
+   "speckle": 0.0,
+   "lighting": 0.0,
+   "fold": 0.0,
+   "jpeg_q": 85,
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": -0.118,
+    "shift_px": [
+     2,
+     2
+    ]
+   },
+   {
+    "page": 2,
+    "skew_deg": -0.296,
+    "shift_px": [
+     1,
+     6
+    ]
+   }
+  ]
+ }
+}

@@ -18,7 +18,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from bench.eval_d6_tools import cells, cut_by_columns
-from ingest.pdf_excel import map_pages, norm, shown_cells
+from bench.lo_tools import shown_cells
+from ingest.pdf_excel import map_pages, norm
 
 ROOT = Path(__file__).resolve().parent.parent
 PDF = ROOT / "data" / "excel_fake" / "pdf"

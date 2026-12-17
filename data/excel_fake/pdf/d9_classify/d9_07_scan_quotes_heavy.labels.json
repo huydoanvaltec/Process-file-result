@@ -1,0 +1,76 @@
+{
+ "file": "data/excel_fake/pdf/d9_classify/d9_07_scan_quotes_heavy.pdf",
+ "pages": 3,
+ "class": "scanned",
+ "content_class": "table_heavy",
+ "content_chars": {
+  "table": 513,
+  "text": 99
+ },
+ "edge_cases": [],
+ "page_labels": [
+  {
+   "source_xlsx": "data/excel_fake/core/C2_ケータリング請求書.xlsx",
+   "source_page": 1,
+   "construction": "scan:heavy",
+   "content": "table",
+   "content_chars": {
+    "table": 68,
+    "text": 0,
+    "other": 61
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "heavy",
+   "has_text_layer_construction": false,
+   "page": 1,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/C2_ケータリング請求書.xlsx",
+   "source_page": 2,
+   "construction": "scan:heavy",
+   "content": "table",
+   "content_chars": {
+    "table": 220,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "heavy",
+   "has_text_layer_construction": false,
+   "page": 2,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/C4_空調保守見積書_方眼紙.xlsx",
+   "source_page": 1,
+   "construction": "scan:heavy",
+   "content": "table",
+   "content_chars": {
+    "table": 225,
+    "text": 99,
+    "other": 179
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "heavy",
+   "has_text_layer_construction": false,
+   "page": 3,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  }
+ ]
+}

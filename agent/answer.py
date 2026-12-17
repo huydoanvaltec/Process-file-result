@@ -11,7 +11,8 @@ JSON object (structured outputs, the way bench/step2_gpt_oss.md found the model 
 schema allows only "answer". A search already made is not made again (the model is told so). A call that returns no
 JSON or a server error is made once more.
 
-A search shows, under each region, the regions beside it: the other regions of its sheet or page and those of the pages
+A search shows a region that fits in READ_CHARS / 2 whole (every row: a list or a lookup needs rows the reranker did
+not put first), a bigger one as its first rows and its matched rows. Under each region it shows the regions beside it: the other regions of its sheet or page and those of the pages
 before and after it (a table printed over two pages, its columns or rows split), for the model to read.
 
 Nothing tells the model which rows are headers: a column's meaning is read from the rows above in the same column.
@@ -27,8 +28,8 @@ Checks (CLAUDE.md 4), each a flag on the answer, never a correction:
                      answers were wrong far more often than the others
     computed         a result of the model's own calculation that no cell of the cited regions holds: the documents
                      may print another figure (a total, a tax) that should be cited instead
-Each flag has a level: "check" (a person should look) or "note" (uncached: the workbook keeps no result for the formula
-and the value is LibreOffice's; true of every file a program wrote).
+Each flag has a level: "check" (a person should look) or "note" (uncached: the workbook keeps no result for the formula,
+so the cell holds the formula and no value; true of every file a program wrote and Excel never saved).
 
     .venv/bin/python -m agent.answer <cells.sqlite> "<question>"
 """
@@ -161,13 +162,15 @@ class Session:
     def _id(self, rid: int, addr: str) -> str:
         return f"R{rid}:{addr.rsplit('!', 1)[-1]}"
 
-    def _row(self, rid: int, row: int) -> str:
+    def _row(self, rid: int, row: int, shown: bool = True) -> str:
+        """A row as the model reads it; its cells become citable only when it is shown."""
         cs = self.db.execute("select id, addr, raw, comment, flags from cell where region_id = ? and row = ? "
                              "order by col", (rid, row)).fetchall()
         parts, notes, marks = [], [], set()
         for cid, addr, raw, comment, flags in cs:
             i = self._id(rid, addr)
-            self.ids[i] = cid
+            if shown:
+                self.ids[i] = cid
             parts.append(f"{i.split(':', 1)[1]}={raw}")
             if comment:
                 notes.append(f"   コメント {i}: {comment}")
@@ -209,6 +212,13 @@ class Session:
         out = []
         for res in cells.search(self.db, query, REGIONS, group=True, head=True):
             rid = res["region"]
+            near = [self.nearby(rid)] if self.nearby(rid) else []
+            every = [r for (r,) in self.db.execute("select distinct row from cell where region_id = ? order by row",
+                                                   (rid,))]
+            whole = [self._title(rid)] + [self._row(rid, r, shown=False) for r in every] + near
+            if sum(len(x) + 1 for x in whole) <= READ_CHARS // 2:  # a region that fits is shown whole
+                out += self._budget([self._title(rid)] + [self._row(rid, r) for r in every] + near, READ_CHARS // 2)
+                continue
             rows = [r for (r,) in self.db.execute(
                 f"select row from unit where id in ({','.join('?' * len(res['units']))})", res["units"])][:MATCHED]
             first = [r for (r,) in self.db.execute("select row from unit where region_id = ? order by row", (rid,))]

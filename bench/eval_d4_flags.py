@@ -18,10 +18,12 @@ Regression check (after upgrading openpyxl, python-calamine, ks-xlsx-parser or L
 
 import json
 import re
+import subprocess
 import sys
 import time
 from pathlib import Path
 
+from bench.lo_tools import recalculated
 from ingest.formula_layers import _json, analyse
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -85,7 +87,12 @@ def main() -> None:
         for x in sorted(d.glob("*.xlsx")):
             ans = json.loads(x.with_suffix(".json").read_text(encoding="utf-8"))
             t0 = time.time()
-            r = analyse(x, blocks=name == "d4_formula")  # D4 workbooks with the blocks of ks-xlsx-parser (the full output)
+            try:
+                recalc, error = recalculated(x), None
+            except (RuntimeError, subprocess.TimeoutExpired) as e:
+                recalc, error = None, str(e)  # no recalculation: the checks against it are skipped
+            r = analyse(x, recalc=recalc, blocks=name == "d4_formula")  # D4 workbooks with the blocks of ks-xlsx-parser (the full output)
+            r["recalc_error"] = error
             secs.append(round(time.time() - t0, 2))
             (OUT / name / f"{x.stem}.json").write_text(json.dumps(r, ensure_ascii=False, indent=1, default=_json), encoding="utf-8")
             got = {f: set() for f in FLAGS}

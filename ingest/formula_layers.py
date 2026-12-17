@@ -4,21 +4,22 @@
                    hidden under merged cells); an Excel error (#N/A, #REF!...) from openpyxl, which calamine returns
                    as an empty string
     formula        the formula text: openpyxl (copied-down shared formulas translated, array formulas as text)
-    recalculated   the value after LibreOffice headless recalculated every formula (OOXMLRecalcMode = always),
-                   read back the same way as `saved`
+    recalculated   only when the caller gives the values after a recalculation (`recalc`: the D4 benches, from
+                   bench.lo_tools); None otherwise. The reader recalculates nothing (decided 2026-12-17): the values
+                   are the ones the file saved, the user stands for them
 
 Nothing is corrected and no side is chosen: a difference or a risk is a flag for a person to check.
 
-Flags of a formula cell
+Flags of a formula cell (stale, recalc_failed, spilled cells: only with `recalc`)
     stale          saved != recalculated, and the cell neither depends on the day nor failed to recalculate
     volatile       the result depends on when it is computed: TODAY, NOW, RAND, RANDBETWEEN, or a cell that does
-    external       the formula reads another workbook ([n]); LibreOffice uses the copy of that workbook's values
-                   kept inside this file, so a change in the other workbook is not seen
+    external       the formula reads another workbook ([n]); the saved value comes from the copy of that workbook's
+                   values kept inside this file, so a change in the other workbook is not seen
     external_changed  with `companions` (files handed in together): the other workbook is among them and holds
                    another value now than the copy this formula reads (ingest.external_check; the cell keeps the copy)
     circular       the cell is on a reference cycle
     indirect       INDIRECT / OFFSET: the cells it reads are known only when computed (not followed here)
-    recalc_failed  LibreOffice returns an error or nothing where the file saved a value (e.g. LAMBDA)
+    recalc_failed  the recalculation returns an error or nothing where the file saved a value (e.g. LAMBDA)
     error          the saved or the recalculated value is an Excel error
     masked_error   IFERROR / IFNA returns its fallback written in the formula: an error is hidden under the value
     uncached       the file has no saved value for the formula (written by a program, never opened in Excel)
@@ -45,12 +46,9 @@ from __future__ import annotations
 
 import datetime as dt
 import json
-import os
 import re
-import shutil
 import subprocess
 import sys
-import tempfile
 from decimal import Decimal
 from pathlib import Path
 
@@ -60,7 +58,7 @@ from openpyxl.utils import column_index_from_string, coordinate_to_tuple, get_co
 from ingest.excel import formula_shape
 
 ROOT = Path(__file__).resolve().parent.parent
-PKGS = ROOT / "out" / "xlsx_tools_pkgs"  # python-calamine and LibreOffice unpacked here when not installed
+PKGS = ROOT / "out" / "xlsx_tools_pkgs"  # python-calamine unpacked here when not installed
 try:
     from python_calamine import CalamineWorkbook
 except ImportError:
@@ -69,22 +67,10 @@ except ImportError:
 
 ERRORS = {"#NULL!", "#DIV/0!", "#VALUE!", "#REF!", "#NAME?", "#NUM!", "#N/A", "#GETTING_DATA", "#SPILL!", "#CALC!"}
 VOLATILE = re.compile(r"\b(TODAY|NOW|RAND|RANDBETWEEN|RANDARRAY)\(", re.I)
-XCU = ('<?xml version="1.0" encoding="UTF-8"?><oor:items xmlns:oor="http://openoffice.org/2001/registry" '
-       'xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">'
-       '<item oor:path="/org.openoffice.Office.Calc/Formula/Load"><prop oor:name="OOXMLRecalcMode" oor:op="fuse">'
-       '<value>0</value></prop></item></oor:items>')
 # a reference: optional sheet ('quoted', 3-D 'A:B' or plain), then a cell, a range or whole columns / rows
 REF = re.compile(r"(?:(?:'((?:[^']|'')+)'|([^\W\d][\w.]*(?::[^\W\d][\w.]*)?))!)?"
                  r"(?:\$?([A-Z]{1,3})\$?(\d+)(?::\$?([A-Z]{1,3})\$?(\d+))?|\$?([A-Z]{1,3}):\$?([A-Z]{1,3})(?![\d(]))")
 BIG = 1_048_576
-
-
-def soffice() -> str:
-    unpacked = sorted(PKGS.glob("libreoffice/opt/*/program/soffice"))
-    found = os.environ.get("SOFFICE") or shutil.which("soffice") or (str(unpacked[-1]) if unpacked else None)
-    if not found:
-        raise RuntimeError("LibreOffice not found (set SOFFICE)")
-    return found
 
 
 def _plain(v):
@@ -109,21 +95,6 @@ def read_values(path: Path) -> dict[tuple[str, str], object]:
                 if isinstance(c.value, str) and c.value in ERRORS and (ws.title, c.coordinate) not in out:
                     out[(ws.title, c.coordinate)] = c.value
     return out
-
-
-def recalculated(path: Path) -> dict[tuple[str, str], object]:
-    """LibreOffice opens the file, recalculates every formula and saves it; the values are read back."""
-    with tempfile.TemporaryDirectory() as t:
-        t = Path(t)
-        shutil.copy(path, t / "book.xlsx")  # LibreOffice does not open some paths with spaces / Japanese
-        prof = t / "profile"
-        (prof / "user").mkdir(parents=True)
-        (prof / "user" / "registrymodifications.xcu").write_text(XCU)
-        subprocess.run([soffice(), "--headless", f"-env:UserInstallation=file://{prof}", "--convert-to", "xlsx",
-                        "--outdir", str(t / "o"), str(t / "book.xlsx")], capture_output=True, timeout=300)
-        if not (t / "o" / "book.xlsx").exists():
-            raise RuntimeError("LibreOffice did not write the recalculated file")
-        return read_values(t / "o" / "book.xlsx")
 
 
 def same(a, b) -> bool:
@@ -284,20 +255,17 @@ def _place(out: dict, blocks: list[dict]) -> None:
 
 
 def analyse(path: str | Path, recalc: dict | None = None, blocks: bool = False, companions: list | None = None) -> dict:
-    """Three layers and flags for every formula cell of `path`. `recalc` may be given (values after recalculation)
-    to avoid running LibreOffice again. With `blocks`, the cells are placed in the blocks of ks-xlsx-parser. With
-    `companions` (the other files handed in together), links to other workbooks are checked against them."""
+    """Layers and flags for every formula cell of `path`. `recalc`: the values after a recalculation, given by a
+    bench (the reader gives none: the checks against a recalculation are skipped). With `blocks`, the cells are
+    placed in the blocks of ks-xlsx-parser. With `companions` (the other files handed in together), links to other
+    workbooks are checked against them."""
     path = Path(path)
     wf = openpyxl.load_workbook(path)
     sheets = wf.sheetnames
     names = {k: d.attr_text for k, d in wf.defined_names.items()}
     saved = read_values(path)
-    error = None
-    if recalc is None:
-        try:
-            recalc = recalculated(path)
-        except (RuntimeError, subprocess.TimeoutExpired) as e:
-            recalc, error = {}, str(e)
+    compare = recalc is not None  # the checks against a recalculation need one
+    recalc = recalc or {}
     formulas, consts = {}, {}
     for ws in wf.worksheets:
         for row in ws.iter_rows():
@@ -343,12 +311,12 @@ def analyse(path: str | Path, recalc: dict | None = None, blocks: bool = False, 
             flags.append("indirect")
         if s is None:
             flags.append("uncached")
-        failed = not error and s is not None and s not in ERRORS and (a is None or a in ERRORS)
+        failed = compare and s is not None and s not in ERRORS and (a is None or a in ERRORS)
         if failed:
             flags.append("recalc_failed")
         if s in ERRORS or a in ERRORS:
             flags.append("error")
-        if not error and not failed and "volatile" not in flags and s is not None and a is not None and not same(s, a):
+        if compare and not failed and "volatile" not in flags and s is not None and a is not None and not same(s, a):
             flags.append("stale")
         shown = a if a is not None else s
         if shown is not None and any(same(shown, fb) for fb in _fallback(f)):
@@ -356,7 +324,7 @@ def analyse(path: str | Path, recalc: dict | None = None, blocks: bool = False, 
         cells.append({"sheet": k[0], "cell": k[1], "formula": f, "saved": s, "recalculated": a, "flags": flags, "reads": read_keys[k]})
     # a cell without formula whose value changes on recalculation is the output of a formula elsewhere (a spill)
     spilled = []
-    if not error:
+    if compare:
         for k in sorted(set(saved) | set(recalc)):
             if k in formulas:
                 continue
@@ -383,7 +351,7 @@ def analyse(path: str | Path, recalc: dict | None = None, blocks: bool = False, 
                 c["flags"].append("external_changed")
                 c["external_changed"] = moved[(c["sheet"], c["cell"])]
     calc = wf.calculation
-    out = {"file": path.name, "recalc_error": error,
+    out = {"file": path.name,
            "workbook": {"calc_manual": calc.calcMode == "manual", "iterate": bool(calc.iterate),
                         "external_links": [link.file_link.Target for link in wf._external_links],
                         "defined_names": names, "hidden_sheets": [ws.title for ws in wf.worksheets if ws.sheet_state != "visible"]},

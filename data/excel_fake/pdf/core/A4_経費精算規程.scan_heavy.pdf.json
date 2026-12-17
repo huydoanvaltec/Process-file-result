@@ -1,0 +1,455 @@
+{
+ "source_xlsx": "data/excel_fake/core/A4_経費精算規程.xlsx",
+ "source_expected": "data/excel_fake/core/A4_経費精算規程.json",
+ "pdf": "data/excel_fake/pdf/core/A4_経費精算規程.scan_heavy.pdf",
+ "group": "Knowledge/Text",
+ "level": 4,
+ "title": "経費精算規程",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 1,
+ "page_sizes": [
+  [
+   612.0,
+   792.0
+  ]
+ ],
+ "printed_sheets": [
+  "規程"
+ ],
+ "present": [
+  {
+   "sheet": "規程",
+   "addr": "A1",
+   "text": "経費精算規程",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "V3",
+   "text": "制定 2023年4月1日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A5",
+   "text": "第1条（目的）",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A6",
+   "text": "この規程は、従業員が業務のために立て替えた経費の精算方法を定める。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A9",
+   "text": "第2条（申請期限）",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A10",
+   "text": "経費は、発生した月の翌月10日までに精算システムで申請する。期限を過ぎた申請は、上長の理由書がある場合に限り受け付ける。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A13",
+   "text": "第3条（宿泊費）",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A14",
+   "text": "宿泊費は実費とし、1泊あたりの上限は国内12,000円、海外20,000円とする。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A17",
+   "text": "第4条（日当）",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A18",
+   "text": "出張日当は次の表のとおりとする。日帰り出張は半額とする。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A21",
+   "text": "役職",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "K21",
+   "text": "日当（円／日）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "K22",
+   "text": "国内",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "V22",
+   "text": "海外",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A23",
+   "text": "部長以上",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "K23",
+   "text": "¥3,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "V23",
+   "text": "¥6,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A24",
+   "text": "課長",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "K24",
+   "text": "¥2,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "V24",
+   "text": "¥5,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A25",
+   "text": "一般",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "K25",
+   "text": "¥2,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "V25",
+   "text": "¥4,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A27",
+   "text": "第5条（精算の流れ）",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "規程",
+   "addr": "A36",
+   "text": "【改定のお知らせ】2026年4月1日より、第3条の国内宿泊費の上限を12,000円から14,000円に変更します。",
+   "source": "textbox",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "printed_as_image": [
+  {
+   "sheet": "規程",
+   "anchor": "A28",
+   "content": "経費精算の流れ: 申請 → 上長承認 → 経理確認 → 支払(月末)"
+  }
+ ],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [
+   {
+    "sheet": "規程",
+    "addr": "AH5",
+    "text": "【社内メモ】旧規程との差分",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "規程",
+    "addr": "AH6",
+    "text": "第2条: 期限を翌月末→翌月10日に短縮",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "規程",
+    "addr": "AH7",
+    "text": "第3条: 海外上限を18,000円→20,000円",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "comment": [
+   {
+    "sheet": "規程",
+    "addr": "K23",
+    "text": "2026年度に見直し予定（人事部）",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "規程",
+    "addr": null,
+    "text": "規程",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/core/A4_経費精算規程.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "heavy",
+  "seed": [
+   20261119,
+   2236812683,
+   2
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    1.5,
+    2.5
+   ],
+   "shift_px": 16,
+   "contrast": 0.72,
+   "paper": 228,
+   "blur": 1.3,
+   "noise": 14.0,
+   "speckle": 0.002,
+   "lighting": 0.25,
+   "fold": 0.35,
+   "jpeg_q": 35,
+   "tint": [
+    1.0,
+    0.97,
+    0.9
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": -2.091,
+    "shift_px": [
+     5,
+     0
+    ],
+    "lighting_dir_rad": 4.528,
+    "fold": {
+     "vertical": true,
+     "pos": 0.394
+    }
+   }
+  ]
+ }
+}

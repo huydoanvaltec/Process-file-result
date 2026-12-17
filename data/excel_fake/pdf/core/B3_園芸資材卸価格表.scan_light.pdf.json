@@ -1,0 +1,1891 @@
+{
+ "source_xlsx": "data/excel_fake/core/B3_園芸資材卸価格表.xlsx",
+ "source_expected": "data/excel_fake/core/B3_園芸資材卸価格表.json",
+ "pdf": "data/excel_fake/pdf/core/B3_園芸資材卸価格表.scan_light.pdf",
+ "group": "Structured",
+ "level": 3,
+ "title": "園芸資材 卸価格表",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 3,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "設定",
+  "価格表"
+ ],
+ "present": [
+  {
+   "sheet": "設定",
+   "addr": "A1",
+   "text": "項目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "B1",
+   "text": "値",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "C1",
+   "text": "説明",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "A2",
+   "text": "卸掛率",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "B2",
+   "text": "70%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "C2",
+   "text": "定価に対する卸価格の割合",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "A3",
+   "text": "会員掛率",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "B3",
+   "text": "85%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "C3",
+   "text": "定価に対する会員価格の割合",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "A4",
+   "text": "改定日",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "B4",
+   "text": "2025/10/01",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "A1",
+   "text": "園芸資材 卸価格表（2025年10月改定）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "A2",
+   "text": "単位: 円（税抜）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "A4",
+   "text": "カテゴリ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "B4",
+   "text": "品番",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "C4",
+   "text": "品名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "D4",
+   "text": "規格",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "E4",
+   "text": "価格（円）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "H4",
+   "text": "数量別単価（卸）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "E5",
+   "text": "定価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "F5",
+   "text": "卸価格",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "G5",
+   "text": "会員価格",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "H5",
+   "text": "1〜9",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "I5",
+   "text": "10〜49",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "J5",
+   "text": "50以上",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "A6",
+   "text": "培養土",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "B6",
+   "text": "GS-101",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "C6",
+   "text": "野菜用培養土",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "D6",
+   "text": "25L",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "E6",
+   "text": "980",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "F6",
+   "text": "686",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "G6",
+   "text": "833",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "H6",
+   "text": "686",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "I6",
+   "text": "652",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "J6",
+   "text": "617",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "B7",
+   "text": "GS-102",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "C7",
+   "text": "花用培養土",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "D7",
+   "text": "25L",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "E7",
+   "text": "1,080",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "F7",
+   "text": "756",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "G7",
+   "text": "918",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "H7",
+   "text": "756",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "I7",
+   "text": "718",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "J7",
+   "text": "680",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "B8",
+   "text": "GS-103",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "C8",
+   "text": "多肉植物用土",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "D8",
+   "text": "5L",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "E8",
+   "text": "650",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "F8",
+   "text": "455",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "G8",
+   "text": "553",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "H8",
+   "text": "455",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "I8",
+   "text": "432",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "J8",
+   "text": "410",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "A9",
+   "text": "肥料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "B9",
+   "text": "GF-201",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "C9",
+   "text": "緩効性化成肥料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "D9",
+   "text": "1kg",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "E9",
+   "text": "720",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "F9",
+   "text": "504",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "G9",
+   "text": "612",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "H9",
+   "text": "504",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "I9",
+   "text": "479",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "J9",
+   "text": "454",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "B10",
+   "text": "GF-202",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "C10",
+   "text": "液体肥料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "D10",
+   "text": "500ml",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "E10",
+   "text": "560",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "F10",
+   "text": "392",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "G10",
+   "text": "476",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "H10",
+   "text": "392",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "I10",
+   "text": "372",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "J10",
+   "text": "353",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "A11",
+   "text": "鉢・プランター",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "truncated",
+   "pages": [
+    2
+   ],
+   "visible_text": "鉢・プランタ",
+   "note": "PDF chỉ in một phần chữ: ô (hoặc vùng gộp) hẹp hơn chữ và không được tràn sang ô bên"
+  },
+  {
+   "sheet": "価格表",
+   "addr": "B11",
+   "text": "GP-301",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "C11",
+   "text": "プラ鉢 6号",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "D11",
+   "text": "18cm",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "E11",
+   "text": "240",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "F11",
+   "text": "168",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "G11",
+   "text": "204",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "H11",
+   "text": "168",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "I11",
+   "text": "160",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "J11",
+   "text": "151",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "B12",
+   "text": "GP-302",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "C12",
+   "text": "長方形プランター",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "D12",
+   "text": "65cm",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "E12",
+   "text": "1,480",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "F12",
+   "text": "1,036",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "G12",
+   "text": "1,258",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "H12",
+   "text": "1,036",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "I12",
+   "text": "984",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "J12",
+   "text": "932",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "B13",
+   "text": "GP-303",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "C13",
+   "text": "素焼き鉢 5号",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "D13",
+   "text": "15cm",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "E13",
+   "text": "390",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "F13",
+   "text": "273",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "G13",
+   "text": "332",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "H13",
+   "text": "273",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "I13",
+   "text": "259",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "J13",
+   "text": "246",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "B14",
+   "text": "GP-304",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "C14",
+   "text": "ハンギングバスケット",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "D14",
+   "text": "25cm",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "E14",
+   "text": "1,250",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "F14",
+   "text": "875",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "G14",
+   "text": "1,063",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "H14",
+   "text": "875",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "I14",
+   "text": "831",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格表",
+   "addr": "J14",
+   "text": "788",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "価格表",
+    "addr": "F6",
+    "text": "=ROUND(E6*卸掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "G6",
+    "text": "=ROUND(E6*会員掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "H6",
+    "text": "=F6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "I6",
+    "text": "=ROUND(F6*0.95,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "J6",
+    "text": "=ROUND(F6*0.9,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "F7",
+    "text": "=ROUND(E7*卸掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "G7",
+    "text": "=ROUND(E7*会員掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "H7",
+    "text": "=F7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "I7",
+    "text": "=ROUND(F7*0.95,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "J7",
+    "text": "=ROUND(F7*0.9,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "F8",
+    "text": "=ROUND(E8*卸掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "G8",
+    "text": "=ROUND(E8*会員掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "H8",
+    "text": "=F8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "I8",
+    "text": "=ROUND(F8*0.95,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "J8",
+    "text": "=ROUND(F8*0.9,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "F9",
+    "text": "=ROUND(E9*卸掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "G9",
+    "text": "=ROUND(E9*会員掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "H9",
+    "text": "=F9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "I9",
+    "text": "=ROUND(F9*0.95,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "J9",
+    "text": "=ROUND(F9*0.9,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "F10",
+    "text": "=ROUND(E10*卸掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "G10",
+    "text": "=ROUND(E10*会員掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "H10",
+    "text": "=F10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "I10",
+    "text": "=ROUND(F10*0.95,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "J10",
+    "text": "=ROUND(F10*0.9,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "F11",
+    "text": "=ROUND(E11*卸掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "G11",
+    "text": "=ROUND(E11*会員掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "H11",
+    "text": "=F11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "I11",
+    "text": "=ROUND(F11*0.95,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "J11",
+    "text": "=ROUND(F11*0.9,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "F12",
+    "text": "=ROUND(E12*卸掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "G12",
+    "text": "=ROUND(E12*会員掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "H12",
+    "text": "=F12",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "I12",
+    "text": "=ROUND(F12*0.95,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "J12",
+    "text": "=ROUND(F12*0.9,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "F13",
+    "text": "=ROUND(E13*卸掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "G13",
+    "text": "=ROUND(E13*会員掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "H13",
+    "text": "=F13",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "I13",
+    "text": "=ROUND(F13*0.95,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "J13",
+    "text": "=ROUND(F13*0.9,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "F14",
+    "text": "=ROUND(E14*卸掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "G14",
+    "text": "=ROUND(E14*会員掛率,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "H14",
+    "text": "=F14",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "I14",
+    "text": "=ROUND(F14*0.95,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": "J14",
+    "text": "=ROUND(F14*0.9,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [
+   {
+    "sheet": null,
+    "addr": null,
+    "text": "卸掛率",
+    "checkable": false
+   },
+   {
+    "sheet": null,
+    "addr": null,
+    "text": "会員掛率",
+    "checkable": false
+   }
+  ],
+  "sheet_name": [
+   {
+    "sheet": "設定",
+    "addr": null,
+    "text": "設定",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格表",
+    "addr": null,
+    "text": "価格表",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/core/B3_園芸資材卸価格表.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "light",
+  "seed": [
+   20261119,
+   3061875029,
+   0
+  ],
+  "params": {
+   "dpi": 300,
+   "color": false,
+   "skew_deg": [
+    0.1,
+    0.5
+   ],
+   "shift_px": 6,
+   "contrast": 0.95,
+   "paper": 248,
+   "blur": 0.3,
+   "noise": 3.0,
+   "speckle": 0.0,
+   "lighting": 0.0,
+   "fold": 0.0,
+   "jpeg_q": 85,
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": -0.145,
+    "shift_px": [
+     -3,
+     -2
+    ]
+   },
+   {
+    "page": 2,
+    "skew_deg": -0.363,
+    "shift_px": [
+     3,
+     3
+    ]
+   },
+   {
+    "page": 3,
+    "skew_deg": 0.258,
+    "shift_px": [
+     -3,
+     0
+    ]
+   }
+  ]
+ }
+}

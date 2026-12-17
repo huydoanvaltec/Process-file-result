@@ -1,0 +1,2511 @@
+{
+ "source_xlsx": "data/excel_fake/d4_formula/B3_電力使用量_上期集計.xlsx",
+ "source_expected": "data/excel_fake/d4_formula/B3_電力使用量_上期集計.json",
+ "pdf": "data/excel_fake/pdf/d4_formula/B3_電力使用量_上期集計.scan_medium.pdf",
+ "group": "Structured",
+ "level": 3,
+ "title": "拠点別 電力使用量（2026年度上期）",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 8,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "設定",
+  "4月",
+  "5月",
+  "6月",
+  "7月",
+  "8月",
+  "9月",
+  "上期集計"
+ ],
+ "present": [
+  {
+   "sheet": "設定",
+   "addr": "A1",
+   "text": "項目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "B1",
+   "text": "単価（円/kWh）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "A2",
+   "text": "標準単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "B2",
+   "text": "27.50",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "A3",
+   "text": "9月改定単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "設定",
+   "addr": "B3",
+   "text": "29.00",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A1",
+   "text": "4月 電力使用量",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A2",
+   "text": "拠点",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B2",
+   "text": "使用量（kWh）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C2",
+   "text": "電気料金",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A3",
+   "text": "第1工場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B3",
+   "text": "41,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C3",
+   "text": "1,133,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A4",
+   "text": "第2工場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B4",
+   "text": "28,650",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C4",
+   "text": "787,875",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A5",
+   "text": "研究棟",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B5",
+   "text": "9,870",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C5",
+   "text": "271,425",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "A6",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "B6",
+   "text": "79,720",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "4月",
+   "addr": "C6",
+   "text": "2,192,300",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A1",
+   "text": "5月 電力使用量",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A2",
+   "text": "拠点",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B2",
+   "text": "使用量（kWh）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C2",
+   "text": "電気料金",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A3",
+   "text": "第1工場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B3",
+   "text": "43,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C3",
+   "text": "1,204,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A4",
+   "text": "第2工場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B4",
+   "text": "29,910",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C4",
+   "text": "822,525",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A5",
+   "text": "研究棟",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B5",
+   "text": "10,240",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C5",
+   "text": "281,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "A6",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "B6",
+   "text": "83,950",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "5月",
+   "addr": "C6",
+   "text": "2,308,625",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A1",
+   "text": "6月 電力使用量",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A2",
+   "text": "拠点",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B2",
+   "text": "使用量（kWh）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C2",
+   "text": "電気料金",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A3",
+   "text": "第1工場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B3",
+   "text": "47,350",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C3",
+   "text": "1,302,125",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A4",
+   "text": "第2工場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B4",
+   "text": "31,480",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C4",
+   "text": "865,700",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A5",
+   "text": "研究棟",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B5",
+   "text": "11,960",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C5",
+   "text": "328,900",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "A6",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "B6",
+   "text": "90,790",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "6月",
+   "addr": "C6",
+   "text": "2,496,725",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A1",
+   "text": "7月 電力使用量",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A2",
+   "text": "拠点",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "B2",
+   "text": "使用量（kWh）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "C2",
+   "text": "電気料金",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A3",
+   "text": "第1工場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "B3",
+   "text": "52,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "C3",
+   "text": "1,446,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A4",
+   "text": "第2工場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "B4",
+   "text": "34,720",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "C4",
+   "text": "954,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A5",
+   "text": "研究棟",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "B5",
+   "text": "13,850",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "C5",
+   "text": "380,875",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "A6",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "B6",
+   "text": "101,170",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    5,
+    8
+   ]
+  },
+  {
+   "sheet": "7月",
+   "addr": "C6",
+   "text": "2,782,175",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    5,
+    8
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A1",
+   "text": "8月 電力使用量",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A2",
+   "text": "拠点",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "B2",
+   "text": "使用量（kWh）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "C2",
+   "text": "電気料金",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A3",
+   "text": "第1工場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "B3",
+   "text": "54,180",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "C3",
+   "text": "1,489,950",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A4",
+   "text": "第2工場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "B4",
+   "text": "35,290",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "C4",
+   "text": "970,475",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A5",
+   "text": "研究棟",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "B5",
+   "text": "14,420",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "C5",
+   "text": "396,550",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "A6",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "B6",
+   "text": "103,890",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "8月",
+   "addr": "C6",
+   "text": "2,856,975",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A1",
+   "text": "9月 電力使用量",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A2",
+   "text": "拠点",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "B2",
+   "text": "使用量（kWh）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "C2",
+   "text": "電気料金",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A3",
+   "text": "第1工場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "B3",
+   "text": "48,930",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "C3",
+   "text": "1,418,970",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A4",
+   "text": "第2工場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "B4",
+   "text": "32,160",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "C4",
+   "text": "932,640",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A5",
+   "text": "研究棟",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "B5",
+   "text": "12,310",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "C5",
+   "text": "356,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "A6",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "B6",
+   "text": "93,400",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "9月",
+   "addr": "C6",
+   "text": "2,708,600",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "A1",
+   "text": "上期（4月〜9月）電力集計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "A3",
+   "text": "拠点",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "B3",
+   "text": "使用量合計（kWh）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "C3",
+   "text": "電気料金合計",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "A4",
+   "text": "第1工場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "B4",
+   "text": "288,060",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "C4",
+   "text": "7,995,045",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "A5",
+   "text": "第2工場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "B5",
+   "text": "192,210",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "C5",
+   "text": "5,334,015",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "A6",
+   "text": "研究棟",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "B6",
+   "text": "72,650",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "C6",
+   "text": "2,016,340",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "A7",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "B7",
+   "text": "552,920",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "C7",
+   "text": "15,345,400",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "A9",
+   "text": "前年同期 電気料金",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "B9",
+   "text": "13,650,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "A10",
+   "text": "前年比",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "B10",
+   "text": "112.4%",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "A12",
+   "text": "月を選択",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "B12",
+   "text": "7月",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    5,
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "A13",
+   "text": "選択月の使用量合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "B13",
+   "text": "101,170",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    5,
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "A14",
+   "text": "選択月の電気料金",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "sheet": "上期集計",
+   "addr": "B14",
+   "text": "2,782,175",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    5,
+    8
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "4月",
+    "addr": "C3",
+    "text": "=ROUND(B3*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "C4",
+    "text": "=ROUND(B4*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "C5",
+    "text": "=ROUND(B5*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "B6",
+    "text": "=SUM(B3:B5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": "C6",
+    "text": "=SUM(C3:C5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "C3",
+    "text": "=ROUND(B3*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "C4",
+    "text": "=ROUND(B4*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "C5",
+    "text": "=ROUND(B5*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "B6",
+    "text": "=SUM(B3:B5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "5月",
+    "addr": "C6",
+    "text": "=SUM(C3:C5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "C3",
+    "text": "=ROUND(B3*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "C4",
+    "text": "=ROUND(B4*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "C5",
+    "text": "=ROUND(B5*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "B6",
+    "text": "=SUM(B3:B5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "6月",
+    "addr": "C6",
+    "text": "=SUM(C3:C5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "C3",
+    "text": "=ROUND(B3*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "C4",
+    "text": "=ROUND(B4*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "C5",
+    "text": "=ROUND(B5*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "B6",
+    "text": "=SUM(B3:B5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "7月",
+    "addr": "C6",
+    "text": "=SUM(C3:C5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "C3",
+    "text": "=ROUND(B3*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "C4",
+    "text": "=ROUND(B4*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "C5",
+    "text": "=ROUND(B5*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "B6",
+    "text": "=SUM(B3:B5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "8月",
+    "addr": "C6",
+    "text": "=SUM(C3:C5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "C3",
+    "text": "=ROUND(B3*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "C4",
+    "text": "=ROUND(B4*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "C5",
+    "text": "=ROUND(B5*電力単価,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "B6",
+    "text": "=SUM(B3:B5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "9月",
+    "addr": "C6",
+    "text": "=SUM(C3:C5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "B4",
+    "text": "=SUM('4月:9月'!B3)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "C4",
+    "text": "=SUM('4月:9月'!C3)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "B5",
+    "text": "=SUM('4月:9月'!B4)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "C5",
+    "text": "=SUM('4月:9月'!C4)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "B6",
+    "text": "=SUM('4月:9月'!B5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "C6",
+    "text": "=SUM('4月:9月'!C5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "B7",
+    "text": "=SUM(B4:B6)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "C7",
+    "text": "=SUM(C4:C6)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "B10",
+    "text": "=C7/B9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "B13",
+    "text": "=INDIRECT(\"'\"&B12&\"'!B6\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "B14",
+    "text": "=INDIRECT(\"'\"&B12&\"'!C6\")",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [
+   {
+    "sheet": "上期集計",
+    "addr": "B12",
+    "text": "4月",
+    "checkable": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "B12",
+    "text": "5月",
+    "checkable": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "B12",
+    "text": "6月",
+    "checkable": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "B12",
+    "text": "7月",
+    "checkable": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "B12",
+    "text": "8月",
+    "checkable": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": "B12",
+    "text": "9月",
+    "checkable": false
+   }
+  ],
+  "hyperlink_target": [],
+  "named_range": [
+   {
+    "sheet": null,
+    "addr": null,
+    "text": "電力単価",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "sheet_name": [
+   {
+    "sheet": "設定",
+    "addr": null,
+    "text": "設定",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "4月",
+    "addr": null,
+    "text": "4月",
+    "checkable": false
+   },
+   {
+    "sheet": "5月",
+    "addr": null,
+    "text": "5月",
+    "checkable": false
+   },
+   {
+    "sheet": "6月",
+    "addr": null,
+    "text": "6月",
+    "checkable": false
+   },
+   {
+    "sheet": "7月",
+    "addr": null,
+    "text": "7月",
+    "checkable": false
+   },
+   {
+    "sheet": "8月",
+    "addr": null,
+    "text": "8月",
+    "checkable": false
+   },
+   {
+    "sheet": "9月",
+    "addr": null,
+    "text": "9月",
+    "checkable": false
+   },
+   {
+    "sheet": "上期集計",
+    "addr": null,
+    "text": "上期集計",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d4_formula/B3_電力使用量_上期集計.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "medium",
+  "seed": [
+   20261119,
+   1684743467,
+   1
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    0.8,
+    1.2
+   ],
+   "shift_px": 10,
+   "contrast": 0.85,
+   "paper": 238,
+   "blur": 0.8,
+   "noise": 8.0,
+   "speckle": 0.0005,
+   "lighting": 0.08,
+   "fold": 0.0,
+   "jpeg_q": 60,
+   "tint": [
+    1.0,
+    0.985,
+    0.95
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": -1.148,
+    "shift_px": [
+     10,
+     5
+    ],
+    "lighting_dir_rad": 2.625
+   },
+   {
+    "page": 2,
+    "skew_deg": -0.811,
+    "shift_px": [
+     10,
+     -1
+    ],
+    "lighting_dir_rad": 4.879
+   },
+   {
+    "page": 3,
+    "skew_deg": 0.921,
+    "shift_px": [
+     10,
+     -1
+    ],
+    "lighting_dir_rad": 2.524
+   },
+   {
+    "page": 4,
+    "skew_deg": -0.859,
+    "shift_px": [
+     10,
+     -3
+    ],
+    "lighting_dir_rad": 2.258
+   },
+   {
+    "page": 5,
+    "skew_deg": -1.18,
+    "shift_px": [
+     1,
+     -1
+    ],
+    "lighting_dir_rad": 5.684
+   },
+   {
+    "page": 6,
+    "skew_deg": 1.024,
+    "shift_px": [
+     -7,
+     -10
+    ],
+    "lighting_dir_rad": 5.479
+   },
+   {
+    "page": 7,
+    "skew_deg": -1.134,
+    "shift_px": [
+     9,
+     -7
+    ],
+    "lighting_dir_rad": 0.188
+   },
+   {
+    "page": 8,
+    "skew_deg": -0.898,
+    "shift_px": [
+     10,
+     -9
+    ],
+    "lighting_dir_rad": 2.999
+   }
+  ]
+ }
+}

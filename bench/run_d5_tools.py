@@ -165,12 +165,13 @@ def t_ks_deps(p: Path) -> dict:
 
 def t_proposed(p: Path) -> dict:
     from ingest.relations import analyse
-    return analyse(p, resolve=False, blocks=True)
+    return analyse(p, blocks=True)
 
 
 def t_proposed_resolve(p: Path) -> dict:
-    from ingest.relations import analyse
-    return analyse(p, resolve=True, blocks=True)
+    from bench.lo_tools import resolve_dynamic
+    from ingest.relations import Workbook, analyse
+    return analyse(p, resolved=resolve_dynamic(Workbook(p)), blocks=True)
 
 
 TOOLS = {"d4_ranges": t_d4_ranges, "tokenizer": t_tokenizer, "xlcalculator": t_xlcalculator, "formulas": t_formulas,

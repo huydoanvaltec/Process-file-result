@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hỏi đáp tài liệu</title>
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--line:#e2e5ea;--ink:#1f2633;--mute:#6b7280;--acc:#2457c5;--accbg:#eef3fd;
+--ok:#15803d;--okbg:#eefaf2;--bad:#b91c1c;--badbg:#fdf1f1;--note:#92400e;--notebg:#fffbeb}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.55 system-ui,-apple-system,"Segoe UI","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink)}
+button{font:inherit;cursor:pointer}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:10px 16px 0}
+header .top{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+header h1{font-size:17px;margin:0}header .sub{color:var(--mute);font-size:13px}
+.sets{display:flex;gap:4px;margin-top:8px;overflow-x:auto}
+.sets button{border:0;background:none;padding:8px 12px;border-bottom:3px solid transparent;color:var(--mute);white-space:nowrap}
+.sets button.on{color:var(--ink);border-color:var(--acc);font-weight:600}
+.sets button small{color:var(--mute);font-weight:400}
+.wrap{display:grid;grid-template-columns:250px minmax(0,1fr) 440px;height:calc(100vh - 92px)}
+.files{overflow:auto;border-right:1px solid var(--line);background:var(--card);padding:12px 10px}
+.setdesc{font-size:13px;color:var(--mute);margin:0 4px 10px}
+.file{display:block;width:100%;text-align:left;border:1px solid transparent;background:none;border-radius:8px;padding:7px 8px;margin-bottom:2px}
+.file:hover{background:#f6f7f9}.file.on{background:var(--accbg);border-color:#c9d7f6}
+.file b{display:block;font-weight:600;font-size:13.5px}.file span{display:block;font-size:11.5px;color:var(--mute);word-break:break-all}
+.kind{display:inline-block;font-size:11px;font-weight:600;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
+.kind.excel{background:#e7f6ec;color:#166534}.kind.pdf{background:#fdecec;color:#9f1239}.kind.scan{background:#f1ecfd;color:#5b21b6}
+.view{overflow:auto;padding:14px 18px 60px}
+.fhead h2{margin:0;font-size:16px}.fhead p{margin:2px 0 0;color:var(--mute);font-size:13px}
+.sugg{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:12px 0 16px;padding:10px 12px}
+.sugg h3{margin:0 0 6px;font-size:13px;color:var(--mute);font-weight:600}
+.sq{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid var(--line)}
+.sq:first-of-type{border-top:0}
+.sq .t{flex:1}.sq .ja{font-size:14.5px}.sq .vi{font-size:12.5px;color:var(--mute)}
+.tag{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:4px;padding:0 5px;color:var(--mute);margin-left:4px}
+.ask{border:1px solid var(--acc);color:var(--acc);background:#fff;border-radius:6px;padding:3px 12px;white-space:nowrap}
+.ask:hover{background:var(--accbg)}
+.pg{position:relative;background:#fff;border:1px solid var(--line);margin-bottom:12px;box-shadow:0 1px 2px #0000000d}
+.pg img{width:100%;display:block;min-height:200px}
+.pg .no{position:absolute;top:4px;left:6px;font-size:11px;color:var(--mute);background:#fffc;padding:0 4px;border-radius:3px}
+.box{position:absolute;border:2px solid #f59e0b;background:#f59e0b40;pointer-events:none}
+.pg.hl{outline:3px solid #f59e0b}
+.citebar{margin:10px 0 0;padding:6px 10px;border-radius:6px;background:#fef3c7;color:#78350f;font-size:13px}
+.chat{display:flex;flex-direction:column;border-left:1px solid var(--line);background:var(--card);min-height:0}
+.msgs{flex:1;overflow:auto;padding:14px}
+.intro{color:var(--mute);font-size:13.5px}.intro h3{color:var(--ink);font-size:14px;margin:12px 0 4px}
+.q{margin:0 0 8px auto;max-width:88%;background:var(--ink);color:#fff;border-radius:12px 12px 2px 12px;padding:8px 12px;width:fit-content;white-space:pre-wrap}
+.q .vi{display:block;font-size:12px;color:#cbd2dc}
+.a{background:#fafbfc;border:1px solid var(--line);border-radius:12px 12px 12px 2px;padding:10px 12px;margin-bottom:18px}
+.a .txt{white-space:pre-wrap;font-size:15px}
+.a .tr{white-space:pre-wrap;font-size:14px;margin-top:6px;padding:6px 8px;background:#fff;border-left:3px solid var(--acc)}
+.lbl{font-size:12px;color:var(--mute);margin-top:8px}
+.cite{display:inline-block;border:1px solid var(--line);border-radius:5px;padding:1px 7px;margin:4px 6px 0 0;font-size:12px;color:var(--acc);background:#fff;text-align:left}
+.cite:hover{background:var(--accbg)}
+.fl{margin-top:6px;font-size:13px;padding:4px 8px;border-radius:5px}
+.fl.check{background:var(--badbg);color:var(--bad)}.fl.note{background:var(--notebg);color:var(--note)}.fl.ok{background:var(--okbg);color:var(--ok)}
+.key{margin-top:8px;font-size:13px;padding:6px 8px;border:1px dashed #9ca3af;border-radius:6px;background:#fff}
+.key b{color:var(--ink)}
+.links{margin-top:8px;font-size:12px;color:var(--mute)}.links button{border:0;background:none;color:var(--acc);padding:0;margin-right:12px}
+.input{border-top:1px solid var(--line);padding:10px 12px;display:flex;gap:8px;align-items:flex-end}
+.input textarea{flex:1;resize:none;height:62px;font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px}
+.go{background:var(--ink);color:#fff;border:1px solid var(--ink);border-radius:6px;padding:8px 16px}.go:disabled{opacity:.5;cursor:default}
+.hint{padding:0 12px 8px;font-size:11.5px;color:var(--mute)}
+.mute{color:var(--mute)}
+.modal{position:fixed;inset:0;background:#0006;display:none;align-items:flex-start;justify-content:center;padding:30px 16px;overflow:auto;z-index:9}
+.modal.on{display:flex}.modal .in{background:var(--bg);border-radius:10px;max-width:1000px;width:100%;padding:14px 18px}
+.modal .x{float:right;border:1px solid var(--line);background:#fff;border-radius:6px;padding:2px 10px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:12px;overflow:hidden}
+.step h4{margin:0;padding:8px 12px;font-size:14px;background:#f7f8fa;border-bottom:1px solid var(--line)}
+.step h4 small{font-weight:400;color:var(--mute);font-size:12px}.step .b{padding:8px 12px;font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:12.5px}
+th,td{border-bottom:1px solid var(--line);padding:3px 6px;text-align:left;vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:12px}
+td.t{max-width:420px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}tr.hit td{background:#fef9c3}
+.chip{display:inline-block;background:#f1f3f6;border-radius:4px;padding:0 6px;margin:2px 4px 2px 0;font-family:ui-monospace,monospace}
+pre{margin:0;white-space:pre-wrap;font-size:12px;background:#fafbfc;border:1px solid var(--line);border-radius:6px;padding:8px;max-height:420px;overflow:auto}
+@media (max-width:1100px){.wrap{grid-template-columns:200px minmax(0,1fr) 380px}}
+@media (max-width:860px){.wrap{display:block;height:auto}.files,.view{border:0;max-height:none}.chat{height:85vh;border-top:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><h1>Hỏi đáp tài liệu công ty</h1>
+    <span class="sub">Chọn một bộ tài liệu, xem file gốc ở giữa, đặt câu hỏi ở khung bên phải. Câu trả lời kèm ô nguồn trong file và kết quả kiểm tra số.</span></div>
+  <div class="sets" id="sets"></div>
+</header>
+<div class="wrap">
+  <div class="files" id="files"></div>
+  <div class="view" id="view"></div>
+  <div class="chat">
+    <div class="msgs" id="msgs"></div>
+    <div class="input">
+      <textarea id="q" placeholder="Nhập câu hỏi (tiếng Nhật là tốt nhất)… Enter để gửi"></textarea>
+      <button class="go" id="send">Gửi</button>
+    </div>
+    <div class="hint" id="hint"></div>
+  </div>
+</div>
+<div class="modal" id="modal"><div class="in" id="modalIn"></div></div>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const KIND={excel:"Excel",pdf:"PDF",scan:"Bản scan"};
+const FLAG={cite_unknown:"Trích một ô không có trong dữ liệu đã tìm",cite_value:"Giá trị trích khác giá trị trong ô",
+  calc:"Phép tính không khớp khi tính lại",number_source:"Có số trong câu trả lời không thuộc ô nào đã trích",
+  cell_flag:"Ô nguồn có dấu cần lưu ý",computed:"Số do hệ thống tự tính, không có sẵn trong file",
+  no_answer:"Không có câu trả lời",late_answer:"Chỉ trả lời khi bị buộc ở bước cuối"};
+const CELLFLAG={struck:"gạch ngang",hidden:"bị ẩn",uncached:"công thức không lưu kết quả",stale:"giá trị cũ",error:"công thức lỗi",
+  two_readers:"hai bộ đọc ra khác nhau",formula_odd:"công thức khác cột",total_sum:"tổng không khớp",indirect:"công thức gián tiếp"};
+const S={g:null,set:null,file:null,items:[],busy:false};
+const q2=(p,store)=>fetch(p+(p.includes("?")?"&":"?")+"store="+encodeURIComponent(store)).then(r=>r.json());
+
+async function init(){
+  S.g=await fetch("/api/cells/guide").then(r=>r.json());
+  $("#sets").innerHTML=S.g.sets.map((d,i)=>`<button data-i="${i}">${esc(d.name)} <small>· ${d.files.length} file</small></button>`).join("");
+  $("#sets").onclick=e=>{const b=e.target.closest("button");b&&pickSet(+b.dataset.i)};
+  $("#send").onclick=()=>send($("#q").value.trim());
+  $("#q").onkeydown=e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();send($("#q").value.trim())}};
+  $("#modal").onclick=e=>{if(e.target.id==="modal")$("#modal").classList.remove("on")};
+  pickSet(0);
+}
+function pickSet(i){
+  S.set=S.g.sets[i];document.querySelectorAll("#sets button").forEach((b,k)=>b.classList.toggle("on",k===i));
+  $("#files").innerHTML=`<p class="setdesc">${esc(S.set.desc)}</p>`+S.set.files.map((f,k)=>`<button class="file" data-k="${k}">
+    <b><span class="kind ${f.kind}">${KIND[f.kind]||f.kind}</span>${esc(f.title_vi)}</b><span>${esc(f.name)}</span></button>`).join("");
+  $("#files").onclick=e=>{const b=e.target.closest(".file");b&&openFile(S.set.files[+b.dataset.k])};
+  openFile(S.set.files[0]);
+  if(!S.items.length)intro();
+}
+function sqHtml(q,i,src){return `<div class="sq"><div class="t"><div class="ja">${esc(q.ja)}<span class="tag">${esc(q.kind||"")}</span></div><div class="vi">${esc(q.vi)}</div></div><button class="ask" data-src="${src}" data-i="${i}">Hỏi</button></div>`}
+function bindAsk(root,list){root.querySelectorAll(".ask").forEach(b=>b.onclick=()=>{const q=list(b.dataset.src)[+b.dataset.i];send(q.ja,q)})}
+function intro(){
+  const sq=S.set.set_questions||[];
+  $("#msgs").innerHTML=`<div class="intro">Hệ thống tìm trong toàn bộ file của bộ đang chọn rồi trả lời, kèm ô nguồn. Bấm vào ô nguồn để xem đúng chỗ trong file gốc.
+    <h3>Cách thử</h3>1. Chọn một file ở cột trái và xem file gốc ở giữa.<br>2. Bấm <b>Hỏi</b> ở một câu gợi ý, hoặc tự gõ câu hỏi.<br>3. So câu trả lời với file gốc và với <b>đáp án đúng</b> hiện dưới câu trả lời.
+    ${sq.length?`<h3>Câu hỏi chung cho cả bộ (không nói tên file)</h3><div class="sugg" id="setq" style="margin:4px 0">${sq.map((q,i)=>sqHtml(q,i,"set")).join("")}</div>`:""}</div>`;
+  const el=$("#setq");el&&bindAsk(el,()=>S.set.set_questions);
+}
+function storeOf(f){return f?f.store:S.set.store}
+function openFile(f,after){
+  S.file=f;document.querySelectorAll(".file").forEach((b,k)=>b.classList.toggle("on",S.set.files[k]===f));
+  const qs=f.questions||[];
+  $("#view").innerHTML=`<div class="fhead"><h2><span class="kind ${f.kind}">${KIND[f.kind]||f.kind}</span>${esc(f.title_vi)}</h2><p>${esc(f.desc_vi)}</p><p>${esc(f.name)}${f.kind==="excel"?" · ảnh dưới đây là bản in của file Excel":""}</p></div>
+    ${qs.length?`<div class="sugg" id="fq"><h3>Câu hỏi gợi ý cho file này</h3>${qs.map((q,i)=>sqHtml(q,i,"file")).join("")}</div>`:""}
+    <div id="pages">${Array.from({length:f.pages||0},(_,i)=>`<div class="pg" data-p="${i+1}"><span class="no">trang ${i+1}</span><img loading="lazy" src="/api/cells/page/${f.id}/${i+1}.png?store=${encodeURIComponent(f.store)}"></div>`).join("")||'<p class="mute">Không có file gốc để hiện.</p>'}</div>`;
+  const el=$("#fq");el&&bindAsk(el,()=>f.questions);
+  $("#view").scrollTop=0;after&&after();
+  $("#hint").textContent=S.set.per_file?`Câu hỏi tìm trong file đang mở: ${f.name}.`:`Câu hỏi tìm trong cả ${S.set.files.length} file của bộ «${S.set.name}».`;
+}
+function findFile(store,fid){for(const d of S.g.sets)for(const f of d.files)if(f.store===store&&f.id===fid)return [d,f];return [null,null]}
+function showCite(store,c){
+  const [d,f]=findFile(store,c.file_id);if(!f)return;
+  if(d!==S.set)pickSet(S.g.sets.indexOf(d));
+  openFile(f,()=>{
+    $(".fhead").insertAdjacentHTML("afterend",`<div class="citebar">Ô được trích: <b>${esc(c.addr)} = ${esc(c.raw)}</b>${c.bbox?" · đánh dấu khung vàng trên trang":c.page?` · trang ${c.page} (khung vàng), tìm ô theo giá trị`:" · file Excel không có toạ độ ô trên bản in, tìm ô theo giá trị"}</div>`);
+    const pg=c.page&&document.querySelector(`.pg[data-p="${c.page}"]`);if(!pg)return;
+    const img=pg.querySelector("img");img.loading="eager";
+    const place=()=>{if(c.bbox){const b=JSON.parse(c.bbox),k=img.clientWidth/(img.naturalWidth*72/110),x=document.createElement("div");x.className="box";
+      Object.assign(x.style,{left:b[0]*k-3+"px",top:b[1]*k-3+"px",width:(b[2]-b[0])*k+6+"px",height:(b[3]-b[1])*k+6+"px"});pg.appendChild(x);
+      $("#view").scrollTop=pg.offsetTop+b[1]*k-160}else{pg.classList.add("hl");$("#view").scrollTop=pg.offsetTop-10}};
+    img.complete&&img.naturalWidth?place():img.onload=place});
+}
+async function send(q,sug){
+  if(!q||S.busy)return;S.busy=true;$("#send").disabled=true;$("#q").value="";
+  if(!S.items.length)$("#msgs").innerHTML="";
+  const store=storeOf(S.file),it={q,sug,store,ans:null};S.items.push(it);const i=S.items.length-1;
+  $("#msgs").insertAdjacentHTML("beforeend",`<div class="q">${esc(q)}${sug?`<span class="vi">${esc(sug.vi)}</span>`:""}</div><div class="a" id="a${i}"><span class="mute">Đang tìm trong tài liệu và soạn câu trả lời… (thường 10–60 giây)</span></div>`);
+  $("#msgs").scrollTop=1e9;
+  try{it.ans=await q2("/api/cells/ask?q="+encodeURIComponent(q),store)}catch(e){it.ans={error:String(e)}}
+  render(i);S.busy=false;$("#send").disabled=false;
+  $("#a"+i).scrollIntoView({block:"nearest"});
+}
+function render(i){
+  const it=S.items[i],a=it.ans,el=$("#a"+i);
+  if(!a||a.error){el.innerHTML=`<div class="fl check">Lỗi: ${esc(a&&a.error)}</div>`;return}
+  const fl=(a.flags||[]).map(f=>{const lv=f.level||"check";let w=FLAG[f.kind]||f.kind;
+    if(f.kind==="cell_flag")w+=`: ${esc(f.cell)} (${esc(CELLFLAG[f.flag]||f.flag)})`;
+    else if(f.kind==="cite_value")w+=`: ${esc(f.cell)} ghi ${esc(f.cell_shows)}, câu trả lời ghi ${esc(f.said)}`;
+    else if(f.kind==="number_source")w+=`: ${esc(f.number)}`;
+    else if(f.cell)w+=`: ${esc(f.cell)}`;
+    return `<div class="fl ${lv==="note"?"note":"check"}">${lv==="note"?"Lưu ý":"Cần kiểm tra"} · ${w}</div>`}).join("");
+  const cites=(a.cites||[]).map((c,k)=>c.file_id?`<button class="cite" data-k="${k}">${esc(c.file)} · ${esc(c.addr)} = ${esc(c.raw)}</button>`:`<span class="cite">${esc(c.id||c.cell)}</span>`).join("");
+  el.innerHTML=`<div class="txt">${esc(a.answer||"(không có câu trả lời)")}</div><div class="tr" id="tr${i}" hidden></div>
+    ${cites?`<div class="lbl">Nguồn trong file (bấm để xem trên file gốc)</div><div>${cites}</div>`:""}
+    ${(a.calcs||[]).map(c=>`<div class="lbl">Phép tính: ${esc(c.expr)} = ${esc(c.result)}</div>`).join("")}
+    ${fl||((a.cites||[]).length?'<div class="fl ok">Mọi số trong câu trả lời đều khớp với ô trong file</div>':"")}
+    ${it.sug?`<div class="key"><b>Đáp án đúng (đọc từ file gốc):</b> ${esc(it.sug.answer)}<div class="mute">${esc(it.sug.where||"")}</div></div>`:""}
+    <div class="links"><button data-act="tr">Dịch sang tiếng Việt</button><button data-act="trace">Xem hệ thống đã tìm thế nào</button><span>${a.seconds} giây</span></div>`;
+  el.querySelectorAll(".cite[data-k]").forEach(b=>b.onclick=()=>showCite(it.store,a.cites[+b.dataset.k]));
+  el.querySelector('[data-act="tr"]').onclick=async e=>{const t=$("#tr"+i);if(!t.hidden){t.hidden=true;return}
+    t.hidden=false;t.textContent="Đang dịch…";try{const r=await q2("/api/cells/translate?q="+encodeURIComponent(a.answer||""),it.store);t.textContent=r.vi||r.error}catch(x){t.textContent="Lỗi: "+x}};
+  el.querySelector('[data-act="trace"]').onclick=()=>trace(it);
+}
+function rows(list,hit,score){
+  if(!list.length)return '<div class="mute">Không có kết quả.</div>';
+  return `<table><tr><th>#</th>${score?`<th>${score}</th>`:""}<th>File · vùng</th><th>Nội dung</th></tr>${list.map((u,k)=>`<tr class="${hit.has(u.unit)?"hit":""}"><td>${k+1}</td>${score?`<td>${u.score}</td>`:""}<td>${esc(u.file)} · ${esc(u.ref)}</td><td class="t" title="${esc(u.text)}">${esc(u.text)}</td></tr>`).join("")}</table>`;
+}
+async function trace(it){
+  $("#modal").classList.add("on");$("#modalIn").innerHTML='<p class="mute">Đang tải…</p>';
+  if(!it.trace)it.trace=await q2("/api/cells/trace?q="+encodeURIComponent(it.q),it.store).catch(e=>({error:String(e)}));
+  const t=it.trace,x='<button class="x" onclick="$(\'#modal\').classList.remove(\'on\')">Đóng</button>';
+  if(t.error){$("#modalIn").innerHTML=x+`<div class="fl check">${esc(t.error)}</div>`;return}
+  const kept=new Set(t.regions.flatMap(r=>r.units));
+  $("#modalIn").innerHTML=`${x}<h3 style="margin:0 0 10px">Hệ thống đã tìm thế nào <small class="mute">«${esc(it.q)}» · ${t.n_units.toLocaleString()} dòng dữ liệu</small></h3>
+  <div class="step"><h4>1. Tìm theo chữ <small>các dòng chứa từ trong câu hỏi</small></h4><div class="b">${rows(t.fts,kept)}</div></div>
+  <div class="step"><h4>2. Tìm theo nghĩa <small>các dòng gần nghĩa với câu hỏi</small></h4><div class="b">${rows(t.vector,kept,"Độ giống")}</div></div>
+  <div class="step"><h4>3. Xếp lại <small>chấm lại từng dòng so với câu hỏi</small></h4><div class="b">${rows(t.rerank,kept,"Điểm")}</div></div>
+  <div class="step"><h4>4. Các bảng được chọn <small>dòng nền vàng ở trên thuộc các bảng này</small></h4><div class="b"><table><tr><th>#</th><th>File</th><th>Vùng</th></tr>${t.regions.map((r,k)=>`<tr><td>${k+1}</td><td>${esc(r.file)}</td><td>${esc(r.ref)}</td></tr>`).join("")}</table></div></div>
+  <div class="step"><h4>5. Dữ liệu đưa cho model đọc</h4><div class="b"><pre>${esc(t.evidence)}</pre></div></div>`;
+}
+init();
+</script>
+</body>
+</html>

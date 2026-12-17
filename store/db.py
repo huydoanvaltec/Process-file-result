@@ -5,7 +5,7 @@ LLM: every row comes from a reader's output, with its source.
     file ─ sheet (an Excel sheet or a PDF / scan page) ─ block ─ col / record ─ value
     text      titles, lines, captions and notes outside the tables (with the formula of a formula cell)
     field     label -> value pairs of the tables without a header row (a quote's head, a settings sheet)
-    flag      what the readers, the recalculation and the load flagged, for a person to look at;
+    flag      what the readers and the load flagged, for a person to look at;
               value_flag links each flag to the values it holds back
     relation  Excel cell → cells it reads, total trees, table → table, table continued on the next page, note → the
               cells carrying its mark (※)
@@ -17,7 +17,7 @@ LLM: every row comes from a reader's output, with its source.
 
 Two things a value says, kept apart:
     status     whether its text was read right: certain (Excel cell, PDF text layer), inferred (OCR: at most this),
-               uncertain (a blocking flag: hidden, struck, uncached, a stale or error formula result), approved /
+               uncertain (a blocking flag: hidden, struck, uncached, an error formula result), approved /
                rejected (a person decided)
     placement  whether its column is known: header (the table's own header), header_prev_page (the header of the
                table it continues on the previous page), no_header, no_column
@@ -68,11 +68,11 @@ create table record(id integer primary key, block_id int not null references blo
                     label text, hidden int, struck int);
 create table value(id integer primary key, file_id int not null references file, sheet_id int not null references sheet,
                    record_id int not null references record, col_id int references col, cell text, raw text,
-                   norm_type text, norm text, unit text, qualifier text, formula text, recalculated text,
+                   norm_type text, norm text, unit text, qualifier text, formula text,
                    status text, read_status text, placement text, page int, bbox text, at text, via_merge int, flags text, comment text,
                    extra text);
 create table text(id integer primary key, file_id int not null references file, sheet_id int references sheet,
-                  kind text, cell text, page int, bbox text, text text, formula text, recalculated text, mark text,
+                  kind text, cell text, page int, bbox text, text text, formula text, mark text,
                   block_ref text);
 create table flag(id integer primary key, file_id int not null references file, code text,
                   sheet_id int references sheet, block_id int references block, ref text, kind text, level text,
@@ -122,7 +122,7 @@ create view v_value as
 select v.id, f.name file, f.kind file_kind, f.replaced_by is null file_current, s.name sheet, s.page, b.ref block, b.range block_range, r.row_no,
        r.kind row_kind, r.label row_label, c.letter col, coalesce(c.header, h.header) header, v.placement, v.cell,
        v.at, v.via_merge,
-       v.raw, v.norm_type, v.norm, v.unit, v.qualifier, v.formula, v.recalculated, v.status, v.bbox, v.comment,
+       v.raw, v.norm_type, v.norm, v.unit, v.qualifier, v.formula, v.status, v.bbox, v.comment,
        (select group_concat(fl.kind, ',') from value_flag vf join flag fl on fl.id = vf.flag_id
         where vf.value_id = v.id) flags,
        (select group_concat(fl.kind, ',') from flag fl where fl.block_id = r.block_id
@@ -139,12 +139,12 @@ join block b on b.id = r.block_id left join col c on c.id = v.col_id left join c
 create view v_total as
 select * from v_value where row_kind in ('total', 'summary') and norm_type in ('decimal', 'percent');
 
--- Every formula of the workbooks, in a table or not, with the saved result and LibreOffice's recalculation.
+-- Every formula of the workbooks, in a table or not, with the result the file saved.
 create view v_formula as
-select f.name file, s.name sheet, v.cell, v.formula, v.raw saved, v.recalculated, v.status, 'value' target, v.id
+select f.name file, s.name sheet, v.cell, v.formula, v.raw saved, v.status, 'value' target, v.id
 from value v join file f on f.id = v.file_id join sheet s on s.id = v.sheet_id where v.formula is not null
 union all
-select f.name, s.name, t.cell, t.formula, t.text, t.recalculated, null, 'text', t.id
+select f.name, s.name, t.cell, t.formula, t.text, null, 'text', t.id
 from text t join file f on f.id = t.file_id join sheet s on s.id = t.sheet_id where t.formula is not null
 union all
 select f.name, s.name, h.key, h.value, null, null, null, 'header', c.id
@@ -193,7 +193,7 @@ order by block_id, ord;
            cells=", ".join(f"max(case when c.letter = '{x}' then case when v.norm_type = 'date' then v.norm "
                            f"else v.raw end end) \"{x}\"" for x in GRID))
 
-READERS = {"excel": "python-calamine, openpyxl, ks-xlsx-parser, LibreOffice",
+READERS = {"excel": "python-calamine, openpyxl, ks-xlsx-parser",
            "pdf": "pdf_classify, Camelot, pdfplumber",
            "scan": "pdf_classify, OvisOCR3 (LocalAI)"}
 # Excel functions that decide or round: a formula using one holds a condition someone wrote (a discount from N days,
@@ -248,9 +248,9 @@ def read_doc(kind: str, paths: list[Path]) -> dict:
         s = o["store"]
         return {"name": o["source"], "md5": s["md5"],
                 "sheets": [dict(sh, page=None, merged=o["merged"].get(sh["name"], []), scope=0) for sh in s["sheets"]],
-                "flags": [dict(f, scope=0) for f in s["flags"]], "recalculated": o["recalculated"],
+                "flags": [dict(f, scope=0) for f in s["flags"]],
                 "relations": o["relations"], "values": o["values"],
-                # every formula cell, in a table or not, with what LibreOffice's recalculation found about it
+                # every formula cell, in a table or not, with its flags
                 "formulas": {(c["sheet"], c["cell"]): c for c in o["layers"]["cells"]},
                 "extra": {"defined_names": s.get("defined_names")}}
     sheets, flags, md5s = [], [], []
@@ -287,19 +287,16 @@ def _bbox(src: dict | None) -> str | None:
     return json.dumps(src["bbox"]) if src and src.get("bbox") else None
 
 
-# What LibreOffice's recalculation says about a formula cell (ingest.formula_layers), kept as flags on the cell.
-# stale and error hold the value back: the saved result is not what the formula gives now (the file was changed and
-# not recalculated) or is an error, so a total read from it is not to be used until someone looks.
-LAYER_FLAGS = {"stale": ("stale", "block", "the saved result differs from the recalculation: the file was not "
-                                           "recalculated after a change"),
-               "error": ("formula_error", "block", "the formula's result is an error"),
+# What the reader says about a formula cell (ingest.formula_layers), kept as flags on the cell. error holds the value
+# back: the saved result is an Excel error, so a total read from it is not to be used until someone looks.
+LAYER_FLAGS = {"error": ("formula_error", "block", "the formula's result is an error"),
                "indirect": ("indirect", "warn", "the formula reads cells chosen when it runs (INDIRECT / OFFSET): "
                                                 "the cells it reads are not known")}
-HOLD = {"stale", "error"}
+HOLD = {"error"}
 
 
 def db_status(kind: str, status: str | None, layer_flags: list) -> str | None:
-    """The status a value gets in the DB: OCR values at most inferred, a formula whose result is stale or an error
+    """The status a value gets in the DB: OCR values at most inferred, a formula whose result is an error
     uncertain."""
     if kind == "scan" and status == "certain":
         status = "inferred"
@@ -320,7 +317,6 @@ def load_file(db: sqlite3.Connection, run_id: int, kind: str, family: str, doc: 
     fid = db.execute("insert into file(run_id, name, md5, kind, family, reader, extra) values (?,?,?,?,?,?,?)",
                      (run_id, doc["name"], doc["md5"], kind, family, READERS[kind],
                       json.dumps(doc.get("extra"), ensure_ascii=False) if doc.get("extra") else None)).lastrowid
-    recalc = doc.get("recalculated", {})
     formulas = doc.get("formulas", {})
     print_areas = print_areas or {}
     by_code = {}  # (scope, flag code) -> value ids that carry it
@@ -367,11 +363,10 @@ def load_file(db: sqlite3.Connection, run_id: int, kind: str, family: str, doc: 
                     # range's first cell, `at` the cell of this row
                     vid = db.execute(
                         "insert into value(file_id, sheet_id, record_id, col_id, cell, raw, norm_type, norm, unit, "
-                        "qualifier, formula, recalculated, status, placement, page, bbox, at, via_merge, flags, "
-                        "comment, extra) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                        "qualifier, formula, status, placement, page, bbox, at, via_merge, flags, "
+                        "comment, extra) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                         (fid, sid, rid, cols.get(letter), v["cell"], _text(v.get("raw")), v["norm_type"],
                          v.get("norm"), v.get("unit"), v.get("qualifier"), v.get("formula"),
-                         _num(recalc.get(f"{sh['name']}!{v['cell']}")) if v.get("formula") else None,
                          db_status(kind, v.get("status"), fx["flags"] if fx else []),
                          "header" if letter in headed else "no_header" if letter in cols else "no_column",
                          src.get("page", sh["page"]), _bbox(src), v.get("at", v["cell"]),
@@ -386,11 +381,11 @@ def load_file(db: sqlite3.Connection, run_id: int, kind: str, family: str, doc: 
             kind_t = "note" if t.get("block_kind") == "note" or NOTE_START.match(t["text"]) else \
                 t.get("block_kind") or t.get("kind") or "text"
             fx = formulas.get((sh["name"], t.get("cell")))
-            db.execute("insert into text(file_id, sheet_id, kind, cell, page, bbox, text, formula, recalculated, mark, "
-                       "block_ref) values (?,?,?,?,?,?,?,?,?,?,?)",
+            db.execute("insert into text(file_id, sheet_id, kind, cell, page, bbox, text, formula, mark, "
+                       "block_ref) values (?,?,?,?,?,?,?,?,?,?)",
                        (fid, sid, kind_t, t.get("cell"), (t.get("source") or {}).get("page", sh["page"]),
                         _bbox(t.get("source")), t["text"], fx["formula"] if fx else None,
-                        _num(fx["recalculated"]) if fx else None, n.get("mark") if n else None, t.get("block")))
+                        n.get("mark") if n else None, t.get("block")))
         for n in sh.get("notes", []):
             if n.get("mark") == "comment":  # a cell comment is not in texts (the cell's own value is)
                 db.execute("insert into text(file_id, sheet_id, kind, cell, page, text, mark) values (?,?,?,?,?,?,?)",
@@ -442,8 +437,7 @@ def _sheet_of(kind: str, f: dict) -> str | None:
 
 
 def _num(v) -> str | None:
-    """LibreOffice's recalculated result as the DB writes numbers: Decimal text (185.0 -> 185), other results as
-    text."""
+    """A saved formula result as the DB writes numbers: Decimal text (185.0 -> 185), other results as text."""
     if v is None:
         return None
     if isinstance(v, (int, float)) and not isinstance(v, bool):
@@ -470,8 +464,8 @@ def _flag(db: sqlite3.Connection, fid: int, sheet_id: int | None, kind: str, lev
 
 
 def layer_flags(db: sqlite3.Connection, fid: int, formulas: dict) -> None:
-    """stale / formula_error / indirect from the recalculation, one flag per kind and sheet. (uncached is flagged by
-    the reader already.)"""
+    """formula_error / indirect from the reader, one flag per kind and sheet. (uncached is flagged by the reader
+    already.)"""
     sheets = dict(db.execute("select name, id from sheet where file_id = ?", (fid,)).fetchall())
     cells = defaultdict(list)
     for (sheet, cell), c in formulas.items():
@@ -481,26 +475,23 @@ def layer_flags(db: sqlite3.Connection, fid: int, formulas: dict) -> None:
     for (sheet, k), cs in sorted(cells.items()):
         kind, level, reason = LAYER_FLAGS[k]
         _flag(db, fid, sheets.get(sheet), kind, level, [c for c, _ in cs], reason,
-              {c: {"formula": x["formula"], "saved": _num(x["saved"]), "recalculated": _num(x["recalculated"])}
+              {c: {"formula": x["formula"], "saved": _num(x["saved"])}
                for c, x in cs})
 
 
 def print_areas(xlsx: Path) -> dict[str, str]:
-    """{sheet: print area} of a workbook (openpyxl; an .xls is first saved as .xlsx by LibreOffice, as the reader
-    does)."""
-    import tempfile
-
+    """{sheet: print area} of a workbook (openpyxl; an .xls is not read: none)."""
     from openpyxl import load_workbook
 
-    from bench.d8_arms import as_xlsx
-    with tempfile.TemporaryDirectory() as tmp:
-        wb = load_workbook(as_xlsx(xlsx, Path(tmp)))
-        out = {}
-        for ws in wb.worksheets:
-            if ws.print_area:
-                area = ws.print_area if isinstance(ws.print_area, str) else ",".join(ws.print_area)
-                out[ws.title] = ",".join(p.rsplit("!", 1)[-1].replace("$", "") for p in area.split(","))
-        return out
+    if xlsx.suffix.lower() == ".xls":
+        return {}
+    wb = load_workbook(xlsx)
+    out = {}
+    for ws in wb.worksheets:
+        if ws.print_area:
+            area = ws.print_area if isinstance(ws.print_area, str) else ",".join(ws.print_area)
+            out[ws.title] = ",".join(p.rsplit("!", 1)[-1].replace("$", "") for p in area.split(","))
+    return out
 
 
 def not_printed(db: sqlite3.Connection, fid: int) -> None:
@@ -983,7 +974,7 @@ def check(db: sqlite3.Connection, run_dir: Path) -> dict:
                     for v in r["values"].values():
                         res["values_in"] += 1
                         want = dict(v, raw=_text(v.get("raw")))
-                        # OCR values capped at inferred, stale / error formula results held back, on purpose
+                        # OCR values capped at inferred, error formula results held back, on purpose
                         fx = doc.get("formulas", {}).get((sh["name"], v["cell"])) if v.get("formula") else None
                         want["status"] = db_status(kind, v.get("status"), fx["flags"] if fx else [])
                         have = got.get((sh["name"], b["id"], r["row"], v.get("at", v["cell"])))

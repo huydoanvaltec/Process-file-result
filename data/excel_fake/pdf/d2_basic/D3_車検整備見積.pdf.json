@@ -1,0 +1,2236 @@
+{
+ "source_xlsx": "data/excel_fake/d2_basic/D3_車検整備見積.xlsx",
+ "source_expected": "data/excel_fake/d2_basic/D3_車検整備見積.json",
+ "pdf": "data/excel_fake/pdf/d2_basic/D3_車検整備見積.pdf",
+ "group": "Mixed",
+ "level": 3,
+ "title": "車検・整備 料金ルールと見積（1シート1件）",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 4,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "料金ルール",
+  "見積① 軽 (R7-11)",
+  "見積② 小型＆代車",
+  "見積③-保留(再見積)"
+ ],
+ "present": [
+  {
+   "sheet": "料金ルール",
+   "addr": "A1",
+   "text": "車検・整備 料金表（税抜・架空）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "A3",
+   "text": "車種区分",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "B3",
+   "text": "当社手数料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "D3",
+   "text": "部品・油脂（目安）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "B4",
+   "text": "基本点検料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "C4",
+   "text": "代行手数料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "D4",
+   "text": "エンジンオイル",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "E4",
+   "text": "ワイパー",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "A5",
+   "text": "軽自動車",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "B5",
+   "text": "16,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "C5",
+   "text": "9,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "D5",
+   "text": "3,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "E5",
+   "text": "2,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "A6",
+   "text": "小型乗用",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "B6",
+   "text": "19,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "C6",
+   "text": "9,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "D6",
+   "text": "4,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "E6",
+   "text": "2,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "A7",
+   "text": "中型乗用",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "B7",
+   "text": "22,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "C7",
+   "text": "11,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "D7",
+   "text": "5,400",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "E7",
+   "text": "2,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "A8",
+   "text": "大型乗用",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "B8",
+   "text": "26,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "C8",
+   "text": "11,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "D8",
+   "text": "6,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "E8",
+   "text": "3,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "A11",
+   "text": "①見積の基本点検料・代行手数料は上表の車種区分による。",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "A12",
+   "text": "②リピーター割引：前回も当社で車検を受けた場合、3,000円を値引きする。",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "A13",
+   "text": "③代車は1日1,100円（3日目以降は無料）。",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "料金ルール",
+   "addr": "A14",
+   "text": "④部品・油脂は目安であり、実際の交換内容により変わる。",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "A1",
+   "text": "車検・整備 御見積書",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "A3",
+   "text": "山口 健 様",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "A4",
+   "text": "車種区分：軽自動車",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "A6",
+   "text": "項目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "B6",
+   "text": "数量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "C6",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "D6",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "A7",
+   "text": "基本点検料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "B7",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "C7",
+   "text": "16,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "D7",
+   "text": "16,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "A8",
+   "text": "代行手数料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "B8",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "C8",
+   "text": "9,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "D8",
+   "text": "9,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "A9",
+   "text": "エンジンオイル交換",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "B9",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "C9",
+   "text": "3,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "D9",
+   "text": "3,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "A10",
+   "text": "ブレーキフルード交換",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "B10",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "C10",
+   "text": "4,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "D10",
+   "text": "4,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "A11",
+   "text": "リピーター割引",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "B11",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "C11",
+   "text": "▲3,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "D11",
+   "text": "▲3,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "C12",
+   "text": "小計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "D12",
+   "text": "30,300",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "C13",
+   "text": "消費税",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "D13",
+   "text": "3,030",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "C14",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積① 軽 (R7-11)",
+   "addr": "D14",
+   "text": "33,330",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "A1",
+   "text": "車検・整備 御見積書",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "A3",
+   "text": "有限会社 さくら運送 御中",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "A4",
+   "text": "車種区分：小型乗用",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "A6",
+   "text": "項目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "B6",
+   "text": "数量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "C6",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "D6",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "A7",
+   "text": "基本点検料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "B7",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "C7",
+   "text": "19,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "D7",
+   "text": "19,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "A8",
+   "text": "代行手数料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "B8",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "C8",
+   "text": "9,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "D8",
+   "text": "9,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "A9",
+   "text": "エンジンオイル交換",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "B9",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "C9",
+   "text": "4,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "D9",
+   "text": "4,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "A10",
+   "text": "ワイパーゴム交換",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "B10",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "C10",
+   "text": "1,300",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "D10",
+   "text": "2,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "A11",
+   "text": "代車（3日）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "B11",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "C11",
+   "text": "1,100",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "D11",
+   "text": "2,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "A12",
+   "text": "リピーター割引",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "D12",
+   "text": "▲3,000",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "C13",
+   "text": "小計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "D13",
+   "text": "37,400",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "C14",
+   "text": "消費税",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "D14",
+   "text": "3,740",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "C15",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積② 小型＆代車",
+   "addr": "D15",
+   "text": "41,140",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "A1",
+   "text": "車検・整備 御見積書",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "A3",
+   "text": "中村 美咲 様",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "A4",
+   "text": "車種区分：中型乗用",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "A6",
+   "text": "項目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "B6",
+   "text": "数量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "C6",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "D6",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "A7",
+   "text": "基本点検料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "B7",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "C7",
+   "text": "22,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "D7",
+   "text": "22,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "A8",
+   "text": "代行手数料",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "B8",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "C8",
+   "text": "11,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "D8",
+   "text": "11,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "A9",
+   "text": "バッテリー交換",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "B9",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "C9",
+   "text": "18,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "D9",
+   "text": "18,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "A10",
+   "text": "タイヤ4本交換",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "B10",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "C10",
+   "text": "12,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "D10",
+   "text": "51,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "C11",
+   "text": "小計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "D11",
+   "text": "102,700",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "C12",
+   "text": "消費税",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "D12",
+   "text": "10,270",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "C13",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "見積③-保留(再見積)",
+   "addr": "D13",
+   "text": "112,970",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "見積① 軽 (R7-11)",
+    "addr": "C7",
+    "text": "=料金ルール!B5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積① 軽 (R7-11)",
+    "addr": "D7",
+    "text": "=B7*C7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積① 軽 (R7-11)",
+    "addr": "C8",
+    "text": "=料金ルール!C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積① 軽 (R7-11)",
+    "addr": "D8",
+    "text": "=B8*C8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積① 軽 (R7-11)",
+    "addr": "D9",
+    "text": "=B9*C9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積① 軽 (R7-11)",
+    "addr": "D10",
+    "text": "=B10*C10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積① 軽 (R7-11)",
+    "addr": "D11",
+    "text": "=B11*C11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積① 軽 (R7-11)",
+    "addr": "D12",
+    "text": "=SUM(D7:D11)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積① 軽 (R7-11)",
+    "addr": "D13",
+    "text": "=ROUNDDOWN(D12*0.1,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積① 軽 (R7-11)",
+    "addr": "D14",
+    "text": "=D12+D13",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積② 小型＆代車",
+    "addr": "C7",
+    "text": "=料金ルール!B6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積② 小型＆代車",
+    "addr": "D7",
+    "text": "=B7*C7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積② 小型＆代車",
+    "addr": "C8",
+    "text": "=料金ルール!C6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積② 小型＆代車",
+    "addr": "D8",
+    "text": "=B8*C8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積② 小型＆代車",
+    "addr": "D9",
+    "text": "=B9*C9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積② 小型＆代車",
+    "addr": "D10",
+    "text": "=B10*C10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積② 小型＆代車",
+    "addr": "D11",
+    "text": "=B11*C11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積② 小型＆代車",
+    "addr": "D13",
+    "text": "=SUM(D7:D12)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積② 小型＆代車",
+    "addr": "D14",
+    "text": "=ROUNDDOWN(D13*0.1,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積② 小型＆代車",
+    "addr": "D15",
+    "text": "=D13+D14",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積③-保留(再見積)",
+    "addr": "C7",
+    "text": "=料金ルール!B7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積③-保留(再見積)",
+    "addr": "D7",
+    "text": "=B7*C7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積③-保留(再見積)",
+    "addr": "C8",
+    "text": "=料金ルール!C7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積③-保留(再見積)",
+    "addr": "D8",
+    "text": "=B8*C8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積③-保留(再見積)",
+    "addr": "D9",
+    "text": "=B9*C9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積③-保留(再見積)",
+    "addr": "D10",
+    "text": "=B10*C10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積③-保留(再見積)",
+    "addr": "D11",
+    "text": "=SUM(D7:D10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積③-保留(再見積)",
+    "addr": "D12",
+    "text": "=ROUNDDOWN(D11*0.1,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積③-保留(再見積)",
+    "addr": "D13",
+    "text": "=D11+D12",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "料金ルール",
+    "addr": null,
+    "text": "料金ルール",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積① 軽 (R7-11)",
+    "addr": null,
+    "text": "見積① 軽 (R7-11)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積② 小型＆代車",
+    "addr": null,
+    "text": "見積② 小型＆代車",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "見積③-保留(再見積)",
+    "addr": null,
+    "text": "見積③-保留(再見積)",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "verification": {
+  "present_total": 129,
+  "present_found": {
+   "exact": 129
+  },
+  "missing": [],
+  "truncated": [],
+  "hashes": {
+   "hash_runs_in_pdf": 0,
+   "numeric_cells_not_found": 0,
+   "pages": []
+  },
+  "absent": {
+   "formula": {
+    "total": 29,
+    "checked": 29,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_sheet": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_row_col": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "outside_print_area": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "comment": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "validation": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hyperlink_target": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "named_range": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "sheet_name": {
+    "total": 4,
+    "checked": 4,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "cell_image_not_rendered": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "libreoffice_blank": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "covered_by_merge": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   }
+  },
+  "absent_found_in_pdf": [],
+  "unexplained_text": []
+ }
+}

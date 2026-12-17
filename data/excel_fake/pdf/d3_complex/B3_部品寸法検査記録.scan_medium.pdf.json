@@ -1,0 +1,1974 @@
+{
+ "source_xlsx": "data/excel_fake/d3_complex/B3_部品寸法検査記録.xlsx",
+ "source_expected": "data/excel_fake/d3_complex/B3_部品寸法検査記録.json",
+ "pdf": "data/excel_fake/pdf/d3_complex/B3_部品寸法検査記録.scan_medium.pdf",
+ "group": "Structured",
+ "level": 3,
+ "title": "部品寸法検査記録",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 2,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "寸法検査"
+ ],
+ "present": [
+  {
+   "sheet": "寸法検査",
+   "addr": "A1",
+   "text": "部品寸法検査記録（シャフト SF-20）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "A2",
+   "text": "凡例:",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "B2",
+   "text": "要再測定",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "C2",
+   "text": "規格外",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "D2",
+   "text": "単位: mm。平均は自動計算。",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ],
+   "split_by_page_break": true,
+   "note": "ô (gộp) nằm vắt qua ranh giới trang: lớp chữ có cả chuỗi ở trang đầu, một phần lặp lại ở trang 1; hình in ở mỗi trang chỉ hiện phần nằm trong trang nên bản quét có thể thiếu chữ"
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "A4",
+   "text": "ロットNo",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "B4",
+   "text": "検査日",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "C4",
+   "text": "寸法検査",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "I4",
+   "text": "外観検査",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "K4",
+   "text": "検査者",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "C5",
+   "text": "外径 φ20.000±0.050",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "F5",
+   "text": "全長 50.00±0.10",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "I5",
+   "text": "目視",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "C6",
+   "text": "測定1",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "D6",
+   "text": "測定2",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "E6",
+   "text": "平均",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "F6",
+   "text": "測定1",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "G6",
+   "text": "測定2",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "H6",
+   "text": "平均",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "I6",
+   "text": "キズ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "J6",
+   "text": "バリ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "A7",
+   "text": "L25-1101",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "B7",
+   "text": "2025/11/04",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "C7",
+   "text": "19.998",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "D7",
+   "text": "20.002",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "E7",
+   "text": "20.000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "F7",
+   "text": "50.02",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "G7",
+   "text": "49.98",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "H7",
+   "text": "50.00",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "I7",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "J7",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "K7",
+   "text": "小林",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "A8",
+   "text": "L25-1102",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "B8",
+   "text": "2025/11/04",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "C8",
+   "text": "20.010",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "D8",
+   "text": "20.014",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "E8",
+   "text": "20.012",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "F8",
+   "text": "50.04",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "G8",
+   "text": "50.06",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "H8",
+   "text": "50.05",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "I8",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "J8",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "K8",
+   "text": "小林",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "A9",
+   "text": "L25-1103",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "B9",
+   "text": "2025/11/05",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "C9",
+   "text": "20.046",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "D9",
+   "text": "20.050",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "E9",
+   "text": "20.048",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "F9",
+   "text": "50.01",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "G9",
+   "text": "49.99",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "H9",
+   "text": "50.00",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "I9",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "J9",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "K9",
+   "text": "大野",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "A10",
+   "text": "L25-1104",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "B10",
+   "text": "2025/11/05",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "C10",
+   "text": "19.990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "D10",
+   "text": "19.994",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "E10",
+   "text": "19.992",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "F10",
+   "text": "50.12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "G10",
+   "text": "50.10",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "H10",
+   "text": "50.11",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "I10",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "J10",
+   "text": "有",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "K10",
+   "text": "大野",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "A11",
+   "text": "L25-1105",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "B11",
+   "text": "2025/11/06",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "C11",
+   "text": "20.004",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "D11",
+   "text": "20.000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "E11",
+   "text": "20.002",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "F11",
+   "text": "49.96",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "G11",
+   "text": "49.94",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "H11",
+   "text": "49.95",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "I11",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "J11",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "K11",
+   "text": "小林",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "A12",
+   "text": "L25-1106",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "B12",
+   "text": "2025/11/06",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "C12",
+   "text": "19.944",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "D12",
+   "text": "19.948",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "E12",
+   "text": "19.946",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "F12",
+   "text": "50.00",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "G12",
+   "text": "50.02",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "H12",
+   "text": "50.01",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "I12",
+   "text": "有",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "J12",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "K12",
+   "text": "高田",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "A13",
+   "text": "L25-1107",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "B13",
+   "text": "2025/11/07",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "C13",
+   "text": "20.020",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "D13",
+   "text": "20.024",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "E13",
+   "text": "20.022",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "F13",
+   "text": "50.08",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "G13",
+   "text": "50.06",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "H13",
+   "text": "50.07",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "I13",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "J13",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "K13",
+   "text": "高田",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "A14",
+   "text": "L25-1108",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "B14",
+   "text": "2025/11/07",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "C14",
+   "text": "20.002",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "D14",
+   "text": "19.998",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "E14",
+   "text": "20.000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "F14",
+   "text": "50.00",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "G14",
+   "text": "50.00",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "H14",
+   "text": "50.00",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "I14",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "J14",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "K14",
+   "text": "小林",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "A15",
+   "text": "L25-1109",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "B15",
+   "text": "2025/11/10",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "C15",
+   "text": "19.980",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "D15",
+   "text": "19.984",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "E15",
+   "text": "19.982",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "F15",
+   "text": "49.92",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "G15",
+   "text": "49.90",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "H15",
+   "text": "49.91",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "I15",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "J15",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "K15",
+   "text": "大野",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "A16",
+   "text": "L25-1110",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "B16",
+   "text": "2025/11/10",
+   "source": "cell",
+   "type": "date",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "C16",
+   "text": "20.012",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "D16",
+   "text": "20.016",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "E16",
+   "text": "20.014",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "F16",
+   "text": "50.04",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "G16",
+   "text": "50.02",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "H16",
+   "text": "50.03",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "I16",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "J16",
+   "text": "無",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "寸法検査",
+   "addr": "K16",
+   "text": "高田",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "寸法検査",
+    "addr": "E7",
+    "text": "=AVERAGE(C7:D7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "H7",
+    "text": "=AVERAGE(F7:G7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "E8",
+    "text": "=AVERAGE(C8:D8)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "H8",
+    "text": "=AVERAGE(F8:G8)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "E9",
+    "text": "=AVERAGE(C9:D9)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "H9",
+    "text": "=AVERAGE(F9:G9)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "E10",
+    "text": "=AVERAGE(C10:D10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "H10",
+    "text": "=AVERAGE(F10:G10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "E11",
+    "text": "=AVERAGE(C11:D11)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "H11",
+    "text": "=AVERAGE(F11:G11)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "E12",
+    "text": "=AVERAGE(C12:D12)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "H12",
+    "text": "=AVERAGE(F12:G12)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "E13",
+    "text": "=AVERAGE(C13:D13)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "H13",
+    "text": "=AVERAGE(F13:G13)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "E14",
+    "text": "=AVERAGE(C14:D14)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "H14",
+    "text": "=AVERAGE(F14:G14)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "E15",
+    "text": "=AVERAGE(C15:D15)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "H15",
+    "text": "=AVERAGE(F15:G15)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "E16",
+    "text": "=AVERAGE(C16:D16)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "寸法検査",
+    "addr": "H16",
+    "text": "=AVERAGE(F16:G16)",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "寸法検査",
+    "addr": null,
+    "text": "寸法検査",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d3_complex/B3_部品寸法検査記録.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "medium",
+  "seed": [
+   20261119,
+   3085131442,
+   1
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    0.8,
+    1.2
+   ],
+   "shift_px": 10,
+   "contrast": 0.85,
+   "paper": 238,
+   "blur": 0.8,
+   "noise": 8.0,
+   "speckle": 0.0005,
+   "lighting": 0.08,
+   "fold": 0.0,
+   "jpeg_q": 60,
+   "tint": [
+    1.0,
+    0.985,
+    0.95
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": -1.178,
+    "shift_px": [
+     0,
+     3
+    ],
+    "lighting_dir_rad": 2.877
+   },
+   {
+    "page": 2,
+    "skew_deg": -1.193,
+    "shift_px": [
+     4,
+     10
+    ],
+    "lighting_dir_rad": 0.875
+   }
+  ]
+ }
+}

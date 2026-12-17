@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-17",
   "days": [
     {
       "id": "D1",
@@ -1243,6 +1243,16 @@
           "fix": "So số ô mỗi dòng với số cột tiêu đề, lệch thì gắn cờ; dòng lặp ở đầu mọi trang coi là đầu trang."
         }
       ]
+    },
+    {
+      "id": "D16",
+      "title": "Chia vùng trong file Excel thật (bộ 見積書サンプル_4)",
+      "goal": "Xem các công cụ có sẵn trả ra được những gì để chia một sheet Excel thành vùng: phần biểu mẫu, phần ngoài vùng in, ghi chú, bảng nội bộ, sheet 記入例.",
+      "status": "xong",
+      "date": "2026-12-17",
+      "summary": "Chạy openpyxl, ks-xlsx-parser và phần đọc text box trên 121 file (60 cặp yêu cầu và báo giá của một công ty). Báo giá: vùng in cộng khối ks tách được phần in cho khách khỏi phần nội bộ, 631 khối trong và 543 khối ngoài vùng in, không khối nào cắt ngang. Yêu cầu: vùng in chính là form, nhưng ks cắt form thành từng ô (trung bình 86 khối mỗi sheet MOTTEL). Form 多拠点用 không có vùng in ở 20/20 sheet. 入力規則 có ở mọi sheet yêu cầu. Ghép form với 記入例 theo vị trí nhãn: trên MOTTEL ghép được 74/74 file có 記入例; một dòng chèn thêm (多拠点用 6-14) làm cách so này trượt.",
+      "view": "d16",
+      "items": []
     }
   ]
 }

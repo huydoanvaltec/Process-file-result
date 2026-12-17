@@ -1,0 +1,3487 @@
+{
+ "source_xlsx": "data/excel_fake/core/B4_アパレル在庫表.xlsx",
+ "source_expected": "data/excel_fake/core/B4_アパレル在庫表.json",
+ "pdf": "data/excel_fake/pdf/core/B4_アパレル在庫表.scan_light.pdf",
+ "group": "Structured",
+ "level": 4,
+ "title": "アパレル在庫表",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 3,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "在庫",
+  "価格改定"
+ ],
+ "present": [
+  {
+   "sheet": "在庫",
+   "addr": "A1",
+   "text": "在庫表（2025年11月15日時点）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A3",
+   "text": "SKU",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B3",
+   "text": "品名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C3",
+   "text": "カラー",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D3",
+   "text": "サイズ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E3",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F3",
+   "text": "在庫数",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G3",
+   "text": "在庫金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H3",
+   "text": "状態",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "J3",
+   "text": "サイズ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "K3",
+   "text": "SKU数",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "L3",
+   "text": "在庫金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A4",
+   "text": "AP-1000",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B4",
+   "text": "ベーシックTシャツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C4",
+   "text": "白",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D4",
+   "text": "S",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E4",
+   "text": "1,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F4",
+   "text": "15",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G4",
+   "text": "29,850",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H4",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "J4",
+   "text": "S",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "K4",
+   "text": "8",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "L4",
+   "text": "515,690",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A5",
+   "text": "AP-1003",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B5",
+   "text": "ベーシックTシャツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C5",
+   "text": "白",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D5",
+   "text": "M",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E5",
+   "text": "1,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F5",
+   "text": "19",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G5",
+   "text": "37,810",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H5",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "J5",
+   "text": "M",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "K5",
+   "text": "8",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "L5",
+   "text": "476,180",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A6",
+   "text": "AP-1006",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B6",
+   "text": "ベーシックTシャツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C6",
+   "text": "白",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D6",
+   "text": "L",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E6",
+   "text": "1,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F6",
+   "text": "6",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G6",
+   "text": "11,940",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H6",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "J6",
+   "text": "L",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "K6",
+   "text": "8",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "L6",
+   "text": "530,840",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A7",
+   "text": "AP-1009",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B7",
+   "text": "ベーシックTシャツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C7",
+   "text": "紺",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D7",
+   "text": "S",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E7",
+   "text": "1,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F7",
+   "text": "25",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G7",
+   "text": "49,750",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H7",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A8",
+   "text": "AP-1012",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B8",
+   "text": "ベーシックTシャツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C8",
+   "text": "紺",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D8",
+   "text": "M",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E8",
+   "text": "1,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F8",
+   "text": "30",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G8",
+   "text": "59,700",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H8",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A9",
+   "text": "AP-1015",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B9",
+   "text": "ベーシックTシャツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C9",
+   "text": "紺",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D9",
+   "text": "L",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E9",
+   "text": "1,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F9",
+   "text": "9",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G9",
+   "text": "17,910",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H9",
+   "text": "廃番",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A10",
+   "text": "AP-1018",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B10",
+   "text": "オックスフォードシャツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C10",
+   "text": "白",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D10",
+   "text": "S",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E10",
+   "text": "3,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F10",
+   "text": "5",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G10",
+   "text": "19,950",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H10",
+   "text": "廃番",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A11",
+   "text": "AP-1021",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B11",
+   "text": "オックスフォードシャツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C11",
+   "text": "白",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D11",
+   "text": "M",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E11",
+   "text": "3,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F11",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G11",
+   "text": "15,960",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H11",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A12",
+   "text": "AP-1024",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B12",
+   "text": "オックスフォードシャツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C12",
+   "text": "白",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D12",
+   "text": "L",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E12",
+   "text": "3,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F12",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G12",
+   "text": "3,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H12",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A13",
+   "text": "AP-1027",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B13",
+   "text": "オックスフォードシャツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C13",
+   "text": "紺",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D13",
+   "text": "S",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E13",
+   "text": "3,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F13",
+   "text": "25",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G13",
+   "text": "99,750",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H13",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A14",
+   "text": "AP-1030",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B14",
+   "text": "オックスフォードシャツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C14",
+   "text": "紺",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D14",
+   "text": "M",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E14",
+   "text": "3,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F14",
+   "text": "35",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G14",
+   "text": "139,650",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H14",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A15",
+   "text": "AP-1033",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B15",
+   "text": "オックスフォードシャツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C15",
+   "text": "紺",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D15",
+   "text": "L",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E15",
+   "text": "3,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F15",
+   "text": "18",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G15",
+   "text": "71,820",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H15",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A16",
+   "text": "AP-1036",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B16",
+   "text": "チノパンツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C16",
+   "text": "白",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D16",
+   "text": "S",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E16",
+   "text": "4,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F16",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G16",
+   "text": "14,970",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H16",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A17",
+   "text": "AP-1039",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B17",
+   "text": "チノパンツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C17",
+   "text": "白",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D17",
+   "text": "M",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E17",
+   "text": "4,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F17",
+   "text": "14",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G17",
+   "text": "69,860",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H17",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A18",
+   "text": "AP-1042",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B18",
+   "text": "チノパンツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C18",
+   "text": "白",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D18",
+   "text": "L",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E18",
+   "text": "4,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F18",
+   "text": "33",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G18",
+   "text": "164,670",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H18",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A19",
+   "text": "AP-1045",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B19",
+   "text": "チノパンツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C19",
+   "text": "紺",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D19",
+   "text": "S",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E19",
+   "text": "4,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F19",
+   "text": "34",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G19",
+   "text": "169,660",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H19",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A20",
+   "text": "AP-1048",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B20",
+   "text": "チノパンツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C20",
+   "text": "紺",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D20",
+   "text": "M",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E20",
+   "text": "4,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F20",
+   "text": "23",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G20",
+   "text": "114,770",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H20",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A21",
+   "text": "AP-1051",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B21",
+   "text": "チノパンツ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C21",
+   "text": "紺",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D21",
+   "text": "L",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E21",
+   "text": "4,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F21",
+   "text": "17",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G21",
+   "text": "84,830",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H21",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A22",
+   "text": "AP-1054",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B22",
+   "text": "パーカー",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C22",
+   "text": "白",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D22",
+   "text": "S",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E22",
+   "text": "5,490",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F22",
+   "text": "11",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G22",
+   "text": "60,390",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H22",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A23",
+   "text": "AP-1057",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B23",
+   "text": "パーカー",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C23",
+   "text": "白",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D23",
+   "text": "M",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E23",
+   "text": "5,490",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F23",
+   "text": "6",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G23",
+   "text": "32,940",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H23",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A24",
+   "text": "AP-1060",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B24",
+   "text": "パーカー",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C24",
+   "text": "白",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D24",
+   "text": "L",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E24",
+   "text": "5,490",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F24",
+   "text": "16",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G24",
+   "text": "87,840",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H24",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A25",
+   "text": "AP-1063",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B25",
+   "text": "パーカー",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C25",
+   "text": "紺",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D25",
+   "text": "S",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E25",
+   "text": "5,490",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F25",
+   "text": "13",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G25",
+   "text": "71,370",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H25",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A26",
+   "text": "AP-1066",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B26",
+   "text": "パーカー",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C26",
+   "text": "紺",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D26",
+   "text": "M",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E26",
+   "text": "5,490",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F26",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G26",
+   "text": "5,490",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H26",
+   "text": "予約",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A27",
+   "text": "AP-1069",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "B27",
+   "text": "パーカー",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "C27",
+   "text": "紺",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "D27",
+   "text": "L",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "E27",
+   "text": "5,490",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F27",
+   "text": "16",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G27",
+   "text": "87,840",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "H27",
+   "text": "販売中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "A28",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "F28",
+   "text": "331",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "在庫",
+   "addr": "G28",
+   "text": "1,522,710",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "A1",
+   "text": "SKU",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "B1",
+   "text": "新単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "C1",
+   "text": "現単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "A2",
+   "text": "AP-1000",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "B2",
+   "text": "2,190",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "C2",
+   "text": "1,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "A3",
+   "text": "AP-1012",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "B3",
+   "text": "4,290",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "C3",
+   "text": "1,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "A4",
+   "text": "AP-9999",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "B4",
+   "text": "990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "C4",
+   "text": "#N/A",
+   "source": "cell",
+   "type": "error",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "A5",
+   "text": "AP-1030",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "B5",
+   "text": "5,290",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "価格改定",
+   "addr": "C5",
+   "text": "3,990",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "在庫",
+    "addr": "G4",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "K4",
+    "text": "=COUNTIF(在庫表[サイズ],J4)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "L4",
+    "text": "=SUMIFS(在庫表[在庫金額],在庫表[サイズ],J4)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G5",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "K5",
+    "text": "=COUNTIF(在庫表[サイズ],J5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "L5",
+    "text": "=SUMIFS(在庫表[在庫金額],在庫表[サイズ],J5)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G6",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "K6",
+    "text": "=COUNTIF(在庫表[サイズ],J6)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "L6",
+    "text": "=SUMIFS(在庫表[在庫金額],在庫表[サイズ],J6)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G7",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G8",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G9",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G10",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G11",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G12",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G13",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G14",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G15",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G16",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G17",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G18",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G19",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G20",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G21",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G22",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G23",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G24",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G25",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G26",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G27",
+    "text": "=在庫表[[#This Row],[単価]]*在庫表[[#This Row],[在庫数]]",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "F28",
+    "text": "=SUBTOTAL(109,在庫表[在庫数])",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "G28",
+    "text": "=SUBTOTAL(109,在庫表[在庫金額])",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格改定",
+    "addr": "C2",
+    "text": "=VLOOKUP(A2,在庫表[[SKU]:[単価]],5,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格改定",
+    "addr": "C3",
+    "text": "=VLOOKUP(A3,在庫表[[SKU]:[単価]],5,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格改定",
+    "addr": "C4",
+    "text": "=VLOOKUP(A4,在庫表[[SKU]:[単価]],5,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "価格改定",
+    "addr": "C5",
+    "text": "=VLOOKUP(A5,在庫表[[SKU]:[単価]],5,FALSE)",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [
+   {
+    "sheet": "在庫",
+    "addr": "H4:H27",
+    "text": "販売中",
+    "checkable": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "H4:H27",
+    "text": "廃番",
+    "checkable": false
+   },
+   {
+    "sheet": "在庫",
+    "addr": "H4:H27",
+    "text": "予約",
+    "checkable": false
+   }
+  ],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "在庫",
+    "addr": null,
+    "text": "在庫",
+    "checkable": false
+   },
+   {
+    "sheet": "価格改定",
+    "addr": null,
+    "text": "価格改定",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/core/B4_アパレル在庫表.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "light",
+  "seed": [
+   20261119,
+   2464095174,
+   0
+  ],
+  "params": {
+   "dpi": 300,
+   "color": false,
+   "skew_deg": [
+    0.1,
+    0.5
+   ],
+   "shift_px": 6,
+   "contrast": 0.95,
+   "paper": 248,
+   "blur": 0.3,
+   "noise": 3.0,
+   "speckle": 0.0,
+   "lighting": 0.0,
+   "fold": 0.0,
+   "jpeg_q": 85,
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": 0.312,
+    "shift_px": [
+     -4,
+     1
+    ]
+   },
+   {
+    "page": 2,
+    "skew_deg": 0.122,
+    "shift_px": [
+     1,
+     -5
+    ]
+   },
+   {
+    "page": 3,
+    "skew_deg": 0.338,
+    "shift_px": [
+     -5,
+     -1
+    ]
+   }
+  ]
+ }
+}

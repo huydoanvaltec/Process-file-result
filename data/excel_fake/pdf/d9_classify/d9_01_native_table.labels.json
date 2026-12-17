@@ -1,0 +1,93 @@
+{
+ "file": "data/excel_fake/pdf/d9_classify/d9_01_native_table.pdf",
+ "pages": 4,
+ "class": "native",
+ "content_class": "table_heavy",
+ "content_chars": {
+  "table": 1924,
+  "text": 0
+ },
+ "edge_cases": [],
+ "page_labels": [
+  {
+   "source_xlsx": "data/excel_fake/core/B1_文具商品マスタ.xlsx",
+   "source_page": 1,
+   "construction": "native",
+   "content": "table",
+   "content_chars": {
+    "table": 1560,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 1,
+   "has_text_layer": true,
+   "text_layer_chars": 1560,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/B3_園芸資材卸価格表.xlsx",
+   "source_page": 1,
+   "construction": "native",
+   "content": "table",
+   "content_chars": {
+    "table": 56,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 2,
+   "has_text_layer": true,
+   "text_layer_chars": 56,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/B3_園芸資材卸価格表.xlsx",
+   "source_page": 2,
+   "construction": "native",
+   "content": "table",
+   "content_chars": {
+    "table": 234,
+    "text": 0,
+    "other": 28
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 3,
+   "has_text_layer": true,
+   "text_layer_chars": 299,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/B3_園芸資材卸価格表.xlsx",
+   "source_page": 3,
+   "construction": "native",
+   "content": "table",
+   "content_chars": {
+    "table": 74,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 4,
+   "has_text_layer": true,
+   "text_layer_chars": 103,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  }
+ ]
+}

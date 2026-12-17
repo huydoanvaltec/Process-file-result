@@ -7,12 +7,10 @@
                    - a 3-D reference ('S1:S3'!A1) gives one reference per sheet, in the workbook's sheet order
                    - a reference to another workbook ('[1]Sheet'!A1) names that workbook's file
                    - LET / LAMBDA parameter names (_xlpm.) are not references
-                 INDIRECT / OFFSET: the cells they finally read are known only when the formula is computed. With
-                 --resolve, LibreOffice computes them: every INDIRECT(...) / OFFSET(...) call of a formula (or of a
-                 defined name it uses) is copied into helper cells below the used part of the same sheet as
-                 ROW / COLUMN / ROWS / COLUMNS / SHEET of the call, in a copy of the workbook that LibreOffice
-                 recalculates; the range they give is added to the cell's `resolved` and `reads`. Either way the
-                 cell is flagged `indirect` for a reviewer (the cells read can change when the data changes)
+                 INDIRECT / OFFSET: the cells they finally read are known only when the formula is computed. The
+                 reader computes nothing: the cell is flagged `indirect` for a reviewer (the cells read can change
+                 when the data changes). A bench may give the cells they read (`resolved`, from
+                 bench.lo_tools.resolve_dynamic); they are then added to the cell's `resolved` and `reads`
     sheet edges  source sheet -> sheet of the formula, when a formula reads another sheet (another workbook is one
                  node)
     tree         parent <- child when the parent formula is a plain sum (SUM, SUBTOTAL 9/109, AGGREGATE 9, or
@@ -26,10 +24,11 @@
 
 Values (to know which cells hold numbers) are the values saved in the file (python-calamine, as in D4).
 
-With --all, the days before are kept in the same run (`workbook_all`): ks-xlsx-parser splits the sheets once (D3),
-ingest.formula_layers gives the three layers and flags of every formula cell placed in those blocks (D4), and this
-module the graph over the same blocks (D5, with --resolve). Tools: openpyxl, python-calamine, LibreOffice,
-ks-xlsx-parser, as in D4. The graph is then put on the D4 cells (`annotate`):
+With --all, the days before are kept in the same run (`workbook_all`, the reader): ks-xlsx-parser splits the sheets
+once (D3), ingest.formula_layers gives the layers and flags of every formula cell placed in those blocks (D4), and this
+module the graph over the same blocks (D5). The reader runs no LibreOffice (decided 2026-12-17): nothing is
+recalculated and INDIRECT / OFFSET are not resolved (the cell stays flagged indirect). Tools: openpyxl,
+python-calamine, ks-xlsx-parser. The graph is then put on the D4 cells (`annotate`):
     role, parts      the cell's place in the tree of sums and the cells it adds up
     reads_resolved   the cells an INDIRECT / OFFSET of the cell finally reads
     affected_by      for a cell after a flagged one: [{cell, flags}] of the cells it takes a wrong or unsure number from
@@ -38,7 +37,7 @@ ks-xlsx-parser, as in D4. The graph is then put on the D4 cells (`annotate`):
     totals           every total of the tree, and every formula cell with a number that no formula reads (an end
                      result such as a margin rate), with the flagged cells upstream of it (none: nothing found to doubt)
 
-Usage: .venv/bin/python -m ingest.relations book.xlsx [out.json] [--resolve] [--blocks] [--all] [--with other.xlsx ...]
+Usage: .venv/bin/python -m ingest.relations book.xlsx [out.json] [--blocks] [--all] [--with other.xlsx ...]
 """
 
 from __future__ import annotations
@@ -46,7 +45,6 @@ from __future__ import annotations
 import json
 import re
 import sys
-import tempfile
 import time
 from pathlib import Path
 
@@ -54,7 +52,7 @@ import openpyxl
 from openpyxl.formula.tokenizer import Tokenizer
 from openpyxl.utils import column_index_from_string, get_column_letter
 
-from ingest.formula_layers import _json, ks_blocks, read_values, recalculated
+from ingest.formula_layers import _json, ks_blocks, read_values
 
 BIG = 1_048_576
 CELL = re.compile(r"\$?([A-Z]{1,3})\$?(\d+)(?::\$?([A-Z]{1,3})\$?(\d+))?$")
@@ -247,40 +245,6 @@ def calls(text: str) -> list[str]:
     return out
 
 
-def resolve_dynamic(wb: Workbook) -> dict[str, list[str]]:
-    """{formula cell: keys of the cells its INDIRECT / OFFSET calls read}, computed by LibreOffice."""
-    asks = []  # (formula cell, sheet, call)
-    for t, f in wb.formulas.items():
-        here = t.rsplit("!", 1)[0]
-        texts = [f] + [wb.name(here, x) or "" for x in operands(f) if rect(split_ref(x, here)[1]) is None]
-        for text in texts:
-            for c in calls(text):
-                asks.append((t, here, c))
-    if not asks:
-        return {}
-    book = openpyxl.load_workbook(wb.path)
-    with tempfile.TemporaryDirectory() as tmp:
-        place = {}
-        for i, (t, here, c) in enumerate(asks):
-            ws = book[here]
-            row = ws.max_row + 5 if i == 0 or asks[i - 1][1] != here else place[i - 1][1] + 1
-            for j, fn in enumerate(("ROW", "COLUMN", "ROWS", "COLUMNS", "_xlfn.SHEET")):
-                ws.cell(row=row, column=1 + j).value = f"={fn}({c})"
-            place[i] = (here, row)
-        book.save(Path(tmp) / "helper.xlsx")
-        vals = recalculated(Path(tmp) / "helper.xlsx")
-    out: dict[str, list[str]] = {}
-    for i, (t, here, c) in enumerate(asks):
-        s, row = place[i]
-        got = [vals.get((s, f"{get_column_letter(1 + j)}{row}")) for j in range(5)]
-        if not all(is_number(v) for v in got):
-            continue  # LibreOffice could not compute the call: the cell stays flagged, nothing is guessed
-        r, c1, n, m, sh = (int(v) for v in got)
-        if 1 <= sh <= len(wb.sheets):
-            out.setdefault(t, []).append(key(wb.sheets[sh - 1], (r, c1, r + n - 1, c1 + m - 1)))
-    return out
-
-
 def is_number(v) -> bool:
     return isinstance(v, (int, float)) and not isinstance(v, bool)
 
@@ -313,11 +277,12 @@ def table_edges(wb: Workbook, refs: dict[str, list[str]], blocks: list[dict]) ->
     return sorted(out)
 
 
-def analyse(path: str | Path, resolve: bool = False, blocks: bool | list = False) -> dict:
-    """`blocks`: True runs ks-xlsx-parser; a list gives the blocks it already returned."""
+def analyse(path: str | Path, resolved: dict | None = None, blocks: bool | list = False) -> dict:
+    """`blocks`: True runs ks-xlsx-parser; a list gives the blocks it already returned. `resolved`: the cells each
+    INDIRECT / OFFSET reads, when a bench computed them."""
     t0 = time.time()
     wb = Workbook(Path(path))
-    dyn = resolve_dynamic(wb) if resolve else {}
+    dyn = resolved or {}
     refs, cells = {}, {}
     for t, f in wb.formulas.items():
         here = t.rsplit("!", 1)[0]
@@ -452,7 +417,7 @@ def workbook_all(path: str | Path, companions: list | None = None) -> dict:
     blocks = ks_blocks(path)
     layers = layers_of(path, companions=companions)
     _place(layers, blocks)
-    relations = analyse(path, resolve=True, blocks=blocks)
+    relations = analyse(path, blocks=blocks)
     annotate(layers, relations)
     return {"file": path.name, "blocks": blocks, "layers": layers, "relations": relations,
             "_seconds": round(time.time() - t0, 3)}
@@ -463,7 +428,7 @@ def main(args: list[str]) -> None:
     args = args[:args.index("--with")] if "--with" in args else args
     files = [a for a in args if not a.startswith("--")]
     out = workbook_all(files[0], companions) if "--all" in args else \
-        analyse(files[0], resolve="--resolve" in args, blocks="--blocks" in args)
+        analyse(files[0], blocks="--blocks" in args)
     text = json.dumps(out, ensure_ascii=False, indent=1, default=_json)
     if len(files) > 1:
         Path(files[1]).write_text(text, encoding="utf-8")

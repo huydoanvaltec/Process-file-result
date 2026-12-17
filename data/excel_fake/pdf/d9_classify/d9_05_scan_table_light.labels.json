@@ -1,0 +1,118 @@
+{
+ "file": "data/excel_fake/pdf/d9_classify/d9_05_scan_table_light.pdf",
+ "pages": 5,
+ "class": "scanned",
+ "content_class": "table_heavy",
+ "content_chars": {
+  "table": 1477,
+  "text": 0
+ },
+ "edge_cases": [],
+ "page_labels": [
+  {
+   "source_xlsx": "data/excel_fake/core/B2_顧客リスト.xlsx",
+   "source_page": 1,
+   "construction": "scan:light",
+   "content": "table",
+   "content_chars": {
+    "table": 550,
+    "text": 0,
+    "other": 23
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "light",
+   "has_text_layer_construction": false,
+   "page": 1,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/B2_顧客リスト.xlsx",
+   "source_page": 2,
+   "construction": "scan:light",
+   "content": "table",
+   "content_chars": {
+    "table": 221,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "light",
+   "has_text_layer_construction": false,
+   "page": 2,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/B4_アパレル在庫表.xlsx",
+   "source_page": 1,
+   "construction": "scan:light",
+   "content": "table",
+   "content_chars": {
+    "table": 578,
+    "text": 0,
+    "other": 32
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "light",
+   "has_text_layer_construction": false,
+   "page": 3,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/B4_アパレル在庫表.xlsx",
+   "source_page": 2,
+   "construction": "scan:light",
+   "content": "table",
+   "content_chars": {
+    "table": 96,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "light",
+   "has_text_layer_construction": false,
+   "page": 4,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/B4_アパレル在庫表.xlsx",
+   "source_page": 3,
+   "construction": "scan:light",
+   "content": "table",
+   "content_chars": {
+    "table": 32,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "light",
+   "has_text_layer_construction": false,
+   "page": 5,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  }
+ ]
+}

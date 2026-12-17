@@ -1,0 +1,2068 @@
+{
+ "source_xlsx": "data/excel_fake/d4_formula/B1_送風機_部品構成表.xlsx",
+ "source_expected": "data/excel_fake/d4_formula/B1_送風機_部品構成表.json",
+ "pdf": "data/excel_fake/pdf/d4_formula/B1_送風機_部品構成表.pdf",
+ "group": "Structured",
+ "level": 1,
+ "title": "小型送風機 部品構成表（BOM）",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 1,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "部品構成表"
+ ],
+ "present": [
+  {
+   "sheet": "部品構成表",
+   "addr": "A1",
+   "text": "品番",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B1",
+   "text": "部品名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C1",
+   "text": "員数",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D1",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E1",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F1",
+   "text": "構成比",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A2",
+   "text": "FB-M01",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B2",
+   "text": "モーター",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C2",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D2",
+   "text": "2,480",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E2",
+   "text": "2,480",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F2",
+   "text": "40.1%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A3",
+   "text": "FB-F02",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B3",
+   "text": "ファン羽根",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C3",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D3",
+   "text": "365",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E3",
+   "text": "365",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F3",
+   "text": "5.9%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A4",
+   "text": "FB-C03",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B4",
+   "text": "ケース上",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C4",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D4",
+   "text": "410",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E4",
+   "text": "410",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F4",
+   "text": "6.6%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A5",
+   "text": "FB-C04",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B5",
+   "text": "ケース下",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C5",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D5",
+   "text": "430",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E5",
+   "text": "430",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F5",
+   "text": "7.0%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A6",
+   "text": "FB-G05",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B6",
+   "text": "前面ガード",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C6",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D6",
+   "text": "220",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E6",
+   "text": "220",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F6",
+   "text": "3.6%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A7",
+   "text": "FB-G06",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B7",
+   "text": "後面ガード",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C7",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D7",
+   "text": "205",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E7",
+   "text": "205",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F7",
+   "text": "3.3%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A8",
+   "text": "FB-S07",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B8",
+   "text": "スイッチ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C8",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D8",
+   "text": "145",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E8",
+   "text": "145",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F8",
+   "text": "2.3%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A9",
+   "text": "FB-K08",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B9",
+   "text": "電源コード",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C9",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D9",
+   "text": "190",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E9",
+   "text": "190",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F9",
+   "text": "3.1%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A10",
+   "text": "FB-N09",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B10",
+   "text": "ネジM4",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C10",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D10",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E10",
+   "text": "36",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F10",
+   "text": "0.6%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A11",
+   "text": "FB-N10",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B11",
+   "text": "ネジM3",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C11",
+   "text": "8",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D11",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E11",
+   "text": "16",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F11",
+   "text": "0.3%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A12",
+   "text": "FB-W11",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B12",
+   "text": "ワッシャー",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C12",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D12",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E12",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F12",
+   "text": "0.2%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A13",
+   "text": "FB-R12",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B13",
+   "text": "防振ゴム",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C13",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D13",
+   "text": "18",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E13",
+   "text": "72",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F13",
+   "text": "1.2%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A14",
+   "text": "FB-P13",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B14",
+   "text": "制御基板",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C14",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D14",
+   "text": "860",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E14",
+   "text": "860",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F14",
+   "text": "13.9%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A15",
+   "text": "FB-E14",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B15",
+   "text": "コンデンサ",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C15",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D15",
+   "text": "42",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E15",
+   "text": "84",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F15",
+   "text": "1.4%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A16",
+   "text": "FB-L15",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B16",
+   "text": "銘板ラベル",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C16",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D16",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E16",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F16",
+   "text": "0.2%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A17",
+   "text": "FB-D16",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B17",
+   "text": "取扱説明書",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C17",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D17",
+   "text": "35",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E17",
+   "text": "35",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F17",
+   "text": "0.6%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A18",
+   "text": "FB-B17",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B18",
+   "text": "化粧箱",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C18",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D18",
+   "text": "120",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E18",
+   "text": "120",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F18",
+   "text": "1.9%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A19",
+   "text": "FB-B18",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B19",
+   "text": "緩衝材",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C19",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D19",
+   "text": "28",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E19",
+   "text": "56",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F19",
+   "text": "0.9%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A20",
+   "text": "FB-T19",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B20",
+   "text": "脚部",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C20",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D20",
+   "text": "260",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E20",
+   "text": "260",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F20",
+   "text": "4.2%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "A21",
+   "text": "FB-H20",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "B21",
+   "text": "首振りギア",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "C21",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "D21",
+   "text": "175",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "E21",
+   "text": "175",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "部品構成表",
+   "addr": "F21",
+   "text": "2.8%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "部品構成表",
+    "addr": "E2",
+    "text": "=C2*D2",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F2",
+    "text": "=E2/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E3",
+    "text": "=C3*D3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F3",
+    "text": "=E3/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E4",
+    "text": "=C4*D4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F4",
+    "text": "=E4/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E5",
+    "text": "=C5*D5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F5",
+    "text": "=E5/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E6",
+    "text": "=C6*D6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F6",
+    "text": "=E6/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E7",
+    "text": "=C7*D7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F7",
+    "text": "=E7/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E8",
+    "text": "=C8*D8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F8",
+    "text": "=E8/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E9",
+    "text": "=C9*D9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F9",
+    "text": "=E9/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E10",
+    "text": "=C10*D10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F10",
+    "text": "=E10/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E11",
+    "text": "=C11*D11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F11",
+    "text": "=E11/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E12",
+    "text": "=C12*D12",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F12",
+    "text": "=E12/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E13",
+    "text": "=C13*D13",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F13",
+    "text": "=E13/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E14",
+    "text": "=C14*D14",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F14",
+    "text": "=E14/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E15",
+    "text": "=C15*D15",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F15",
+    "text": "=E15/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E16",
+    "text": "=C16*D16",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F16",
+    "text": "=E16/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E17",
+    "text": "=C17*D17",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F17",
+    "text": "=E17/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E18",
+    "text": "=C18*D18",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F18",
+    "text": "=E18/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E19",
+    "text": "=C19*D19",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F19",
+    "text": "=E19/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E20",
+    "text": "=C20*D20",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F20",
+    "text": "=E20/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "E21",
+    "text": "=C21*D21",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "部品構成表",
+    "addr": "F21",
+    "text": "=E21/SUM($E$2:$E$21)",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "部品構成表",
+    "addr": null,
+    "text": "部品構成表",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "verification": {
+  "present_total": 126,
+  "present_found": {
+   "exact": 126
+  },
+  "missing": [],
+  "truncated": [],
+  "hashes": {
+   "hash_runs_in_pdf": 0,
+   "numeric_cells_not_found": 0,
+   "pages": []
+  },
+  "absent": {
+   "formula": {
+    "total": 40,
+    "checked": 40,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_sheet": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_row_col": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "outside_print_area": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "comment": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "validation": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hyperlink_target": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "named_range": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "sheet_name": {
+    "total": 1,
+    "checked": 1,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "cell_image_not_rendered": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "libreoffice_blank": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "covered_by_merge": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   }
+  },
+  "absent_found_in_pdf": [],
+  "unexplained_text": []
+ }
+}

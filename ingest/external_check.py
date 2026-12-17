@@ -2,7 +2,7 @@
 
 A formula such as ='[1]単価'!$C3 reads cell C3 of sheet 単価 in another workbook. The file keeps the other workbook's
 name (xl/externalLinks/_rels: Target) and a copy of the values it read (xl/externalLinks/externalLinkN.xml) at the
-last save. Every reader (openpyxl, calamine, LibreOffice) gives that copy; none opens the other workbook. So a price
+last save. Every reader (openpyxl, calamine) gives that copy; none opens the other workbook. So a price
 changed in the source after the last save is not seen.
 
 Here the other workbook is looked for among the files handed in together (`companions`), by file name only (the path

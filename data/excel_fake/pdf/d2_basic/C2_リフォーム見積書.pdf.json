@@ -1,0 +1,2644 @@
+{
+ "source_xlsx": "data/excel_fake/d2_basic/C2_リフォーム見積書.xlsx",
+ "source_expected": "data/excel_fake/d2_basic/C2_リフォーム見積書.json",
+ "pdf": "data/excel_fake/pdf/d2_basic/C2_リフォーム見積書.pdf",
+ "group": "Semi-structured",
+ "level": 2,
+ "title": "住宅リフォーム 見積書（1シート1件）",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 7,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "一覧",
+  "No.101 (田中様)",
+  "No.102 鈴木様 #2",
+  "No.103 & 追加工事"
+ ],
+ "present": [
+  {
+   "sheet": "一覧",
+   "addr": "A1",
+   "text": "シート",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "B1",
+   "text": "見積No.",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "C1",
+   "text": "宛名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "D1",
+   "text": "見積日（文字）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "E1",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "A2",
+   "text": "No.101 (田中様)",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "B2",
+   "text": "No.101",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "C2",
+   "text": "田中 一郎 様",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "D2",
+   "text": "令和7年11月12日",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "E2",
+   "text": "1,189,100",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "A3",
+   "text": "No.102 鈴木様 #2",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "B3",
+   "text": "No.102",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "C3",
+   "text": "鈴木 花子 様",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "D3",
+   "text": "R7.11.14",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "E3",
+   "text": "899,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "A4",
+   "text": "No.103 & 追加工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "B4",
+   "text": "No.103",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1,
+    6
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "C4",
+   "text": "㈱みのり商会 御中",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1,
+    6
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "D4",
+   "text": "2025年11月20日",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1,
+    6
+   ]
+  },
+  {
+   "sheet": "一覧",
+   "addr": "E4",
+   "text": "551,760",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T0",
+   "found": "exact",
+   "pages": [
+    1,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "A1",
+   "text": "御見積書",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "A3",
+   "text": "〒９９０－０８１２",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "E3",
+   "text": "見積日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "F3",
+   "text": "令和7年11月12日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "A4",
+   "text": "架空県すずらん市あおば町３－１２－５",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "E4",
+   "text": "有効期限",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "F4",
+   "text": "発行日より３０日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "A5",
+   "text": "田中 一郎 様",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "E5",
+   "text": "見積No.",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "F5",
+   "text": "No.101",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "A7",
+   "text": "下記の通りお見積り申し上げます。",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "A9",
+   "text": "No",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "B9",
+   "text": "工事項目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "C9",
+   "text": "数量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "D9",
+   "text": "単位",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "E9",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "F9",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "A10",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "B10",
+   "text": "システムキッチン交換（Ｗ２５５０）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "C10",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "D10",
+   "text": "式",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "E10",
+   "text": "980,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "F10",
+   "text": "980,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "A11",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "B11",
+   "text": "給排水管 切替工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "C11",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "D11",
+   "text": "式",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "E11",
+   "text": "85,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "F11",
+   "text": "85,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "A12",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "B12",
+   "text": "内装（クロス張替）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "C12",
+   "text": "24",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "D12",
+   "text": "㎡",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "E12",
+   "text": "1,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "F12",
+   "text": "36,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "A13",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "B13",
+   "text": "お値引き",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "C13",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "D13",
+   "text": "式",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "E13",
+   "text": "▲20,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "F13",
+   "text": "▲20,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "E14",
+   "text": "小計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "F14",
+   "text": "1,081,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "E15",
+   "text": "消費税(10%)",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "F15",
+   "text": "108,100",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "E16",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.101 (田中様)",
+   "addr": "F16",
+   "text": "1,189,100",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "A1",
+   "text": "御見積書",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "A3",
+   "text": "〒９９０－０１０５",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "E3",
+   "text": "見積日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "F3",
+   "text": "R7.11.14",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "A4",
+   "text": "架空県すずらん市みなみ台１丁目８番地",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "E4",
+   "text": "有効期限",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "F4",
+   "text": "発行日より３０日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "A5",
+   "text": "鈴木 花子 様",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "E5",
+   "text": "見積No.",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "F5",
+   "text": "No.102",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "A7",
+   "text": "下記の通りお見積り申し上げます。",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "A9",
+   "text": "No",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "B9",
+   "text": "工事項目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "C9",
+   "text": "数量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "D9",
+   "text": "単位",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "E9",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "F9",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "A10",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "B10",
+   "text": "ユニットバス交換（１６１６サイズ）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "C10",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "D10",
+   "text": "台",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "E10",
+   "text": "720,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "F10",
+   "text": "720,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "A11",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "B11",
+   "text": "浴室ドア交換",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "C11",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "D11",
+   "text": "枚",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "E11",
+   "text": "68,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "F11",
+   "text": "68,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "A12",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "B12",
+   "text": "既存撤去・処分費",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "C12",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "D12",
+   "text": "式",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "E12",
+   "text": "45,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "F12",
+   "text": "45,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "A13",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "B13",
+   "text": "お値引き",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "C13",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "D13",
+   "text": "式",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "E13",
+   "text": "▲15,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "F13",
+   "text": "▲15,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "E14",
+   "text": "小計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "F14",
+   "text": "818,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "E15",
+   "text": "消費税(10%)",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "F15",
+   "text": "81,800",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "E16",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.102 鈴木様 #2",
+   "addr": "F16",
+   "text": "899,800",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "A1",
+   "text": "御見積書",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "A3",
+   "text": "〒９９０－２２３１",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "E3",
+   "text": "見積日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "F3",
+   "text": "2025年11月20日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "A4",
+   "text": "架空県すずらん市かわせみ町５５－２ ㈱みのり商会ビル２Ｆ",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "E4",
+   "text": "有効期限",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "F4",
+   "text": "発行日より３０日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "A5",
+   "text": "㈱みのり商会 御中",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "E5",
+   "text": "見積No.",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "F5",
+   "text": "No.103",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "A7",
+   "text": "下記の通りお見積り申し上げます。",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "A9",
+   "text": "No",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "B9",
+   "text": "工事項目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "C9",
+   "text": "数量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "D9",
+   "text": "単位",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "E9",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "F9",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "A10",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "B10",
+   "text": "事務所床 タイルカーペット",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "C10",
+   "text": "48",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "D10",
+   "text": "㎡",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "E10",
+   "text": "6,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "F10",
+   "text": "297,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "A11",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "B11",
+   "text": "ＬＥＤ照明器具 交換",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "C11",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "D11",
+   "text": "台",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "E11",
+   "text": "14,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "F11",
+   "text": "174,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "A12",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "B12",
+   "text": "夜間作業割増",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "C12",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "D12",
+   "text": "式",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "E12",
+   "text": "30,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "F12",
+   "text": "30,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "E13",
+   "text": "小計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "F13",
+   "text": "501,600",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "E14",
+   "text": "消費税(10%)",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "F14",
+   "text": "50,160",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "E15",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "sheet": "No.103 & 追加工事",
+   "addr": "F15",
+   "text": "551,760",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    6
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "一覧",
+    "addr": "B2",
+    "text": "='No.101 (田中様)'!F5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "一覧",
+    "addr": "C2",
+    "text": "='No.101 (田中様)'!A5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "一覧",
+    "addr": "D2",
+    "text": "='No.101 (田中様)'!F3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "一覧",
+    "addr": "E2",
+    "text": "='No.101 (田中様)'!F16",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "一覧",
+    "addr": "B3",
+    "text": "='No.102 鈴木様 #2'!F5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "一覧",
+    "addr": "C3",
+    "text": "='No.102 鈴木様 #2'!A5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "一覧",
+    "addr": "D3",
+    "text": "='No.102 鈴木様 #2'!F3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "一覧",
+    "addr": "E3",
+    "text": "='No.102 鈴木様 #2'!F16",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "一覧",
+    "addr": "B4",
+    "text": "='No.103 & 追加工事'!F5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "一覧",
+    "addr": "C4",
+    "text": "='No.103 & 追加工事'!A5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "一覧",
+    "addr": "D4",
+    "text": "='No.103 & 追加工事'!F3",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "一覧",
+    "addr": "E4",
+    "text": "='No.103 & 追加工事'!F15",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.101 (田中様)",
+    "addr": "F10",
+    "text": "=C10*E10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.101 (田中様)",
+    "addr": "F11",
+    "text": "=C11*E11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.101 (田中様)",
+    "addr": "F12",
+    "text": "=C12*E12",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.101 (田中様)",
+    "addr": "F13",
+    "text": "=C13*E13",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.101 (田中様)",
+    "addr": "F14",
+    "text": "=SUM(F10:F13)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.101 (田中様)",
+    "addr": "F15",
+    "text": "=ROUNDDOWN(F14*0.1,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.101 (田中様)",
+    "addr": "F16",
+    "text": "=F14+F15",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.102 鈴木様 #2",
+    "addr": "F10",
+    "text": "=C10*E10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.102 鈴木様 #2",
+    "addr": "F11",
+    "text": "=C11*E11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.102 鈴木様 #2",
+    "addr": "F12",
+    "text": "=C12*E12",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.102 鈴木様 #2",
+    "addr": "F13",
+    "text": "=C13*E13",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.102 鈴木様 #2",
+    "addr": "F14",
+    "text": "=SUM(F10:F13)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.102 鈴木様 #2",
+    "addr": "F15",
+    "text": "=ROUNDDOWN(F14*0.1,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.102 鈴木様 #2",
+    "addr": "F16",
+    "text": "=F14+F15",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.103 & 追加工事",
+    "addr": "F10",
+    "text": "=C10*E10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.103 & 追加工事",
+    "addr": "F11",
+    "text": "=C11*E11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.103 & 追加工事",
+    "addr": "F12",
+    "text": "=C12*E12",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.103 & 追加工事",
+    "addr": "F13",
+    "text": "=SUM(F10:F12)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.103 & 追加工事",
+    "addr": "F14",
+    "text": "=ROUNDDOWN(F13*0.1,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.103 & 追加工事",
+    "addr": "F15",
+    "text": "=F13+F14",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "一覧",
+    "addr": null,
+    "text": "一覧",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "No.101 (田中様)",
+    "addr": null,
+    "text": "No.101 (田中様)",
+    "checkable": false
+   },
+   {
+    "sheet": "No.102 鈴木様 #2",
+    "addr": null,
+    "text": "No.102 鈴木様 #2",
+    "checkable": false
+   },
+   {
+    "sheet": "No.103 & 追加工事",
+    "addr": null,
+    "text": "No.103 & 追加工事",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "verification": {
+  "present_total": 155,
+  "present_found": {
+   "exact": 155
+  },
+  "missing": [],
+  "truncated": [],
+  "hashes": {
+   "hash_runs_in_pdf": 0,
+   "numeric_cells_not_found": 0,
+   "pages": []
+  },
+  "absent": {
+   "formula": {
+    "total": 32,
+    "checked": 32,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_sheet": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_row_col": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "outside_print_area": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "comment": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "validation": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hyperlink_target": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "named_range": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "sheet_name": {
+    "total": 4,
+    "checked": 1,
+    "not_checkable": 3,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "cell_image_not_rendered": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "libreoffice_blank": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "covered_by_merge": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   }
+  },
+  "absent_found_in_pdf": [],
+  "unexplained_text": []
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "file": "data/excel_fake/pdf/d9_classify/d9_10_mixed_native_scan.pdf",
+ "pages": 5,
+ "class": "mixed",
+ "content_class": "text_heavy",
+ "content_chars": {
+  "table": 354,
+  "text": 1217
+ },
+ "edge_cases": [],
+ "page_labels": [
+  {
+   "source_xlsx": "data/excel_fake/core/A1_社内FAQ.xlsx",
+   "source_page": 1,
+   "construction": "scan:light",
+   "content": "text",
+   "content_chars": {
+    "table": 0,
+    "text": 171,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "light",
+   "has_text_layer_construction": false,
+   "page": 1,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/A1_社内FAQ.xlsx",
+   "source_page": 2,
+   "construction": "scan:light",
+   "content": "text",
+   "content_chars": {
+    "table": 0,
+    "text": 524,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "light",
+   "has_text_layer_construction": false,
+   "page": 2,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/A4_経費精算規程.xlsx",
+   "source_page": 1,
+   "construction": "native",
+   "content": "text",
+   "content_chars": {
+    "table": 57,
+    "text": 260,
+    "other": 17
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 3,
+   "has_text_layer": true,
+   "text_layer_chars": 334,
+   "image_coverage": 0.071,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/D4_家具製作見積ルールブック.xlsx",
+   "source_page": 1,
+   "construction": "scan:heavy",
+   "content": "mixed",
+   "content_chars": {
+    "table": 125,
+    "text": 140,
+    "other": 116
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "heavy",
+   "has_text_layer_construction": false,
+   "page": 4,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/D1_写真スタジオ料金表.xlsx",
+   "source_page": 1,
+   "construction": "native",
+   "content": "mixed",
+   "content_chars": {
+    "table": 172,
+    "text": 122,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 5,
+   "has_text_layer": true,
+   "text_layer_chars": 294,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  }
+ ]
+}

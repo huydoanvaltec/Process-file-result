@@ -1,0 +1,171 @@
+{
+ "file": "data/excel_fake/pdf/d9_classify/d9_15_edge_all.pdf",
+ "pages": 7,
+ "class": "mixed",
+ "content_class": "table_heavy",
+ "content_chars": {
+  "table": 1107,
+  "text": 382
+ },
+ "edge_cases": [
+  "blank",
+  "native_big_image",
+  "native_rot90",
+  "sandwich",
+  "scan_sideways"
+ ],
+ "page_labels": [
+  {
+   "source_xlsx": "data/excel_fake/core/B2_顧客リスト.xlsx",
+   "source_page": 1,
+   "construction": "native",
+   "content": "table",
+   "content_chars": {
+    "table": 550,
+    "text": 0,
+    "other": 23
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "page": 1,
+   "has_text_layer": true,
+   "text_layer_chars": 573,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/D3_学習塾料金と割引.xlsx",
+   "source_page": 1,
+   "construction": "sandwich",
+   "content": "table",
+   "content_chars": {
+    "table": 149,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned_with_text_layer",
+   "has_text_layer_construction": true,
+   "note": "ảnh quét nhẹ (không nghiêng) phủ kín trang, bên dưới là lớp chữ gốc của PDF native (chữ đúng 100%, khác lớp OCR thật vốn có lỗi)",
+   "page": 2,
+   "has_text_layer": true,
+   "text_layer_chars": 201,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/A4_経費精算規程.xlsx",
+   "source_page": 1,
+   "construction": "native_rot90",
+   "content": "text",
+   "content_chars": {
+    "table": 57,
+    "text": 260,
+    "other": 17
+   },
+   "rotation": 90,
+   "rotate_attr": 90,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "note": "trang native đặt /Rotate 90: hiển thị xoay 90° theo chiều kim đồng hồ",
+   "page": 3,
+   "has_text_layer": true,
+   "text_layer_chars": 334,
+   "image_coverage": 0.071,
+   "rotate_attr_measured": 90
+  },
+  {
+   "source_xlsx": null,
+   "source_page": null,
+   "construction": "blank",
+   "content": "blank",
+   "content_chars": {},
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "blank",
+   "has_text_layer_construction": false,
+   "note": "trang trống không có nội dung",
+   "page": 4,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 0.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/D2_配送料ルール.xlsx",
+   "source_page": 1,
+   "construction": "scan:heavy",
+   "content": "table",
+   "content_chars": {
+    "table": 111,
+    "text": 0,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "heavy",
+   "has_text_layer_construction": false,
+   "page": 5,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/D1_写真スタジオ料金表.xlsx",
+   "source_page": 1,
+   "construction": "native_big_image",
+   "content": "mixed",
+   "content_chars": {
+    "table": 172,
+    "text": 122,
+    "other": 0
+   },
+   "rotation": 0,
+   "rotate_attr": 0,
+   "kind": "native",
+   "has_text_layer_construction": true,
+   "large_image": true,
+   "image_text": "店舗フロア図（サンプル）: 受付・待合, 撮影スペースA, 控室, 撮影スペースB, 倉庫・機材",
+   "note": "trang native thêm 1 ảnh lớn (sơ đồ có chữ chỉ trong ảnh) ở nửa dưới trang",
+   "page": 6,
+   "has_text_layer": true,
+   "text_layer_chars": 294,
+   "image_coverage": 0.342,
+   "rotate_attr_measured": 0
+  },
+  {
+   "source_xlsx": "data/excel_fake/core/C2_ケータリング請求書.xlsx",
+   "source_page": 1,
+   "construction": "scan_sideways",
+   "content": "table",
+   "content_chars": {
+    "table": 68,
+    "text": 0,
+    "other": 61
+   },
+   "rotation": 90,
+   "rotate_attr": 0,
+   "kind": "scanned",
+   "severity": "light",
+   "has_text_layer_construction": false,
+   "scan_drawn": {
+    "skew_deg": -0.14,
+    "shift_px": [
+     4,
+     -4
+    ]
+   },
+   "note": "giấy đặt ngang khi quét: nội dung ảnh xoay 90° theo chiều kim đồng hồ, /Rotate 0",
+   "page": 7,
+   "has_text_layer": false,
+   "text_layer_chars": 0,
+   "image_coverage": 1.0,
+   "rotate_attr_measured": 0
+  }
+ ]
+}

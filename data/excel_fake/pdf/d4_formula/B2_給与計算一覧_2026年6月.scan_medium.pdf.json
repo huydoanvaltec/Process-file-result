@@ -1,0 +1,2378 @@
+{
+ "source_xlsx": "data/excel_fake/d4_formula/B2_給与計算一覧_2026年6月.xlsx",
+ "source_expected": "data/excel_fake/d4_formula/B2_給与計算一覧_2026年6月.json",
+ "pdf": "data/excel_fake/pdf/d4_formula/B2_給与計算一覧_2026年6月.scan_medium.pdf",
+ "group": "Structured",
+ "level": 2,
+ "title": "給与計算一覧（2026年6月分）",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 2,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "社員マスタ",
+  "給与計算"
+ ],
+ "present": [
+  {
+   "sheet": "社員マスタ",
+   "addr": "A1",
+   "text": "社員番号",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "B1",
+   "text": "氏名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "C1",
+   "text": "等級",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "D1",
+   "text": "基本給",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "A2",
+   "text": "E001",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "B2",
+   "text": "青木 透",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "C2",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "D2",
+   "text": "412,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "A3",
+   "text": "E002",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "B3",
+   "text": "石田 薫",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "C3",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "D3",
+   "text": "356,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "A4",
+   "text": "E003",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "B4",
+   "text": "上野 誠",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "C4",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "D4",
+   "text": "298,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "A5",
+   "text": "E004",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "B5",
+   "text": "江口 舞",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "C5",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "D5",
+   "text": "245,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "A6",
+   "text": "E005",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "B6",
+   "text": "大川 拓",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "C6",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "D6",
+   "text": "305,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "A7",
+   "text": "E006",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "B7",
+   "text": "金子 遥",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "C7",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "D7",
+   "text": "238,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "A8",
+   "text": "E007",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "B8",
+   "text": "木下 亮",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "C8",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "D8",
+   "text": "349,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "A9",
+   "text": "E008",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "B9",
+   "text": "工藤 杏",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "C9",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "社員マスタ",
+   "addr": "D9",
+   "text": "241,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "A1",
+   "text": "2026年6月分 給与計算",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "A3",
+   "text": "社員番号",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "B3",
+   "text": "氏名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "C3",
+   "text": "等級",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "D3",
+   "text": "基本給",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "E3",
+   "text": "役職手当",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "F3",
+   "text": "残業時間",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "G3",
+   "text": "残業代",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "H3",
+   "text": "支給額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "I3",
+   "text": "45h超",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "A4",
+   "text": "E001",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "B4",
+   "text": "青木 透",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "C4",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "D4",
+   "text": "412,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "E4",
+   "text": "50,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "F4",
+   "text": "12",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "G4",
+   "text": "38,625",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "H4",
+   "text": "500,625",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "I4",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "A5",
+   "text": "E002",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "B5",
+   "text": "石田 薫",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "C5",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "D5",
+   "text": "356,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "E5",
+   "text": "30,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "F5",
+   "text": "48",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "G5",
+   "text": "133,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "H5",
+   "text": "519,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "I5",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "A6",
+   "text": "E003",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "B6",
+   "text": "上野 誠",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "C6",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "D6",
+   "text": "298,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "E6",
+   "text": "15,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "F6",
+   "text": "20",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "G6",
+   "text": "46,563",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "H6",
+   "text": "359,563",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "I6",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "A7",
+   "text": "E004",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "B7",
+   "text": "江口 舞",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "C7",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "D7",
+   "text": "245,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "E7",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "F7",
+   "text": "5",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "G7",
+   "text": "9,570",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "H7",
+   "text": "254,570",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "I7",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "A8",
+   "text": "E005",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "B8",
+   "text": "大川 拓",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "C8",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "D8",
+   "text": "305,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "E8",
+   "text": "15,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "F8",
+   "text": "30",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "G8",
+   "text": "70,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "H8",
+   "text": "390,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "I8",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "A9",
+   "text": "E006",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "B9",
+   "text": "金子 遥",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "C9",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "D9",
+   "text": "238,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "E9",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "F9",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "G9",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "H9",
+   "text": "238,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "I9",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "A10",
+   "text": "E007",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "B10",
+   "text": "木下 亮",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "C10",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "D10",
+   "text": "349,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "E10",
+   "text": "30,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "F10",
+   "text": "51",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "G10",
+   "text": "139,055",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "H10",
+   "text": "518,055",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "I10",
+   "text": "TRUE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "A11",
+   "text": "E008",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "B11",
+   "text": "工藤 杏",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "C11",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "D11",
+   "text": "241,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "E11",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "F11",
+   "text": "16",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "G11",
+   "text": "30,125",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "H11",
+   "text": "271,125",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "I11",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "A12",
+   "text": "E099",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "B12",
+   "text": "未登録",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "C12",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "D12",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "E12",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "F12",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "G12",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "H12",
+   "text": "0",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "I12",
+   "text": "FALSE",
+   "source": "cell",
+   "type": "bool",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "A13",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "D13",
+   "text": "2,444,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "E13",
+   "text": "140,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "G13",
+   "text": "467,438",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "給与計算",
+   "addr": "H13",
+   "text": "3,051,438",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "給与計算",
+    "addr": "B4",
+    "text": "=IFERROR(VLOOKUP($A4,社員マスタ!$A$2:$D$9,2,FALSE),\"未登録\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "C4",
+    "text": "=IFERROR(VLOOKUP($A4,社員マスタ!$A$2:$D$9,3,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "D4",
+    "text": "=IFERROR(VLOOKUP($A4,社員マスタ!$A$2:$D$9,4,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "E4",
+    "text": "=IF(C4=0,0,CHOOSE(C4,0,15000,30000,50000))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "G4",
+    "text": "=ROUND(D4/160*1.25*F4,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "H4",
+    "text": "=D4+E4+G4",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "I4",
+    "text": "=F4>45",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "B5",
+    "text": "=IFERROR(VLOOKUP($A5,社員マスタ!$A$2:$D$9,2,FALSE),\"未登録\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "C5",
+    "text": "=IFERROR(VLOOKUP($A5,社員マスタ!$A$2:$D$9,3,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "D5",
+    "text": "=IFERROR(VLOOKUP($A5,社員マスタ!$A$2:$D$9,4,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "E5",
+    "text": "=IF(C5=0,0,CHOOSE(C5,0,15000,30000,50000))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "G5",
+    "text": "=ROUND(D5/160*1.25*F5,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "H5",
+    "text": "=D5+E5+G5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "I5",
+    "text": "=F5>45",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "B6",
+    "text": "=IFERROR(VLOOKUP($A6,社員マスタ!$A$2:$D$9,2,FALSE),\"未登録\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "C6",
+    "text": "=IFERROR(VLOOKUP($A6,社員マスタ!$A$2:$D$9,3,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "D6",
+    "text": "=IFERROR(VLOOKUP($A6,社員マスタ!$A$2:$D$9,4,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "E6",
+    "text": "=IF(C6=0,0,CHOOSE(C6,0,15000,30000,50000))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "G6",
+    "text": "=ROUND(D6/160*1.25*F6,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "H6",
+    "text": "=D6+E6+G6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "I6",
+    "text": "=F6>45",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "B7",
+    "text": "=IFERROR(VLOOKUP($A7,社員マスタ!$A$2:$D$9,2,FALSE),\"未登録\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "C7",
+    "text": "=IFERROR(VLOOKUP($A7,社員マスタ!$A$2:$D$9,3,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "D7",
+    "text": "=IFERROR(VLOOKUP($A7,社員マスタ!$A$2:$D$9,4,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "E7",
+    "text": "=IF(C7=0,0,CHOOSE(C7,0,15000,30000,50000))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "G7",
+    "text": "=ROUND(D7/160*1.25*F7,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "H7",
+    "text": "=D7+E7+G7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "I7",
+    "text": "=F7>45",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "B8",
+    "text": "=IFERROR(VLOOKUP($A8,社員マスタ!$A$2:$D$9,2,FALSE),\"未登録\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "C8",
+    "text": "=IFERROR(VLOOKUP($A8,社員マスタ!$A$2:$D$9,3,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "D8",
+    "text": "=IFERROR(VLOOKUP($A8,社員マスタ!$A$2:$D$9,4,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "E8",
+    "text": "=IF(C8=0,0,CHOOSE(C8,0,15000,30000,50000))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "H8",
+    "text": "=D8+E8+G8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "I8",
+    "text": "=F8>45",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "B9",
+    "text": "=IFERROR(VLOOKUP($A9,社員マスタ!$A$2:$D$9,2,FALSE),\"未登録\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "C9",
+    "text": "=IFERROR(VLOOKUP($A9,社員マスタ!$A$2:$D$9,3,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "D9",
+    "text": "=IFERROR(VLOOKUP($A9,社員マスタ!$A$2:$D$9,4,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "E9",
+    "text": "=IF(C9=0,0,CHOOSE(C9,0,15000,30000,50000))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "G9",
+    "text": "=ROUND(D9/160*1.25*F9,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "H9",
+    "text": "=D9+E9+G9",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "I9",
+    "text": "=F9>45",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "B10",
+    "text": "=IFERROR(VLOOKUP($A10,社員マスタ!$A$2:$D$9,2,FALSE),\"未登録\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "C10",
+    "text": "=IFERROR(VLOOKUP($A10,社員マスタ!$A$2:$D$9,3,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "D10",
+    "text": "=IFERROR(VLOOKUP($A10,社員マスタ!$A$2:$D$9,4,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "E10",
+    "text": "=IF(C10=0,0,CHOOSE(C10,0,15000,30000,50000))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "G10",
+    "text": "=ROUND(D10/160*1.25*F10,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "H10",
+    "text": "=D10+E10+G10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "I10",
+    "text": "=F10>45",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "B11",
+    "text": "=IFERROR(VLOOKUP($A11,社員マスタ!$A$2:$D$9,2,FALSE),\"未登録\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "C11",
+    "text": "=IFERROR(VLOOKUP($A11,社員マスタ!$A$2:$D$9,3,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "D11",
+    "text": "=IFERROR(VLOOKUP($A11,社員マスタ!$A$2:$D$9,4,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "E11",
+    "text": "=IF(C11=0,0,CHOOSE(C11,0,15000,30000,50000))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "G11",
+    "text": "=ROUND(D11/160*1.25*F11,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "H11",
+    "text": "=D11+E11+G11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "I11",
+    "text": "=F11>45",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "B12",
+    "text": "=IFERROR(VLOOKUP($A12,社員マスタ!$A$2:$D$9,2,FALSE),\"未登録\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "C12",
+    "text": "=IFERROR(VLOOKUP($A12,社員マスタ!$A$2:$D$9,3,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "D12",
+    "text": "=IFERROR(VLOOKUP($A12,社員マスタ!$A$2:$D$9,4,FALSE),0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "E12",
+    "text": "=IF(C12=0,0,CHOOSE(C12,0,15000,30000,50000))",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "G12",
+    "text": "=ROUND(D12/160*1.25*F12,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "H12",
+    "text": "=D12+E12+G12",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "I12",
+    "text": "=F12>45",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "D13",
+    "text": "=SUM(D4:D12)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "E13",
+    "text": "=SUM(E4:E12)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "G13",
+    "text": "=SUM(G4:G12)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": "H13",
+    "text": "=SUM(H4:H12)",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "社員マスタ",
+    "addr": null,
+    "text": "社員マスタ",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "給与計算",
+    "addr": null,
+    "text": "給与計算",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "native_pdf": "data/excel_fake/pdf/d4_formula/B2_給与計算一覧_2026年6月.pdf",
+ "simulated_scan": true,
+ "note": "Bản quét GIẢ LẬP từ PDF native (render + làm xấu), không phải in và quét thật. Nội dung giống PDF native; không có lớp chữ: mọi chữ trong present chỉ là điểm ảnh.",
+ "scan": {
+  "severity": "medium",
+  "seed": [
+   20261119,
+   490726968,
+   1
+  ],
+  "params": {
+   "dpi": 200,
+   "color": true,
+   "skew_deg": [
+    0.8,
+    1.2
+   ],
+   "shift_px": 10,
+   "contrast": 0.85,
+   "paper": 238,
+   "blur": 0.8,
+   "noise": 8.0,
+   "speckle": 0.0005,
+   "lighting": 0.08,
+   "fold": 0.0,
+   "jpeg_q": 60,
+   "tint": [
+    1.0,
+    0.985,
+    0.95
+   ]
+  },
+  "pages": [
+   {
+    "page": 1,
+    "skew_deg": -1.191,
+    "shift_px": [
+     7,
+     -2
+    ],
+    "lighting_dir_rad": 6.168
+   },
+   {
+    "page": 2,
+    "skew_deg": -0.827,
+    "shift_px": [
+     3,
+     -7
+    ],
+    "lighting_dir_rad": 4.847
+   }
+  ]
+ }
+}

@@ -1,0 +1,2128 @@
+{
+ "source_xlsx": "data/excel_fake/d4_formula/C4_工事原価管理表_東町公民館.xlsx",
+ "source_expected": "data/excel_fake/d4_formula/C4_工事原価管理表_東町公民館.json",
+ "pdf": "data/excel_fake/pdf/d4_formula/C4_工事原価管理表_東町公民館.pdf",
+ "group": "Semi-structured",
+ "level": 4,
+ "title": "工事原価管理表（東町公民館改修工事）",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 4,
+ "page_sizes": [
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ],
+  [
+   595.304,
+   841.89
+  ]
+ ],
+ "printed_sheets": [
+  "原価管理",
+  "土工事",
+  "躯体工事",
+  "仕上工事"
+ ],
+ "present": [
+  {
+   "sheet": "原価管理",
+   "addr": "A1",
+   "text": "工事原価管理表（（架空）東町公民館改修工事）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "A2",
+   "text": "計算方法：手動（反復計算あり）／最終計算 2026/06/10",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "A4",
+   "text": "工種",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "B4",
+   "text": "参照シート",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "C4",
+   "text": "実行予算",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "D4",
+   "text": "原価実績",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "E4",
+   "text": "差異",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "F4",
+   "text": "消化率",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "A5",
+   "text": "土工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "B5",
+   "text": "土工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "C5",
+   "text": "6,100,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "D5",
+   "text": "5,143,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "E5",
+   "text": "956,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "F5",
+   "text": "84.3%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "A6",
+   "text": "躯体工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "B6",
+   "text": "躯体工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "C6",
+   "text": "26,400,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "D6",
+   "text": "28,897,000",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "E6",
+   "text": "-2,497,000",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "F6",
+   "text": "109.5%",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "A7",
+   "text": "仕上工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "B7",
+   "text": "仕上工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "C7",
+   "text": "13,200,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "D7",
+   "text": "12,570,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "E7",
+   "text": "630,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "F7",
+   "text": "95.2%",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "A8",
+   "text": "工事原価計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "C8",
+   "text": "45,700,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "D8",
+   "text": "46,610,800",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "E8",
+   "text": "-910,800",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "F8",
+   "text": "102.0%",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "A10",
+   "text": "予備費（5%）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "D10",
+   "text": "2,453,200",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "A11",
+   "text": "原価合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "D11",
+   "text": "49,064,000",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "A12",
+   "text": "請負金額",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "D12",
+   "text": "52,800,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "A13",
+   "text": "粗利",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "D13",
+   "text": "3,736,000",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "A14",
+   "text": "粗利率",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "原価管理",
+   "addr": "D14",
+   "text": "7.1%",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "A1",
+   "text": "土工事 原価明細",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "A3",
+   "text": "項目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "B3",
+   "text": "数量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "C3",
+   "text": "単位",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "D3",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "E3",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "A4",
+   "text": "掘削",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "B4",
+   "text": "420",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "C4",
+   "text": "m3",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "D4",
+   "text": "3,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "E4",
+   "text": "1,596,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "A5",
+   "text": "残土処分",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "B5",
+   "text": "380",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "C5",
+   "text": "m3",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "D5",
+   "text": "6,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "E5",
+   "text": "2,356,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "A6",
+   "text": "埋戻し",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "B6",
+   "text": "162",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "C6",
+   "text": "m3",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "D6",
+   "text": "2,900",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "E6",
+   "text": "469,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "A7",
+   "text": "砕石敷き",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "B7",
+   "text": "95",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "C7",
+   "text": "m3",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "D7",
+   "text": "7,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "E7",
+   "text": "722,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "A8",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "土工事",
+   "addr": "E8",
+   "text": "5,143,800",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "A1",
+   "text": "躯体工事 原価明細",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "A3",
+   "text": "項目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "B3",
+   "text": "数量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "C3",
+   "text": "単位",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "D3",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "E3",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "A4",
+   "text": "型枠",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "B4",
+   "text": "640",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "C4",
+   "text": "m2",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "D4",
+   "text": "6,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "E4",
+   "text": "4,352,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "A5",
+   "text": "鉄筋",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "B5",
+   "text": "132",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "C5",
+   "text": "t",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "D5",
+   "text": "95,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "E5",
+   "text": "12,540,000",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "A6",
+   "text": "生コン",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "B6",
+   "text": "310",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "C6",
+   "text": "m3",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "D6",
+   "text": "18,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "E6",
+   "text": "5,735,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "A7",
+   "text": "鉄骨",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "B7",
+   "text": "22",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "C7",
+   "text": "t",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "D7",
+   "text": "285,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "E7",
+   "text": "6,270,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "A8",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "躯体工事",
+   "addr": "E8",
+   "text": "28,897,000",
+   "note": "công thức không lưu kết quả: khi in, chương trình tính lại nên PDF có số",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "A1",
+   "text": "仕上工事 原価明細",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "A3",
+   "text": "項目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "B3",
+   "text": "数量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "C3",
+   "text": "単位",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "D3",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "E3",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "A4",
+   "text": "内装ボード",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "B4",
+   "text": "860",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "C4",
+   "text": "m2",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "D4",
+   "text": "4,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "E4",
+   "text": "3,612,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "A5",
+   "text": "床仕上",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "B5",
+   "text": "540",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "C5",
+   "text": "m2",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "D5",
+   "text": "7,300",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "E5",
+   "text": "3,942,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "A6",
+   "text": "塗装",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "B6",
+   "text": "1,200",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "C6",
+   "text": "m2",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "D6",
+   "text": "1,900",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "E6",
+   "text": "2,280,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "A7",
+   "text": "建具",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "B7",
+   "text": "18",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "C7",
+   "text": "箇所",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "D7",
+   "text": "152,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "E7",
+   "text": "2,736,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "A8",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "sheet": "仕上工事",
+   "addr": "E8",
+   "text": "12,570,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    4
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "原価管理",
+    "addr": "D5",
+    "text": "=INDIRECT(\"'\"&B5&\"'!E8\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "E5",
+    "text": "=C5-D5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "F5",
+    "text": "=D5/C5",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "D6",
+    "text": "=INDIRECT(\"'\"&B6&\"'!E8\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "E6",
+    "text": "=C6-D6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "F6",
+    "text": "=D6/C6",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "D7",
+    "text": "=INDIRECT(\"'\"&B7&\"'!E8\")",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "E7",
+    "text": "=C7-D7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "F7",
+    "text": "=D7/C7",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "C8",
+    "text": "=SUM(C5:C7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "D8",
+    "text": "=SUM(D5:D7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "E8",
+    "text": "=SUM(E5:E7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "F8",
+    "text": "=D8/C8",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "D10",
+    "text": "=0.05*(D8+D10)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "D11",
+    "text": "=D8+D10",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "D13",
+    "text": "=D12-D11",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "原価管理",
+    "addr": "D14",
+    "text": "=D13/D12",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "土工事",
+    "addr": "E4",
+    "text": "=ROUND(B4*D4,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "土工事",
+    "addr": "E5",
+    "text": "=ROUND(B5*D5,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "土工事",
+    "addr": "E6",
+    "text": "=ROUND(B6*D6,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "土工事",
+    "addr": "E7",
+    "text": "=ROUND(B7*D7,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "土工事",
+    "addr": "E8",
+    "text": "=SUM(E4:E7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "躯体工事",
+    "addr": "E4",
+    "text": "=ROUND(B4*D4,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "躯体工事",
+    "addr": "E5",
+    "text": "=ROUND(B5*D5,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "躯体工事",
+    "addr": "E6",
+    "text": "=ROUND(B6*D6,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "躯体工事",
+    "addr": "E7",
+    "text": "=ROUND(B7*D7,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "躯体工事",
+    "addr": "E8",
+    "text": "=SUM(E4:E7)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕上工事",
+    "addr": "E4",
+    "text": "=ROUND(B4*D4,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕上工事",
+    "addr": "E5",
+    "text": "=ROUND(B5*D5,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕上工事",
+    "addr": "E6",
+    "text": "=ROUND(B6*D6,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕上工事",
+    "addr": "E7",
+    "text": "=ROUND(B7*D7,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "仕上工事",
+    "addr": "E8",
+    "text": "=SUM(E4:E7)",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [],
+  "comment": [
+   {
+    "sheet": "原価管理",
+    "addr": "D10",
+    "text": "予備費は原価合計（予備費を含む）の5%。循環参照のため反復計算をONにしています。",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "躯体工事",
+    "addr": "B5",
+    "text": "6/12 数量訂正 120→132（手動計算のため未再計算）",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "原価管理",
+    "addr": null,
+    "text": "原価管理",
+    "checkable": false
+   },
+   {
+    "sheet": "土工事",
+    "addr": null,
+    "text": "土工事",
+    "checkable": false
+   },
+   {
+    "sheet": "躯体工事",
+    "addr": null,
+    "text": "躯体工事",
+    "checkable": false
+   },
+   {
+    "sheet": "仕上工事",
+    "addr": null,
+    "text": "仕上工事",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "verification": {
+  "present_total": 125,
+  "present_found": {
+   "exact": 125
+  },
+  "missing": [],
+  "truncated": [],
+  "hashes": {
+   "hash_runs_in_pdf": 0,
+   "numeric_cells_not_found": 0,
+   "pages": []
+  },
+  "absent": {
+   "formula": {
+    "total": 32,
+    "checked": 32,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_sheet": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_row_col": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "outside_print_area": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "comment": {
+    "total": 2,
+    "checked": 2,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "validation": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hyperlink_target": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "named_range": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "sheet_name": {
+    "total": 4,
+    "checked": 0,
+    "not_checkable": 4,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "cell_image_not_rendered": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "libreoffice_blank": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "covered_by_merge": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   }
+  },
+  "absent_found_in_pdf": [],
+  "unexplained_text": []
+ }
+}

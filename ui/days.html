@@ -174,6 +174,8 @@ dialog textarea { height: 55vh; font-family: var(--mono); font-size: 13px; }
 #viewer table.sh td.d5hit::after { content: "D5"; position: absolute; top: 1px; right: 2px; font-size: 12px; font-weight: 800; line-height: 1.2; color: #fff; background: #e8780c; padding: 0 4px; border-radius: 3px; }
 #viewer table.sh td.d5plain::after { content: none; }
 #viewer table.sh td.d5plain { padding-top: 4px; }
+#viewer table.sh td.cm { position: relative; cursor: help; }
+#viewer table.sh td.cm::after { content: ""; position: absolute; top: 0; right: 0; border-left: 7px solid transparent; border-top: 7px solid #e03131; }
 #viewer table.sh td.d5plain .nf { color: #7a3a00; font-weight: 600; }
 #viewer table.sh td.d5flash { outline: 4px solid #c2410c; box-shadow: 0 0 0 4px #fdba74; }
 #viewer .d5ex ol { list-style: none; margin: 6px 0 0; padding: 0; }
@@ -303,6 +305,9 @@ dialog textarea { height: 55vh; font-family: var(--mono); font-size: 13px; }
 #viewer.d67 ul.outtext { margin: 0 0 12px; padding-left: 18px; font-size: 12.5px; }
 #viewer.d67 ul.outtext small.xl { display: inline; }
 #viewer.d67 table.t67 tr.bad td { background: var(--bad-tint); }
+/* D16 totals: a t67 table outside #viewer (one #viewer per page: the shared fullscreen / file-list buttons look it up) */
+.d16tot table.t67 { border-collapse: collapse; font-size: 12.5px; margin: 0 0 12px; }
+.d16tot table.t67 td { border: 1px solid var(--rule); padding: 2px 6px; vertical-align: top; white-space: pre-wrap; max-width: 260px; }
 #viewer.d67 table.miss td:first-child { font-family: var(--mono); white-space: nowrap; }
 #viewer.d67 pre.raw { white-space: pre-wrap; font-size: 12.5px; margin: 0; }
 #viewer.d67 .filelist li button { font-size: 13px; padding: 5px 10px; }
@@ -2928,6 +2933,84 @@ document.addEventListener("click", e => {
   const f = e.target.closest("[data-g9]");
   if (f) { D9.cur = f.dataset.g9; history.replaceState(null, "", `#D9/${D9.cur}`); g9files(); g9main(); }
 });
+// ---- D16: regions of the sample261006 workbooks: a picture of the sheet on the left (LibreOffice), the blocks of the
+// D3 method (ks-xlsx-parser + openpyxl + calamine) on the right, drawn the way D3 draws them (data: bench.build_d16_view -> /api/d16/) ----
+const D16 = { sum: null, cur: null, data: null, sheet: 0, tab: "three", raw: false };
+async function showD16(box, sub) {
+  box.innerHTML = `<details class="tech" open><summary>Chi tiết kỹ thuật <small>từng file: ảnh file gốc bên trái, đầu ra ks-xlsx-parser + openpyxl + calamine bên phải</small></summary><div id="g16tot"></div><h3 style="margin:18px 0 10px">Kết quả từng file</h3>
+    <div id="viewer"><div class="layout"><ul class="filelist paper" id="g16files"><li class="muted">Đang tải…</li></ul><section class="paper" id="vmain"><p class="muted">Chọn một file.</p></section></div></div></details>`;
+  box.dataset.v = "d16";
+  try {
+    if (!D16.sum) { const r = await fetch("/api/d16/summary.json"); if (!r.ok) throw new Error("Chưa có dữ liệu. Chạy: .venv/bin/python -m bench.build_d16_view"); D16.sum = await r.json(); }
+    const want = decodeURIComponent(sub || "");
+    D16.cur = D16.sum.cases.some(c => c.name === want) ? want : D16.cur || D16.sum.cases[0].name;
+    g16tot(); g16files(); await g16load();
+  } catch (e) { $("#vmain").innerHTML = `<p class="err">${esc(e.message)}</p>`; }
+}
+function g16tot() {
+  const T = D16.sum.totals, n = (t, k) => t[k] || 0;
+  const rows = [["Loại", "Nhóm", "File", "Sheet hiện (ẩn)", "Có vùng in", "Có 入力規則 (ô)", "メモ", "Text box (ngoài vùng in)", "Khối ks / sheet", "Khối ks trong / ngoài / cắt ngang vùng in", "Ghép được 記入例"],
+    ...T.map(t => [t.kind, t.group, String(n(t, "file")), `${n(t, "sheets")} (${n(t, "hidden")})`, `${n(t, "print_area")}/${n(t, "sheets")}`,
+      `${n(t, "validation_sheets")}/${n(t, "sheets")} (${n(t, "validation_cells")})`, String(n(t, "comments")), `${n(t, "text_boxes")} (${n(t, "text_boxes_out")})`,
+      (n(t, "ks") / Math.max(1, n(t, "sheets"))).toFixed(1), n(t, "print_area") ? `${n(t, "ks_trong")} / ${n(t, "ks_ngoài")} / ${n(t, "ks_cắt ngang")}` : "không có vùng in",
+      t.kind === "Yêu cầu" ? `${n(t, "same_form")}/${n(t, "sheets")}` : "–"])];
+  $("#g16tot").innerHTML = `<h3 style="margin:18px 0 10px">Tổng: ${esc(D16.sum.set)}</h3><div class="d16tot" style="overflow:auto">${t67(rows)}</div>
+    <p class="muted">Chỉ tính sheet đang hiện. Ghép được 記入例: sheet có một sheet khác trong cùng file mà ≥ 80% ô chữ trùng cả chữ lẫn địa chỉ (ngưỡng đặt trước lần chạy đầu); một file có 2 sheet ghép với nhau thì đếm 2.</p>`;
+}
+function g16files() {
+  $("#g16files").innerHTML = D16.sum.cases.map(c => `<li><button data-g16="${esc(c.name)}" class="${c.name === D16.cur ? "on" : ""}" style="text-align:left">${esc(c.file)}<br><small>${esc(c.group)} · ${esc(c.case)}</small><br><small style="color:#c92a2a">${esc(c.label)}</small></button></li>`).join("");
+}
+async function g16load() {
+  const r = await fetch(`/api/d16/${encodeURIComponent(D16.cur)}.json`); if (!r.ok) throw new Error("Không tải được " + D16.cur);
+  D16.data = await r.json(); D16.sheet = D16.data.d16.first_sheet; g16main();
+}
+function g16extra(e) {
+  const none = "<p class=muted>File này không có.</p>";
+  const cm = e.comments.length ? e.comments.map(c => `<div class="blk txt"><div class="cap">Comment<span>${esc(c.sheet)}!${esc(c.addr)}</span></div><div class="frame">${esc(c.text)}</div></div>`).join("") : none;
+  const sp = e.shapes.length ? e.shapes.map((t, i) => `<div class="blk txt"><div class="cap">Hình / text box ${i + 1}</div><div class="frame" style="white-space:pre-wrap">${esc(t)}</div></div>`).join("") : none;
+  return `<h4>Comment (${e.comments.length})</h4>${cm}<h4>Chữ trong hình vẽ, text box (${e.shapes.length})</h4>${sp}`;
+}
+function g16main() {
+  const d = D16.data, sh = d.sheets[D16.sheet], f = d.d16.facts[D16.sheet], pic = d.d16.pictures[D16.sheet];
+  const ka = f.ks_vs_print_area, chips = [`vùng in ${f.print_area || "không có"}`, f.size,
+    f.print_area ? `khối ks: ${ka["trong"] || 0} trong, ${ka["ngoài"] || 0} ngoài, ${ka["cắt ngang"] || 0} cắt ngang vùng in` : `${f.ks_blocks.length} khối ks`,
+    `${f.validation_cells} ô 入力規則`, `${f.comments.length} メモ (openpyxl; ks không đọc)`, `${f.text_boxes.length} text box`,
+    f.same_labels.sheet ? `giống sheet ${f.same_labels.sheet}: ${Math.round(f.same_labels.share * 100)}% ô chữ` : "không có sheet khác"];
+  let right;
+  if (D16.raw) right = `<pre class="rawj">${esc(D16.tab === "extra" ? d.raw.extra : d.raw.three)}</pre>`;
+  else if (D16.tab === "extra") right = g16extra(d.extras);
+  else {
+    const t3 = Viewer.threeBlocks(sh, d.tools.ks || [], d.tools.calamine || []), c = d.combo;
+    const gap = [...c.cells_ks_missed.filter(m => m.sheet === sh.name).map(m => `<div class="blk txt"><div class="cap">Ô ks bỏ sót<span>${esc(m.sheet)}!${esc(m.addr)}</span></div><div class="frame">${esc(m.text)}</div></div>`),
+      ...c.comments_ks_missed.filter(m => m.sheet === sh.name).map(m => `<div class="blk txt"><div class="cap">Comment ks không đọc<span>${esc(m.sheet)}!${esc(m.addr)}</span></div><div class="frame">${esc(m.text)}</div></div>`)];
+    right = (t3.n ? t3.h : `<p class="muted">Công cụ không trả vùng nào cho sheet này.</p>`)
+      + `<h4>ks một mình bỏ sót, calamine và openpyxl đọc được (${gap.length})</h4>` + (gap.length ? gap.join("") : `<p class="muted">Không có gì bị bỏ sót ở sheet này.</p>`)
+      + `<h4>Vùng ô gộp (openpyxl): ${sh.merged.length}</h4><p class="muted">ks không trả danh sách vùng gộp.</p>`;
+  }
+  const tabs = [["three", "ks-xlsx-parser + openpyxl + calamine"], ["extra", "Hình vẽ, text box, comment"]];
+  const hidden = document.querySelector("#viewer .layout")?.classList.contains("nolist");
+  $("#vmain").innerHTML = `<div class="head-row"><h2>${esc(d.file)}.xlsx</h2><span style="display:flex;gap:6px"><button class="listtog" data-listtog>${hidden ? "Hiện danh sách file" : "Ẩn danh sách file"}</button><button class="listtog" data-fs>${document.fullscreenElement ? "Thoát toàn màn hình" : "⛶ Toàn màn hình"}</button></span></div><p class="about"><b>${esc(d.d16.label)}.</b> ${esc(d.d16.note)}</p>
+    <p class="chips">${chips.map(x => `<span class="chip">${esc(x)}</span>`).join(" ")}</p>
+    <div class="pick"><div class="modes">${tabs.map(([id, name]) => `<button data-g16t="${id}" class="${id === D16.tab ? "on" : ""}">${esc(name)}</button>`).join("")}</div>
+    ${d.sheets.length > 1 ? `<div class="modes">${d.sheets.map((s, i) => `<button data-g16s="${i}" class="${i === D16.sheet ? "on" : ""}">${esc(s.name)}${s.state === "visible" ? "" : " (ẩn)"}</button>`).join("")}</div>` : ""}</div>
+    <div class="pair"><section><h3>File gốc <small class="muted">ảnh ${pic ? esc(pic.drawn) : ""}, LibreOffice</small></h3><div class="scroll">${pic ? `<img class="pimg" title="Bấm để xem cỡ thật / vừa khung" onclick="this.style.width = this.style.width === '100%' ? 'auto' : '100%'; this.style.maxWidth = 'none'" style="width:100%;height:auto;display:block;cursor:zoom-in" src="/api/d16/${pic.img.split("/").map(encodeURIComponent).join("/")}" alt="${esc(sh.name)}">` : `<p class="muted">LibreOffice không in ra sheet này.</p>`}</div></section>
+    <section><h3><span class="vr2"><button data-g16r="0" class="${D16.raw ? "" : "on"}">Dựng lại</button><button data-g16r="1" class="${D16.raw ? "on" : ""}">JSON thô</button></span>${D16.raw ? "JSON thô" : "Đầu ra"} · ${esc(tabs.find(t => t[0] === D16.tab)[1])}</h3>
+      <div class="scroll">${right}</div></section></div>`;
+  // a cell with a comment (openpyxl) gets Excel's red corner on the output grid; its text shows on hover
+  for (const m of d.extras.comments.filter(m => m.sheet === sh.name)) {
+    const k = /^([A-Z]+)(\d+)$/.exec(m.addr); if (!k) continue;
+    const rc = `${k[2]},${[...k[1]].reduce((n, ch) => n * 26 + ch.charCodeAt(0) - 64, 0)}`;
+    for (const td of document.querySelectorAll(`#vmain td[data-rc="${rc}"]`)) { td.classList.add("cm"); td.title = `メモ ${m.addr}: ${m.text}`; }
+  }
+}
+document.addEventListener("click", async e => {
+  const box = $("#vsection"); if (!box || box.dataset.v !== "d16" || !D16.sum) return;
+  const f = e.target.closest("[data-g16]"), t = e.target.closest("[data-g16t]"), s = e.target.closest("[data-g16s]"), r = e.target.closest("[data-g16r]");
+  if (f) { D16.cur = f.dataset.g16; history.replaceState(null, "", `#D16/${D16.cur}`); g16files(); await g16load(); }
+  else if (t) { D16.tab = t.dataset.g16t; g16main(); }
+  else if (s) { D16.sheet = +s.dataset.g16s; g16main(); }
+  else if (r) { D16.raw = r.dataset.g16r === "1"; g16main(); }
+});
 document.addEventListener("click", e => {
   const box = $("#vsection"); if (!box || box.dataset.v !== "d8" || !D8.sum) return;
   const f = e.target.closest("[data-g8]"), t = e.target.closest("[data-g8t]"), m = e.target.closest("[data-g8m]");
@@ -2944,6 +3027,7 @@ function showViewer(sub) {
   if (d.view === "d6" || d.view === "d7") return showD67(box, sub, d.view);
   if (d.view === "d8") return showD8(box, sub);
   if (d.view === "d9") return showD9(box, sub);
+  if (d.view === "d16") return showD16(box, sub);
   delete box.dataset.v;
   if (!scope) { box.innerHTML = ""; return; }
   box.innerHTML = `<details class="tech" open><summary>Chi tiết kỹ thuật <small>từng ô, từng file, đầu ra thô của công cụ</small></summary>${d.view === "d2" ? matrix() + d2RawAll() : ""}<h3 style="margin:18px 0 10px">Kết quả từng file</h3>` + VIEWER_HTML + `</details>`;
@@ -3056,6 +3140,8 @@ const DRIVE = {
 };
 for (const [d, m] of Object.entries({"D3": {"D4_外来予約枠ルール": "14v4W6Hzt_3hbCvnCr1rqprIno3NO3M84", "C7_展示会ブース施工_御見積書": "1dRzA7PxBJgLzz1lZcI1J0SHIoFfdgmxG", "D3_農産物出荷実績_ピボット": "12jV4NKxcOwX5hK4TTDhmXUIaNxB3B25f", "A3_農薬散布作業基準": "1PGtS5y2bPoKnR15BMoYj0bp4jhNp49fa", "B4_生徒名簿_部活動": "1LXAQLalDL3omQZ1f7NLwY3StDeLJt79v", "C4_設備定期点検見積書": "1Ux_LXxBnyrshaGz_WymmZaWdbHnaEkjP", "D5_福祉用具レンタル_料金表と規約": "1ImsKqybXTIWIwYT_osGjBPtQjLB3O0ie", "A4_ホテル客室清掃マニュアル": "1F11V9IWv1XdcLQCwSTTI982LfTeqrA8S", "C3_動物病院_診療明細書": "1PykjPn8lbxsqYcMU0urSheAl7SqESKmq", "B3_部品寸法検査記録": "11Z78EKip3Pbo8fdytvG4QmpxNMq1CxI6"}, "D4": {"A1_団体傷害保険_保険料のご案内": "1dZJmgFP2d5cYuGqMsWtZZlZm6wVOg5ZB", "D1_部門別予算実績_2026年度上期": "1eqmgbnKk8TPODTHEm-hPW0-fT4CMyP0R", "A2_低圧電力需給約款_料金編": "1zgwr8J3hy_PWI8g6aYXaU1ivvEBjOEM1", "D4_製品原価計算ブック": "1fD4xQ1bwgM5Q-bX3h0OwkByAbK-QkyGO", "B4_保険契約台帳_集計": "1_P-D1bCfd3eYb905kZFbEOfBkbPTCqtf", "D3_販管費_予算実績ダッシュボード_Q1": "1nh7bDH2cvWMZY4WnfbG9N_VWeihGjggg", "C3_団体所得補償保険_見積書": "1n7LNMkV7r9Wr0CHWZAzL4F9GX9cxMpTR", "C1_工事出来高請求書_第3回": "1WqQFpuPhY9T6MizIZ60LYp0-h_I_627s", "B3_電力使用量_上期集計": "13t8STQN75jvTn3ROhoPQVmNJ1xc1wFSN", "B1_送風機_部品構成表": "1cxGD1wT6VPj4-UJ6Bt40aFK1dbHqVn2I"}, "D5": {"S4_事務用品_御見積書": "1yojYkLrhDJCmP5p2LEHJ6fZdb0Yc8y5R", "S3_印刷_請求書": "1M_5ji8mz4n0ac-dAlAY8v4sl6wBWH8qL", "S4s_共通単価表": "1eV1z67F5KweLeQliJPRXzBjMZ11Ju2a8"}})) Object.assign(DRIVE[d], m);
 DRIVE.D9 = {"d9h_01": "1zpK4TLHCGTJjtaYFmOgQ1CtFKBBryMB9", "d9h_02": "10OwfltUZYoSTd-3VlRZt5RlgarYlbhNY", "d9h_03": "1cRzSd6ZtkpUwa2NoDDu_OSljc14MRGw-", "d9h_04": "1rHI800DYRx7z63-fHRFrMOZddVoztIgl", "d9h_05": "1ml5dKjvJ1-CT1LAgUvqQdBMD0oUDwgJ1", "d9h_06": "1sePCbuNd63bxDN88Pt5KZ5VvIQ1yuuAD", "d9h_07": "1wI1AVKEJMPKM1E6Kew3-epWj4619mv2b", "d9h_08": "1ByBgIYnnZOFX88XnmXKPGHkqShfaQuT3", "d9h_09": "1ANjr9B6TWc3VwUU0Eb7sU8WKCsz4w2fy", "d9h_10": "1wfhv_MxPwIWV68KVNoGtehM4r5dMuRBc"};
+// D16: the 8 sample261006 workbooks of the cases (Drive folder D16_Chia_vung_261006 13kbhvYo8inMQoZDBWFKRQqa2LN2j-shB)
+DRIVE.D16 = {"【御見積書】テスト商事J_TEST-0010": "1UE9r8gzZOQDmNxq84XY3irbiU5mECmAv", "【御見積書】テスト商事AV_TEST-0051": "1TdciMzubF0xLQF0ikLPW0WkY8t5OeI7k", "【見積依頼】テスト商事O": "1kOXdtqJvTgF5xqZhIGqSJAo-bfDBcMqz", "【見積依頼】テスト商事AM": "1eeiwJKWIQKKaPuJaxav8cMiMYsz3SCED", "【見積依頼】テスト商事AS": "1in2jnAtOIPksFgZ6nk4fyLXD29y6ymDe", "【見積依頼】テスト商事AQ": "1ucR5PzcGQ7m0s_KLMK3T8hKFlo44y3Xt", "【見積依頼】テスト財団BC": "1NO2xOcTIQFnyG3GgKveItHzyJBFHhA3L", "【見積依頼】テスト商事BB テスト部門": "1P5OwgsRYqDZVVz1sEdDd4u-odlJCPJOP"};
 const driveOf = day => day === "D4" || day === "D5" ? { ...DRIVE.D4, ...DRIVE.D5 } : DRIVE[day] || {};
 function addDriveLinks() {
   const m = driveOf(cur);

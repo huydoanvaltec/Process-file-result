@@ -24,3 +24,5 @@ llm.env
 # what the D8 page viewer on /days shows (bench.build_d8_view)
 !out/d8_view/
 !out/d9_view/
+# what the D16 sheet viewer on /days shows (bench.build_d16_view)
+!out/d16_view/

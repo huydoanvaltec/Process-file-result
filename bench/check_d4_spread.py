@@ -22,7 +22,8 @@ from pathlib import Path
 
 import openpyxl
 
-from ingest.formula_layers import recalculated, same
+from bench.lo_tools import recalculated
+from ingest.formula_layers import same
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data" / "excel_fake" / "d4_formula"

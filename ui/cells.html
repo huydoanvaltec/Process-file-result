@@ -70,7 +70,7 @@ td.on{outline:2px solid #f59e0b;outline-offset:-2px}td.hit{background:#fef9c3}
   <div class="out">
     <section class="ask" id="askbox" style="display:none"><h3 id="askh">Kết quả</h3><div class="in" id="askin"></div></section>
     <section class="db"><h3>Vào DB <small>các vùng, mỗi ô đúng như file có; bấm ô để xem chi tiết</small></h3>
-      <div class="in"><div class="legend">gạch = chữ gạch ngang · <i>nghiêng</i> = dòng/sheet ẩn · gạch chấm = công thức không lưu kết quả (LibreOffice tính lại) · nền cam = hai bộ đọc khác nhau · ◤ = có comment</div><div id="regs"></div></div></section>
+      <div class="in"><div class="legend">gạch = chữ gạch ngang · <i>nghiêng</i> = dòng/sheet ẩn · gạch chấm = công thức, file không lưu kết quả · nền cam = hai bộ đọc khác nhau · ◤ = có comment</div><div id="regs"></div></div></section>
     <section class="rag"><h3>Vào RAG <small>đơn vị tìm: mỗi dòng của vùng bảng, đoạn chữ của vùng chữ</small></h3><div class="in" id="units"></div></section>
     <section class="flag"><h3>Cần người xem <small>cờ của bộ đọc</small></h3><div class="in" id="flags"></div></section>
   </div>
@@ -86,18 +86,20 @@ const flagsOf=c=>JSON.parse(c.flags||"[]");
 async function init(){
   const st=await fetch("/api/cells/stores").then(r=>r.json());
   $("#store").innerHTML=st.map(s=>`<option value="${s.id}" ${s.ready?"":"disabled"}>${s.id.toUpperCase()}${s.ready?"":" (chưa dựng)"}</option>`).join("");
+  const U=new URLSearchParams(location.search);  // /cells?store=&file=&cell= opens one cell (links from /chat)
+  if(U.get("store")&&st.some(s=>s.id===U.get("store"))){S.store=U.get("store");$("#store").value=S.store}
   $("#store").onchange=()=>{S.store=$("#store").value;loadFiles()};
   $("#file").onchange=()=>openFile(+$("#file").value);
   $("#bs").onclick=doSearch;$("#q").onkeydown=e=>e.key==="Enter"&&doSearch();
   $("#ba").onclick=doAsk;$("#a").onkeydown=e=>e.key==="Enter"&&doAsk();
-  loadFiles();
+  loadFiles(U.get("file")?+U.get("file"):null,U.get("cell")?+U.get("cell"):null);
 }
-async function loadFiles(){
+async function loadFiles(fid,cid){
   const fs=await api("/api/cells/files");
   $("#file").innerHTML=fs.map(f=>`<option value="${f.id}">${esc(f.name)}</option>`).join("");
   const t=fs.reduce((a,f)=>({c:a.c+f.n_cells,r:a.r+f.n_regions,u:a.u+f.n_units}),{c:0,r:0,u:0});
   $("#sum").textContent=`${fs.length} file · ${t.c.toLocaleString()} ô · ${t.r} vùng · ${t.u.toLocaleString()} đơn vị tìm`;
-  if(fs.length)openFile(fs[0].id);
+  if(fid)openFile(fid,()=>cid&&showCell(cid,true));else if(fs.length)openFile(fs[0].id);
 }
 async function openFile(fid,then){
   if(S.file===fid&&S.data){then&&then();return}

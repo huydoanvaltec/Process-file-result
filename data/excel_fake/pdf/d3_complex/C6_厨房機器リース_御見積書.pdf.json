@@ -1,0 +1,3254 @@
+{
+ "source_xlsx": "data/excel_fake/d3_complex/C6_厨房機器リース_御見積書.xlsx",
+ "source_expected": "data/excel_fake/d3_complex/C6_厨房機器リース_御見積書.json",
+ "pdf": "data/excel_fake/pdf/d3_complex/C6_厨房機器リース_御見積書.pdf",
+ "group": "Semi-structured",
+ "level": 4,
+ "title": "厨房機器 リース・設置 御見積書（方眼紙）",
+ "producer": "LibreOffice calc_pdf_Export (ja-JP, tính lại công thức), bench/make_excel_fake_pdf.py",
+ "built_at": "2026-11-19T16:08",
+ "lo_display_source": "CSV 'as shown' của LibreOffice (cùng cấu hình)",
+ "pages": 2,
+ "page_sizes": [
+  [
+   612.0,
+   792.0
+  ],
+  [
+   612.0,
+   792.0
+  ]
+ ],
+ "printed_sheets": [
+  "御見積書"
+ ],
+ "present": [
+  {
+   "sheet": "御見積書",
+   "addr": "AE1",
+   "text": "見積番号：",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AJ1",
+   "text": "KR-2026-0388",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A2",
+   "text": "御　見　積　書",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AD4",
+   "text": "作 成 日 ：",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AI4",
+   "text": "2026/01/26",
+   "source": "cell",
+   "type": "date",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A5",
+   "text": "株式会社サンプルダイニング",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "S5",
+   "text": "御中",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A7",
+   "text": "下記の通りお見積り申し上げます。何卒ご用命賜りますようお願い申し上げます。",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A9",
+   "text": "件名",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "F9",
+   "text": "：",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "G9",
+   "text": "厨房機器入替および月額リースの件",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A10",
+   "text": "納品場所",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "F10",
+   "text": "：",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "G10",
+   "text": "貴社 新店舗（1F厨房・2F宴会場）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AA10",
+   "text": "所属",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AD10",
+   "text": "フードサービス営業課",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A11",
+   "text": "支払条件",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "F11",
+   "text": "：",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "G11",
+   "text": "初期費用：納品月末締め翌月末払い／月額：口座振替",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AA11",
+   "text": "担当",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AD11",
+   "text": "高橋",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A12",
+   "text": "有効期限",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "F12",
+   "text": "：",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "G12",
+   "text": "お見積後30日",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A15",
+   "text": "◎月額リース料　内訳・合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A16",
+   "text": "月額\nリース料",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "H16",
+   "text": "リース品目",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AB16",
+   "text": "月額単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AG16",
+   "text": "数量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AI16",
+   "text": "小計",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "H17",
+   "text": "業務用食器洗浄機（ドアタイプ）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AB17",
+   "text": "18,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AG17",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AI17",
+   "text": "18,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "H18",
+   "text": "全自動製氷機 95kg",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AB18",
+   "text": "6,800",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AG18",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AI18",
+   "text": "13,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "H19",
+   "text": "保守サポート（月額）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AB19",
+   "text": "4,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AG19",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AI19",
+   "text": "4,500",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "H21",
+   "text": "月額合計",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AI21",
+   "text": "36,600",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T1",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AN22",
+   "text": "（税抜）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A24",
+   "text": "◎初期費用　合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A25",
+   "text": "御見積金額",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "H25",
+   "text": "2,793,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "O25",
+   "text": "消費税（10%）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "V25",
+   "text": "279,300",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AC25",
+   "text": "税込金額",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AJ25",
+   "text": "¥3,072,300",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A28",
+   "text": "◎機器代金　内訳",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "Y28",
+   "text": "◎工事・設定代金　内訳",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A29",
+   "text": "メーカー",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "D29",
+   "text": "品名",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "N29",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "R29",
+   "text": "数量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "T29",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "Y29",
+   "text": "作業内容",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AG29",
+   "text": "単価",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AK29",
+   "text": "数量",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AM29",
+   "text": "金額",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A30",
+   "text": "A：1F 厨房",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A31",
+   "text": "サンプル工業",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "D31",
+   "text": "スチームコンベクションオーブン 6段",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "N31",
+   "text": "980,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "R31",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "T31",
+   "text": "980,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "Y31",
+   "text": "ガス配管工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AG31",
+   "text": "85,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AK31",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AM31",
+   "text": "85,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A33",
+   "text": "サンプル冷機",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "D33",
+   "text": "業務用冷凍冷蔵庫 4ドア",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "N33",
+   "text": "420,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "R33",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "T33",
+   "text": "420,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "Y33",
+   "text": "給排水工事",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AG33",
+   "text": "120,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AK33",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AM33",
+   "text": "120,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A35",
+   "text": "サンプル工業",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "D35",
+   "text": "ガステーブル 3口",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "N35",
+   "text": "168,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "R35",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "T35",
+   "text": "336,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "Y35",
+   "text": "搬入・据付",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AG35",
+   "text": "12,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AK35",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AM35",
+   "text": "48,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "Y37",
+   "text": "試運転・取扱説明",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AG37",
+   "text": "25,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AK37",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AM37",
+   "text": "25,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A43",
+   "text": "B：2F 宴会場パントリー",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A44",
+   "text": "サンプル冷機",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "D44",
+   "text": "コールドテーブル W1500",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "N44",
+   "text": "198,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "R44",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "T44",
+   "text": "198,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "Y44",
+   "text": "電源増設工事（200V）",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AG44",
+   "text": "68,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AK44",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AM44",
+   "text": "68,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A46",
+   "text": "サンプル工業",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "D46",
+   "text": "業務用電気ケトル",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "N46",
+   "text": "32,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "R46",
+   "text": "3",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "T46",
+   "text": "96,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "Y46",
+   "text": "搬入・据付",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AG46",
+   "text": "12,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AK46",
+   "text": "4",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AM46",
+   "text": "48,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A52",
+   "text": "C：1F 洗い場",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A53",
+   "text": "サンプル工業",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "D53",
+   "text": "シンク 2槽 W1200",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "N53",
+   "text": "88,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "R53",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "T53",
+   "text": "176,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "Y53",
+   "text": "給排水接続",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AG53",
+   "text": "18,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AK53",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AM53",
+   "text": "36,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A55",
+   "text": "サンプル工業",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "D55",
+   "text": "作業台 W1800",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "N55",
+   "text": "46,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "R55",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "T55",
+   "text": "92,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "Y55",
+   "text": "グリストラップ清掃・点検",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AG55",
+   "text": "35,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AK55",
+   "text": "1",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AM55",
+   "text": "35,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "Y57",
+   "text": "既存シンク撤去",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AG57",
+   "text": "15,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AK57",
+   "text": "2",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AM57",
+   "text": "30,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A63",
+   "text": "機器代金　小計",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "T63",
+   "text": "2,298,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T2",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "Y63",
+   "text": "工事・設定代金　小計",
+   "source": "cell",
+   "type": "text",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AM63",
+   "text": "495,000",
+   "source": "cell",
+   "type": "number",
+   "content": "table",
+   "table_id": "T3",
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A66",
+   "text": "機器代金＋工事・設定代金",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AD66",
+   "text": "合計",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AJ66",
+   "text": "2,793,000",
+   "source": "cell",
+   "type": "number",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "AN68",
+   "text": "（税抜）",
+   "source": "cell",
+   "type": "text",
+   "content": "other",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "A70",
+   "text": "備考：",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "C70",
+   "text": "・リース期間は60ヶ月です。中途解約の場合は残リース料をご請求いたします。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "C71",
+   "text": "・既存機器の撤去・処分は含まれておりません。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "sheet": "御見積書",
+   "addr": "C72",
+   "text": "・ガス・電気の供給能力はご契約前に現地調査で確認いたします。",
+   "source": "cell",
+   "type": "text",
+   "content": "text",
+   "table_id": null,
+   "found": "exact",
+   "pages": [
+    2
+   ]
+  }
+ ],
+ "printed_as_image": [],
+ "printed_charts": [],
+ "page_numbers_printed": false,
+ "absent_in_pdf": {
+  "formula": [
+   {
+    "sheet": "御見積書",
+    "addr": "AI17",
+    "text": "=AB17*AG17",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AI18",
+    "text": "=AB18*AG18",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AI19",
+    "text": "=AB19*AG19",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AI20",
+    "text": "=AB20*AG20",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AI21",
+    "text": "=SUM(AI17:AP20)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "H25",
+    "text": "=AJ66",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "V25",
+    "text": "=ROUNDDOWN(H25*0.1,0)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AJ25",
+    "text": "=H25+V25",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T31",
+    "text": "=N31*R31",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM31",
+    "text": "=AG31*AK31",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV31",
+    "text": "=R31",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY31",
+    "text": "=AR31*AV31",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH31",
+    "text": "=AK31",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK31",
+    "text": "=BD31*BH31",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T33",
+    "text": "=N33*R33",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM33",
+    "text": "=AG33*AK33",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV33",
+    "text": "=R33",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY33",
+    "text": "=AR33*AV33",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH33",
+    "text": "=AK33",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK33",
+    "text": "=BD33*BH33",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T35",
+    "text": "=N35*R35",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM35",
+    "text": "=AG35*AK35",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV35",
+    "text": "=R35",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY35",
+    "text": "=AR35*AV35",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH35",
+    "text": "=AK35",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK35",
+    "text": "=BD35*BH35",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T37",
+    "text": "=N37*R37",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM37",
+    "text": "=AG37*AK37",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV37",
+    "text": "=R37",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY37",
+    "text": "=AR37*AV37",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH37",
+    "text": "=AK37",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK37",
+    "text": "=BD37*BH37",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T39",
+    "text": "=N39*R39",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM39",
+    "text": "=AG39*AK39",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV39",
+    "text": "=R39",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY39",
+    "text": "=AR39*AV39",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH39",
+    "text": "=AK39",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK39",
+    "text": "=BD39*BH39",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T41",
+    "text": "=N41*R41",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM41",
+    "text": "=AG41*AK41",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV41",
+    "text": "=R41",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY41",
+    "text": "=AR41*AV41",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH41",
+    "text": "=AK41",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK41",
+    "text": "=BD41*BH41",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T44",
+    "text": "=N44*R44",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM44",
+    "text": "=AG44*AK44",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV44",
+    "text": "=R44",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY44",
+    "text": "=AR44*AV44",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH44",
+    "text": "=AK44",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK44",
+    "text": "=BD44*BH44",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T46",
+    "text": "=N46*R46",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM46",
+    "text": "=AG46*AK46",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV46",
+    "text": "=R46",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY46",
+    "text": "=AR46*AV46",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH46",
+    "text": "=AK46",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK46",
+    "text": "=BD46*BH46",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T48",
+    "text": "=N48*R48",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM48",
+    "text": "=AG48*AK48",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV48",
+    "text": "=R48",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY48",
+    "text": "=AR48*AV48",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH48",
+    "text": "=AK48",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK48",
+    "text": "=BD48*BH48",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T50",
+    "text": "=N50*R50",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM50",
+    "text": "=AG50*AK50",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV50",
+    "text": "=R50",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY50",
+    "text": "=AR50*AV50",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH50",
+    "text": "=AK50",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK50",
+    "text": "=BD50*BH50",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T53",
+    "text": "=N53*R53",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM53",
+    "text": "=AG53*AK53",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV53",
+    "text": "=R53",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY53",
+    "text": "=AR53*AV53",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH53",
+    "text": "=AK53",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK53",
+    "text": "=BD53*BH53",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T55",
+    "text": "=N55*R55",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM55",
+    "text": "=AG55*AK55",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV55",
+    "text": "=R55",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY55",
+    "text": "=AR55*AV55",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH55",
+    "text": "=AK55",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK55",
+    "text": "=BD55*BH55",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T57",
+    "text": "=N57*R57",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM57",
+    "text": "=AG57*AK57",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV57",
+    "text": "=R57",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY57",
+    "text": "=AR57*AV57",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH57",
+    "text": "=AK57",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK57",
+    "text": "=BD57*BH57",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T59",
+    "text": "=N59*R59",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM59",
+    "text": "=AG59*AK59",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV59",
+    "text": "=R59",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY59",
+    "text": "=AR59*AV59",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH59",
+    "text": "=AK59",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK59",
+    "text": "=BD59*BH59",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T61",
+    "text": "=N61*R61",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM61",
+    "text": "=AG61*AK61",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV61",
+    "text": "=R61",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY61",
+    "text": "=AR61*AV61",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH61",
+    "text": "=AK61",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK61",
+    "text": "=BD61*BH61",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "T63",
+    "text": "=SUM(T30:W62)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AM63",
+    "text": "=SUM(AM30:AP62)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY63",
+    "text": "=SUM(AY30:BB62)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK63",
+    "text": "=SUM(BK30:BN62)",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AJ66",
+    "text": "=T63+AM63",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY66",
+    "text": "=AY63+BK63",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK66",
+    "text": "=AJ66-AY66",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "hidden_sheet": [],
+  "hidden_row_col": [],
+  "outside_print_area": [
+   {
+    "sheet": "御見積書",
+    "addr": "AR29",
+    "text": "機器原価",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV29",
+    "text": "数量",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY29",
+    "text": "原価小計",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BD29",
+    "text": "工事原価",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH29",
+    "text": "数量",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK29",
+    "text": "工事小計",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AR31",
+    "text": "690,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV31",
+    "text": "1",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY31",
+    "text": "690,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BD31",
+    "text": "52,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH31",
+    "text": "1",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK31",
+    "text": "52,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AR33",
+    "text": "298,000",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV33",
+    "text": "1",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY33",
+    "text": "298,000",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BD33",
+    "text": "78,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH33",
+    "text": "1",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK33",
+    "text": "78,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AR35",
+    "text": "112,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV35",
+    "text": "2",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY35",
+    "text": "224,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BD35",
+    "text": "6,000",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH35",
+    "text": "4",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK35",
+    "text": "24,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BD37",
+    "text": "10,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH37",
+    "text": "1",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK37",
+    "text": "10,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AR44",
+    "text": "139,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV44",
+    "text": "1",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY44",
+    "text": "139,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BD44",
+    "text": "41,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH44",
+    "text": "1",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK44",
+    "text": "41,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AR46",
+    "text": "21,500",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV46",
+    "text": "3",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY46",
+    "text": "64,500",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BD46",
+    "text": "6,000",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH46",
+    "text": "4",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK46",
+    "text": "24,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AR53",
+    "text": "61,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV53",
+    "text": "2",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY53",
+    "text": "122,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BD53",
+    "text": "9,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH53",
+    "text": "2",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK53",
+    "text": "18,000",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AR55",
+    "text": "30,500",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AV55",
+    "text": "2",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY55",
+    "text": "61,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BD55",
+    "text": "20,000",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH55",
+    "text": "1",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK55",
+    "text": "20,000",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BD57",
+    "text": "7,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BH57",
+    "text": "2",
+    "checkable": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK57",
+    "text": "14,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AR63",
+    "text": "原価計",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY63",
+    "text": "1,598,500",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BD63",
+    "text": "工事原価計",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK63",
+    "text": "281,000",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AR66",
+    "text": "原価合計",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "AY66",
+    "text": "1,879,500",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BD66",
+    "text": "粗利",
+    "checkable": true,
+    "found_in_pdf": false
+   },
+   {
+    "sheet": "御見積書",
+    "addr": "BK66",
+    "text": "913,500",
+    "checkable": true,
+    "found_in_pdf": false
+   }
+  ],
+  "comment": [],
+  "validation": [],
+  "hyperlink_target": [],
+  "named_range": [],
+  "sheet_name": [
+   {
+    "sheet": "御見積書",
+    "addr": null,
+    "text": "御見積書",
+    "checkable": false
+   }
+  ],
+  "cell_image_not_rendered": [],
+  "libreoffice_blank": [],
+  "covered_by_merge": []
+ },
+ "verification": {
+  "present_total": 149,
+  "present_found": {
+   "exact": 149
+  },
+  "missing": [],
+  "truncated": [],
+  "hashes": {
+   "hash_runs_in_pdf": 0,
+   "numeric_cells_not_found": 0,
+   "pages": []
+  },
+  "absent": {
+   "formula": {
+    "total": 105,
+    "checked": 105,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_sheet": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hidden_row_col": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "outside_print_area": {
+    "total": 62,
+    "checked": 37,
+    "not_checkable": 25,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "comment": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "validation": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "hyperlink_target": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "named_range": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "sheet_name": {
+    "total": 1,
+    "checked": 0,
+    "not_checkable": 1,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "cell_image_not_rendered": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "libreoffice_blank": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   },
+   "covered_by_merge": {
+    "total": 0,
+    "checked": 0,
+    "not_checkable": 0,
+    "found_in_pdf": 0,
+    "only_across_cells": 0
+   }
+  },
+  "absent_found_in_pdf": [],
+  "unexplained_text": []
+ }
+}
